@@ -24,7 +24,6 @@ $ cat /home/diana/devstack/local.conf
 ...
 
 [[post-config|$NOVA_CONF]]
-[DEFAULT]
 [database]
 connection_debug=50
     ```

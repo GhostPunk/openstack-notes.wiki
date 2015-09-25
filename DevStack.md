@@ -5,9 +5,7 @@
 * How do I turn on database query logging in DevStack?
 
     ```
-$ pwd
-/home/diana/devstack
-$ cat local.conf 
+$ cat /home/diana/devstack/local.conf
 
 ...
 
@@ -21,9 +19,7 @@ DATABASE_QUERY_LOGGING=True
 * How do I turn on database logging for Nova in DevStack?
 
     ```
-$ pwd
-/home/diana/devstack
-$ cat local.conf 
+$ cat /home/diana/devstack/local.conf
 
 ...
 

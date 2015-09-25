@@ -16,7 +16,7 @@ DATABASE_QUERY_LOGGING=True
 
     This will log any queries taking longer than 0 seconds to the slow query log:`/var/log/mariadb/mariadb-slow.log`. 
 
-* How do I turn on database logging for Nova in DevStack?
+* How do I turn on database query logging for Nova in DevStack?
 
     ```
 $ cat /home/diana/devstack/local.conf

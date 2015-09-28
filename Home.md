@@ -1,7 +1,32 @@
 # OpenStack Notes
 
-* [DevStack](DevStack)
+* [Diana's Patches](https://review.openstack.org/#/q/owner:%22Diana+Clarke+%253Cdiana.joan.clarke%2540gmail.com%253E%22,n,z)
+* [DevStack Notes](DevStack)
 
 # OpenStack Journal
 
-* Sept 23 & 24, 2015 [RDO Liberty - Test Day Notes](https://etherpad.openstack.org/p/rdo-test-day-liberty-diana)
+* Week of September 28, 2015
+  * 
+
+* Week of September 21, 2015
+  * [RDO Liberty - test day notes](https://etherpad.openstack.org/p/rdo-test-day-liberty-diana)
+  * [Poor man's query profiler - nova list](nova-list-queries)
+  * Red Hat Systems Administration I - Chapters 7, 8, 9, 10
+
+* Week of September 14, 2015
+  * Simple DevStack
+  * Mutli-node DevStack
+  * Bug #1496135 - [libvirt live-migration will not honor destination vcpu_pin_set config](https://bugs.launchpad.net/nova/+bug/1496135)
+  * Red Hat Systems Administration I - Chapters 4, 5, 6
+
+* Week of September 7, 2015
+  * Bug #1385489 - [ResourceTracker._update_usage_from_migrations() is inefficient...](https://bugs.launchpad.net/nova/+bug/1385489)
+  * Bug clean-up - [Low-hanging-fruit](https://bugs.launchpad.net/nova/+bugs?field.tag=low-hanging-fruit)
+  * Red Hat Systems Administration I - Chapters 1, 2, 3
+
+* Older:
+  * Bug #1441980 - [
+When port group not found in ESXi , get TypeError: 'NoneType' object is not iterable](https://bugs.launchpad.net/nova/+bug/1441980)
+  * Bug #1447528 - [vnc configuration should be group 'vnc'](https://bugs.launchpad.net/nova/+bug/1447528)
+  * Patch - [Add unit tests for PCI utils](https://review.openstack.org/#/c/193310/)
+  * Patch - [Add unit tests for the exact filters](https://review.openstack.org/#/c/192514/)

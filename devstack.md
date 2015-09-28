@@ -36,6 +36,7 @@ connection_debug=50
 [diana@localhost ~]$ python
 >>> from novaclient import client
 >>> nova_client = client.Client('2.0', 'admin', '123456', 'admin', 'http://192.168.122.55:5000/v2.0')
+>>> nova_client.flavors.list()
 [
 <Flavor: m1.tiny>,
 <Flavor: m1.small>,

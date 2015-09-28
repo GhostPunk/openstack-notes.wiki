@@ -29,3 +29,23 @@ $ nova list
 > /usr/lib/python2.7/site-packages/novaclient/v2/shell.py(1227)do_list()
 -> @cliutils.arg(
 ```
+- `do_list()` calls [`servers.ServerManager.list()`](https://github.com/openstack/python-novaclient/blob/f1ea28349bb8e3a79457137e4d06bb599b30b6c6/novaclient/v2/servers.py#L551)
+```
+def do_list(cs, args):
+    """List active servers."""
+
+    ...
+
+    servers = cs.servers.list(detailed=detailed,
+                              search_opts=search_opts,
+                              sort_keys=sort_keys,
+                              sort_dirs=sort_dirs,
+                              marker=args.marker,
+                              limit=args.limit)
+    
+    ...
+```
+- `servers.ServerManager.list()` calls [`base.Manager._list()'](https://github.com/openstack/python-novaclient/blob/f1ea28349bb8e3a79457137e4d06bb599b30b6c6/novaclient/base.py#L68)
+```
+
+```

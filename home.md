@@ -6,7 +6,7 @@
 # OpenStack Journal
 
 * Week of September 28, 2015
-  * 
+  * Deep dive into the [Python Nova Client](http://docs.openstack.org/developer/python-novaclient/)
 
 * Week of September 21, 2015
   * [RDO Liberty - test day notes](https://etherpad.openstack.org/p/rdo-test-day-liberty-diana)

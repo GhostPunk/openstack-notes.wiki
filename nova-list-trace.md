@@ -49,7 +49,7 @@ def do_list(cs, args):
     
     ...
 ```
-- `servers.ServerManager.list()` calls [`base.Manager._list()'](https://github.com/openstack/python-novaclient/blob/f1ea28349bb8e3a79457137e4d06bb599b30b6c6/novaclient/base.py#L68)
+- `servers.ServerManager.list()` calls [`base.Manager._list()`](https://github.com/openstack/python-novaclient/blob/f1ea28349bb8e3a79457137e4d06bb599b30b6c6/novaclient/base.py#L68)
 ```
     def list(self, detailed=True, search_opts=None, marker=None, limit=None,
              sort_keys=None, sort_dirs=None):

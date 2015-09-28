@@ -1,7 +1,7 @@
 # Deep dive: What does `nova list` do under the hood?
 
 - Setup a simple DevStack standbox
-- Create an instance called `instance-1` using the dashboard
+- Create an instance called `instance-1` using the Dashboard
 - List the instance using `nova list`
 ```
 $ nova list

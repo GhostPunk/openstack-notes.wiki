@@ -1,4 +1,4 @@
-# DevStack
+# DevStack Notes
 
 * http://docs.openstack.org/developer/devstack/
 

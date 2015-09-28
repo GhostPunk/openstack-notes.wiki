@@ -2,6 +2,10 @@
 
 - Setup a simple DevStack standbox
 - Create an instance called `instance-1` using the Dashboard
+- Configure the credentials you're going to use for the nova command line client
+```
+$ . openrc admin admin
+```
 - List the instance using `nova list`
 ```
 $ nova list

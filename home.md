@@ -20,7 +20,7 @@
   * Red Hat Systems Administration I - Chapters 4, 5, 6
 
 * Week of September 7, 2015
-  * Bug #1385489 - [ResourceTracker._update_usage_from_migrations() is inefficient...](https://bugs.launchpad.net/nova/+bug/1385489)
+  * Bug #1385489 - [ResourceTracker._update_usage_from_migrations() is inefficient due to multiple Instance.get_by_uuid() lookups](https://bugs.launchpad.net/nova/+bug/1385489)
   * Bug clean-up - [Low-hanging-fruit](https://bugs.launchpad.net/nova/+bugs?field.tag=low-hanging-fruit)
   * Red Hat Systems Administration I - Chapters 1, 2, 3
 

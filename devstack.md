@@ -31,7 +31,7 @@ connection_debug=50
     This will turn on SQLAlchemy logging in `/opt/stack/logs/`.
 
 * How do you use the Nova client Python API to explore a running DevStack sandbox?
-
+    - http://docs.openstack.org/developer/python-novaclient/api.html
     ```
 [diana@localhost ~]$ python
 >>> from novaclient import client

@@ -1,3 +1,5 @@
+# Poor man's query profiler - nova list
+
 Tail the slow query logs while running a 'nova list' for each case (1 vs 5 instances).
 
 NOTE: `DATABASE_QUERY_LOGGING=True` in devstack's local.conf so all queries are being logged in mariadb-slow.log, not just the slow logs.

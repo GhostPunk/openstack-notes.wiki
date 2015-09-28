@@ -18,12 +18,12 @@ $ cat five_instances.sql | grep -v COMMIT | grep -v ROLLBACK | grep -v "#" | gre
 
 How many lines are the SQL log files in each case (1 vs 5 instances)?
 
-``
+```
 $ cat nova_list_one_instance.sql | wc -l
 225
 $ cat nova_list_five_instances.sql | wc -l
 245
-``
+```
 
 Approximately how many queries were issued during a 'nova list'?
 

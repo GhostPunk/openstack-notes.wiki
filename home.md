@@ -6,11 +6,11 @@
 # OpenStack Journal
 
 * Week of September 28, 2015
-  * Deep dive into the [Python Nova Client](http://docs.openstack.org/developer/python-novaclient/) - [nova list](nova-list-trace)
+  * Deep dive: What does `nova list` do under the hood? [nova list trace](nova-list-trace)
 
 * Week of September 21, 2015
-  * [RDO Liberty - test day notes](https://etherpad.openstack.org/p/rdo-test-day-liberty-diana)
-  * [Poor man's query profiler - nova list](nova-list-queries)
+  * RDO Liberty - [test day notes](https://etherpad.openstack.org/p/rdo-test-day-liberty-diana)
+  * Poor man's query profiler - [nova list](nova-list-queries)
   * Red Hat Systems Administration I - Chapters 7, 8, 9, 10
 
 * Week of September 14, 2015

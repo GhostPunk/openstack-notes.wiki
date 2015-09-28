@@ -60,7 +60,7 @@ def do_list(cs, args):
                                  "servers")
         ...
 ```
-- `base.Manager._list()` is going to do a `HTTP GET` to `/servers/detail`, resulting in a status `200 OK`.
+- `base.Manager._list()` is going to do a `HTTP GET` to `/servers/detail`, resulting in a status `200 OK` and a json response body.
 ```
     def _list(self, url, response_key, obj_class=None, body=None):
 

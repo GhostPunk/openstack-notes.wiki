@@ -11,7 +11,7 @@
 
 * Week of September 21, 2015
   * RDO Liberty - [test day notes](https://etherpad.openstack.org/p/rdo-test-day-liberty-diana)
-  * Poor man's query profiler - [nova list](nova-list-queries)
+  * Poor man's query profiler - [nova list queries](nova-list-queries)
   * Red Hat Systems Administration I - Chapters 7, 8, 9, 10
 
 * Week of September 14, 2015

@@ -198,7 +198,7 @@ def do_list(cs, args):
         ...
 
 ```
-`_get_instances_by_filters()` calls [`objects.InstanceList.get_by_filters`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/objects/instance.py#L1104)
+- `_get_instances_by_filters()` calls [`objects.InstanceList.get_by_filters`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/objects/instance.py#L1104)
 ```
     def _get_instances_by_filters(self, context, filters,
                                   limit=None, marker=None, expected_attrs=None,

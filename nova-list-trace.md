@@ -23,7 +23,7 @@ $ nova list
     args.func(self.cs, args)
     ...
 ```
-- Call `nova list` again, and step into the call. Note that you now know that `nova list` will call [`do_list()`](https://github.com/openstack/python-novaclient/blob/f1ea28349bb8e3a79457137e4d06bb599b30b6c6/novaclient/v2/shell.py#L1359).
+- Call `nova list` again, and this time step into the call. Note that you now know that `nova list` will call [`do_list()`](https://github.com/openstack/python-novaclient/blob/f1ea28349bb8e3a79457137e4d06bb599b30b6c6/novaclient/v2/shell.py#L1359).
 ```
 $ nova list
 > /usr/lib/python2.7/site-packages/novaclient/shell.py(832)main()

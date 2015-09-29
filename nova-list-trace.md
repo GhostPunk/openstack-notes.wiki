@@ -174,7 +174,7 @@ def do_list(cs, args):
                     sort_keys=sort_keys, sort_dirs=sort_dirs)
 ```
 - `get_all()` calls [`api.API._get_instances_by_filters()`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/compute/api.py#L2180).
-
+```
     def get_all(self, context, search_opts=None, limit=None, marker=None,
                 want_objects=False, expected_attrs=None, sort_keys=None,
                 sort_dirs=None):

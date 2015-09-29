@@ -440,4 +440,32 @@ SELECT block_device_mapping.created_at AS block_device_mapping_created_at, block
 FROM block_device_mapping 
 WHERE block_device_mapping.deleted = 0 AND block_device_mapping.instance_uuid = 'e9512e80-e25b-4ff1-9e29-a2cc617ee71b';
 ```
+- Perhaps it's from the relationship declared in the mapping:
+```
+class BlockDeviceMapping(BASE, NovaBase):
+    """Represents block device mapping that is defined by EC2."""
+    __tablename__ = "block_device_mapping"
+    __table_args__ = (
+        Index('snapshot_id', 'snapshot_id'),
+        Index('volume_id', 'volume_id'),
+        Index('block_device_mapping_instance_uuid_device_name_idx',
+              'instance_uuid', 'device_name'),
+        Index('block_device_mapping_instance_uuid_volume_id_idx',
+              'instance_uuid', 'volume_id'),
+        Index('block_device_mapping_instance_uuid_idx', 'instance_uuid'),
+    )
+    id = Column(Integer, primary_key=True, autoincrement=True)
+
+    instance_uuid = Column(String(36), ForeignKey('instances.uuid'))
+    instance = orm.relationship(Instance,
+                            backref=orm.backref('block_device_mapping'),
+                            foreign_keys=instance_uuid,
+                            primaryjoin='and_(BlockDeviceMapping.'
+                                              'instance_uuid=='
+                                              'Instance.uuid,'
+                                              'BlockDeviceMapping.deleted=='
+                                              '0)')
+    ...
+```
+
 

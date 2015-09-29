@@ -173,7 +173,30 @@ def do_list(cs, args):
                     want_objects=True, expected_attrs=expected_attrs,
                     sort_keys=sort_keys, sort_dirs=sort_dirs)
 ```
-- `get_all()` eventually calls [`api.API._get_instances_by_filters()`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/compute/api.py#L2180).
+- `get_all()` calls [`api.API._get_instances_by_filters()`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/compute/api.py#L2180).
+
+    def get_all(self, context, search_opts=None, limit=None, marker=None,
+                want_objects=False, expected_attrs=None, sort_keys=None,
+                sort_dirs=None):
+        """Get all instances filtered by one of the given parameters.
+        If there is no filter and the context is an admin, it will retrieve
+        all instances in the system.
+        Deleted instances will be returned by default, unless there is a
+        search option that says otherwise.
+        The results will be sorted based on the list of sort keys in the
+        'sort_keys' parameter (first value is primary sort key, second value is
+        secondary sort ket, etc.). For each sort key, the associated sort
+        direction is based on the list of sort directions in the 'sort_dirs'
+        parameter.
+        """
+        ...
+        inst_models = self._get_instances_by_filters(context, filters,
+                limit=limit, marker=marker, expected_attrs=expected_attrs,
+                sort_keys=sort_keys, sort_dirs=sort_dirs)
+        ...
+
+```
+`_get_instances_by_filters()` calls [`objects.InstanceList.get_by_filters`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/objects/instance.py#L1104)
 ```
     def _get_instances_by_filters(self, context, filters,
                                   limit=None, marker=None, expected_attrs=None,

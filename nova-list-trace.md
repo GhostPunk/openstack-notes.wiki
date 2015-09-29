@@ -181,8 +181,10 @@ def do_list(cs, args):
         """Get all instances filtered by one of the given parameters.
         If there is no filter and the context is an admin, it will retrieve
         all instances in the system.
+
         Deleted instances will be returned by default, unless there is a
         search option that says otherwise.
+
         The results will be sorted based on the list of sort keys in the
         'sort_keys' parameter (first value is primary sort key, second value is
         secondary sort ket, etc.). For each sort key, the associated sort

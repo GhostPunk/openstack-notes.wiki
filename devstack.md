@@ -44,3 +44,18 @@ connection_debug=50
 ...
 ]
     ```
+
+- What's in your simple DevStack configuration file (`local.conf`)?
+```
+[diana@localhost devstack]$ cat local.conf 
+[[local|localrc]]
+DEST=/opt/stack/
+LOGDIR=$DEST/logs
+LOGFILE=$LOGDIR/stack.sh.log
+RABBIT_PASSWORD=123456
+MYSQL_PASSWORD=123456
+SERVICE_TOKEN=123456
+SERVICE_PASSWORD=123456
+ADMIN_PASSWORD=123456
+DATABASE_QUERY_LOGGING=True
+```

@@ -60,7 +60,7 @@ def do_list(cs, args):
                                  "servers")
         ...
 ```
-- `base.Manager._list()` is going to do a `HTTP GET` to `/servers/detail`, resulting in a status `200 OK` and a json response body.
+- `base.Manager._list()` is going to do a `HTTP GET` to `/servers/detail`, resulting in a status `200 OK` and a json response body. API docs: [http://developer.openstack.org/api-ref-compute-v2.1.html](http://developer.openstack.org/api-ref-compute-v2.1.html)
 ```
     def _list(self, url, response_key, obj_class=None, body=None):
 
@@ -153,6 +153,6 @@ def do_list(cs, args):
   ]
 }
 ```
-- That was all in the nova client, now let's look what happened in nova during the `/servers/detail` HTTP call. Oh, look! Docs: [http://developer.openstack.org/api-ref-compute-v2.1.html](http://developer.openstack.org/api-ref-compute-v2.1.html)
+- That was all in the nova client, now let's look what happened in nova during the `/servers/detail` HTTP call. The `/servers/detail` URL dispatches to the `ServersController` in nova. In particular, it calls [`compute.servers.ServersController.details()`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/api/openstack/compute/servers.py#L275).
 
 

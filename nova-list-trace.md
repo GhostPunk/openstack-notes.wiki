@@ -417,5 +417,5 @@ def instance_get_all_by_filters_sort(context, filters, limit=None, marker=None,
 
     return _instances_fill_metadata(context, query_prefix.all(), manual_joins)
 ```
-- So where are the N `block_device_mapping` queries coming from? Where N = number of instances. As seen: here: https://github.com/dianaclarke/openstack-notes/wiki/nova-list-queries
+- So where are the N `block_device_mapping` queries coming from? Where N = number of instances. As seen here: https://github.com/dianaclarke/openstack-notes/wiki/nova-list-queries
 

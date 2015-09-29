@@ -61,6 +61,6 @@ SERVICE_PASSWORD=123456
 ADMIN_PASSWORD=123456
 DATABASE_QUERY_LOGGING=True
 $ time ./stack.sh
-$ . openrc admin admin
+$ . openrc admin demo
 $ nova list
     ```

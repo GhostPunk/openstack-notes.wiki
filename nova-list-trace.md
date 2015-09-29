@@ -173,4 +173,17 @@ def do_list(cs, args):
                     want_objects=True, expected_attrs=expected_attrs,
                     sort_keys=sort_keys, sort_dirs=sort_dirs)
 ```
+- `get_all()` eventually calls [`api.API._get_instances_by_filters()`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/compute/api.py#L2180).
+```
+    def _get_instances_by_filters(self, context, filters,
+                                  limit=None, marker=None, expected_attrs=None,
+                                  sort_keys=None, sort_dirs=None):
+        fields = ['metadata', 'system_metadata', 'info_cache',
+                  'security_groups']
+        if expected_attrs:
+            fields.extend(expected_attrs)
+        return objects.InstanceList.get_by_filters(
+            context, filters=filters, limit=limit, marker=marker,
+            expected_attrs=fields, sort_keys=sort_keys, sort_dirs=sort_dirs)
+```
 

@@ -153,4 +153,6 @@ def do_list(cs, args):
   ]
 }
 ```
+- That was all in the nova client, now let's look what happened in nova during the `/servers/detail` HTTP call. Oh, look! Docs: [http://developer.openstack.org/api-ref-compute-v2.1.html](http://developer.openstack.org/api-ref-compute-v2.1.html)
+
 

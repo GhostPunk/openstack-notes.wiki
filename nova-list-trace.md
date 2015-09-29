@@ -440,7 +440,7 @@ SELECT block_device_mapping.created_at AS block_device_mapping_created_at, block
 FROM block_device_mapping 
 WHERE block_device_mapping.deleted = 0 AND block_device_mapping.instance_uuid = 'e9512e80-e25b-4ff1-9e29-a2cc617ee71b';
 ```
-- Perhaps it's from the relationship declared in the mapping:
+- Perhaps it's from the relationship declared in the following mapping, but I doubt it given the clause order differs (and I think SQLAlchemy preserves the order):
 ```
 class BlockDeviceMapping(BASE, NovaBase):
     """Represents block device mapping that is defined by EC2."""

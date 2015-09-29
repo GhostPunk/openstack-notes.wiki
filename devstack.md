@@ -45,7 +45,7 @@ connection_debug=50
 ]
     ```
 
-- What's in your simple DevStack setup?
+- What's in your simple DevStack setup? Note: `./stack.sh` takes me about 18 minutes.
     ```
 $ git clone https://git.openstack.org/openstack-dev/devstack
 $ cd devstack

@@ -45,9 +45,11 @@ connection_debug=50
 ]
     ```
 
-- What's in your simple DevStack configuration file (`local.conf`)?
+- What's in your simple DevStack setup?
     ```
-[diana@localhost devstack]$ cat local.conf 
+$ git clone https://git.openstack.org/openstack-dev/devstack
+$ cd devstack
+$ cat local.conf 
 [[local|localrc]]
 DEST=/opt/stack/
 LOGDIR=$DEST/logs
@@ -58,4 +60,7 @@ SERVICE_TOKEN=123456
 SERVICE_PASSWORD=123456
 ADMIN_PASSWORD=123456
 DATABASE_QUERY_LOGGING=True
+$ time ./stack.sh
+$ . openrc admin admin
+$ nova list
     ```

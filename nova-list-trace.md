@@ -153,6 +153,6 @@ def do_list(cs, args):
   ]
 }
 ```
-- That was all in the nova client, now let's look what happened in nova during the `/servers/detail` HTTP call. The `/servers/detail` URL dispatches to the `ServersController` in nova. In particular, it calls [`compute.servers.ServersController.details()`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/api/openstack/compute/servers.py#L275).
+- That was all in the nova client, now let's look what happened in nova during the `/servers/detail` HTTP call. The `/servers/detail` URL dispatches to the `ServersController` in nova. In particular, it calls [`servers.ServersController.details()`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/api/openstack/compute/servers.py#L275).
 
 

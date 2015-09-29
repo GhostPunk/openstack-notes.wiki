@@ -154,5 +154,23 @@ def do_list(cs, args):
 }
 ```
 - That was all in the nova client, now let's look what happened in nova during the `/servers/detail` HTTP call. The `/servers/detail` URL dispatches to the `ServersController` in nova. In particular, it calls [`servers.ServersController.details()`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/api/openstack/compute/servers.py#L275).
-
+```
+    @extensions.expected_errors((400, 403))
+    def detail(self, req):
+        """Returns a list of server details for a given user."""
+        context = req.environ['nova.context']
+        authorize(context, action="detail")
+        try:
+            servers = self._get_servers(req, is_detail=True)
+        except exception.Invalid as err:
+            raise exc.HTTPBadRequest(explanation=err.format_message())
+        return servers
+```
+- `detail()` eventually calls [`api.API.get_all()`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/compute/api.py#L2045)
+```
+            instance_list = self.compute_api.get_all(elevated or context,
+                    search_opts=search_opts, limit=limit, marker=marker,
+                    want_objects=True, expected_attrs=expected_attrs,
+                    sort_keys=sort_keys, sort_dirs=sort_dirs)
+```
 

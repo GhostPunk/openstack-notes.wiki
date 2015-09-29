@@ -97,4 +97,4 @@ $ grep -i FROM nova_list_five_instances.sql | cut -d ' ' -f 2 | sort | uniq -c |
       7 user
 ```
 
-So not a crazy order of magnitude more queries for 1 instance vs 5 instances. That said, there are some queries being done in the loop - those could be optimized. 
+So not a crazy order of magnitude more queries for 1 instance vs 5 instances. That said, it looks like there are some queries being done in a loop - those could be optimized. 

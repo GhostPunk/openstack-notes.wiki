@@ -555,3 +555,15 @@ File "/opt/stack/nova/nova/objects/block_device.py", line 294, in get_by_instanc
   raise Exception('HELLO!')
 2015-09-29 21:18:36.532 TRACE nova.api.openstack Exception: HELLO!
 ``` 
+- Post-processing extensions:
+```
+<bound method ServerDiskConfigController.detail of <nova.api.openstack.compute.disk_config.ServerDiskConfigController object at 0x7f1c45ff9ad0>>
+
+<bound method AccessIPsController.detail of <nova.api.openstack.compute.access_ips.AccessIPsController object at 0x7f1c45ff9a90>>
+
+<bound method SecurityGroupsOutputController.detail of <nova.api.openstack.compute.security_groups.SecurityGroupsOutputController object at 0x7f1c45feea50>>
+
+<bound method ExtendedServerAttributesController.detail of <nova.api.openstack.compute.extended_server_attributes.ExtendedServerAttributesController object at 0x7f1c45fee9d0>>
+
+<bound method Controller.detail of <nova.api.openstack.compute.keypairs.Controller object at 0x7f1c46a70890>>
+```

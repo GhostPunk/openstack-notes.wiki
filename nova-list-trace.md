@@ -705,5 +705,5 @@ MariaDB [nova]> describe block_device_mapping;
 | image_id              | varchar(36)  | YES  |     | NULL    |                |
 +-----------------------+--------------+------+-----+---------+----------------+
 20 rows in set (0.00 sec)
-
 ```
+- This bug is already reported: https://bugs.launchpad.net/nova/+bug/1359808

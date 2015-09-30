@@ -509,50 +509,49 @@ WHERE block_device_mapping.deleted = %s AND block_device_mapping.instance_uuid =
 ```
 2015-09-29 21:18:36.532 ERROR nova.api.openstack [req-1b5a7a93-78af-4c6a-b7e3-a44a6aaab4f5 admin admin] Caught error: HELLO!
 2015-09-29 21:18:36.532 TRACE nova.api.openstack Traceback (most recent call last):
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/opt/stack/nova/nova/api/openstack/__init__.py", line 134, in __call__
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     return req.get_response(self.application)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/webob/request.py", line 1317, in send
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     application, catch_exc_info=False)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/webob/request.py", line 1281, in call_application
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     app_iter = application(self.environ, start_response)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/webob/dec.py", line 144, in __call__
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     return resp(environ, start_response)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/webob/dec.py", line 130, in __call__
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     resp = self.call_func(req, *args, **self.kwargs)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/webob/dec.py", line 195, in call_func
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     return self.func(req, *args, **kwargs)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/keystonemiddleware/auth_token/__init__.py", line 454, in __call__
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     response = req.get_response(self._app)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/webob/request.py", line 1317, in send
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     application, catch_exc_info=False)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/webob/request.py", line 1281, in call_application
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     app_iter = application(self.environ, start_response)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/webob/dec.py", line 144, in __call__
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     return resp(environ, start_response)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/webob/dec.py", line 144, in __call__
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     return resp(environ, start_response)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/routes/middleware.py", line 136, in __call__
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     response = self.app(environ, start_response)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/webob/dec.py", line 144, in __call__
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     return resp(environ, start_response)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/webob/dec.py", line 130, in __call__
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     resp = self.call_func(req, *args, **self.kwargs)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/webob/dec.py", line 195, in call_func
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     return self.func(req, *args, **kwargs)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/opt/stack/nova/nova/api/openstack/wsgi.py", line 765, in __call__
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     content_type, body, accept)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/opt/stack/nova/nova/api/openstack/wsgi.py", line 856, in _process_stack
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     request, action_args)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/opt/stack/nova/nova/api/openstack/wsgi.py", line 719, in post_process_extensions
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     **action_args)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/opt/stack/nova/nova/api/openstack/compute/extended_volumes.py", line 65, in detail
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     req.api_version_request)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/opt/stack/nova/nova/api/openstack/compute/extended_volumes.py", line 32, in _extend_server
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     context, instance.uuid)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/usr/lib/python2.7/site-packages/oslo_versionedobjects/base.py", line 171, in wrapper
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     result = fn(cls, context, *args, **kwargs)
-2015-09-29 21:18:36.532 TRACE nova.api.openstack   File "/opt/stack/nova/nova/objects/block_device.py", line 294, in get_by_instance_uuid
-2015-09-29 21:18:36.532 TRACE nova.api.openstack     raise Exception('HELLO!')
+File "/opt/stack/nova/nova/api/openstack/__init__.py", line 134, in __call__
+  return req.get_response(self.application)
+File "/usr/lib/python2.7/site-packages/webob/request.py", line 1317, in send
+  application, catch_exc_info=False)
+File "/usr/lib/python2.7/site-packages/webob/request.py", line 1281, in call_application
+  app_iter = application(self.environ, start_response)
+File "/usr/lib/python2.7/site-packages/webob/dec.py", line 144, in __call__
+  return resp(environ, start_response)
+File "/usr/lib/python2.7/site-packages/webob/dec.py", line 130, in __call__
+  resp = self.call_func(req, *args, **self.kwargs)
+File "/usr/lib/python2.7/site-packages/webob/dec.py", line 195, in call_func
+  return self.func(req, *args, **kwargs)
+File "/usr/lib/python2.7/site-packages/keystonemiddleware/auth_token/__init__.py", line 454, in __call__
+  response = req.get_response(self._app)
+File "/usr/lib/python2.7/site-packages/webob/request.py", line 1317, in send
+  application, catch_exc_info=False)
+File "/usr/lib/python2.7/site-packages/webob/request.py", line 1281, in call_application
+  app_iter = application(self.environ, start_response)
+File "/usr/lib/python2.7/site-packages/webob/dec.py", line 144, in __call__
+  return resp(environ, start_response)
+File "/usr/lib/python2.7/site-packages/webob/dec.py", line 144, in __call__
+  return resp(environ, start_response)
+File "/usr/lib/python2.7/site-packages/routes/middleware.py", line 136, in __call__
+  response = self.app(environ, start_response)
+File "/usr/lib/python2.7/site-packages/webob/dec.py", line 144, in __call__
+  return resp(environ, start_response)
+File "/usr/lib/python2.7/site-packages/webob/dec.py", line 130, in __call__
+  resp = self.call_func(req, *args, **self.kwargs)
+File "/usr/lib/python2.7/site-packages/webob/dec.py", line 195, in call_func
+  return self.func(req, *args, **kwargs)
+File "/opt/stack/nova/nova/api/openstack/wsgi.py", line 765, in __call__
+  content_type, body, accept)
+File "/opt/stack/nova/nova/api/openstack/wsgi.py", line 856, in _process_stack
+  request, action_args)
+File "/opt/stack/nova/nova/api/openstack/wsgi.py", line 719, in post_process_extensions
+  **action_args)
+File "/opt/stack/nova/nova/api/openstack/compute/extended_volumes.py", line 65, in detail
+  req.api_version_request)
+File "/opt/stack/nova/nova/api/openstack/compute/extended_volumes.py", line 32, in _extend_server
+  context, instance.uuid)
+File "/usr/lib/python2.7/site-packages/oslo_versionedobjects/base.py", line 171, in wrapper
+  result = fn(cls, context, *args, **kwargs)
+File "/opt/stack/nova/nova/objects/block_device.py", line 294, in get_by_instance_uuid
+  raise Exception('HELLO!')
 2015-09-29 21:18:36.532 TRACE nova.api.openstack Exception: HELLO!
-2015-09-29 21:18:36.532 TRACE nova.api.openstack 
 ``` 

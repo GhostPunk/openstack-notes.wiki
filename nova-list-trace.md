@@ -587,7 +587,7 @@ File "/opt/stack/nova/nova/objects/block_device.py", line 294, in get_by_instanc
 <bound method Controller.detail of <nova.api.openstack.compute.keypairs.Controller object at 0x7f1c46a70890>>
 
 ```
-Here's the class that's dong N queries in the `detail()` case:
+Here's the class that's doing N queries in the `detail()` case:
 ```
 class ExtendedVolumesController(wsgi.Controller):
     def __init__(self, *args, **kwargs):

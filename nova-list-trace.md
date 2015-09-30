@@ -505,7 +505,7 @@ WHERE block_device_mapping.deleted = %s AND block_device_mapping.instance_uuid =
 ```
 - Those queries are coming from [`BlockDeviceMappingList.get_by_instance_uuid()`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/objects/block_device.py#L292), but I'm still not sure how that's being invoked N times.
 
-- Toss and exception in there to see the caller. Ah! Apparently there is some kind of post-processing you can hook into:
+- Toss an exception in there to see the caller. Ah! Apparently there is some kind of post-processing you can hook into:
 ```
 2015-09-29 21:18:36.532 ERROR nova.api.openstack [req-1b5a7a93-78af-4c6a-b7e3-a44a6aaab4f5 admin admin] Caught error: HELLO!
 2015-09-29 21:18:36.532 TRACE nova.api.openstack Traceback (most recent call last):

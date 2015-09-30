@@ -587,3 +587,48 @@ File "/opt/stack/nova/nova/objects/block_device.py", line 294, in get_by_instanc
 <bound method Controller.detail of <nova.api.openstack.compute.keypairs.Controller object at 0x7f1c46a70890>>
 
 ```
+Here's the class that's dong N queries in the `detail()` case:
+```
+class ExtendedVolumesController(wsgi.Controller):
+    def __init__(self, *args, **kwargs):
+        super(ExtendedVolumesController, self).__init__(*args, **kwargs)
+        self.api_version_2_3 = api_version_request.APIVersionRequest('2.3')
+
+    def _extend_server(self, context, server, instance, requested_version):
+        bdms = objects.BlockDeviceMappingList.get_by_instance_uuid(
+                context, instance.uuid)
+        volumes_attached = []
+        for bdm in bdms:
+            if bdm.get('volume_id'):
+                volume_attached = {'id': bdm['volume_id']}
+                if requested_version >= self.api_version_2_3:
+                    volume_attached['delete_on_termination'] = (
+                        bdm['delete_on_termination'])
+                volumes_attached.append(volume_attached)
+        key = "%s:volumes_attached" % ExtendedVolumes.alias
+        server[key] = volumes_attached
+
+    @wsgi.extends
+    def show(self, req, resp_obj, id):
+        context = req.environ['nova.context']
+        if soft_authorize(context):
+            server = resp_obj.obj['server']
+            db_instance = req.get_db_instance(server['id'])
+            # server['id'] is guaranteed to be in the cache due to
+            # the core API adding it in its 'show' method.
+            self._extend_server(context, server, db_instance,
+                                req.api_version_request)
+
+    @wsgi.extends
+    def detail(self, req, resp_obj):
+        context = req.environ['nova.context']
+        if soft_authorize(context):
+            servers = list(resp_obj.obj['servers'])
+            for server in servers:
+                db_instance = req.get_db_instance(server['id'])
+                # server['id'] is guaranteed to be in the cache due to
+                # the core API adding it in its 'detail' method.
+                self._extend_server(context, server, db_instance,
+                                    req.api_version_request)
+
+```

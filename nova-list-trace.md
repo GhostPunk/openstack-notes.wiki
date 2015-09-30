@@ -557,6 +557,25 @@ File "/opt/stack/nova/nova/objects/block_device.py", line 294, in get_by_instanc
 ``` 
 - Post-processing extensions:
 ```
+<bound method ConfigDriveController.detail of <nova.api.openstack.compute.config_drive.ConfigDriveController object at 0x7f1c45fa6790>>
+
+<bound method ServerUsageController.detail of <nova.api.openstack.compute.server_usage.ServerUsageController object at 0x7f1c45f9c8d0>>
+
+<bound method ExtendedStatusController.detail of <nova.api.openstack.compute.extended_status.ExtendedStatusController object at 0x7f1c45f9c7d0>>
+
+<bound method ExtendedAZController.detail of <nova.api.openstack.compute.extended_availability_zone.ExtendedAZController object at 0x7f1c45f97c10>>
+
+<bound method Controller.detail of <nova.api.openstack.compute.hide_server_addresses.Controller object at 0x7f1c4600dd10>>
+
+
+
+-------------> This one:
+
+<bound method ExtendedVolumesController.detail of <nova.api.openstack.compute.extended_volumes.ExtendedVolumesController object at 0x7f1c460043d0>>
+
+<--------------
+
+
 <bound method ServerDiskConfigController.detail of <nova.api.openstack.compute.disk_config.ServerDiskConfigController object at 0x7f1c45ff9ad0>>
 
 <bound method AccessIPsController.detail of <nova.api.openstack.compute.access_ips.AccessIPsController object at 0x7f1c45ff9a90>>
@@ -566,4 +585,5 @@ File "/opt/stack/nova/nova/objects/block_device.py", line 294, in get_by_instanc
 <bound method ExtendedServerAttributesController.detail of <nova.api.openstack.compute.extended_server_attributes.ExtendedServerAttributesController object at 0x7f1c45fee9d0>>
 
 <bound method Controller.detail of <nova.api.openstack.compute.keypairs.Controller object at 0x7f1c46a70890>>
+
 ```

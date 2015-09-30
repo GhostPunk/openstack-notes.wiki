@@ -707,3 +707,51 @@ MariaDB [nova]> describe block_device_mapping;
 20 rows in set (0.00 sec)
 ```
 - This bug is already reported: https://bugs.launchpad.net/nova/+bug/1359808
+- Update the `volumne_id`(s) in the database to be not NULL so that we get block device info in the json response.
+```
+MariaDB [nova]> update block_device_mapping set volume_id=concat('some_volumne_id_', id);
+
+MariaDB [nova]> select * from block_device_mapping\G
+*************************** 1. row ***************************
+           created_at: 2015-09-29 20:21:36
+           updated_at: 2015-09-29 20:21:37
+           deleted_at: NULL
+                   id: 1
+          device_name: /dev/vda
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: some_volumne_id_1
+          volume_size: NULL
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: e70c5625-3d8a-461b-b586-f0bdfbbcb33d
+              deleted: 0
+          source_type: image
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: NULL
+           boot_index: 0
+             image_id: 76742559-84d6-4804-8a82-7f707c1ca9da
+*************************** 2. row ***************************
+           created_at: 2015-09-29 21:26:33
+           updated_at: 2015-09-29 21:26:35
+           deleted_at: NULL
+                   id: 2
+          device_name: /dev/vda
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: some_volumne_id_2
+          volume_size: NULL
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 02c5093d-a7f5-4b8c-91a6-26bb2ca285e8
+              deleted: 0
+          source_type: image
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: NULL
+           boot_index: 0
+             image_id: 7
+```  

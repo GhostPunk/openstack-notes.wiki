@@ -755,3 +755,175 @@ delete_on_termination: 1
            boot_index: 0
              image_id: 7
 ```  
+- Note the volume id in the results now:
+```
+[
+  {
+    "OS-DCF:diskConfig": "AUTO", 
+    "OS-EXT-AZ:availability_zone": "nova", 
+    "OS-EXT-SRV-ATTR:host": "reserved", 
+    "OS-EXT-SRV-ATTR:hostname": "instance-2", 
+    "OS-EXT-SRV-ATTR:hypervisor_hostname": "reserved", 
+    "OS-EXT-SRV-ATTR:instance_name": "instance-00000002", 
+    "OS-EXT-SRV-ATTR:kernel_id": "37060936-0e85-44da-b792-ec5b27f959c6", 
+    "OS-EXT-SRV-ATTR:launch_index": 0, 
+    "OS-EXT-SRV-ATTR:ramdisk_id": "3196473f-b7f6-43f6-bcb4-ca81607b8188", 
+    "OS-EXT-SRV-ATTR:reservation_id": "r-ikjkrugu", 
+    "OS-EXT-SRV-ATTR:root_device_name": "/dev/vda", 
+    "OS-EXT-SRV-ATTR:user_data": null, 
+    "OS-EXT-STS:power_state": 1, 
+    "OS-EXT-STS:task_state": null, 
+    "OS-EXT-STS:vm_state": "active", 
+    "OS-SRV-USG:launched_at": "2015-09-30T13:57:19.000000", 
+    "OS-SRV-USG:terminated_at": null, 
+    "accessIPv4": "", 
+    "accessIPv6": "", 
+    "addresses": {
+      "private": [
+        {
+          "OS-EXT-IPS-MAC:mac_addr": "fa:16:3e:b3:c4:68", 
+          "OS-EXT-IPS:type": "fixed", 
+          "addr": "10.0.0.3", 
+          "version": 4
+        }
+      ]
+    }, 
+    "config_drive": "True", 
+    "created": "2015-09-29T21:26:33Z", 
+    "flavor": {
+      "id": "42", 
+      "links": [
+        {
+          "href": "http://192.168.122.15:8774/56c6ffd000e1439ca019bd00fc1aa41a/flavors/42", 
+          "rel": "bookmark"
+        }
+      ]
+    }, 
+    "hostId": "28a24236a69fe969a3121c663df3326d18b49588964b6b0a2ad842ef", 
+    "id": "02c5093d-a7f5-4b8c-91a6-26bb2ca285e8", 
+    "image": {
+      "id": "76742559-84d6-4804-8a82-7f707c1ca9da", 
+      "links": [
+        {
+          "href": "http://192.168.122.15:8774/56c6ffd000e1439ca019bd00fc1aa41a/images/76742559-84d6-4804-8a82-7f707c1ca9da", 
+          "rel": "bookmark"
+        }
+      ]
+    }, 
+    "key_name": null, 
+    "links": [
+      {
+        "href": "http://192.168.122.15:8774/v2.1/56c6ffd000e1439ca019bd00fc1aa41a/servers/02c5093d-a7f5-4b8c-91a6-26bb2ca285e8", 
+        "rel": "self"
+      }, 
+      {
+        "href": "http://192.168.122.15:8774/56c6ffd000e1439ca019bd00fc1aa41a/servers/02c5093d-a7f5-4b8c-91a6-26bb2ca285e8", 
+        "rel": "bookmark"
+      }
+    ], 
+    "locked": false, 
+    "metadata": {}, 
+    "name": "instance-2", 
+    "os-extended-volumes:volumes_attached": [
+      {
+        "delete_on_termination": true, 
+        "id": "some_volumne_id_2"          <-------- see!
+      }
+    ], 
+    "progress": 0, 
+    "security_groups": [
+      {
+        "name": "default"
+      }
+    ], 
+    "status": "ACTIVE", 
+    "tenant_id": "56c6ffd000e1439ca019bd00fc1aa41a", 
+    "updated": "2015-09-30T13:57:19Z", 
+    "user_id": "469cb305d1f94c15b97985dde3eba3b3"
+  }, 
+  {
+    "OS-DCF:diskConfig": "AUTO", 
+    "OS-EXT-AZ:availability_zone": "nova", 
+    "OS-EXT-SRV-ATTR:host": "reserved", 
+    "OS-EXT-SRV-ATTR:hostname": "instance-1", 
+    "OS-EXT-SRV-ATTR:hypervisor_hostname": "reserved", 
+    "OS-EXT-SRV-ATTR:instance_name": "instance-00000001", 
+    "OS-EXT-SRV-ATTR:kernel_id": "37060936-0e85-44da-b792-ec5b27f959c6", 
+    "OS-EXT-SRV-ATTR:launch_index": 0, 
+    "OS-EXT-SRV-ATTR:ramdisk_id": "3196473f-b7f6-43f6-bcb4-ca81607b8188", 
+    "OS-EXT-SRV-ATTR:reservation_id": "r-mlgvzrde", 
+    "OS-EXT-SRV-ATTR:root_device_name": "/dev/vda", 
+    "OS-EXT-SRV-ATTR:user_data": null, 
+    "OS-EXT-STS:power_state": 1, 
+    "OS-EXT-STS:task_state": null, 
+    "OS-EXT-STS:vm_state": "active", 
+    "OS-SRV-USG:launched_at": "2015-09-29T20:22:03.000000", 
+    "OS-SRV-USG:terminated_at": null, 
+    "accessIPv4": "", 
+    "accessIPv6": "", 
+    "addresses": {
+      "private": [
+        {
+          "OS-EXT-IPS-MAC:mac_addr": "fa:16:3e:14:4b:b5", 
+          "OS-EXT-IPS:type": "fixed", 
+          "addr": "10.0.0.2", 
+          "version": 4
+        }
+      ]
+    }, 
+    "config_drive": "True", 
+    "created": "2015-09-29T20:21:35Z", 
+    "flavor": {
+      "id": "42", 
+      "links": [
+        {
+          "href": "http://192.168.122.15:8774/56c6ffd000e1439ca019bd00fc1aa41a/flavors/42", 
+          "rel": "bookmark"
+        }
+      ]
+    }, 
+    "hostId": "28a24236a69fe969a3121c663df3326d18b49588964b6b0a2ad842ef", 
+    "id": "e70c5625-3d8a-461b-b586-f0bdfbbcb33d", 
+    "image": {
+      "id": "76742559-84d6-4804-8a82-7f707c1ca9da", 
+      "links": [
+        {
+          "href": "http://192.168.122.15:8774/56c6ffd000e1439ca019bd00fc1aa41a/images/76742559-84d6-4804-8a82-7f707c1ca9da", 
+          "rel": "bookmark"
+        }
+      ]
+    }, 
+    "key_name": null, 
+    "links": [
+      {
+        "href": "http://192.168.122.15:8774/v2.1/56c6ffd000e1439ca019bd00fc1aa41a/servers/e70c5625-3d8a-461b-b586-f0bdfbbcb33d", 
+        "rel": "self"
+      }, 
+      {
+        "href": "http://192.168.122.15:8774/56c6ffd000e1439ca019bd00fc1aa41a/servers/e70c5625-3d8a-461b-b586-f0bdfbbcb33d", 
+        "rel": "bookmark"
+      }
+    ], 
+    "locked": false, 
+    "metadata": {}, 
+    "name": "instance-1", 
+    "os-extended-volumes:volumes_attached": [
+      {
+        "delete_on_termination": true, 
+        "id": "some_volumne_id_1"          <-------- see!
+      }
+    ], 
+    "progress": 0, 
+    "security_groups": [
+      {
+        "name": "default"
+      }
+    ], 
+    "status": "ACTIVE", 
+    "tenant_id": "56c6ffd000e1439ca019bd00fc1aa41a", 
+    "updated": "2015-09-29T20:22:03Z", 
+    "user_id": "469cb305d1f94c15b97985dde3eba3b3"
+  }
+]
+
+```

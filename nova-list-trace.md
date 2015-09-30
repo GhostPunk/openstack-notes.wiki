@@ -503,4 +503,4 @@ FROM block_device_mapping
 WHERE block_device_mapping.deleted = %s AND block_device_mapping.instance_uuid = %s
 (0, 'e70c5625-3d8a-461b-b586-f0bdfbbcb33d')
 ```
-
+- Those queries are coming from [`BlockDeviceMappingList.get_by_instance_uuid()`](https://github.com/openstack/nova/blob/7b0d0fe0c11340fe13dffebe0e049f951011402b/nova/objects/block_device.py#L292), but I'm still not sure how that's being invoked N times.

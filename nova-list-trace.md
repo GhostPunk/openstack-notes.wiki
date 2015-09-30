@@ -632,3 +632,78 @@ class ExtendedVolumesController(wsgi.Controller):
                                     req.api_version_request)
 
 ```
+- What do we know about this table & data?
+```
+MariaDB [nova]> select * from block_device_mapping\G
+*************************** 1. row ***************************
+           created_at: 2015-09-29 20:21:36
+           updated_at: 2015-09-29 20:21:37
+           deleted_at: NULL
+                   id: 1
+          device_name: /dev/vda
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: NULL
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: e70c5625-3d8a-461b-b586-f0bdfbbcb33d
+              deleted: 0
+          source_type: image
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: NULL
+           boot_index: 0
+             image_id: 76742559-84d6-4804-8a82-7f707c1ca9da
+*************************** 2. row ***************************
+           created_at: 2015-09-29 21:26:33
+           updated_at: 2015-09-29 21:26:35
+           deleted_at: NULL
+                   id: 2
+          device_name: /dev/vda
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: NULL
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 02c5093d-a7f5-4b8c-91a6-26bb2ca285e8
+              deleted: 0
+          source_type: image
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: NULL
+           boot_index: 0
+             image_id: 76742559-84d6-4804-8a82-7f707c1ca9da
+2 rows in set (0.00 sec)
+
+MariaDB [nova]> describe block_device_mapping;
++-----------------------+--------------+------+-----+---------+----------------+
+| Field                 | Type         | Null | Key | Default | Extra          |
++-----------------------+--------------+------+-----+---------+----------------+
+| created_at            | datetime     | YES  |     | NULL    |                |
+| updated_at            | datetime     | YES  |     | NULL    |                |
+| deleted_at            | datetime     | YES  |     | NULL    |                |
+| id                    | int(11)      | NO   | PRI | NULL    | auto_increment |
+| device_name           | varchar(255) | YES  |     | NULL    |                |
+| delete_on_termination | tinyint(1)   | YES  |     | NULL    |                |
+| snapshot_id           | varchar(36)  | YES  | MUL | NULL    |                |
+| volume_id             | varchar(36)  | YES  | MUL | NULL    |                |
+| volume_size           | int(11)      | YES  |     | NULL    |                |
+| no_device             | tinyint(1)   | YES  |     | NULL    |                |
+| connection_info       | mediumtext   | YES  |     | NULL    |                |
+| instance_uuid         | varchar(36)  | YES  | MUL | NULL    |                |
+| deleted               | int(11)      | YES  |     | NULL    |                |
+| source_type           | varchar(255) | YES  |     | NULL    |                |
+| destination_type      | varchar(255) | YES  |     | NULL    |                |
+| guest_format          | varchar(255) | YES  |     | NULL    |                |
+| device_type           | varchar(255) | YES  |     | NULL    |                |
+| disk_bus              | varchar(255) | YES  |     | NULL    |                |
+| boot_index            | int(11)      | YES  |     | NULL    |                |
+| image_id              | varchar(36)  | YES  |     | NULL    |                |
++-----------------------+--------------+------+-----+---------+----------------+
+20 rows in set (0.00 sec)
+
+```

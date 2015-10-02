@@ -224,3 +224,8 @@ ephemeral_gb: 0
    is_public: 1
      deleted: 9          <==== changed from 0 to 9 (same as the id)
 ```
+- Try deleting an already deleted flavor:
+```
+]$ nova flavor-delete Bob
+ERROR (NotFound): Flavor Bob could not be found. (HTTP 404) (Request-ID: req-e9f29eb5-93e3-4c81-95ba-f4016cac9583)
+```

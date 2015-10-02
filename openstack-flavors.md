@@ -273,7 +273,9 @@ ephemeral_gb: 0
     disabled: 0
    is_public: 1
      deleted: 8
-
+```
+- Then try to delete it. Nope, still no error.
+```
 $ nova flavor-delete jack
 +------+------+-----------+------+-----------+------+-------+-------------+-----------+
 | ID   | Name | Memory_MB | Disk | Ephemeral | Swap | VCPUs | RXTX_Factor | Is_Public |

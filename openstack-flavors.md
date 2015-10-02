@@ -319,3 +319,14 @@ ephemeral_gb: 0
    is_public: 1
      deleted: 11
 ```
+- There can only be one active flavor at a time:
+```
+[diana@reserved devstack]$ nova flavor-create Jack jack 1024 10 2
++------+------+-----------+------+-----------+------+-------+-------------+-----------+
+| ID   | Name | Memory_MB | Disk | Ephemeral | Swap | VCPUs | RXTX_Factor | Is_Public |
++------+------+-----------+------+-----------+------+-------+-------------+-----------+
+| jack | Jack | 1024      | 10   | 0         |      | 2     | 1.0         | True      |
++------+------+-----------+------+-----------+------+-------+-------------+-----------+
+[diana@reserved devstack]$ nova flavor-create Jack jack 1024 10 2
+ERROR (Conflict): Flavor with name Jack already exists. (HTTP 409) (Request-ID: req-3631fed3-e093-4559-a886-af84328990f2)
+```

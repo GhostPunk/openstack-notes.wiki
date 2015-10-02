@@ -96,3 +96,26 @@ ephemeral_gb: 0
    is_public: 1
      deleted: 0
 ```
+- Nova client help for `flavor-create`:
+```
+$ nova help flavor-create
+usage: nova flavor-create [--ephemeral <ephemeral>] [--swap <swap>]
+                          [--rxtx-factor <factor>] [--is-public <is-public>]
+                          <name> <id> <ram> <disk> <vcpus>
+
+Create a new flavor
+
+Positional arguments:
+  <name>                   Name of the new flavor
+  <id>                     Unique ID (integer or UUID) for the new flavor. If
+                           specifying 'auto', a UUID will be generated as id
+  <ram>                    Memory size in MB
+  <disk>                   Disk size in GB
+  <vcpus>                  Number of vcpus
+
+Optional arguments:
+  --ephemeral <ephemeral>  Ephemeral space size in GB (default 0)
+  --swap <swap>            Swap space size in MB (default 0)
+  --rxtx-factor <factor>   RX/TX factor (default 1)
+  --is-public <is-public>  Make flavor accessible to the public (default true)
+```

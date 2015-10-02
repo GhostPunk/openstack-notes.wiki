@@ -422,3 +422,53 @@ $ nova flavor-list --all
 | 84 | m1.micro  | 128       | 0    | 0         |      | 1     | 1.0         | True      |
 +----+-----------+-----------+------+-----------+------+-------+-------------+-----------+
 ```
+- Is there anything interesting in the delete/destroy code paths?
+```
+nova/compute/flavors.py
+
+def destroy(name):
+    """Marks flavor as deleted."""
+    try:
+        if not name:
+            raise ValueError()
+        flavor = objects.Flavor(context=context.get_admin_context(), name=name)
+        flavor.destroy()
+    except (ValueError, exception.NotFound):
+        LOG.exception(_LE('Instance type %s not found for deletion'), name)
+        raise exception.FlavorNotFoundByName(flavor_name=name)
+
+nova/objects/flavor.py
+
+    @base.remotable
+    def destroy(self):
+        db.flavor_destroy(self._context, self.name)
+
+nova/db/api.py
+
+def flavor_destroy(context, name):
+    """Delete an instance type."""
+    return IMPL.flavor_destroy(context, name)
+
+nova/db/sqlalchemy/api.py
+
+def flavor_destroy(context, name):
+    """Marks specific flavor as deleted."""
+    session = get_session()
+    with session.begin():
+        ref = model_query(context, models.InstanceTypes, session=session,
+                          read_deleted="no").\
+                    filter_by(name=name).\
+                    first()
+        if not ref:
+            raise exception.FlavorNotFoundByName(flavor_name=name)
+
+        ref.soft_delete(session=session)
+        model_query(context, models.InstanceTypeExtraSpecs,
+                    session=session, read_deleted="no").\
+                filter_by(instance_type_id=ref['id']).\
+                soft_delete()
+        model_query(context, models.InstanceTypeProjects,
+                    session=session, read_deleted="no").\
+                filter_by(instance_type_id=ref['id']).\
+                soft_delete()
+```

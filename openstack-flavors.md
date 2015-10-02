@@ -2,7 +2,7 @@
 
 - Context: looking into Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com/show_bug.cgi?id=1255359)
 - [All upstream nova flavor bugs](https://bugs.launchpad.net/nova/+bugs?field.searchtext=Flavor&search=Search&field.status%3Alist=NEW&field.status%3Alist=INCOMPLETE_WITH_RESPONSE&field.status%3Alist=INCOMPLETE_WITHOUT_RESPONSE&field.status%3Alist=CONFIRMED&field.status%3Alist=TRIAGED&field.status%3Alist=INPROGRESS&field.status%3Alist=FIXCOMMITTED&field.assignee=&field.bug_reporter=&field.omit_dupes=on&field.has_patch=&field.has_no_package=)
-- Related upstream bugs:
+- Related upstream bugs?
   - Bug #1426806 - [
 flavor created successfully when flavorid neither integer nor UUID](https://bugs.launchpad.net/nova/+bug/1426806)
 - Create Flavor API docs: http://developer.openstack.org/api-ref-compute-v2.1.html#createflavor

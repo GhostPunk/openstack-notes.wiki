@@ -205,7 +205,6 @@ $ nova flavor-delete 999
 | 999 | Numbered | 1024      | 10   | 0         |      | 2     | 1.0         | True      |
 +-----+----------+-----------+------+-----------+------+-------+-------------+-----------+
 
-
 MariaDB [nova]> select * from instance_types where name = 'Numbered'\G
 *************************** 1. row ***************************
   created_at: 2015-10-02 17:37:02
@@ -223,5 +222,5 @@ MariaDB [nova]> select * from instance_types where name = 'Numbered'\G
 ephemeral_gb: 0
     disabled: 0
    is_public: 1
-     deleted: 9    <==== changed from 0 to 9 (same as the id)
+     deleted: 9          <==== changed from 0 to 9 (same as the id)
 ```

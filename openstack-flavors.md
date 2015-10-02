@@ -229,3 +229,91 @@ ephemeral_gb: 0
 ]$ nova flavor-delete Bob
 ERROR (NotFound): Flavor Bob could not be found. (HTTP 404) (Request-ID: req-e9f29eb5-93e3-4c81-95ba-f4016cac9583)
 ```
+- Hmmm... Create another "jack" flavour even though we already have a soft-deleted one.
+```
+[diana@reserved devstack]$ nova flavor-create Jack jack 1024 10 2
++------+------+-----------+------+-----------+------+-------+-------------+-----------+
+| ID   | Name | Memory_MB | Disk | Ephemeral | Swap | VCPUs | RXTX_Factor | Is_Public |
++------+------+-----------+------+-----------+------+-------+-------------+-----------+
+| jack | Jack | 1024      | 10   | 0         |      | 2     | 1.0         | True      |
++------+------+-----------+------+-----------+------+-------+-------------+-----------+
+
+MariaDB [nova]> select * from instance_types where flavorid = 'jack'\G
+*************************** 1. row ***************************
+  created_at: 2015-10-02 17:51:51
+  updated_at: NULL
+  deleted_at: NULL
+        name: Jack
+          id: 11
+   memory_mb: 1024
+       vcpus: 2
+        swap: 0
+ vcpu_weight: NULL
+    flavorid: jack
+ rxtx_factor: 1
+     root_gb: 10
+ephemeral_gb: 0
+    disabled: 0
+   is_public: 1
+     deleted: 0
+*************************** 2. row ***************************
+  created_at: 2015-10-02 17:20:57
+  updated_at: 2015-10-02 17:36:20
+  deleted_at: 2015-10-02 17:36:20
+        name: Jack
+          id: 8
+   memory_mb: 1024
+       vcpus: 2
+        swap: 0
+ vcpu_weight: NULL
+    flavorid: jack
+ rxtx_factor: 1
+     root_gb: 10
+ephemeral_gb: 0
+    disabled: 0
+   is_public: 1
+     deleted: 8
+
+$ nova flavor-delete jack
++------+------+-----------+------+-----------+------+-------+-------------+-----------+
+| ID   | Name | Memory_MB | Disk | Ephemeral | Swap | VCPUs | RXTX_Factor | Is_Public |
++------+------+-----------+------+-----------+------+-------+-------------+-----------+
+| jack | Jack | 1024      | 10   | 0         |      | 2     | 1.0         | True      |
++------+------+-----------+------+-----------+------+-------+-------------+-----------+
+
+MariaDB [nova]> select * from instance_types where flavorid = 'jack'\G
+*************************** 1. row ***************************
+  created_at: 2015-10-02 17:20:57
+  updated_at: 2015-10-02 17:36:20
+  deleted_at: 2015-10-02 17:36:20
+        name: Jack
+          id: 8
+   memory_mb: 1024
+       vcpus: 2
+        swap: 0
+ vcpu_weight: NULL
+    flavorid: jack
+ rxtx_factor: 1
+     root_gb: 10
+ephemeral_gb: 0
+    disabled: 0
+   is_public: 1
+     deleted: 8
+*************************** 2. row ***************************
+  created_at: 2015-10-02 17:51:51
+  updated_at: 2015-10-02 17:55:14
+  deleted_at: 2015-10-02 17:55:14
+        name: Jack
+          id: 11
+   memory_mb: 1024
+       vcpus: 2
+        swap: 0
+ vcpu_weight: NULL
+    flavorid: jack
+ rxtx_factor: 1
+     root_gb: 10
+ephemeral_gb: 0
+    disabled: 0
+   is_public: 1
+     deleted: 11
+```

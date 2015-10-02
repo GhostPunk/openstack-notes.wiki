@@ -40,3 +40,59 @@
     }
 }
 ```
+- Default flavours:
+```
+$ nova flavor-list
++----+-----------+-----------+------+-----------+------+-------+-------------+-----------+
+| ID | Name      | Memory_MB | Disk | Ephemeral | Swap | VCPUs | RXTX_Factor | Is_Public |
++----+-----------+-----------+------+-----------+------+-------+-------------+-----------+
+| 1  | m1.tiny   | 512       | 1    | 0         |      | 1     | 1.0         | True      |
+| 2  | m1.small  | 2048      | 20   | 0         |      | 1     | 1.0         | True      |
+| 3  | m1.medium | 4096      | 40   | 0         |      | 2     | 1.0         | True      |
+| 4  | m1.large  | 8192      | 80   | 0         |      | 4     | 1.0         | True      |
+| 42 | m1.nano   | 64        | 0    | 0         |      | 1     | 1.0         | True      |
+| 5  | m1.xlarge | 16384     | 160  | 0         |      | 8     | 1.0         | True      |
+| 84 | m1.micro  | 128       | 0    | 0         |      | 1     | 1.0         | True      |
++----+-----------+-----------+------+-----------+------+-------+-------------+-----------+
+
+MariaDB [nova]> describe instance_types;
++--------------+--------------+------+-----+---------+----------------+
+| Field        | Type         | Null | Key | Default | Extra          |
++--------------+--------------+------+-----+---------+----------------+
+| created_at   | datetime     | YES  |     | NULL    |                |
+| updated_at   | datetime     | YES  |     | NULL    |                |
+| deleted_at   | datetime     | YES  |     | NULL    |                |
+| name         | varchar(255) | YES  | MUL | NULL    |                |
+| id           | int(11)      | NO   | PRI | NULL    | auto_increment |
+| memory_mb    | int(11)      | NO   |     | NULL    |                |
+| vcpus        | int(11)      | NO   |     | NULL    |                |
+| swap         | int(11)      | NO   |     | NULL    |                |
+| vcpu_weight  | int(11)      | YES  |     | NULL    |                |
+| flavorid     | varchar(255) | YES  | MUL | NULL    |                |
+| rxtx_factor  | float        | YES  |     | NULL    |                |
+| root_gb      | int(11)      | YES  |     | NULL    |                |
+| ephemeral_gb | int(11)      | YES  |     | NULL    |                |
+| disabled     | tinyint(1)   | YES  |     | NULL    |                |
+| is_public    | tinyint(1)   | YES  |     | NULL    |                |
+| deleted      | int(11)      | YES  |     | NULL    |                |
++--------------+--------------+------+-----+---------+----------------+
+
+MariaDB [nova]> select * from instance_types order by id desc limit 1 \G
+*************************** 1. row ***************************
+  created_at: 2015-09-29 19:49:02
+  updated_at: NULL
+  deleted_at: NULL
+        name: m1.micro
+          id: 7
+   memory_mb: 128
+       vcpus: 1
+        swap: 0
+ vcpu_weight: NULL
+    flavorid: 84
+ rxtx_factor: 1
+     root_gb: 0
+ephemeral_gb: 0
+    disabled: 0
+   is_public: 1
+     deleted: 0
+```

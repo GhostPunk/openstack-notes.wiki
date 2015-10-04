@@ -12,7 +12,7 @@
   * Deep dive: What does `nova list` do under the hood? [nova list trace](nova-list-trace)
   * Bug #1359808 - [extended_volumes slows down the nova instance list by 40..50%](https://bugs.launchpad.net/nova/+bug/1359808)
   * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com/show_bug.cgi?id=1255359) - [openstack flavor notes](openstack-flavors)
-  * Red Hat Systems Administration I - Chapters 11, 12, 13
+  * Red Hat Systems Administration I - Chapter 11
 
 * Week of September 21, 2015
   * RDO Liberty - [test day notes](https://etherpad.openstack.org/p/rdo-test-day-liberty-diana)

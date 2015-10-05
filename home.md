@@ -23,7 +23,7 @@
   * Red Hat Systems Administration I - Chapters 7, 8, 9, 10
 
 * Week of September 14, 2015
-  * Simple DevStack
+  * Simple DevStack - [notes](devstack)
   * Mutli-node DevStack
   * Bug #1496135 - [libvirt live-migration will not honor destination vcpu_pin_set config](https://bugs.launchpad.net/nova/+bug/1496135)
   * Red Hat Systems Administration I - Chapters 4, 5, 6

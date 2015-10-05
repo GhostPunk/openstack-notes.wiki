@@ -68,7 +68,8 @@ $ time ./stack.sh
 $ . openrc admin demo
 $ nova list
     ```
-- How do I setup a DevStack at a specific version rather than master?
+- How do I setup a DevStack at a specific release rather than master?
+    - Note that you'll probably need to use an older version of Fedora too.
     ```
 $ git clone https://git.openstack.org/openstack-dev/devstack
 $ cd devstack

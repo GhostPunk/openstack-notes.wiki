@@ -70,6 +70,7 @@ $ nova list
     ```
 - How do I setup a DevStack at a specific release rather than master?
     - Note that you'll probably need to use an older version of Fedora too.
+
     ```
 $ git clone https://git.openstack.org/openstack-dev/devstack
 $ cd devstack

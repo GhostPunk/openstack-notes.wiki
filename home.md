@@ -10,6 +10,8 @@
 
 * Week of September 28, 2015
   * DevStack at a specific version rather than master - [notes](devstack)
+  * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com
+/show_bug.cgi?id=1255359) - [openstack flavor notes](openstack-flavors)
 
 * Week of September 28, 2015
   * Deep dive: What does `nova list` do under the hood? [nova list trace](nova-list-trace)

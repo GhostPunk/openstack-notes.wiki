@@ -72,29 +72,10 @@ $ nova list
     ```
 $ git clone https://git.openstack.org/openstack-dev/devstack
 $ cd devstack
-$ cat local.conf 
-[[local|localrc]]
-DEST=/opt/stack/
-LOGDIR=$DEST/logs
-LOGFILE=$LOGDIR/stack.sh.log
-RABBIT_PASSWORD=123456
-MYSQL_PASSWORD=123456
-SERVICE_TOKEN=123456
-SERVICE_PASSWORD=123456
-ADMIN_PASSWORD=123456
-DATABASE_QUERY_LOGGING=True
+$ git checkout stable/kilo
 
-GLANCE_BRANCH=stable/kilo
-HORIZON_BRANCH=stable/kilo
-KEYSTONE_BRANCH=stable/kilo
-NOVA_BRANCH=stable/kilo
-GLANCE_BRANCH=stable/kilo
-NEUTRON_BRANCH=stable/kilo
-SWIFT_BRANCH=stable/kilo
+update the local.conf
 
-[[post-config|$NOVA_CONF]]
-[database]
-connection_debug=50
 $ time ./stack.sh
 $ . openrc admin demo
 $ nova list

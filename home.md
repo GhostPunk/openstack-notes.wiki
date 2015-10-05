@@ -8,7 +8,7 @@
 
 # OpenStack Journal
 
-* Week of September 28, 2015
+* Week of October 5, 2015
   * DevStack at a specific version rather than master - [notes](devstack)
   * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com
 /show_bug.cgi?id=1255359) - [openstack flavor notes](openstack-flavors)

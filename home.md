@@ -9,6 +9,9 @@
 # OpenStack Journal
 
 * Week of September 28, 2015
+  * DevStack at a specific version rather than master - [notes](devstack)
+
+* Week of September 28, 2015
   * Deep dive: What does `nova list` do under the hood? [nova list trace](nova-list-trace)
   * Bug #1359808 - [extended_volumes slows down the nova instance list by 40..50%](https://bugs.launchpad.net/nova/+bug/1359808)
   * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com/show_bug.cgi?id=1255359) - [openstack flavor notes](openstack-flavors)

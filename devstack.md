@@ -60,6 +60,10 @@ SERVICE_TOKEN=123456
 SERVICE_PASSWORD=123456
 ADMIN_PASSWORD=123456
 DATABASE_QUERY_LOGGING=True
+
+[[post-config|$NOVA_CONF]]
+[database]
+connection_debug=50
 $ time ./stack.sh
 $ . openrc admin demo
 $ nova list

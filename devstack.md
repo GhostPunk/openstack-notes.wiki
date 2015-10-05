@@ -64,3 +64,4 @@ $ time ./stack.sh
 $ . openrc admin demo
 $ nova list
     ```
+- How do I setup a DevStack at a specific version rather than master?

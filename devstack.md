@@ -76,7 +76,7 @@ $ git clone https://git.openstack.org/openstack-dev/devstack
 $ cd devstack
 $ git checkout stable/kilo
 
-update the local.conf
+update local.conf
 
 $ time ./stack.sh
 $ . openrc admin demo

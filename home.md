@@ -13,6 +13,7 @@
   * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com
 /show_bug.cgi?id=1255359) - [openstack flavor notes](openstack-flavors)
   * Bug #1503503 - [Incorrect argument help for 'nova flavor-create'](https://bugs.launchpad.net/python-novaclient/+bug/1503503)
+  * Bug #1359808 - [extended_volumes slows down the nova instance list by 40..50%](https://bugs.launchpad.net/nova/+bug/1359808)
   * Try to help with reviews and bug triage
   * Red Hat Systems Administration I - Chapter 12
 

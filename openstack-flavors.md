@@ -123,6 +123,8 @@ Optional arguments:
   --rxtx-factor <factor>   RX/TX factor (default 1)
   --is-public <is-public>  Make flavor accessible to the public (default true)
 ```
+- Flavor create schema:
+https://github.com/openstack/nova/blob/02b7e64b29dd707c637ea7026d337e5cb196f337/nova/api/openstack/compute/schemas/flavor_manage.py#L19
 - What does the database look like when the id is a string like "jack"?
 ```
 $ nova flavor-create Jack jack 1024 10 2

@@ -8,6 +8,9 @@
 
 # OpenStack Journal
 
+* Week of October 12, 2015
+  * Red Hat Systems Administration I - Chapter 14, 15
+
 * Week of October 5, 2015
   * DevStack at a specific version rather than master - [notes](devstack)
   * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com
@@ -16,7 +19,7 @@
   * Bug #1359808 - [extended_volumes slows down the nova instance list by 40..50%](https://bugs.launchpad.net/nova/+bug/1359808)
   * Try to help with reviews and bug triage
   * Shadow building RHOS RPMs
-  * Red Hat Systems Administration I - Chapter 12
+  * Red Hat Systems Administration I - Chapter 12, 13
 
 * Week of September 28, 2015
   * Deep dive: What does `nova list` do under the hood? [nova list trace](nova-list-trace)

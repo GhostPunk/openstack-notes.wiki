@@ -83,3 +83,8 @@ $ . openrc admin demo
 $ nova list
     ```
 - What version of Fedora do I need for each stable release of DevStack?
+  - Libery: Fedora 20 & Fedora 21 - [stask.sh](https://github.com/openstack-dev/devstack/blob/cbcce857c8eae3ec2579152c8d38e159bce0452b/stack.sh#L172)
+  - Kilo: Fedora 20 & Fedora 21 - [stask.sh](https://github.com/openstack-dev/devstack/blob/b37ae29fe35f61fafb123fd38382ad7e52e99bb5/stack.sh#L176)
+  - Juno: Fedora 19 & Fedora 20 - [stask.sh](https://github.com/openstack-dev/devstack/blob/6f91538d1dce400e7fe14528a62682e4555be514/stack.sh#L95)
+
+  

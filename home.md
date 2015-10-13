@@ -9,6 +9,7 @@
 # OpenStack Journal
 
 * Week of October 12, 2015
+  * Time warp bug - [notes](time warp bug)
   * Red Hat Systems Administration I - Chapter 14, 15
 
 * Week of October 5, 2015

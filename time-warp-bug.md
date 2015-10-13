@@ -36,7 +36,7 @@ nova-compute     localhost.localdomain                nova             enabled  
 nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-13 22:25:01
 nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-13 22:25:01
     ```
-  - Change the date back
+  - Change the date back (Note the `State` column is `XXX` for all services)
     ```
 $ date
 Tue Oct 13 15:28:25 CDT 2015

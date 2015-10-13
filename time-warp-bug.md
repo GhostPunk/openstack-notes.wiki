@@ -2,6 +2,7 @@
 
 - Fixed in Liberty
   - [loopingcall: if a time drift to the future occurs, all timers will be blocked](https://bugs.launchpad.net/oslo.service/+bug/1450438)
+  - [oslo changes](https://github.com/openstack/oslo.service/commit/bc2fb3d21ac3053fa5d1d8b81bf30694840bd488)
 - Goal: backport to Juno (downstream only)
 - Reproduce in Juno:
   - Create Juno devstack

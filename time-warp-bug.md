@@ -6,7 +6,7 @@
 - Goal: backport to Juno (downstream only)
 - Reproduce in Juno:
   - Create Juno devstack
-  - list services (correct time)
+  - list services (Note the `State` column is `:-)` for all services)
 
     ```
 $ date
@@ -21,7 +21,7 @@ nova-compute     localhost.localdomain                nova             enabled  
 nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-13 20:12:20
 nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-13 20:12:20
     ```
-  - Change the date to the future
+  - Change the date to the future (Note the `State` column is `:-)`)
 
     ```
 $ date

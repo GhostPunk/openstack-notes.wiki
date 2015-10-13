@@ -17,3 +17,11 @@ nova-compute     localhost.localdomain                nova             enabled  
 nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-13 20:12:20
 nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-13 20:12:20
     ```
+  - Change the date to the future:
+
+    ```
+[diana@localhost devstack]$ date
+Tue Oct 13 15:22:19 CDT 2015
+[diana@localhost devstack]$ date
+Tue Oct 13 17:23:36 CDT 2015
+    ```

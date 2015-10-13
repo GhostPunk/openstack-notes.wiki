@@ -82,3 +82,4 @@ $ time ./stack.sh
 $ . openrc admin demo
 $ nova list
     ```
+- What version of Fedora do I need for each stable release of DevStack?

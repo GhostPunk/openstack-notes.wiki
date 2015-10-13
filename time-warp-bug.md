@@ -36,10 +36,10 @@ nova-scheduler   localhost.localdomain                internal         enabled  
 nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-13 22:25:01
 
     ```
+
   - Change the date back
 
     ```
-
 $ date
 Tue Oct 13 15:28:25 CDT 2015
 $ nova-manage service list

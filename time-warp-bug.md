@@ -5,7 +5,7 @@
 - Goal: backport to Juno (downstream only)
 - Reproduce in Juno:
   - Create Juno devstack
-  - list services
+  - list services (correct time)
 
     ```
 $ date
@@ -20,7 +20,7 @@ nova-compute     localhost.localdomain                nova             enabled  
 nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-13 20:12:20
 nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-13 20:12:20
     ```
-  - Change the date to the future:
+  - Change the date to the future
 
     ```
 $ date
@@ -35,4 +35,21 @@ nova-compute     localhost.localdomain                nova             enabled  
 nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-13 22:25:01
 nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-13 22:25:01
 
+    ```
+  - Change the date back
+
+    ```
+
+$ date
+Tue Oct 13 15:28:25 CDT 2015
+$ nova-manage service list
+Binary           Host                                 Zone             Status     State Updated_At
+nova-conductor   localhost.localdomain                internal         enabled    XXX   2015-10-13 22:28:01
+nova-cert        localhost.localdomain                internal         enabled    XXX   2015-10-13 22:28:01
+nova-network     localhost.localdomain                internal         enabled    XXX   2015-10-13 22:28:01
+nova-compute     localhost.localdomain                nova             enabled    XXX   2015-10-13 22:28:01
+nova-scheduler   localhost.localdomain                internal         enabled    XXX   2015-10-13 22:28:01
+nova-consoleauth localhost.localdomain                internal         enabled    XXX   2015-10-13 22:28:01
+
+2015-10-13 15:28:51.023 DEBUG nova.servicegroup.drivers.db [req-3d8f32c3-baf3-46fc-a572-bd286bd16e84 None None] Seems service is down. Last heartbeat was 2015-10-13 22:28:01. Elapsed time is -7149.976574 from (pid=29718) is_up /opt/stack/nova/nova/servicegroup/drivers/db.py:75
     ```

@@ -6,6 +6,7 @@
 - Reproduce in Juno:
   - Create Juno devstack
   - list services
+
     ```
 $ nova-manage service list
 Binary           Host                                 Zone             Status     State Updated_At
@@ -15,5 +16,4 @@ nova-network     localhost.localdomain                internal         enabled  
 nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-13 20:12:28
 nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-13 20:12:20
 nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-13 20:12:20
-
     ```

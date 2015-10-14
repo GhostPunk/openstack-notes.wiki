@@ -51,8 +51,8 @@ nova-consoleauth localhost.localdomain                internal         enabled  
 
 2015-10-13 15:28:51.023 DEBUG nova.servicegroup.drivers.db [req-3d8f32c3-baf3-46fc-a572-bd286bd16e84 None None] Seems service is down. Last heartbeat was 2015-10-13 22:28:01. Elapsed time is -7149.976574 from (pid=29718) is_up /opt/stack/nova/nova/servicegroup/drivers/db.py:75
     ```
-- Does this bug happen on nova master? Yes, so this is not a true backport.
-```
+- Does this bug happen on nova master? Yes, it looks like it.
+
 ----------> clean devstack (master), nova at commit e55130a8d6eb348b004d0c1ee0b39b94c2e0b4b5
 
 $ date

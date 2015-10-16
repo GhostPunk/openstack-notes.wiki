@@ -6,6 +6,7 @@
 - [Oslo/blueprints/time monotonic](https://wiki.openstack.org/wiki/Oslo/blueprints/time_monotonic)
 - [time.sleep is affected by eventlet.monkey_patch()](http://lists.openstack.org/pipermail/openstack-dev/2014-March/029340.html)
 - [PEP 0418 -- Add monotonic time, performance counter, and process time functions](https://www.python.org/dev/peps/pep-0418/)
+- [Understanding Eventlet Hubs](http://eventlet.net/doc/hubs.html)
 - Goal: backport to Juno (downstream only)
 - Reproduce in Juno:
   - Create Juno DevStack

@@ -115,3 +115,127 @@ nova-compute     localhost.localdomain                nova             enabled  
 
 ----------> Also note that the heartbeats have stopped altogether (see `Updated_At` above) 
 ```
+- The following patch appears to fix most of the services.
+```
+diff --git a/nova/openstack/common/loopingcall.py b/nova/openstack/common/loopingcall.py
+index 82411af..9369cb2 100644
+--- a/nova/openstack/common/loopingcall.py
++++ b/nova/openstack/common/loopingcall.py
+@@ -16,21 +16,16 @@
+ #    under the License.
+ 
+ import sys
+-import time
+ 
+ from eventlet import event
+ from eventlet import greenthread
++from oslo_utils import timeutils
+ 
+ from nova.openstack.common.gettextutils import _LE, _LW
+ from nova.openstack.common import log as logging
+ 
+ LOG = logging.getLogger(__name__)
+ 
+-# NOTE(zyluo): This lambda function was declared to avoid mocking collisions
+-#              with time.time() called in the standard logging module
+-#              during unittests.
+-_ts = lambda: time.time()
+-
+ 
+ class LoopingCallDone(Exception):
+     """Exception to break out and stop a LoopingCallBase.
+@@ -76,13 +71,15 @@ class FixedIntervalLoopingCall(LoopingCallBase):
+                 greenthread.sleep(initial_delay)
+ 
+             try:
++                watch = timeutils.StopWatch()
+                 while self._running:
+-                    start = _ts()
++                    start = watch.restart()
+                     self.f(*self.args, **self.kw)
+-                    end = _ts()
++                    watch.stop()
+                     if not self._running:
+                         break
+-                    delay = end - start - interval
++                    elapsed = watch.elapsed()
++                    delay = elapsed - interval
+                     if delay > 0:
+                         LOG.warn(_LW('task %(func_name)s run outlasted '
+                                      'interval by %(delay).2f sec'),
+diff --git a/nova/openstack/common/periodic_task.py b/nova/openstack/common/periodic_task.py
+index ebbb98b..fff5c5c 100644
+--- a/nova/openstack/common/periodic_task.py
++++ b/nova/openstack/common/periodic_task.py
+@@ -14,6 +14,7 @@
+ import random
+ import time
+ 
++from monotonic import monotonic as now
+ from oslo.config import cfg
+ import six
+ 
+@@ -77,7 +78,7 @@ def periodic_task(*args, **kwargs):
+         if f._periodic_immediate:
+             f._periodic_last_run = None
+         else:
+-            f._periodic_last_run = time.time()
++            f._periodic_last_run = now()
+         return f
+ 
+     # NOTE(sirp): The `if` is necessary to allow the decorator to be used with
+@@ -154,7 +155,7 @@ def _nearest_boundary(last_run, spacing):
+     do not synchronize. This jitter is rounded to the nearest second, this
+     means that spacings smaller than 20 seconds will not have jitter.
+     """
+-    current_time = time.time()
++    current_time = now()
+     if last_run is None:
+         return current_time
+     delta = current_time - last_run
+@@ -184,7 +185,7 @@ class PeriodicTasks(object):
+             # Check if due, if not skip
+             idle_for = min(idle_for, spacing)
+             if last_run is not None:
+-                delta = last_run + spacing - time.time()
++                delta = last_run + spacing - now()
+                 if delta > 0:
+                     idle_for = min(idle_for, delta)
+                     continue
+diff --git a/nova/service.py b/nova/service.py
+index 5f851fe..8826c0c 100644
+--- a/nova/service.py
++++ b/nova/service.py
+@@ -21,6 +21,8 @@ import os
+ import random
+ import sys
+ 
++import eventlet
++import monotonic
+ from oslo.config import cfg
+ from oslo import messaging
+ 
+@@ -132,6 +134,12 @@ class Service(service.Service):
+                  periodic_interval_max=None, db_allowed=True,
+                  *args, **kwargs):
+         super(Service, self).__init__()
++
++        # bz #1217389: use a monotonic clock for the eventlet event loop
++        # to not hang when the system clock is modified (ex: NTP update)
++        hub = eventlet.hubs.get_hub()
++        hub.clock = monotonic.monotonic
++
+         self.host = host
+         self.binary = binary
+         self.topic = topic
+diff --git a/requirements.txt b/requirements.txt
+index d9f458d..c0749cc 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -45,3 +45,5 @@ lockfile<=0.8,>=0.8
+ simplejson<=3.3.1,>=2.2.0
+ rfc3986<=0.2.0,>=0.2.0 # Apache-2.0
+ oslo.vmware<0.9.0,>=0.6.0 # Apache-2.0
++monotonic>=0.4
++oslo.utils>=1.6.0 # Apache-2.0
+```

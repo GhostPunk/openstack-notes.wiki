@@ -239,3 +239,54 @@ index d9f458d..c0749cc 100644
 +monotonic>=0.4
 +oslo.utils>=1.6.0 # Apache-2.0
 ```
+- Here's me trying to reproduce it, post-patch:
+```
+[diana@localhost devstack]$ date
+Fri Oct 16 14:57:57 CDT 2015
+
+[diana@localhost devstack]$ nova-manage service list
+Binary           Host                                 Zone             Status     State Updated_At
+nova-conductor   localhost.localdomain                internal         enabled    :-)   2015-10-16 19:58:00
+nova-cert        localhost.localdomain                internal         enabled    :-)   2015-10-16 19:58:03
+nova-network     localhost.localdomain                internal         enabled    :-)   2015-10-16 19:57:56
+nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-16 19:57:57
+nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-16 19:58:00
+nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-16 19:57:59
+
+[diana@localhost devstack]$ date
+Fri Oct 16 16:58:49 CDT 2015
+
+[diana@localhost devstack]$ nova-manage service list
+Binary           Host                                 Zone             Status     State Updated_At
+nova-conductor   localhost.localdomain                internal         enabled    :-)   2015-10-16 21:58:59
+nova-cert        localhost.localdomain                internal         enabled    :-)   2015-10-16 21:58:57
+nova-network     localhost.localdomain                internal         enabled    :-)   2015-10-16 21:58:50
+nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-16 21:58:51
+nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-16 21:58:54
+nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-16 21:58:53
+
+[diana@localhost devstack]$ date
+Fri Oct 16 15:00:08 CDT 2015
+
+[diana@localhost devstack]$ nova-manage service list
+Binary           Host                                 Zone             Status     State Updated_At
+nova-conductor   localhost.localdomain                internal         enabled    XXX   2015-10-16 21:59:39
+nova-cert        localhost.localdomain                internal         enabled    :-)   2015-10-16 20:00:03
+nova-network     localhost.localdomain                internal         enabled    :-)   2015-10-16 20:00:06
+nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-16 20:00:07
+nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-16 20:00:10
+nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-16 20:00:09
+
+[diana@localhost devstack]$ date
+Fri Oct 16 15:01:08 CDT 2015
+
+[diana@localhost devstack]$ nova-manage service list
+Binary           Host                                 Zone             Status     State Updated_At
+nova-conductor   localhost.localdomain                internal         enabled    XXX   2015-10-16 21:59:39
+nova-cert        localhost.localdomain                internal         enabled    :-)   2015-10-16 20:01:03
+nova-network     localhost.localdomain                internal         enabled    :-)   2015-10-16 20:01:06
+nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-16 20:01:07
+nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-16 20:01:10
+nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-16 20:01:09
+```
+- What's up with `nova-conductor`? 

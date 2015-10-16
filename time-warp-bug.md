@@ -4,6 +4,7 @@
   - [loopingcall: if a time drift to the future occurs, all timers will be blocked](https://bugs.launchpad.net/oslo.service/+bug/1450438)
   - [oslo changes](https://github.com/openstack/oslo.service/commit/bc2fb3d21ac3053fa5d1d8b81bf30694840bd488)
 - [Oslo/blueprints/time monotonic](https://wiki.openstack.org/wiki/Oslo/blueprints/time_monotonic)
+- [time.sleep is affected by eventlet.monkey_patch()](http://lists.openstack.org/pipermail/openstack-dev/2014-March/029340.html)
 - Goal: backport to Juno (downstream only)
 - Reproduce in Juno:
   - Create Juno DevStack

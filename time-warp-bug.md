@@ -290,3 +290,5 @@ nova-scheduler   localhost.localdomain                internal         enabled  
 nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-16 20:01:09
 ```
 - What's up with `nova-conductor`? 
+- What's the difference between `eventlet.sleep(0)` and `time.sleep(0)`?
+- Is patching just period time sufficient, or does looping call need to be patched too? The above patch patched both. 

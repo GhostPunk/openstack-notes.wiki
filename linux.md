@@ -90,7 +90,7 @@ $ ls -l foo.txt
         - files: executes as file's group
         - directories: new files get their group set to the directory's group
         - good for shared folders
-        - example: 
+        - example: (if the user does not have `x` then setuid will be `S` rather than `s`)
     - sticky bit (`1` or `o+t`)
         - files: *no effect*
         - directories: users with write can only delete files that they own

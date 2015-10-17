@@ -1,4 +1,4 @@
-# Miscellaneous Linux Notes
+# Miscellaneous Linux Study Notes
 
 - Turn the effing beep off! In `/etc/inputrc`:
 ```

@@ -83,9 +83,11 @@ $ chmod a+rwx,o-wx foo.txt
         - example: 
     - setgid (`2` or `g+s`)
         - files: executes as file's group
-        - directories: new files get their group set to the directory's group (good for shared folders)
+        - directories: new files get their group set to the directory's group
+        - good for shared folders
         - example: 
     - sticky bit (`1` or `o+t`)
         - files: ~no effect~
-        - directories: users with write can only delete files that they own (good for `/tmp`)
+        - directories: users with write can only delete files that they own
+        - good for `/tmp`
         - example: 

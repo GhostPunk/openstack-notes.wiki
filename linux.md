@@ -25,3 +25,17 @@ $ ./foo.sh 2> stderr.txt
 $ ./foo.sh &> both.txt 
 $ ./foo.sh > both.txt 2>&1
 ```
+
+- Commands to manage users and groups
+```
+# passwd diana
+# useradd diana
+# groupadd -g 5000 developers
+# usermod -aG wheel diana
+# groupmod -n old_name new_name
+# userdel diana
+# groupdel developers
+```
+
+
+

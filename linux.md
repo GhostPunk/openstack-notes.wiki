@@ -114,9 +114,9 @@ drwxrwxrwt. 12 root root 280 Oct 17 18:16 /tmp
         ```
 
 - New file/dir permission masking:
-    - default permissions for a new file: **666**, minus the umask
-    - default permissions for a new dir: **777**, minus the umask
-```
+    - default permissions for a new file: `666`, minus the umask
+    - default permissions for a new dir: `777`, minus the umask
+    ```
 $ umask                         (what they can't have)
 0002
 $ umask -S                      (what they can have)
@@ -125,4 +125,8 @@ u=rwx,g=rwx,o=rx
 $ touch foo.txt
 $ ls -l foo.txt 
 -rw-rw-r--. 1 diana diana 0 Oct 17 18:43 foo.txt
-```
+
+$ mkdir music
+$ ls -ld music
+drwxrwxr-x. 2 diana diana 4096 Oct 17 18:47 music
+    ```

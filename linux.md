@@ -19,11 +19,11 @@ $ ls foo*
 foo_1	foo_2	foo_3
 ```
 
-- Redirection (last 2 are equivalent):
+- Redirection:
 ```
 $ ./foo.sh 2> stderr.txt 
-$ ./foo.sh &> both.txt 
-$ ./foo.sh > both.txt 2>&1
+$ ./foo.sh &> both.txt                    (these 2 are equivalent)
+$ ./foo.sh > both.txt 2>&1                (these 2 are equivalent)
 ```
 
 - Commands to manage users and groups
@@ -33,7 +33,7 @@ $ ./foo.sh > both.txt 2>&1
 # groupadd -g 5000 developers
 # usermod -aG wheel diana
 # groupmod -n old_name new_name
-# userdel diana
+# userdel -r diana                        (-r removes home dir too)
 # groupdel developers
 ```
 

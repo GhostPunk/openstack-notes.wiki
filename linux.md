@@ -81,6 +81,11 @@ $ chmod a+rwx,o-wx foo.txt
         - files: executes as file's owner
         - directories: *no effect*
         - example: 
+        ```
+$ chmod u+s foo.txt
+$ ls -l foo.txt 
+-rwsrwxr--. 1 diana diana 0 Oct 17 18:09 foo.txt
+        ```
     - setgid (`2` or `g+s`)
         - files: executes as file's group
         - directories: new files get their group set to the directory's group

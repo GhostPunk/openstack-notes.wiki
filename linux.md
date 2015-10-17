@@ -63,5 +63,10 @@ $ ./foo.sh > both.txt 2>&1      (these 2 are equivalent)
 # usermod -L -e 1 diana        (lock and expire a user account)
 ```
 
-
-
+- File permissions:
+```
+$ chown diana:developers foo.txt
+$ chmod 774 foo.txt
+$ chmod ug+rw,o+r foo.txt
+$ chmod a+rwx,o-wx foo.txt
+```

@@ -28,8 +28,8 @@ foo_1	foo_2	foo_3
 - Redirection:
 ```
 $ ./foo.sh 2> stderr.txt 
-$ ./foo.sh &> both.txt          (these 2 are equivalent)
-$ ./foo.sh > both.txt 2>&1      (these 2 are equivalent)
+$ ./foo.sh &> both.txt          (these are equivalent)
+$ ./foo.sh > both.txt 2>&1      (these are equivalent)
 ```
 
 - Files involved in user and group management:

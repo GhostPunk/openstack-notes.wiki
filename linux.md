@@ -73,5 +73,5 @@ $ chmod a+rwx,o-wx foo.txt
 
 - Directory permissions:
     - `r`: required to list the contents of a directory  
-    - `x`: required to add/delete files in a directory
-    - `w`: required to change into a directory
+    - `w`: required to add/delete files in a directory
+    - `x`: required to change into a directory

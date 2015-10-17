@@ -58,7 +58,7 @@ $ ./foo.sh > both.txt 2>&1      (these 2 are equivalent)
 ```
 # chage -l diana               (list current settings)
 # chage -d 0 diana             (force password change on next login)
-# change -M 14 diana           (force password change every 2 weeks)
+# chage -M 14 diana           (force password change every 2 weeks)
 # chage -E 2015-07-15 diana    (expire account on a certain day)
 # usermod -L -e 1 diana        (lock and expire a user account)
 ```

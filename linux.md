@@ -112,3 +112,11 @@ $ sudo chmod o+t /tmp
 $ ls -ld /tmp
 drwxrwxrwt. 12 root root 280 Oct 17 18:16 /tmp
         ```
+
+- umask
+```
+$ umask
+0002
+$ umask -S
+u=rwx,g=rwx,o=rx
+```

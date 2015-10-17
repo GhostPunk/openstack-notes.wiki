@@ -80,7 +80,7 @@ $ chmod a+rwx,o-wx foo.txt
     - setuid (`4` or `u+s`)
         - files: executes as file's owner
         - directories: *no effect*
-        - example: 
+        - example: (if the user does not have `x` then setuid will be `S` rather than `s`)
         ```
 $ chmod u+s foo.txt
 $ ls -l foo.txt 
@@ -90,7 +90,7 @@ $ ls -l foo.txt
         - files: executes as file's group
         - directories: new files get their group set to the directory's group
         - good for shared folders
-        - example: (if the user does not have `x` then setuid will be `S` rather than `s`)
+        - example: 
     - sticky bit (`1` or `o+t`)
         - files: *no effect*
         - directories: users with write can only delete files that they own

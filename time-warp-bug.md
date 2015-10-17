@@ -294,7 +294,7 @@ nova-consoleauth localhost.localdomain                internal         enabled  
     - http://stackoverflow.com/questions/25314956/eventlet-greenthread-sleep-vs-time-sleep-in-monkey-patched-environment
 - Is patching just periodic task sufficient, or does looping call need to be patched too? The above patch patched both.
     - Patching just periodic task appears to be sufficient.
-- Patching just periodic task and service. Note the `State` column each time. And the only `nova-conductor` can't seem to heal itself.
+- Patching just periodic task and service. Note the `State` column each time. And that only `nova-conductor` can't seem to heal itself.
 ```
 [diana@localhost devstack]$ date
 Sat Oct 17 02:55:45 IST 2015
@@ -352,4 +352,85 @@ nova-network     localhost.localdomain                internal         enabled  
 nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-17 01:58:13
 nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-17 01:58:15
 nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-17 01:58:15
+```
+
+```
+2015-10-17 03:03:15.111 DEBUG nova.servicegroup.drivers.db [req-99ffe846-0438-434c-84b2-e6263075495e None None] Seems service is down. Last heartbeat was 2015-10-17 03:58:00. Elapsed time is -6884.888095 from (pid=13288) is_up /opt/stack/nova/nova/servicegroup/drivers/db.py:75
+```
+
+```
+diff --git a/nova/openstack/common/periodic_task.py b/nova/openstack/common/periodic_task.py
+index ebbb98b..fff5c5c 100644
+--- a/nova/openstack/common/periodic_task.py
++++ b/nova/openstack/common/periodic_task.py
+@@ -14,6 +14,7 @@
+ import random
+ import time
+ 
++from monotonic import monotonic as now
+ from oslo.config import cfg
+ import six
+ 
+@@ -77,7 +78,7 @@ def periodic_task(*args, **kwargs):
+         if f._periodic_immediate:
+             f._periodic_last_run = None
+         else:
+-            f._periodic_last_run = time.time()
++            f._periodic_last_run = now()
+         return f
+ 
+     # NOTE(sirp): The `if` is necessary to allow the decorator to be used with
+@@ -154,7 +155,7 @@ def _nearest_boundary(last_run, spacing):
+     do not synchronize. This jitter is rounded to the nearest second, this
+     means that spacings smaller than 20 seconds will not have jitter.
+     """
+-    current_time = time.time()
++    current_time = now()
+     if last_run is None:
+         return current_time
+     delta = current_time - last_run
+@@ -184,7 +185,7 @@ class PeriodicTasks(object):
+             # Check if due, if not skip
+             idle_for = min(idle_for, spacing)
+             if last_run is not None:
+-                delta = last_run + spacing - time.time()
++                delta = last_run + spacing - now()
+                 if delta > 0:
+                     idle_for = min(idle_for, delta)
+                     continue
+diff --git a/nova/service.py b/nova/service.py
+index 5f851fe..8826c0c 100644
+--- a/nova/service.py
++++ b/nova/service.py
+@@ -21,6 +21,8 @@ import os
+ import random
+ import sys
+ 
++import eventlet
++import monotonic
+ from oslo.config import cfg
+ from oslo import messaging
+ 
+@@ -132,6 +134,12 @@ class Service(service.Service):
+                  periodic_interval_max=None, db_allowed=True,
+                  *args, **kwargs):
+         super(Service, self).__init__()
++
++        # bz #1217389: use a monotonic clock for the eventlet event loop
++        # to not hang when the system clock is modified (ex: NTP update)
++        hub = eventlet.hubs.get_hub()
++        hub.clock = monotonic.monotonic
++
+         self.host = host
+         self.binary = binary
+         self.topic = topic
+diff --git a/requirements.txt b/requirements.txt
+index d9f458d..866b7a0 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -45,3 +45,4 @@ lockfile<=0.8,>=0.8
+ simplejson<=3.3.1,>=2.2.0
+ rfc3986<=0.2.0,>=0.2.0 # Apache-2.0
+ oslo.vmware<0.9.0,>=0.6.0 # Apache-2.0
++monotonic>=0.4
 ```

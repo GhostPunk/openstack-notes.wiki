@@ -28,11 +28,12 @@ $ ./foo.sh > both.txt 2>&1                (these 2 are equivalent)
 
 - Files involved in user and group management:
 ```
-/etc/login.defs
-/etc/passwd
-/etc/group
-/etc/sudoers
-/etc/shadow
+/etc/login.defs                           (uid/gid ranges, password expiry config, etc) 
+/etc/passwd                               (uid to user mapping, home dir, shell)
+/etc/group                                (gid to group mapping)
+/etc/sudoers                              (sudo config)
+/etc/shadow                               (hashed password, password expiry, etc)
+/etc/skel                                 (dir of files to copy to home dirs on user creation)
 ```
 
 - Commands to manage users and groups:

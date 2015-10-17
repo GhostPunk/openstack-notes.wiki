@@ -5,7 +5,7 @@
 set bell-style none
 ```
 
-- 30 days from now
+- 30 days from now:
 ```
 $ date -d +30days
 Mon Nov 16 16:22:32 CST 2015

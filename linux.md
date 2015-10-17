@@ -33,7 +33,7 @@ $ ./foo.sh > both.txt 2>&1      (these 2 are equivalent)
 /etc/group                      (gid to group mapping)
 /etc/sudoers                    (sudo config)
 /etc/shadow                     (hashed password, password expiry, etc)
-/etc/skel                       (dir of files to copy to home dirs on user creation)
+/etc/skel/                      (files to copy to home dirs on user creation)
 ```
 
 - Commands to manage users and groups:

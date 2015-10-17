@@ -294,3 +294,62 @@ nova-consoleauth localhost.localdomain                internal         enabled  
     - http://stackoverflow.com/questions/25314956/eventlet-greenthread-sleep-vs-time-sleep-in-monkey-patched-environment
 - Is patching just periodic task sufficient, or does looping call need to be patched too? The above patch patched both.
     - Patching just periodic task appears to be sufficient.
+- Patching just periodic task and service. Note the `State` column each time. And the only `nova-conductor` can't seem to heal itself.
+```
+[diana@localhost devstack]$ date
+Sat Oct 17 02:55:45 IST 2015
+
+[diana@localhost devstack]$ nova-manage service list
+Binary           Host                                 Zone             Status     State Updated_At
+nova-conductor   localhost.localdomain                internal         enabled    :-)   2015-10-17 01:55:56
+nova-cert        localhost.localdomain                internal         enabled    :-)   2015-10-17 01:55:59
+nova-network     localhost.localdomain                internal         enabled    :-)   2015-10-17 01:56:02
+nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-17 01:55:53
+nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-17 01:55:55
+nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-17 01:55:55
+
+[diana@localhost devstack]$ date
+Sat Oct 17 04:57:37 IST 2015
+
+[diana@localhost devstack]$ nova-manage service list
+Binary           Host                                 Zone             Status     State Updated_At
+nova-conductor   localhost.localdomain                internal         enabled    :-)   2015-10-17 03:57:40
+nova-cert        localhost.localdomain                internal         enabled    :-)   2015-10-17 03:57:34
+nova-network     localhost.localdomain                internal         enabled    :-)   2015-10-17 03:57:37
+nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-17 03:57:38
+nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-17 03:57:40
+nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-17 03:57:40
+
+[diana@localhost devstack]$ date
+Sat Oct 17 04:58:02 IST 2015
+
+[diana@localhost devstack]$ date
+Sat Oct 17 02:58:09 IST 2015
+
+[diana@localhost devstack]$ nova-manage service list
+Binary           Host                                 Zone             Status     State Updated_At
+nova-conductor   localhost.localdomain                internal         enabled    XXX   2015-10-17 03:58:00
+nova-cert        localhost.localdomain                internal         enabled    :-)   2015-10-17 01:58:09
+nova-network     localhost.localdomain                internal         enabled    :-)   2015-10-17 01:58:12
+nova-compute     localhost.localdomain                nova             enabled    XXX   2015-10-17 03:57:58
+nova-scheduler   localhost.localdomain                internal         enabled    XXX   2015-10-17 03:58:00
+nova-consoleauth localhost.localdomain                internal         enabled    XXX   2015-10-17 03:58:00
+
+[diana@localhost devstack]$ nova-manage service list
+Binary           Host                                 Zone             Status     State Updated_At
+nova-conductor   localhost.localdomain                internal         enabled    XXX   2015-10-17 03:58:00
+nova-cert        localhost.localdomain                internal         enabled    :-)   2015-10-17 01:58:09
+nova-network     localhost.localdomain                internal         enabled    :-)   2015-10-17 01:58:12
+nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-17 01:58:13
+nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-17 01:58:15
+nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-17 01:58:15
+
+[diana@localhost devstack]$ nova-manage service list
+Binary           Host                                 Zone             Status     State Updated_At
+nova-conductor   localhost.localdomain                internal         enabled    XXX   2015-10-17 03:58:00
+nova-cert        localhost.localdomain                internal         enabled    :-)   2015-10-17 01:58:19
+nova-network     localhost.localdomain                internal         enabled    :-)   2015-10-17 01:58:12
+nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-17 01:58:13
+nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-17 01:58:15
+nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-17 01:58:15
+```

@@ -48,7 +48,7 @@ $ ./foo.sh > both.txt 2>&1      (these 2 are equivalent)
 # groupdel developers
 ``` 
 
-- Password aging:
+- Password ageing & account expiry:
 ```
 # chage -l diana               (list current settings)
 # chage -d 0 diana             (force password change on next login)

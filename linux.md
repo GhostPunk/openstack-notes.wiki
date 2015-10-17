@@ -18,3 +18,10 @@ $ touch foo_{1..3}
 $ ls foo*
 foo_1	foo_2	foo_3
 ```
+
+- Redirection (last 2 are equivalent):
+```
+$ ./foo.sh 2> stderr.txt 
+$ ./foo.sh &> both.txt 
+$ ./foo.sh > both.txt 2>&1
+```

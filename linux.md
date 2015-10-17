@@ -5,6 +5,12 @@
 set bell-style none
 ```
 
+- 30 days from now
+```
+$ date -d +30days
+Mon Nov 16 16:22:32 CST 2015
+```
+
 - Shell expansion example:
 ```
 $ mv foo.patch foo_$(date +%F).patch

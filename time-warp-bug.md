@@ -291,5 +291,6 @@ nova-consoleauth localhost.localdomain                internal         enabled  
 ```
 - What's up with `nova-conductor`? 
 - What's the difference between `eventlet.sleep(0)` and `time.sleep(0)`?
-  http://stackoverflow.com/questions/25314956/eventlet-greenthread-sleep-vs-time-sleep-in-monkey-patched-environment
-- Is patching just periodic task sufficient, or does looping call need to be patched too? The above patch patched both. 
+    - http://stackoverflow.com/questions/25314956/eventlet-greenthread-sleep-vs-time-sleep-in-monkey-patched-environment
+- Is patching just periodic task sufficient, or does looping call need to be patched too? The above patch patched both.
+    - Patching just periodic task appears to be sufficient.

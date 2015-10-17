@@ -8,6 +8,9 @@
 
 # OpenStack Journal
 
+* Week of October 19, 2015
+  * Create [linux exam study notes](linux)
+
 * Week of October 12, 2015
   * Time warp bug - [notes](time warp bug)
   * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com

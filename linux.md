@@ -70,3 +70,8 @@ $ chmod 774 foo.txt
 $ chmod ug+rw,o+r foo.txt
 $ chmod a+rwx,o-wx foo.txt
 ```
+
+- Directory permissions:
+    - `r`: required to list the contents of a directory  
+    - `w`: required to change into a directory
+    - `x`: required to add/delete files in a directory

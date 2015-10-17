@@ -75,3 +75,14 @@ $ chmod a+rwx,o-wx foo.txt
     - `r`: required to list the contents of a directory  
     - `w`: required to add/delete files in a directory
     - `x`: required to change into a directory
+
+- Special permissions:
+    - setuid (`4` or `u+s`)
+        - files:
+        - directories:
+    - setgid (`2` or `g+s`)
+        - files:
+        - directories:
+    - sticky bit (`1` or `o+t`)
+        - files:
+        - directories:

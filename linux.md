@@ -82,15 +82,20 @@ $ chmod a+rwx,o-wx foo.txt
         - directories: *no effect*
         - example: (if the user does not have `x` then setuid will be `S` rather than `s`)
         ```
-$ chmod u+s foo.txt
-$ ls -l foo.txt 
--rwsrwxr--. 1 diana diana 0 Oct 17 18:09 foo.txt
+$ chmod u+s foo.sh
+$ ls -l foo.sh 
+-rwsrwxr--. 1 diana diana 0 Oct 17 18:09 foo.sh
         ```
     - setgid (`2` or `g+s`)
         - files: executes as file's group
         - directories: new files get their group set to the directory's group
         - good for shared folders
         - example: 
+        ```
+$ chmod g+s foo.sh
+$ ls -l foo.sh 
+-rwxrwsr--. 1 diana diana 0 Oct 17 18:09 foo.sh
+        ```
     - sticky bit (`1` or `o+t`)
         - files: *no effect*
         - directories: users with write can only delete files that they own

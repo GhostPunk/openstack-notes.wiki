@@ -79,7 +79,7 @@ $ chmod a+rwx,o-wx foo.txt
 - Special permissions:
     - setuid (`4` or `u+s`)
         - files: executes as file's owner
-        - directories: ~no effect~
+        - directories: *no effect*
         - example: 
     - setgid (`2` or `g+s`)
         - files: executes as file's group
@@ -87,7 +87,7 @@ $ chmod a+rwx,o-wx foo.txt
         - good for shared folders
         - example: 
     - sticky bit (`1` or `o+t`)
-        - files: ~no effect~
+        - files: *no effect*
         - directories: users with write can only delete files that they own
         - good for `/tmp`
         - example: 

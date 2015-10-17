@@ -22,18 +22,18 @@ foo_1	foo_2	foo_3
 - Redirection:
 ```
 $ ./foo.sh 2> stderr.txt 
-$ ./foo.sh &> both.txt                    (these 2 are equivalent)
-$ ./foo.sh > both.txt 2>&1                (these 2 are equivalent)
+$ ./foo.sh &> both.txt          (these 2 are equivalent)
+$ ./foo.sh > both.txt 2>&1      (these 2 are equivalent)
 ```
 
 - Files involved in user and group management:
 ```
-/etc/login.defs                           (uid/gid ranges, password expiry config, etc) 
-/etc/passwd                               (uid to user mapping, home dir, shell)
-/etc/group                                (gid to group mapping)
-/etc/sudoers                              (sudo config)
-/etc/shadow                               (hashed password, password expiry, etc)
-/etc/skel                                 (dir of files to copy to home dirs on user creation)
+/etc/login.defs                 (uid/gid ranges, password expiry config, etc) 
+/etc/passwd                     (uid to user mapping, home dir, shell)
+/etc/group                      (gid to group mapping)
+/etc/sudoers                    (sudo config)
+/etc/shadow                     (hashed password, password expiry, etc)
+/etc/skel                       (dir of files to copy to home dirs on user creation)
 ```
 
 - Commands to manage users and groups:
@@ -44,7 +44,7 @@ $ ./foo.sh > both.txt 2>&1                (these 2 are equivalent)
 # groupadd -g 5000 developers
 # usermod -aG wheel diana
 # groupmod -n old_name new_name
-# userdel -r diana                        (-r removes home dir too)
+# userdel -r diana              (-r removes home dir too)
 # groupdel developers
 ```
 

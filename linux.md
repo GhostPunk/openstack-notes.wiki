@@ -130,3 +130,9 @@ $ mkdir music
 $ ls -ld music
 drwxrwxr-x. 2 diana diana 4096 Oct 17 18:47 music
     ```
+    - `umask` changes only last for the terminal session
+    - other ways to set `umask`:
+        - `/etc/bashrc`
+        - `/etc/profile`
+        - `~/.bashrc`
+        - `~/.back_profile`

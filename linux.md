@@ -27,11 +27,13 @@ $ ./foo.sh > both.txt 2>&1                (these 2 are equivalent)
 ```
 
 - Files involved in user and group management:
-    - /etc/login.defs
-    - /etc/passwd
-    - /etc/group
-    - /etc/sudoers
-    - /etc/shadow
+```
+/etc/login.defs
+/etc/passwd
+/etc/group
+/etc/sudoers
+/etc/shadow
+```
 
 - Commands to manage users and groups:
 ```

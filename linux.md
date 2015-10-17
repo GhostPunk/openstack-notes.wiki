@@ -26,8 +26,16 @@ $ ./foo.sh &> both.txt                    (these 2 are equivalent)
 $ ./foo.sh > both.txt 2>&1                (these 2 are equivalent)
 ```
 
-- Commands to manage users and groups
+- Files involved in user and group management:
+    - /etc/login.defs
+    - /etc/passwd
+    - /etc/group
+    - /etc/sudoers
+    - /etc/shadow
+
+- Commands to manage users and groups:
 ```
+# id diana
 # passwd diana
 # useradd diana
 # groupadd -g 5000 developers

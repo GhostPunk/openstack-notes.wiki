@@ -81,6 +81,11 @@ $ sudo chmod 1777 /tmp
     - setuid (`4` or `u+s`)
         - files: executes as file's owner
         - directories: *no effect*
+        - good for commands that need to edit files owned by root:
+        ```
+$ ls -l /usr/bin/passwd 
+-rwsr-xr-x. 1 root root 27864 Aug 17  2014 /usr/bin/passwd
+        ```
         - example: (if the user does not have `x` then setuid will be `S` rather than `s`)
         ```
 $ chmod u+s foo.sh

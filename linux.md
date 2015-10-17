@@ -69,6 +69,7 @@ $ chown diana:developers foo.txt
 $ chmod 774 foo.txt
 $ chmod ug+rw,o+r foo.txt
 $ chmod a+rwx,o-wx foo.txt
+$ sudo chmod 1777 /tmp
 ```
 
 - Directory permissions:
@@ -88,7 +89,7 @@ $ ls -l foo.sh
         ```
     - setgid (`2` or `g+s`)
         - files: executes as file's group
-        - directories: new files get their group set to the directory's group
+        - directories: group of new file set to the directory's group
         - good for shared folders
         - example: 
         ```
@@ -101,3 +102,8 @@ $ ls -l foo.sh
         - directories: users with write can only delete files that they own
         - good for `/tmp`
         - example: 
+        ```
+$ sudo chmod o+t /tmp
+$ ls -ld /tmp
+drwxrwxrwt. 12 root root 280 Oct 17 18:16 /tmp
+        ```

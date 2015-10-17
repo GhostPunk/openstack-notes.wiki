@@ -77,7 +77,7 @@ $ sudo chmod 1777 /tmp
     - `w`: required to add/delete files in a directory
     - `x`: required to change into a directory
 
-- Special permissions:
+- Special permissions (replaces the `x` slot in listings):
     - setuid (`4` or `u+s`)
         - files: executes as file's owner
         - directories: *no effect*

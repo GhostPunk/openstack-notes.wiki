@@ -255,10 +255,21 @@ $ tar tvzf foo.tar.gz          (table of contents)
 ```
 
 - Synchronizing files:
+```
+TODO: rsync examples (local & remote)
+```
+
+- Packages:
 
 - Logging:
 
 - Networking:
 
-- Packages:
+- TODO:
+    - subscription manager?
+    - pinfo
+    - vim
+    - back shortcuts
+
+
 

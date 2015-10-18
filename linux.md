@@ -167,16 +167,7 @@ $ pkill -u diana               (kill all processes owned by diana)
 $ pkill -P 24242               (kill all children of pid 24242)
 ```
 - Services:
-```
-$ systemctl                    (list running services)
-$ systemctl stop sshd
-$ systemctl start sshd
-$ systemctl restart sshd
-$ systemctl reload sshd        (reload service configuration)
-```
-
     - if the `Loaded` status is `enabled`, the service will start at boot
-
 ```
 $ systemctl status sshd
 sshd.service - OpenSSH server daemon
@@ -186,6 +177,14 @@ sshd.service - OpenSSH server daemon
    CGroup: /system.slice/sshd.service
            └─1300 /usr/sbin/sshd -D
 ```
+```
+$ systemctl                    (list running services)
+$ systemctl stop sshd
+$ systemctl start sshd
+$ systemctl restart sshd
+$ systemctl reload sshd        (reload service configuration)
+```
+
 
 
 

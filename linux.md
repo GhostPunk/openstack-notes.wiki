@@ -166,6 +166,25 @@ $ pgrep -l diana               (list all processes owned by diana)
 $ pkill -u diana               (kill all processes owned by diana)
 $ pkill -P 24242               (kill all children of pid 24242)
 ```
+- Services:
+```
+$ systemctl                    (list running services)
+
+$ systemctl stop sshd
+$ systemctl start sshd
+$ systemctl restart sshd
+$ systemctl reload sshd        (reload service configuration)
+```
+    - if the `Loaded` status is `enabled`, the service will start at boot
+```
+$ systemctl status sshd
+sshd.service - OpenSSH server daemon
+   Loaded: loaded (/usr/lib/systemd/system/sshd.service; enabled)
+   Active: active (running) since Thu 2015-09-24 21:32:56 EDT; 3 weeks 2 days ago
+ Main PID: 1300 (sshd)
+   CGroup: /system.slice/sshd.service
+           └─1300 /usr/sbin/sshd -D
+```
 
 
 

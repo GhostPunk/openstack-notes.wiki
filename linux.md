@@ -183,6 +183,32 @@ $ systemctl stop sshd
 $ systemctl start sshd
 $ systemctl restart sshd
 $ systemctl reload sshd        (reload service configuration)
+$ systemctl disable sshd       (do not start on boot)
+$ systemctl enable sshd        (start on boot)
+$ systemctl mask sshd          (service will no longer start)
+$ systemctl unmask sshd        (removes `/dev/null` symbolic link)
+$ systemctl list-dependencies sshd
+sshd.service
+├─sshd-keygen.service
+├─system.slice
+└─basic.target
+  ├─alsa-restore.service
+  ├─alsa-state.service
+  ├─iptables.service
+  ├─microcode.service
+  ├─rhel-autorelabel-mark.service
+  ├─rhel-autorelabel.service
+  ├─rhel-configure.service
+  ├─rhel-dmesg.service
+  ├─rhel-loadmodules.service
+  ├─paths.target
+  ├─slices.target
+  │ ├─-.slice
+  │ └─system.slice
+  ├─sockets.target
+  │ ├─cups.socket
+  │ ├─dbus.socket
+  ...
 ```
 
 

@@ -3,14 +3,14 @@
 * http://docs.openstack.org/developer/devstack/
 
 * A successful `.stack.sh` results in something like the following.
-```
+    ```
 This is your host IP address: 192.168.122.97
 This is your host IPv6 address: ::1
 Horizon is now available at http://192.168.122.97/dashboard
 Keystone is serving at http://192.168.122.97:5000/
 The default users are: admin and demo
 The password: 123456
-```
+    ```
 
 * How do I turn on database query logging in DevStack?
 

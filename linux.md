@@ -169,13 +169,14 @@ $ pkill -P 24242               (kill all children of pid 24242)
 - Services:
 ```
 $ systemctl                    (list running services)
-
 $ systemctl stop sshd
 $ systemctl start sshd
 $ systemctl restart sshd
 $ systemctl reload sshd        (reload service configuration)
 ```
+
     - if the `Loaded` status is `enabled`, the service will start at boot
+
 ```
 $ systemctl status sshd
 sshd.service - OpenSSH server daemon

@@ -307,7 +307,8 @@ ID     | Command line             | Date a | Action | Altere
      2 | install -y iptables-serv | 2015-10-16 06:46 | Install        |    1   
      1 | install -y bridge-utils  | 2015-10-16 06:44 | I, U           |   90   
 
-$ sudo yum history undo 7
+$ sudo yum history info 5
+$ sudo yum history undo 5
 
 $ sudo yum install foo
 $ sudo yum list foo            (will show possible updates) 

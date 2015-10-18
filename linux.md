@@ -202,7 +202,6 @@ $ ls -l ~/.ssh/
 -rw-------. 1 diana diana 1675 Oct  6 11:39 id_rsa
 -rw-r--r--. 1 diana diana  405 Oct  6 11:39 id_rsa.pub
 -rw-r--r--. 1 diana diana  265 Oct  6 11:42 known_hosts
-
 $ ssh-copy-id user@host
 ```
 

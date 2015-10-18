@@ -221,3 +221,12 @@ PermitRootLogin no
     ```
 PermitRootLogin without-password
     ```
+
+- Archives:
+    - By default, the `umask` is subtracted during an extract (use the `p` option to override).
+    - If extracted by root, `tar` will try to preserve the users and groups. 
+```
+$ tar cvzf foo.tar.gz /etc
+$ tar xvzf foo.tar.gz
+$ tar tvzf foo.tar.gz          (table of contents)
+```

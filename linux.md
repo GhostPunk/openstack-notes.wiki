@@ -166,7 +166,7 @@ $ pkill -P 24242               (kill all children of pid 24242)
 $ systemctl status sshd
 sshd.service - OpenSSH server daemon
    Loaded: loaded (/usr/lib/systemd/system/sshd.service; enabled)
-   Active: active (running) since Thu 2015-09-24 21:32:56 EDT; 3 weeks 2 days ago
+   Active: active (running) since Thu 2015-09-24 21:32:56 EDT; 3 weeks
  Main PID: 1300 (sshd)
    CGroup: /system.slice/sshd.service
            └─1300 /usr/sbin/sshd -D

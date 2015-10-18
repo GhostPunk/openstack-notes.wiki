@@ -207,7 +207,16 @@ $ ssh user@host <command>      (just execute a command remotely)
 $ ssh user@host
 ```
 
-
-
-
-
+- Configuring ssh (`/etc/ssh/sshd_config`)
+    - require key-based authentication
+    ```
+PasswordAuthentication no
+    ```
+    - don't allow root to login
+    ```
+PermitRootLogin no
+    ```
+    - only allow root to login with ssh keys
+    ```
+PermitRootLogin without-password
+    ```

@@ -114,9 +114,9 @@ drwxrwxrwt. 12 root root 280 Oct 17 18:16 /tmp
     - default permissions for a new file: `666`, minus the umask
     - default permissions for a new dir: `777`, minus the umask
     ```
-$ umask                         (what they can't have)
+$ umask                        (what they can't have)
 0002
-$ umask -S                      (what they can have)
+$ umask -S                     (what they can have)
 u=rwx,g=rwx,o=rx
 
 $ touch foo.txt
@@ -157,5 +157,15 @@ $ bg %1
 $ jobs
 [1]+  Running                 ./eclipse &
 ```
+
+- Killing processes (`kill`, `killall`, `pkill`, `pgrep`):
+```
+$ kill 13131                   (kill process with pid 13131)
+$ killall firefox              (kill all firefox processes)
+$ pgrep -l diana               (list all processes owned by diana)
+$ pkill -u diana               (kill all processes owned by diana)
+$ pkill -P 24242               (kill all children of pid 24242)
+```
+
 
 

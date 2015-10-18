@@ -243,6 +243,7 @@ $ sudo du -h /var/log
 1.4M	/var/log/httpd
 4.0K	/var/log/sssd
 ...
+
 ```
 
 - Archives:

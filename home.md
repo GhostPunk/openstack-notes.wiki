@@ -17,7 +17,7 @@
 /show_bug.cgi?id=1255359) - [openstack flavor notes](openstack-flavors)
   * Bug #1359808 - [extended_volumes slows down the nova instance list by 40..50%](https://bugs.launchpad.net/nova/+bug/1359808)
   * Bug #1503503 - [Incorrect argument help for 'nova flavor-create'](https://bugs.launchpad.net/python-novaclient/+bug/1503503)
-  * Red Hat Systems Administration I - Chapter 14, 15
+  * Systems Administration I - Chapter 14, 15
 
 * Week of October 5, 2015
   * DevStack at a specific version rather than master - [notes](devstack)
@@ -27,29 +27,29 @@
   * Bug #1359808 - [extended_volumes slows down the nova instance list by 40..50%](https://bugs.launchpad.net/nova/+bug/1359808)
   * Try to help with reviews and bug triage
   * Shadow building RHOS RPMs
-  * Red Hat Systems Administration I - Chapter 12, 13
+  * Systems Administration I - Chapter 12, 13
 
 * Week of September 28, 2015
   * Deep dive: What does `nova list` do under the hood? [nova list trace](nova-list-trace)
   * Bug #1359808 - [extended_volumes slows down the nova instance list by 40..50%](https://bugs.launchpad.net/nova/+bug/1359808)
   * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com/show_bug.cgi?id=1255359) - [openstack flavor notes](openstack-flavors)
-  * Red Hat Systems Administration I - Chapter 11
+  * Systems Administration I - Chapter 11
 
 * Week of September 21, 2015
   * RDO Liberty - [test day notes](https://etherpad.openstack.org/p/rdo-test-day-liberty-diana)
   * Poor man's query profiler - [nova list queries](nova-list-queries)
-  * Red Hat Systems Administration I - Chapters 7, 8, 9, 10
+  * Systems Administration I - Chapters 7, 8, 9, 10
 
 * Week of September 14, 2015
   * Simple DevStack - [notes](devstack)
   * Mutli-node DevStack
   * Bug #1496135 - [libvirt live-migration will not honor destination vcpu_pin_set config](https://bugs.launchpad.net/nova/+bug/1496135)
-  * Red Hat Systems Administration I - Chapters 4, 5, 6
+  * Systems Administration I - Chapters 4, 5, 6
 
 * Week of September 7, 2015
   * Bug #1385489 - [ResourceTracker._update_usage_from_migrations() is inefficient due to multiple Instance.get_by_uuid() lookups](https://bugs.launchpad.net/nova/+bug/1385489)
   * Bug clean-up - [Low-hanging-fruit](https://bugs.launchpad.net/nova/+bugs?field.tag=low-hanging-fruit)
-  * Red Hat Systems Administration I - Chapters 1, 2, 3
+  * Systems Administration I - Chapters 1, 2, 3
 
 * Older:
   * Bug #1441980 - [

@@ -4,7 +4,7 @@
 * [Diana - Stackalytics](http://stackalytics.com/?user_id=diana-clarke)
 * [OpenStack Links](links)
 * [DevStack Notes](devstack)
-* [Miscellaneous Linux Notes](linux)
+* [Linux Study Notes](linux)
 
 # OpenStack Journal
 

@@ -260,6 +260,19 @@ TODO: rsync examples (local & remote)
 ```
 
 - Packages:
+```
+$ /etc/yum.conf                (yum configuration)
+
+$ ls /etc/yum.repos.d
+google-chrome.repo  google-talkplugin.repo  redhat.repo  rhel7-csb-stage.repo
+
+$ yum repolist
+repo id             repo name           status
+google-chrome       google-chrome       2
+google-talkplugin   google-talkplugin   1
+repolist: 3
+
+```
 
 - Logging:
 
@@ -269,7 +282,7 @@ TODO: rsync examples (local & remote)
     - subscription manager?
     - pinfo
     - vim
-    - back shortcuts
+    - bash shortcuts
 
 
 

@@ -222,6 +222,29 @@ PermitRootLogin no
 PermitRootLogin without-password
     ```
 
+- Disk space:
+```
+$ df -h
+Filesystem               Size  Used Avail Use% Mounted on
+devtmpfs                 2.0G     0  2.0G   0% /dev
+tmpfs                    2.0G  228K  2.0G   1% /dev/shm
+tmpfs                    2.0G  1.2M  2.0G   1% /run
+tmpfs                    2.0G     0  2.0G   0% /sys/fs/cgroup
+/dev/mapper/fedora-root   18G  6.8G  9.5G  42% /
+tmpfs                    2.0G  104K  2.0G   1% /tmp
+/dev/sda1                477M  106M  342M  24% /boot
+tmpfs                    396M   16K  396M   1% /run/user/42
+tmpfs                    396M   24K  396M   1% /run/user/1000
+
+$ sudo du -h /var/log
+12K	/var/log/rabbitmq
+4.0K	/var/log/glusterfs
+43M	/var/log/mariadb
+1.4M	/var/log/httpd
+4.0K	/var/log/sssd
+...
+```
+
 - Archives:
     - By default, the `umask` is subtracted during an extract (use the `p` option to override).
     - If extracted by root, `tar` will try to preserve the users and groups. 

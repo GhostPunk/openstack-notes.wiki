@@ -9,7 +9,7 @@
 # OpenStack Journal
 
 * Week of October 19, 2015
-  * Create [linux exam study notes](linux)
+  * Create [linux exam study notes](linux) (work in progress)
 
 * Week of October 12, 2015
   * Time warp bug - [notes](time warp bug)

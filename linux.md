@@ -134,7 +134,7 @@ drwxrwxr-x. 2 diana diana 4096 Oct 17 18:47 music
         - `~/.bashrc`
         - `~/.back_profile`
 
-- Jobs:
+- Jobs (`jobs`, `fg`, `bg`):
 ```
 $ ./eclipse &
 [1] 6851

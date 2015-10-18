@@ -191,7 +191,7 @@ sshd.service
   ...
 ```
 
-- ssh & key-based authentication:
+- Key-based authentication:
     - public key (`id_rsa.pub`) should be `644`
     - private key (`id_rsa`) should be `600`
     - public key needs to be appended to ` ~/.ssh/authorized_keys` on the remote system

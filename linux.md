@@ -279,6 +279,40 @@ java-1.7.0-openjdk-headless.x86_64   1:1.7.0.85-2.6.1.2.el7_1    @production-rhe
 javamail.noarch                      1.4.6-8.el7                 @RHEL7-csb-updates/7.0               
 javapackages-tools.noarch            3.4.1-6.el7_0               @RHEL7-csb-updates/7.0          
 
+$ yum info java-1.7.0-openjdk
+Installed Packages
+Name        : java-1.7.0-openjdk
+Arch        : x86_64
+Epoch       : 1
+Version     : 1.7.0.85
+Release     : 2.6.1.2.el7_1
+Size        : 493 k
+Repo        : installed
+From repo   : production-rhel-x86_64-workstation-7
+Summary     : OpenJDK Runtime Environment
+URL         : http://openjdk.java.net/
+License     : ASL 1.1 and ASL 2.0 and GPL+ and GPLv2 and GPLv2 with exceptions and LGPL+ and LGPLv2 and
+            : MPLv1.0 and MPLv1.1 and Public Domain and W3C
+Description : The OpenJDK runtime environment.
+
+$ sudo yum history
+ID     | Command line             | Date a | Action | Altere
+-------------------------------------------------------------------------------
+     8 | install -y libvirt libvi | 2015-10-16 07:02 | I, U           |   20   
+     7 | install -y scsi-target-u | 2015-10-16 07:02 | Install        |    2   
+     6 | install -y httpd mod_wsg | 2015-10-16 07:01 | Install        |    1   
+     5 | install -y mariadb-serve | 2015-10-16 06:47 | Install        |    5   
+     4 | install -y rabbitmq-serv | 2015-10-16 06:47 | Install        |   23   
+     3 | install -y libffi-devel  | 2015-10-16 06:46 | Install        |    7   
+     2 | install -y iptables-serv | 2015-10-16 06:46 | Install        |    1   
+     1 | install -y bridge-utils  | 2015-10-16 06:44 | I, U           |   90   
+
+$ sudo yum history undo 7
+
+$ sudo yum install foo
+$ sudo yum list foo            (will show possible updates) 
+$ sudo yum update foo
+$ sudo yum remove foo
 ```
 
 - Logging:
@@ -287,6 +321,7 @@ javapackages-tools.noarch            3.4.1-6.el7_0               @RHEL7-csb-upda
 
 - TODO:
     - subscription manager?
+    - yum grouplist/groupsinfo/groupinstall?
     - pinfo
     - vim
     - bash shortcuts

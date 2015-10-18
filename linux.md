@@ -11,15 +11,12 @@ $ date -d +30days
 Mon Nov 16 16:22:32 CST 2015
 ```
 
-- Shell expansion example:
+- Expansion examples:
 ```
 $ mv foo.patch foo_$(date +%F).patch
 $ ls foo*
 foo_2015-10-17.patch
-```
 
-- Brace expansion example:
-```
 $ touch foo_{1..3}
 $ ls foo*
 foo_1	foo_2	foo_3

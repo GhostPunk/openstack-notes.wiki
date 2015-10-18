@@ -195,7 +195,6 @@ sshd.service
     - public key (`id_rsa.pub`) should be `644`
     - private key (`id_rsa`) should be `600`
     - public key needs to be appended to ` ~/.ssh/authorized_keys` on the remote system
-    - you can execute single command on a remote system: `ssh user@host <command>`
 ```
 $ ssh-keygen
 $ ls -l ~/.ssh/
@@ -203,6 +202,9 @@ $ ls -l ~/.ssh/
 -rw-r--r--. 1 diana diana  405 Oct  6 11:39 id_rsa.pub
 -rw-r--r--. 1 diana diana  265 Oct  6 11:42 known_hosts
 $ ssh-copy-id user@host
+
+$ ssh user@host <command>      (just execute a command remotely)
+$ ssh user@host
 ```
 
 

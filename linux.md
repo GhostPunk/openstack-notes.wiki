@@ -207,7 +207,8 @@ $ ssh user@host <command>      (just execute a command remotely)
 $ ssh user@host
 ```
 
-- Configuring ssh (`/etc/ssh/sshd_config`)
+- Configuring ssh:
+    - edit `/etc/ssh/sshd_config`, and `systemctl restart sshd`
     - require key-based authentication
     ```
 PasswordAuthentication no

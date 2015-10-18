@@ -237,11 +237,11 @@ tmpfs                    396M   16K  396M   1% /run/user/42
 tmpfs                    396M   24K  396M   1% /run/user/1000
 
 $ sudo du -h /var/log
-12K	/var/log/rabbitmq
-4.0K	/var/log/glusterfs
-43M	/var/log/mariadb
-1.4M	/var/log/httpd
-4.0K	/var/log/sssd
+12K     /var/log/rabbitmq
+4.0K    /var/log/glusterfs
+43M     /var/log/mariadb
+1.4M    /var/log/httpd
+4.0K    /var/log/sssd
 ...
 
 ```

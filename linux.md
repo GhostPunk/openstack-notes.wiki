@@ -230,3 +230,12 @@ $ tar cvzf foo.tar.gz /etc
 $ tar xvzf foo.tar.gz
 $ tar tvzf foo.tar.gz          (table of contents)
 ```
+
+- Synchronizing files:
+
+- Logging:
+
+- Networking:
+
+- Packages:
+

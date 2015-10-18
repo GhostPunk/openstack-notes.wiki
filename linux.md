@@ -167,7 +167,7 @@ $ pkill -u diana               (kill all processes owned by diana)
 $ pkill -P 24242               (kill all children of pid 24242)
 ```
 - Services:
-    - if the `Loaded` status is `enabled`, the service will start at boot
+    - If the `Loaded` status is `enabled`, the service will start at boot.
 ```
 $ systemctl status sshd
 sshd.service - OpenSSH server daemon
@@ -190,24 +190,10 @@ $ systemctl unmask sshd        (removes `/dev/null` symbolic link)
 $ systemctl list-dependencies sshd
 sshd.service
 ├─sshd-keygen.service
-├─system.slice
 └─basic.target
-  ├─alsa-restore.service
-  ├─alsa-state.service
   ├─iptables.service
-  ├─microcode.service
-  ├─rhel-autorelabel-mark.service
-  ├─rhel-autorelabel.service
-  ├─rhel-configure.service
-  ├─rhel-dmesg.service
-  ├─rhel-loadmodules.service
-  ├─paths.target
-  ├─slices.target
-  │ ├─-.slice
-  │ └─system.slice
   ├─sockets.target
   │ ├─cups.socket
-  │ ├─dbus.socket
   ...
 ```
 

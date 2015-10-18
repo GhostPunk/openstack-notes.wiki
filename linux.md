@@ -272,6 +272,13 @@ google-chrome       google-chrome       2
 google-talkplugin   google-talkplugin   1
 repolist: 3
 
+$ yum list java*
+Installed Packages
+java-1.7.0-openjdk.x86_64            1:1.7.0.85-2.6.1.2.el7_1    @production-rhel-x86_64-workstation-7
+java-1.7.0-openjdk-headless.x86_64   1:1.7.0.85-2.6.1.2.el7_1    @production-rhel-x86_64-workstation-7
+javamail.noarch                      1.4.6-8.el7                 @RHEL7-csb-updates/7.0               
+javapackages-tools.noarch            3.4.1-6.el7_0               @RHEL7-csb-updates/7.0          
+
 ```
 
 - Logging:

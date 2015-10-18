@@ -133,3 +133,29 @@ drwxrwxr-x. 2 diana diana 4096 Oct 17 18:47 music
         - `/etc/profile`
         - `~/.bashrc`
         - `~/.back_profile`
+
+- Jobs:
+```
+$ ./eclipse &
+[1] 6851
+
+$ jobs
+[1]+  Running                 ./eclipse &
+
+$ fg %1
+./eclipse
+
+^Z
+[1]+  Stopped                 ./eclipse
+
+$ jobs
+[1]+  Stopped                 ./eclipse
+
+$ bg %1
+[1]+ ./eclipse &
+
+$ jobs
+[1]+  Running                 ./eclipse &
+```
+
+

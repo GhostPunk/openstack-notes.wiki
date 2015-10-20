@@ -434,3 +434,111 @@ index d9f458d..866b7a0 100644
  oslo.vmware<0.9.0,>=0.6.0 # Apache-2.0
 +monotonic>=0.4
 ```
+- Hmmm.... I can see the update queries in the logs for the conductor service, but those changes are not reflected in the database.
+```
+2015-10-20 13:34:14.910 INFO sqlalchemy.engine.base.Engine [req-4be85c99-4f8c-4dfb-8162-4932
+77649116 None None] SELECT services.deleted_at AS services_deleted_at, services.deleted AS s
+ervices_deleted, services.created_at AS services_created_at, services.updated_at AS services
+_updated_at, services.id AS services_id, services.host AS services_host, services.`binary` A
+S services_binary, services.topic AS services_topic, services.report_count AS services_repor
+t_count, services.disabled AS services_disabled, services.disabled_reason AS services_disabl
+ed_reason 
+FROM services 
+WHERE services.deleted = %s AND services.id = %s 
+ LIMIT %s
+2015-10-20 13:34:14.910 INFO sqlalchemy.engine.base.Engine [req-4be85c99-4f8c-4dfb-8162-4932
+77649116 None None] (0, 4, 1)
+2015-10-20 13:34:14.912 INFO sqlalchemy.engine.base.Engine [req-4be85c99-4f8c-4dfb-8162-4932
+77649116 None None] UPDATE services SET updated_at=%s, report_count=%s WHERE services.id = %
+s
+2015-10-20 13:34:14.913 INFO sqlalchemy.engine.base.Engine [req-4be85c99-4f8c-4dfb-8162-4932
+77649116 None None] (datetime.datetime(2015, 10, 20, 18, 34, 14, 912251), 6828, 4L)
+2015-10-20 13:34:14.915 INFO sqlalchemy.engine.base.Engine [req-4be85c99-4f8c-4dfb-8162-4932
+77649116 None None] COMMIT
+2015-10-20 13:34:19.589 INFO sqlalchemy.engine.base.Engine [req-b17df9e8-f0d7-4592-b420-1bbf
+69b21c14 None None] SELECT 1
+
+$ nova-manage service list
+nova-conductor   localhost.localdomain                internal         enabled    XXX   2015-10-20 18:40:12
+nova-cert        localhost.localdomain                internal         enabled    :-)   2015-10-20 18:34:55
+nova-network     localhost.localdomain                internal         enabled    :-)   2015-10-20 18:34:33
+nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-20 18:34:24
+nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-20 18:34:56
+nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-20 18:35:05
+
+MariaDB [nova]> select * from services order by id\G
+*************************** 1. row ***************************
+     created_at: 2015-10-19 23:19:40
+     updated_at: 2015-10-20 18:40:12
+     deleted_at: NULL
+             id: 1
+           host: localhost.localdomain
+         binary: nova-conductor
+          topic: conductor
+   report_count: 6065
+       disabled: 0
+        deleted: 0
+disabled_reason: NULL
+*************************** 2. row ***************************
+     created_at: 2015-10-19 23:19:43
+     updated_at: 2015-10-20 18:37:15
+     deleted_at: NULL
+             id: 2
+           host: localhost.localdomain
+         binary: nova-cert
+          topic: cert
+   report_count: 6903
+       disabled: 0
+        deleted: 0
+disabled_reason: NULL
+*************************** 3. row ***************************
+     created_at: 2015-10-19 23:19:46
+     updated_at: 2015-10-20 18:34:33
+     deleted_at: NULL
+             id: 3
+           host: localhost.localdomain
+         binary: nova-network
+          topic: network
+   report_count: 6830
+       disabled: 0
+        deleted: 0
+disabled_reason: NULL
+*************************** 4. row ***************************
+     created_at: 2015-10-19 23:19:47
+     updated_at: 2015-10-20 18:34:24
+     deleted_at: NULL
+             id: 4
+           host: localhost.localdomain
+         binary: nova-compute
+          topic: compute
+   report_count: 6829
+       disabled: 0
+        deleted: 0
+disabled_reason: NULL
+*************************** 5. row ***************************
+     created_at: 2015-10-19 23:19:49
+     updated_at: 2015-10-20 18:37:16
+     deleted_at: NULL
+             id: 5
+           host: localhost.localdomain
+         binary: nova-scheduler
+          topic: scheduler
+   report_count: 6945
+       disabled: 0
+        deleted: 0
+disabled_reason: NULL
+*************************** 6. row ***************************
+     created_at: 2015-10-19 23:19:58
+     updated_at: 2015-10-20 18:37:15
+     deleted_at: NULL
+             id: 6
+           host: localhost.localdomain
+         binary: nova-consoleauth
+          topic: consoleauth
+   report_count: 6944
+       disabled: 0
+        deleted: 0
+disabled_reason: NULL
+6 rows in set (0.00 sec)
+
+```

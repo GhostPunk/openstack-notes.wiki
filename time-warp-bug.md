@@ -455,8 +455,6 @@ s
 77649116 None None] (datetime.datetime(2015, 10, 20, 18, 34, 14, 912251), 6828, 4L)
 2015-10-20 13:34:14.915 INFO sqlalchemy.engine.base.Engine [req-4be85c99-4f8c-4dfb-8162-4932
 77649116 None None] COMMIT
-2015-10-20 13:34:19.589 INFO sqlalchemy.engine.base.Engine [req-b17df9e8-f0d7-4592-b420-1bbf
-69b21c14 None None] SELECT 1
 
 $ nova-manage service list
 nova-conductor   localhost.localdomain                internal         enabled    XXX   2015-10-20 18:40:12

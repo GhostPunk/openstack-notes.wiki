@@ -541,3 +541,43 @@ disabled_reason: NULL
 disabled_reason: NULL
 6 rows in set (0.00 sec)
 ```
+- Restart so that all services are in a good state. Are the logs from service id 1 different at all?
+```
+2015-10-20 13:55:15.221 INFO sqlalchemy.engine.base.Engine [-] SELECT services.deleted_at AS
+ services_deleted_at, services.deleted AS services_deleted, services.created_at AS services_
+created_at, services.updated_at AS services_updated_at, services.id AS services_id, services
+.host AS services_host, services.`binary` AS services_binary, services.topic AS services_top
+ic, services.report_count AS services_report_count, services.disabled AS services_disabled, 
+services.disabled_reason AS services_disabled_reason 
+FROM services 
+WHERE services.deleted = %s AND services.id = %s 
+ LIMIT %s
+2015-10-20 13:55:15.221 INFO sqlalchemy.engine.base.Engine [-] (0, 1L, 1)
+2015-10-20 13:55:15.224 INFO sqlalchemy.engine.base.Engine [-] UPDATE services SET updated_a
+t=%s, report_count=%s WHERE services.id = %s
+2015-10-20 13:55:15.224 INFO sqlalchemy.engine.base.Engine [-] (datetime.datetime(2015, 10, 
+20, 18, 55, 15, 224134), 6089L, 1L)
+2015-10-20 13:55:15.226 INFO sqlalchemy.engine.base.Engine [-] COMMIT
+```
+
+```
+2015-10-20 13:55:14.965 INFO sqlalchemy.engine.base.Engine [req-700cda20-4939-4ecd-a17a-1793
+e53e88aa None None] SELECT services.deleted_at AS services_deleted_at, services.deleted AS s
+ervices_deleted, services.created_at AS services_created_at, services.updated_at AS services
+_updated_at, services.id AS services_id, services.host AS services_host, services.`binary` A
+S services_binary, services.topic AS services_topic, services.report_count AS services_repor
+t_count, services.disabled AS services_disabled, services.disabled_reason AS services_disabl
+ed_reason 
+FROM services 
+WHERE services.deleted = %s AND services.id = %s 
+ LIMIT %s
+2015-10-20 13:55:14.966 INFO sqlalchemy.engine.base.Engine [req-700cda20-4939-4ecd-a17a-1793
+e53e88aa None None] (0, 4, 1)
+2015-10-20 13:55:14.971 INFO sqlalchemy.engine.base.Engine [req-700cda20-4939-4ecd-a17a-1793
+e53e88aa None None] UPDATE services SET updated_at=%s, report_count=%s WHERE services.id = %
+s
+2015-10-20 13:55:14.971 INFO sqlalchemy.engine.base.Engine [req-700cda20-4939-4ecd-a17a-1793
+e53e88aa None None] (datetime.datetime(2015, 10, 20, 18, 55, 14, 971237), 6895, 4L)
+2015-10-20 13:55:14.972 INFO sqlalchemy.engine.base.Engine [req-700cda20-4939-4ecd-a17a-1793
+e53e88aa None None] COMMIT
+```

@@ -434,7 +434,7 @@ index d9f458d..866b7a0 100644
  oslo.vmware<0.9.0,>=0.6.0 # Apache-2.0
 +monotonic>=0.4
 ```
-- Hmmm.... I can see the update queries in the logs for the `nova-conductor` service, but those changes are not reflected in the database.
+- Logs, db, service list
 ```
 2015-10-20 13:34:14.910 INFO sqlalchemy.engine.base.Engine [req-4be85c99-4f8c-4dfb-8162-4932
 77649116 None None] SELECT services.deleted_at AS services_deleted_at, services.deleted AS s
@@ -455,7 +455,8 @@ s
 77649116 None None] (datetime.datetime(2015, 10, 20, 18, 34, 14, 912251), 6828, 4L)
 2015-10-20 13:34:14.915 INFO sqlalchemy.engine.base.Engine [req-4be85c99-4f8c-4dfb-8162-4932
 77649116 None None] COMMIT
-
+```
+```
 $ nova-manage service list
 nova-conductor   localhost.localdomain                internal         enabled    XXX   2015-10-20 18:40:12
 nova-cert        localhost.localdomain                internal         enabled    :-)   2015-10-20 18:34:55
@@ -463,7 +464,8 @@ nova-network     localhost.localdomain                internal         enabled  
 nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-20 18:34:24
 nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-20 18:34:56
 nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-20 18:35:05
-
+```
+```
 MariaDB [nova]> select * from services order by id\G
 *************************** 1. row ***************************
      created_at: 2015-10-19 23:19:40
@@ -538,15 +540,4 @@ disabled_reason: NULL
         deleted: 0
 disabled_reason: NULL
 6 rows in set (0.00 sec)
-```
-- Logs from a working service (`nova-cert`) for comparison:
-```
-2015-10-20 13:39:05.964 INFO sqlalchemy.engine.base.Engine [-] SELECT services.deleted_at AS services_deleted_at, services.deleted AS services_deleted, services.created_at AS services_created_at, services.updated_at AS services_updated_at, services.id AS services_id, services.host AS services_host, services.`binary` AS services_binary, services.topic AS services_topic, services.report_count AS services_report_count, services.disabled AS services_disabled, services.disabled_reason AS services_disabled_reason 
-FROM services 
-WHERE services.deleted = %s AND services.id = %s 
- LIMIT %s
-2015-10-20 13:39:05.964 INFO sqlalchemy.engine.base.Engine [-] (0, 2L, 1)
-2015-10-20 13:39:05.965 INFO sqlalchemy.engine.base.Engine [-] UPDATE services SET updated_at=%s, report_count=%s WHERE services.id = %s
-2015-10-20 13:39:05.965 INFO sqlalchemy.engine.base.Engine [-] (datetime.datetime(2015, 10, 20, 18, 39, 5, 965666), 6914L, 2L)
-2015-10-20 13:39:05.966 INFO sqlalchemy.engine.base.Engine [-] COMMIT
 ```

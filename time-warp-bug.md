@@ -581,4 +581,41 @@ e53e88aa None None] (datetime.datetime(2015, 10, 20, 18, 55, 14, 971237), 6895, 
 2015-10-20 13:55:14.972 INFO sqlalchemy.engine.base.Engine [req-700cda20-4939-4ecd-a17a-1793
 e53e88aa None None] COMMIT
 ```
-- Perhaps the issues with `nova-conductor` are fixed in master. The logs above are from Juno. Same issue in Liberty with a similar patch?
+- Perhaps the issues with `nova-conductor` are fixed in master. The logs above are from Juno. Same issue in Liberty with a similar patch? Answer: Yup, also in Liberty (even with eventlet patch).
+```
+[diana@reserved devstack]$ nova-manage service list
+Binary           Host                                 Zone             Status     State Updated_At
+nova-conductor   reserved                             internal         enabled    :-)   2015-10-20 21:00:33
+nova-cert        reserved                             internal         enabled    :-)   2015-10-20 21:00:30
+nova-network     reserved                             internal         enabled    :-)   2015-10-20 21:00:34
+nova-scheduler   reserved                             internal         enabled    :-)   2015-10-20 21:00:38
+nova-consoleauth reserved                             internal         enabled    :-)   2015-10-20 21:00:34
+nova-compute     reserved                             nova             enabled    :-)   2015-10-20 21:00:38
+
+[diana@reserved devstack]$ date
+Tue Oct 20 16:00:43 CDT 2015
+
+[diana@reserved devstack]$ date
+Tue Oct 20 16:10:29 CDT 2015
+
+[diana@reserved devstack]$ nova-manage service list
+Binary           Host                                 Zone             Status     State Updated_At
+nova-conductor   reserved                             internal         enabled    :-)   2015-10-20 21:10:31
+nova-cert        reserved                             internal         enabled    :-)   2015-10-20 21:10:34
+nova-network     reserved                             internal         enabled    :-)   2015-10-20 21:10:28
+nova-scheduler   reserved                             internal         enabled    :-)   2015-10-20 21:10:32
+nova-consoleauth reserved                             internal         enabled    :-)   2015-10-20 21:10:28
+nova-compute     reserved                             nova             enabled    :-)   2015-10-20 21:10:32
+
+[diana@reserved devstack]$ date
+Tue Oct 20 16:01:58 CDT 2015
+
+[diana@reserved devstack]$ nova-manage service list
+Binary           Host                                 Zone             Status     State Updated_At
+nova-conductor   reserved                             internal         enabled    XXX   2015-10-20 21:10:41
+nova-cert        reserved                             internal         enabled    :-)   2015-10-20 21:02:00
+nova-network     reserved                             internal         enabled    :-)   2015-10-20 21:01:54
+nova-scheduler   reserved                             internal         enabled    :-)   2015-10-20 21:01:58
+nova-consoleauth reserved                             internal         enabled    :-)   2015-10-20 21:02:04
+nova-compute     reserved                             nova             enabled    :-)   2015-10-20 21:01:58
+```

@@ -434,7 +434,7 @@ index d9f458d..866b7a0 100644
  oslo.vmware<0.9.0,>=0.6.0 # Apache-2.0
 +monotonic>=0.4
 ```
-- Logs, db, service list
+- Query logs, database rows, service list
 ```
 2015-10-20 13:34:14.910 INFO sqlalchemy.engine.base.Engine [req-4be85c99-4f8c-4dfb-8162-4932
 77649116 None None] SELECT services.deleted_at AS services_deleted_at, services.deleted AS s
@@ -581,3 +581,4 @@ e53e88aa None None] (datetime.datetime(2015, 10, 20, 18, 55, 14, 971237), 6895, 
 2015-10-20 13:55:14.972 INFO sqlalchemy.engine.base.Engine [req-700cda20-4939-4ecd-a17a-1793
 e53e88aa None None] COMMIT
 ```
+- Perhaps the issues with `nova-conductor` are fixed in master. The logs above are from Juno. Same issue in Liberty with a similar patch?

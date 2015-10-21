@@ -800,6 +800,6 @@ nova-network     localhost.localdomain                internal         enabled  
 nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-21 22:09:29
 nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-21 22:09:34
 nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-21 22:09:33
-
 ```
+- The calls to `servicegroup.drivers.db.DbDriver._report_state()` stop when the `nova-conductor` heartbeats stop.
  

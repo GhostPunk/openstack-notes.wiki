@@ -619,3 +619,58 @@ nova-scheduler   reserved                             internal         enabled  
 nova-consoleauth reserved                             internal         enabled    :-)   2015-10-20 21:02:04
 nova-compute     reserved                             nova             enabled    :-)   2015-10-20 21:01:58
 ```
+- Relevant snippets of code
+```
+class DbDriver(base.Driver):
+
+    def join(self, member, group, service=None):
+        LOG.debug('DB_Driver: join new ServiceGroup member %(member)s to '
+                  'the %(group)s group, service = %(service)s',
+                  {'member': member, 'group': group,
+                   'service': service})
+        if service is None:
+            raise RuntimeError(_('service is a mandatory argument for DB based'
+                                 ' ServiceGroup driver'))
+        report_interval = service.report_interval
+        if report_interval:
+            service.tg.add_timer(report_interval, self._report_state,
+                                 api.INITIAL_REPORTING_DELAY, service)
+```
+```
+    def _report_state(self, service):
+        """Update the state of this service in the datastore."""
+        try:
+            service.service_ref.report_count += 1
+            service.service_ref.save()
+
+            if getattr(service, 'model_disconnected', False):
+                service.model_disconnected = False
+                LOG.info(
+                    _LI('Recovered connection to nova-conductor '
+                        'for reporting service status.'))
+
+        # because we are communicating over conductor, a failure to
+        # connect is going to be a messaging failure, not a db error.
+        except messaging.MessagingTimeout:
+            if not getattr(service, 'model_disconnected', False):
+                service.model_disconnected = True
+                LOG.warn(_LW('Lost connection to nova-conductor '
+                             'for reporting service status.'))
+```
+```
+@oslo_db_api.wrap_db_retry(max_retries=5, retry_on_deadlock=True)
+def service_update(context, service_id, values):
+    session = get_session()
+    with session.begin():
+        service_ref = _service_get(context, service_id, session=session)
+        # Only servicegroup.drivers.db.DbDriver._report_state() updates
+        # 'report_count', so if that value changes then store the timestamp
+        # as the last time we got a state report.
+        if 'report_count' in values:
+            if values['report_count'] > service_ref.report_count:
+                service_ref.last_seen_up = timeutils.utcnow()
+        service_ref.update(values)
+
+    return service_ref
+```
+ 

@@ -698,4 +698,108 @@ def service_update(context, service_id, values):
 
     return service_ref
 ```
+- Database during an `XXX`
+```
+MariaDB [nova]> select * from services order by id asc\G
+*************************** 1. row ***************************
+     created_at: 2015-10-21 18:11:54
+     updated_at: 2015-10-21 22:12:30
+     deleted_at: NULL
+             id: 1
+           host: localhost.localdomain
+         binary: nova-conductor
+          topic: conductor
+   report_count: 1270
+       disabled: 0
+        deleted: 0
+disabled_reason: NULL
+   last_seen_up: 2015-10-21 22:12:30
+    forced_down: 0
+        version: 2
+*************************** 2. row ***************************
+     created_at: 2015-10-21 18:11:57
+     updated_at: 2015-10-21 22:08:53
+     deleted_at: NULL
+             id: 3
+           host: localhost.localdomain
+         binary: nova-cert
+          topic: cert
+   report_count: 1401
+       disabled: 0
+        deleted: 0
+disabled_reason: NULL
+   last_seen_up: 2015-10-21 22:08:53
+    forced_down: 0
+        version: 2
+*************************** 3. row ***************************
+     created_at: 2015-10-21 18:12:00
+     updated_at: 2015-10-21 22:08:53
+     deleted_at: NULL
+             id: 4
+           host: localhost.localdomain
+         binary: nova-network
+          topic: network
+   report_count: 1361
+       disabled: 0
+        deleted: 0
+disabled_reason: NULL
+   last_seen_up: 2015-10-21 22:08:53
+    forced_down: 0
+        version: 2
+*************************** 4. row ***************************
+     created_at: 2015-10-21 18:12:03
+     updated_at: 2015-10-21 22:08:59
+     deleted_at: NULL
+             id: 5
+           host: localhost.localdomain
+         binary: nova-scheduler
+          topic: scheduler
+   report_count: 1395
+       disabled: 0
+        deleted: 0
+disabled_reason: NULL
+   last_seen_up: 2015-10-21 22:08:59
+    forced_down: 0
+        version: 2
+*************************** 5. row ***************************
+     created_at: 2015-10-21 18:12:09
+     updated_at: 2015-10-21 22:08:54
+     deleted_at: NULL
+             id: 6
+           host: localhost.localdomain
+         binary: nova-consoleauth
+          topic: consoleauth
+   report_count: 1392
+       disabled: 0
+        deleted: 0
+disabled_reason: NULL
+   last_seen_up: 2015-10-21 22:08:54
+    forced_down: 0
+        version: 2
+*************************** 6. row ***************************
+     created_at: 2015-10-21 18:12:13
+     updated_at: 2015-10-21 22:08:53
+     deleted_at: NULL
+             id: 7
+           host: localhost.localdomain
+         binary: nova-compute
+          topic: compute
+   report_count: 1355
+       disabled: 0
+        deleted: 0
+disabled_reason: NULL
+   last_seen_up: 2015-10-21 22:08:53
+    forced_down: 0
+        version: 2
+6 rows in set (0.00 sec)
+
+$ nova-manage service list
+nova-conductor   localhost.localdomain                internal         enabled    XXX   2015-10-21 22:12:30
+nova-cert        localhost.localdomain                internal         enabled    :-)   2015-10-21 22:09:33
+nova-network     localhost.localdomain                internal         enabled    :-)   2015-10-21 22:09:33
+nova-scheduler   localhost.localdomain                internal         enabled    :-)   2015-10-21 22:09:29
+nova-consoleauth localhost.localdomain                internal         enabled    :-)   2015-10-21 22:09:34
+nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-21 22:09:33
+
+```
  

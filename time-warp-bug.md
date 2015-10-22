@@ -877,10 +877,12 @@ nova-compute     localhost.localdomain                nova             enabled  
 ```
 nova-scheduler:
 
-2015-10-22 17:09:17.727 ERROR oslo.service.loopingcall [-] -------------------> hub.clock: <function monotonic at 0x7fde77199500>
+2015-10-22 17:09:17.727 ERROR oslo.service.loopingcall
+[-] -----> hub.clock: <function monotonic at 0x7fde77199500>
 
 nova-conductor:
 
-2015-10-22 17:12:10.528 ERROR oslo.service.loopingcall [-] -------------------> hub.clock: <built-in function time>
+2015-10-22 17:12:10.528 ERROR oslo.service.loopingcall
+[-] -----> hub.clock: <built-in function time>
 ```
  

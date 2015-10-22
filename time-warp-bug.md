@@ -812,5 +812,65 @@ nova-compute     localhost.localdomain                nova             enabled  
 ```
 - The calls to `servicegroup.drivers.db.DbDriver._report_state()` stop when the `nova-conductor` heartbeats stop.
 - https://github.com/eventlet/eventlet/blob/b5fb94662c323ca473277b3fdf99f61327ec8d53/eventlet/greenthread.py#L18
+- The call to `greenthread.sleep(idle)` in loopingcall.py appears to be sleeping based on wall clock time, rather than monotonic time.
+```
+2015-10-22 16:38:15.564 ---------------------> service_update(7)
+2015-10-22 16:38:20.124 -------------------> BEFORE (11, 'nova.servicegroup.drivers.db.DbDriver._report_state')
+2015-10-22 16:38:20.128 ---------------------> service_update(1)
+2015-10-22 16:38:20.138 -------------------> BEFORE (11, 'nova.servicegroup.drivers.db.DbDriver._report_state')
+2015-10-22 16:38:20.141 ---------------------> service_update(1)
+2015-10-22 16:38:20.145 11 'nova.servicegroup.drivers.db.DbDriver._report_state' sleeping for 9.98 seconds
+2015-10-22 16:38:20.160 11 'nova.servicegroup.drivers.db.DbDriver._report_state' sleeping for 9.98 seconds
+2015-10-22 16:38:25.551 ---------------------> service_update(4)
+2015-10-22 16:38:25.567 ---------------------> service_update(7)
+2015-10-22 16:38:30.126 -------------------> AFTER (11, 9.979305732005741)
+2015-10-22 16:38:30.126 -------------------> BEFORE (12, 'nova.servicegroup.drivers.db.DbDriver._report_state')
+2015-10-22 16:38:30.133 ---------------------> service_update(1)
+2015-10-22 16:38:30.144 -------------------> AFTER (11, 9.979391832006513)
+2015-10-22 16:38:30.145 -------------------> BEFORE (12, 'nova.servicegroup.drivers.db.DbDriver._report_state')
+2015-10-22 16:38:30.150 ---------------------> service_update(1)
+2015-10-22 16:38:30.156 12 'nova.servicegroup.drivers.db.DbDriver._report_state' sleeping for 9.99 seconds
+2015-10-22 16:38:30.157 12 'nova.servicegroup.drivers.db.DbDriver._report_state' sleeping for 9.97 seconds
+2015-10-22 16:35:25.619 ---------------------> service_update(4)
+2015-10-22 16:35:25.633 ---------------------> service_update(7)
+2015-10-22 16:35:35.620 ---------------------> service_update(4)
+2015-10-22 16:35:35.632 ---------------------> service_update(7)
+
+...
+
+- logs truncated from 16:35:35 to 16:38:25
+- there are no logs where service_id=1 until the actual time catches up to the future time
+- the only logs are service_update calls for service ids 4 & 7
+
+
+2015-10-22 16:38:25.616 ---------------------> service_update(4)
+2015-10-22 16:38:25.629 ---------------------> service_update(7)
+2015-10-22 16:38:35.617 ---------------------> service_update(4)
+2015-10-22 16:38:35.629 ---------------------> service_update(7)
+2015-10-22 16:38:40.127 -------------------> AFTER (12, 199.90615309600253)
+2015-10-22 16:38:40.127 -------------------> BEFORE (13, 'nova.servicegroup.drivers.db.DbDriver._report_state')
+2015-10-22 16:38:40.131 ---------------------> service_update(1)
+2015-10-22 16:38:40.145 -------------------> AFTER (12, 199.92564915500407)
+2015-10-22 16:38:40.145 -------------------> BEFORE (13, 'nova.servicegroup.drivers.db.DbDriver._report_state')
+```
+```
+            while self._running:
+                foo += 1
+                LOG.error('-------------------> BEFORE (%d, %r)', foo, func_name)
+               	watch.restart()
+                result = func(*self.args, **self.kw)
+                watch.stop()
+                if not self._running:
+                    break
+                idle = idle_for_func(result, watch.elapsed())
+                LOG.error('%(foo)s %(func_name)r sleeping '
+                          'for %(idle).02f seconds',
+                          {'func_name': func_name, 'idle': idle,
+                           'foo': foo})
+                watch.restart()
+                greenthread.sleep(idle)
+                watch.stop()
+                LOG.error('-------------------> AFTER (%d, %r)', foo, watch.elapsed())
+```
 
  

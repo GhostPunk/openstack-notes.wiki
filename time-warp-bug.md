@@ -811,4 +811,6 @@ nova-consoleauth localhost.localdomain                internal         enabled  
 nova-compute     localhost.localdomain                nova             enabled    :-)   2015-10-21 22:09:33
 ```
 - The calls to `servicegroup.drivers.db.DbDriver._report_state()` stop when the `nova-conductor` heartbeats stop.
+- https://github.com/eventlet/eventlet/blob/b5fb94662c323ca473277b3fdf99f61327ec8d53/eventlet/greenthread.py#L18
+
  

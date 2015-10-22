@@ -698,6 +698,15 @@ def service_update(context, service_id, values):
 
     return service_ref
 ```
+```
+    def add_timer(self, interval, callback, initial_delay=None,
+                  *args, **kwargs):
+        pulse = loopingcall.FixedIntervalLoopingCall(callback, *args, **kwargs)
+        pulse.start(interval=interval,
+                    initial_delay=initial_delay)
+        self.timers.append(pulse)
+        return pulse
+```
 - Database during an `XXX`
 ```
 MariaDB [nova]> select * from services order by id asc\G

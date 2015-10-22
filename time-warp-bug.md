@@ -872,5 +872,15 @@ nova-compute     localhost.localdomain                nova             enabled  
                 watch.stop()
                 LOG.error('-------------------> AFTER (%d, %r)', foo, watch.elapsed())
 ```
+- Yup, in all the other services `hub.clock` is monotonic. Only the `conductor` service is still pointing to `time`.
 
+```
+nova-scheduler:
+
+2015-10-22 17:09:17.727 ERROR oslo.service.loopingcall [-] -------------------> hub.clock: <function monotonic at 0x7fde77199500>
+
+nova-conductor:
+
+2015-10-22 17:12:10.528 ERROR oslo.service.loopingcall [-] -------------------> hub.clock: <built-in function time>
+```
  

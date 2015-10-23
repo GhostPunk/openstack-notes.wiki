@@ -572,3 +572,5 @@ def flavor_destroy(context, name):
 ---
 >     "compute_extension:flavormanage": "rule:admin_api",
 ```
+- What do the various `policy.json` permissions mean?
+-- http://docs.openstack.org/admin-guide-cloud/networking_auth.html

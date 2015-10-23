@@ -474,3 +474,53 @@ def flavor_destroy(context, name):
                 filter_by(instance_type_id=ref['id']).\
                 soft_delete()
 ```
+- Default users, roles, etc in DevStack:
+```
+[diana@localhost devstack]$ openstack user list 
++----------------------------------+----------+
+| ID                               | Name     |
++----------------------------------+----------+
+| 6596128ca7b34cebb2658a53c34c0c6b | demo     |
+| 768d454fad4e40e2b7069019e1b59461 | admin    |
+| 9a1edb5e1ba740568a84e54328689eb2 | cinder   |
+| aa214e44004342f4b27f63f0f7058ad3 | nova     |
+| b4775cb242a5455083cab98db7292f2a | alt_demo |
+| e9a0603f19514c43a7d219901908df8a | glance   |
++----------------------------------+----------+
+[diana@localhost devstack]$ openstack role list
++----------------------------------+---------------+
+| ID                               | Name          |
++----------------------------------+---------------+
+| 51bdc9aaa52b447098aaea7a88301d17 | admin         |
+| 7195c04edb4f41749aa36cd885ab783d | ResellerAdmin |
+| 7e7c52fa906a4294bbcba5d7ddafcdd6 | service       |
+| 8039635182c043ad91a068eea860d488 | Member        |
+| 9fe2ff9ee4384b1894a90878d3e92bab | _member_      |
+| a477cfd2c26448058393079f27d4477d | anotherrole   |
++----------------------------------+---------------+
+[diana@localhost devstack]$ openstack project list
++----------------------------------+--------------------+
+| ID                               | Name               |
++----------------------------------+--------------------+
+| 3787a6e299fb4f28b4b8047e9f1cfe6a | admin              |
+| 69d1aff1fc3d43b8bc18eb3c05042091 | demo               |
+| bdac73c690444c6d89ab4e0b41f2aa7c | invisible_to_admin |
+| c8a36f487cb34dc4aae06fb074607dd5 | alt_demo           |
+| dc55c0e31fb24638909570408a4baa6c | service            |
++----------------------------------+--------------------+
+[diana@localhost devstack]$ openstack role list --user demo
+
+[diana@localhost devstack]$ openstack role list --user demo --project demo
++----------------------------------+-------------+---------+------+
+| ID                               | Name        | Project | User |
++----------------------------------+-------------+---------+------+
+| a477cfd2c26448058393079f27d4477d | anotherrole | demo    | demo |
+| 8039635182c043ad91a068eea860d488 | Member      | demo    | demo |
++----------------------------------+-------------+---------+------+
+[diana@localhost devstack]$ openstack role list --user admin --project demo
++----------------------------------+-------+---------+-------+
+| ID                               | Name  | Project | User  |
++----------------------------------+-------+---------+-------+
+| 51bdc9aaa52b447098aaea7a88301d17 | admin | demo    | admin |
++----------------------------------+-------+---------+-------+
+```

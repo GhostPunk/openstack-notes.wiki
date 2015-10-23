@@ -582,3 +582,113 @@ def flavor_destroy(context, name):
 ---
 >     "os_compute_api:os-flavor-manage": "rule:admin_api",
 ```
+- So... based on these results, I suspect the bug is that only admin users (not owners) can delete private flavors.
+```
+
+[diana@localhost devstack]$ cat admin_100_delete.txt 
+GET - http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors
+Flavor: m1.tiny
+Flavor: m1.small
+POST - http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors
+{
+  "flavor": {
+    "OS-FLV-DISABLED:disabled": false, 
+    "OS-FLV-EXT-DATA:ephemeral": 0, 
+    "disk": 10, 
+    "id": "Admin100", 
+    "links": [
+      {
+        "href": "http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors/Admin100", 
+        "rel": "self"
+      }, 
+      {
+        "href": "http://192.168.122.218:8774/69d1aff1fc3d43b8bc18eb3c05042091/flavors/Admin100", 
+        "rel": "bookmark"
+      }
+    ], 
+    "name": "Admin100", 
+    "os-flavor-access:is_public": false, 
+    "ram": 1024, 
+    "rxtx_factor": 1.0, 
+    "swap": "", 
+    "vcpus": 1
+  }
+}
+DELETE - http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors/Admin100
+<Response [202]>
+GET - http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors
+Flavor: m1.tiny
+Flavor: m1.small
+```
+```
+[diana@localhost devstack]$ cat demo_100_delete.txt 
+GET - http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors
+Flavor: m1.tiny
+Flavor: m1.small
+POST - http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors
+{
+  "flavor": {
+    "OS-FLV-DISABLED:disabled": false, 
+    "OS-FLV-EXT-DATA:ephemeral": 0, 
+    "disk": 10, 
+    "id": "Demo100", 
+    "links": [
+      {
+        "href": "http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors/Demo100", 
+        "rel": "self"
+      }, 
+      {
+        "href": "http://192.168.122.218:8774/69d1aff1fc3d43b8bc18eb3c05042091/flavors/Demo100", 
+        "rel": "bookmark"
+      }
+    ], 
+    "name": "Demo100", 
+    "os-flavor-access:is_public": false, 
+    "ram": 1024, 
+    "rxtx_factor": 1.0, 
+    "swap": "", 
+    "vcpus": 1
+  }
+}
+DELETE - http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors/Demo100
+<Response [404]>
+GET - http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors
+Flavor: m1.tiny
+Flavor: m1.small
+```
+```
+[diana@localhost devstack]$ cat demo_101_delete.txt 
+GET - http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors
+Flavor: m1.tiny
+Flavor: m1.small
+POST - http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors
+{
+  "flavor": {
+    "OS-FLV-DISABLED:disabled": false, 
+    "OS-FLV-EXT-DATA:ephemeral": 0, 
+    "disk": 10, 
+    "id": "Demo101", 
+    "links": [
+      {
+        "href": "http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors/Demo101", 
+        "rel": "self"
+      }, 
+      {
+        "href": "http://192.168.122.218:8774/69d1aff1fc3d43b8bc18eb3c05042091/flavors/Demo101", 
+        "rel": "bookmark"
+      }
+    ], 
+    "name": "Demo101", 
+    "os-flavor-access:is_public": true, 
+    "ram": 1024, 
+    "rxtx_factor": 1.0, 
+    "swap": "", 
+    "vcpus": 1
+  }
+}
+DELETE - http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors/Demo101
+<Response [202]>
+GET - http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors
+Flavor: m1.tiny
+Flavor: m1.small
+```

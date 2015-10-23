@@ -323,9 +323,10 @@ $ sudo yum remove foo
 - TODO:
     - subscription manager?
     - yum grouplist/groupsinfo/groupinstall?
-    - pinfo
-    - vim
-    - bash shortcuts
+    - nmcli
+    - syslog
+    - journalctl
+    - timedatectl
 
 
 

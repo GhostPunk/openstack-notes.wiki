@@ -11,12 +11,12 @@
 * Week of October 19, 2015
   * Create [linux exam study notes](linux) (work in progress)
   * Systems Administration I - practice exam
-  * Time warp bug - [notes](time warp bug)
+  * Time warp bug - [notes](time-warp-bug)
   * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com
 /show_bug.cgi?id=1255359) - [openstack flavor notes](openstack-flavors)
 
 * Week of October 12, 2015
-  * Time warp bug - [notes](time warp bug)
+  * Time warp bug - [notes](time-warp-bug)
   * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com
 /show_bug.cgi?id=1255359) - [openstack flavor notes](openstack-flavors)
   * Bug #1359808 - [extended_volumes slows down the nova instance list by 40..50%](https://bugs.launchpad.net/nova/+bug/1359808)

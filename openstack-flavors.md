@@ -551,3 +551,15 @@ def flavor_destroy(context, name):
 | 51bdc9aaa52b447098aaea7a88301d17 | admin       | demo    | demo |
 +----------------------------------+-------------+---------+------+
 ```
+- Remove the `admin` role from the `demo/demo` user.
+```
+[diana@localhost devstack]$ openstack role remove --user demo --project demo admin
+[diana@localhost devstack]$ openstack role list --user demo --project demo
++----------------------------------+-------------+---------+------+
+| ID                               | Name        | Project | User |
++----------------------------------+-------------+---------+------+
+| a477cfd2c26448058393079f27d4477d | anotherrole | demo    | demo |
+| 8039635182c043ad91a068eea860d488 | Member      | demo    | demo |
++----------------------------------+-------------+---------+------+
+
+```

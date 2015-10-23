@@ -524,3 +524,30 @@ def flavor_destroy(context, name):
 | 51bdc9aaa52b447098aaea7a88301d17 | admin | demo    | admin |
 +----------------------------------+-------+---------+-------+
 ```
+- Note that the `demo/demo` user cannot create flavors:
+```
+{
+  "forbidden": {
+    "code": 403,
+    "message": "Policy doesn't allow os_compute_api:os-flavor-manage to be performed."
+  }
+}
+```
+- Now add the `admin` role to the `demo/demo` user, and note that the `demo/demo` user can now create flavors.
+```
+[diana@localhost devstack]$ openstack role add --user demo --project demo admin
++-------+----------------------------------+
+| Field | Value                            |
++-------+----------------------------------+
+| id    | 51bdc9aaa52b447098aaea7a88301d17 |
+| name  | admin                            |
++-------+----------------------------------+
+[diana@localhost devstack]$ openstack role list --user demo --project demo
++----------------------------------+-------------+---------+------+
+| ID                               | Name        | Project | User |
++----------------------------------+-------------+---------+------+
+| 8039635182c043ad91a068eea860d488 | Member      | demo    | demo |
+| a477cfd2c26448058393079f27d4477d | anotherrole | demo    | demo |
+| 51bdc9aaa52b447098aaea7a88301d17 | admin       | demo    | demo |
++----------------------------------+-------------+---------+------+
+```

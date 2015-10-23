@@ -582,7 +582,7 @@ def flavor_destroy(context, name):
 ---
 >     "os_compute_api:os-flavor-manage": "rule:admin_api",
 ```
-- So... based on these results, I suspect the bug is that only admin users (not owners) can delete private flavors.
+- So... based on these results, I suspect the bug is that only admin users (not owners) can delete private flavors. Note the 404 response in that case (demo_100_delete.txt).
 ```
 
 [diana@localhost devstack]$ cat admin_100_delete.txt 

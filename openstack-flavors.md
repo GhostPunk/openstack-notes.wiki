@@ -561,5 +561,14 @@ def flavor_destroy(context, name):
 | a477cfd2c26448058393079f27d4477d | anotherrole | demo    | demo |
 | 8039635182c043ad91a068eea860d488 | Member      | demo    | demo |
 +----------------------------------+-------------+---------+------+
-
+```
+- Edit `policy.json` like the user did.
+```
+[diana@localhost nova]$ pwd
+/etc/nova
+[diana@localhost nova]$ diff policy.json policy.json.bak 
+150c150
+<     "compute_extension:flavormanage": "admin_or_owner",
+---
+>     "compute_extension:flavormanage": "rule:admin_api",
 ```

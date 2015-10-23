@@ -574,3 +574,11 @@ def flavor_destroy(context, name):
 ```
 - What do the various `policy.json` permissions mean?
   - http://docs.openstack.org/admin-guide-cloud/networking_auth.html
+- Revert the user's suggested policy change, and try this instead:
+```
+[diana@localhost nova]$ diff policy.json policy.json.bak 
+356c356
+<     "os_compute_api:os-flavor-manage": "rule:admin_or_owner",
+---
+>     "os_compute_api:os-flavor-manage": "rule:admin_api",
+```

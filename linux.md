@@ -235,7 +235,8 @@ tmpfs                    2.0G  104K  2.0G   1% /tmp
 /dev/sda1                477M  106M  342M  24% /boot
 tmpfs                    396M   16K  396M   1% /run/user/42
 tmpfs                    396M   24K  396M   1% /run/user/1000
-
+```
+```
 $ sudo du -h /var/log
 12K     /var/log/rabbitmq
 4.0K    /var/log/glusterfs

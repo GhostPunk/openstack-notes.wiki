@@ -335,6 +335,14 @@ $ sudo yum remove foo
 *.info;mail.none;authpriv.none;cron.none                /var/log/messages
     ```
 
+  - Make a new rule and test it with `logger`:
+    ```
+# echo "*.debug    /var/log/messages-debug" > /etc/rsyslog.d/debug.conf
+# cat /etc/rsyslog.d/debug.conf 
+*.debug    /var/log/messages-debug
+# systemctl restart rsyslog
+# logger -p user.debug "testing debug messages"
+    ```
 
 - Networking:
 

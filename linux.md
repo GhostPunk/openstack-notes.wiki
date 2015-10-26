@@ -328,6 +328,14 @@ $ sudo yum remove foo
 /etc/rsyslog.d/
     ```
 
+  - Example rule:
+    ```
+# Log anything (except mail) of level info or higher.
+# Don't log private authentication messages!
+*.info;mail.none;authpriv.none;cron.none                /var/log/messages
+    ```
+
+
 - Networking:
 
 - TODO:

@@ -267,7 +267,9 @@ repo id             repo name           status
 google-chrome       google-chrome       2
 google-talkplugin   google-talkplugin   1
 repolist: 3
+```
 
+```
 $ yum list java*
 Installed Packages
 java-1.7.0-openjdk.x86_64            1:1.7.0.85-2.6.1.2.el7_1    @production-rhel-x86_64-workstation-7
@@ -290,7 +292,9 @@ URL         : http://openjdk.java.net/
 License     : ASL 1.1 and ASL 2.0 and GPL+ and GPLv2 and GPLv2 with exceptions and LGPL+ and LGPLv2 and
             : MPLv1.0 and MPLv1.1 and Public Domain and W3C
 Description : The OpenJDK runtime environment.
+```
 
+```
 $ sudo yum history
 ID     | Command line             | Date a | Action | Altere
 -------------------------------------------------------------------------------
@@ -305,7 +309,9 @@ ID     | Command line             | Date a | Action | Altere
 
 $ sudo yum history info 5
 $ sudo yum history undo 5
+```
 
+```
 $ sudo yum install foo
 $ sudo yum list foo
 $ sudo yum update foo
@@ -355,7 +361,9 @@ Oct 21 17:14:21 localhost.localdomain kernel: NX (Execute Disable) protection: a
 Oct 21 17:14:21 localhost.localdomain kernel: SMBIOS 2.4 present.
 Oct 21 17:14:21 localhost.localdomain kernel: DMI: Red Hat KVM, BIOS 0.5.1 01/01/2011
 Oct 21 17:14:21 localhost.localdomain kernel: Hypervisor detected: KVM
+```
 
+```
 # journalctl -p err            (error logs and higher)
 # journalctl -p warning        (warning logs and higher)
 # journalctl -b                (since last boot)

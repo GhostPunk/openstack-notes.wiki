@@ -12,6 +12,8 @@
   * Create [linux exam study notes](linux) (work in progress)
   * Systems Administration II - Chapters 6, 7, 8, 9, 10
   * Time warp bug - [notes](time-warp-bug)
+  * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com
+/show_bug.cgi?id=1255359) - [openstack flavor notes](openstack-flavors)
 
 * Week of October 19, 2015
   * Create [linux exam study notes](linux) (work in progress)

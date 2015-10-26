@@ -312,7 +312,7 @@ $ sudo yum update foo
 $ sudo yum remove foo
 ```
 
-- Logging:
+- Syslog:
   - Standard log locations:
     ```
 /var/log/messages              (most syslog messages)
@@ -343,6 +343,18 @@ $ sudo yum remove foo
 # systemctl restart rsyslog
 # logger -p user.debug "testing debug messages"
     ```
+- Systemd Journal
+  - stored in `/run/log/`, cleared after reboot
+
+```
+# journalctl
+Oct 21 17:14:21 localhost.localdomain kernel: BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+Oct 21 17:14:21 localhost.localdomain kernel: BIOS-e820: [mem 0x0000000100000000-0x000000013fffffff] usable
+Oct 21 17:14:21 localhost.localdomain kernel: NX (Execute Disable) protection: active
+Oct 21 17:14:21 localhost.localdomain kernel: SMBIOS 2.4 present.
+Oct 21 17:14:21 localhost.localdomain kernel: DMI: Red Hat KVM, BIOS 0.5.1 01/01/2011
+Oct 21 17:14:21 localhost.localdomain kernel: Hypervisor detected: KVM
+```
 
 - Networking:
 

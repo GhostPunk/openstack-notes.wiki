@@ -354,6 +354,16 @@ Oct 21 17:14:21 localhost.localdomain kernel: NX (Execute Disable) protection: a
 Oct 21 17:14:21 localhost.localdomain kernel: SMBIOS 2.4 present.
 Oct 21 17:14:21 localhost.localdomain kernel: DMI: Red Hat KVM, BIOS 0.5.1 01/01/2011
 Oct 21 17:14:21 localhost.localdomain kernel: Hypervisor detected: KVM
+
+# journalctl -p err            (error logs and higher)
+# journalctl -p warning        (warning logs and higher)
+# journalctl -b                (since last boot)
+# journalctl -b 1              (previous boot)
+# journalctl --since today
+# journalctl --since 2015-10-25 --until 2015-10-26
+# journalctl _PID=668
+# journalctl -o verbose        (shows all the meta tags you can query)
+
 ```
 
 - Networking:

@@ -311,12 +311,26 @@ $ sudo yum history info 5
 $ sudo yum history undo 5
 
 $ sudo yum install foo
-$ sudo yum list foo            (will show possible updates) 
+$ sudo yum list foo
 $ sudo yum update foo
 $ sudo yum remove foo
 ```
 
 - Logging:
+  - Standard log locations:
+    ```
+/var/log/messages              (most syslog messages)
+/var/log/secure                (security & auth related logs)
+/var/log/maillog               (mail server related logs)
+/var/log/cron                  (cron job logs)
+/var/log/boot.log              (system boot logs)
+    ```
+
+  - Rules for log message routing:
+    ```
+/etc/rsyslog.conf
+/etc/rsyslog.d/
+    ```
 
 - Networking:
 

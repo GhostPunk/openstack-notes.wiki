@@ -373,7 +373,6 @@ Oct 21 17:14:21 localhost.localdomain kernel: Hypervisor detected: KVM
 # journalctl --since 2015-10-25 --until 2015-10-26
 # journalctl _PID=668
 # journalctl -o verbose        (shows all the meta tags you can query)
-
 ```
 
 - Networking:

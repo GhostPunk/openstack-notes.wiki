@@ -332,7 +332,7 @@ $ sudo yum remove foo
     ```
 # Log anything (except mail) of level info or higher.
 # Don't log private authentication messages!
-*.info;mail.none;authpriv.none;cron.none                /var/log/messages
+*.info;mail.none;authpriv.none;cron.none      /var/log/messages
     ```
 
   - Make a new rule and test it with `logger`:

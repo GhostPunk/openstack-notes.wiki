@@ -256,6 +256,14 @@ TODO: rsync examples (local & remote)
 ```
 
 - Packages:
+
+```
+$ sudo yum install foo
+$ sudo yum list foo
+$ sudo yum update foo
+$ sudo yum remove foo
+```
+
 ```
 $ /etc/yum.conf                (yum configuration)
 
@@ -309,13 +317,6 @@ ID     | Command line             | Date a | Action | Altere
 
 $ sudo yum history info 5
 $ sudo yum history undo 5
-```
-
-```
-$ sudo yum install foo
-$ sudo yum list foo
-$ sudo yum update foo
-$ sudo yum remove foo
 ```
 
 - Syslog:
@@ -384,6 +385,5 @@ Oct 21 17:14:21 localhost.localdomain kernel: Hypervisor detected: KVM
     - syslog
     - journalctl
     - timedatectl
-
 
 

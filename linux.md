@@ -345,6 +345,7 @@ $ sudo yum remove foo
     ```
 - Systemd Journal
   - stored in `/run/log/`, cleared after reboot
+  - or persisted in `/var/log/journal`
 
 ```
 # journalctl

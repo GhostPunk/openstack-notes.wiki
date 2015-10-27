@@ -375,14 +375,7 @@ Oct 21 17:14:21 localhost.localdomain kernel: Hypervisor detected: KVM
 # journalctl -o verbose        (shows all the meta tags you can query)
 ```
 
-- Networking:
-
 - TODO:
     - subscription manager?
     - yum grouplist/groupsinfo/groupinstall?
     - nmcli
-    - syslog
-    - journalctl
-    - timedatectl
-
-

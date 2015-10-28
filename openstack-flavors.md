@@ -692,3 +692,51 @@ GET - http://192.168.122.218:8774/v2.1/69d1aff1fc3d43b8bc18eb3c05042091/flavors
 Flavor: m1.tiny
 Flavor: m1.small
 ```
+- Nova API logs of a flavor create and delete:
+```
+2015-10-28 18:34:36.384 DEBUG nova.osapi_compute.wsgi.server [req-d2eeb7f8-1f91-45e9-bec2-225d89e43cc7 admin admin] (13456) accepted ('192.
+168.122.8', 38550) from (pid=13456) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:826
+2015-10-28 18:34:36.391 DEBUG keystoneclient.session [req-d2eeb7f8-1f91-45e9-bec2-225d89e43cc7 admin admin] REQ: curl -g -i --cacert "/opt/
+stack/data/ca-bundle.pem" -X GET http://192.168.122.8:35357/v3/auth/tokens -H "X-Subject-Token: {SHA1}c70f3cf4955876023a502c878419ad84c0267
+a49" -H "User-Agent: python-keystoneclient" -H "Accept: application/json" -H "X-Auth-Token: {SHA1}51f40bb3c846e9ab6ebe29f70feb326a2c4114a7"
+ from (pid=13456) _http_log_request /usr/lib/python2.7/site-packages/keystoneclient/session.py:198
+2015-10-28 18:34:36.483 DEBUG keystoneclient.session [req-d2eeb7f8-1f91-45e9-bec2-225d89e43cc7 admin admin] RESP: [200] Content-Length: 484
+4 X-Subject-Token: {SHA1}c70f3cf4955876023a502c878419ad84c0267a49 Vary: X-Auth-Token Keep-Alive: timeout=5, max=100 Server: Apache/2.4.16 (
+Fedora) OpenSSL/1.0.1k-fips mod_wsgi/4.4.8 Python/2.7.10 Connection: Keep-Alive Date: Wed, 28 Oct 2015 18:34:36 GMT Content-Type: applicati
+on/json x-openstack-request-id: req-d66198e7-6443-4cdc-ae11-5ba2978387bc
+RESP BODY: {"token": {"methods": ["password", "token"], "roles": [{"id": "e316ece62e834dd5a413224b8052ba9d", "name": "admin"}], "expires_at
+": "2015-10-28T19:34:36.000000Z", "project": {"domain": {"id": "default", "name": "Default"}, "id": "07e3db7cc3104b4e829affd65b64af53", "na
+me": "admin"}, "catalog": "<removed>", "extras": {}, "user": {"domain": {"id": "default", "name": "Default"}, "id": "630c0267189a4561a5510c
+69d01ee6d5", "name": "admin"}, "audit_ids": ["JiTl9-EXTb-KelKNzRQg7g"], "issued_at": "2015-10-28T18:34:36.346203"}}
+ from (pid=13456) _http_log_response /usr/lib/python2.7/site-packages/keystoneclient/session.py:216
+2015-10-28 18:34:36.490 DEBUG nova.api.openstack.wsgi [req-63486963-9042-4225-9307-064e8edeabca admin admin] Calling method '<bound method 
+VersionsController.show of <nova.api.openstack.compute.versionsV21.VersionsController object at 0x7fd35fcf4950>>' from (pid=13456) _process
+_stack /opt/stack/nova/nova/api/openstack/wsgi.py:792
+2015-10-28 18:34:36.496 INFO nova.osapi_compute.wsgi.server [req-63486963-9042-4225-9307-064e8edeabca admin admin] 192.168.122.8 "GET /v2.1
+/ HTTP/1.1" status: 200 len: 655 time: 0.1099679
+2015-10-28 18:34:36.640 DEBUG nova.api.openstack.wsgi [req-7d40bf0e-02fc-4b2d-abb9-3975398884ba admin admin] Action: 'create', calling meth
+od: <bound method FlavorManageController._create of <nova.api.openstack.compute.flavor_manage.FlavorManageController object at 0x7fd35fc3aa
+50>>, body: {"flavor": {"vcpus": 2, "disk": 10, "name": "Diana", "os-flavor-access:is_public": true, "rxtx_factor": 1.0, "OS-FLV-EXT-DATA:e
+phemeral": 0, "ram": 1024, "id": "Diana", "swap": 0}} from (pid=13456) _process_stack /opt/stack/nova/nova/api/openstack/wsgi.py:789
+2015-10-28 18:34:36.668 INFO nova.osapi_compute.wsgi.server [req-7d40bf0e-02fc-4b2d-abb9-3975398884ba admin admin] 192.168.122.8 "POST /v2.
+1/07e3db7cc3104b4e829affd65b64af53/flavors HTTP/1.1" status: 200 len: 706 time: 0.0304492
+2015-10-28 18:34:49.451 DEBUG nova.osapi_compute.wsgi.server [req-f4138fb1-e5e2-4295-a112-140ab2e989de admin admin] (13455) accepted ('192.
+168.122.8', 38553) from (pid=13455) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:826
+2015-10-28 18:34:49.459 DEBUG keystoneclient.session [req-f4138fb1-e5e2-4295-a112-140ab2e989de admin admin] REQ: curl -g -i --cacert "/opt/
+stack/data/ca-bundle.pem" -X GET http://192.168.122.8:35357/v3/auth/tokens -H "X-Subject-Token: {SHA1}aa2a4d09ac49a888ebc65eedb5a8e827427a1
+33d" -H "User-Agent: python-keystoneclient" -H "Accept: application/json" -H "X-Auth-Token: {SHA1}03d75e0cefb3c89dc1386111cbea9293b8649de5"
+ from (pid=13455) _http_log_request /usr/lib/python2.7/site-packages/keystoneclient/session.py:198
+2015-10-28 18:34:49.603 DEBUG keystoneclient.session [req-f4138fb1-e5e2-4295-a112-140ab2e989de admin admin] RESP: [200] Content-Length: 484
+4 X-Subject-Token: {SHA1}aa2a4d09ac49a888ebc65eedb5a8e827427a133d Vary: X-Auth-Token Keep-Alive: timeout=5, max=100 Server: Apache/2.4.16 (
+Fedora) OpenSSL/1.0.1k-fips mod_wsgi/4.4.8 Python/2.7.10 Connection: Keep-Alive Date: Wed, 28 Oct 2015 18:34:49 GMT Content-Type: applicati
+on/json x-openstack-request-id: req-f3c0a468-f9ca-4946-ab48-5256bcde53db
+RESP BODY: {"token": {"methods": ["password", "token"], "roles": [{"id": "e316ece62e834dd5a413224b8052ba9d", "name": "admin"}], "expires_at": "2015-10-28T19:34:49.000000Z", "project": {"domain": {"id": "default", "name": "Default"}, "id": "07e3db7cc3104b4e829affd65b64af53", "name": "admin"}, "catalog": "<removed>", "extras": {}, "user": {"domain": {"id": "default", "name": "Default"}, "id": "630c0267189a4561a5510c69d01ee6d5", "name": "admin"}, "audit_ids": ["AmilqPT8Q824gmqHKcop_A"], "issued_at": "2015-10-28T18:34:49.429373"}}
+ from (pid=13455) _http_log_response /usr/lib/python2.7/site-packages/keystoneclient/session.py:216
+2015-10-28 18:34:49.612 DEBUG nova.api.openstack.wsgi [req-6472b1de-987b-4b79-bb95-5be9c6e4ab08 admin admin] Calling method '<bound method VersionsController.show of <nova.api.openstack.compute.versionsV21.VersionsController object at 0x7fd35fcf4950>>' from (pid=13455) _process_stack /opt/stack/nova/nova/api/openstack/wsgi.py:792
+2015-10-28 18:34:49.617 INFO nova.osapi_compute.wsgi.server [req-6472b1de-987b-4b79-bb95-5be9c6e4ab08 admin admin] 192.168.122.8 "GET /v2.1/ HTTP/1.1" status: 200 len: 655 time: 0.1636190
+2015-10-28 18:34:49.790 DEBUG nova.api.openstack.wsgi [req-fa04ea9e-2715-4f20-80a2-ba2e69e526cb admin admin] Calling method '<bound method FlavorsController.show of <nova.api.openstack.compute.flavors.FlavorsController object at 0x7fd35fef68d0>>' from (pid=13455) _process_stack /opt/stack/nova/nova/api/openstack/wsgi.py:792
+2015-10-28 18:34:49.824 INFO nova.osapi_compute.wsgi.server [req-fa04ea9e-2715-4f20-80a2-ba2e69e526cb admin admin] 192.168.122.8 "GET /v2.1/07e3db7cc3104b4e829affd65b64af53/flavors/Diana HTTP/1.1" status: 200 len: 706 time: 0.0388250
+2015-10-28 18:34:49.833 DEBUG nova.api.openstack.wsgi [req-65de2575-15aa-442e-bc45-3ca9729f4c8c admin admin] Calling method '<bound method FlavorManageController._delete of <nova.api.openstack.compute.flavor_manage.FlavorManageController object at 0x7fd35fc3aa50>>' from (pid=13455) _process_stack /opt/stack/nova/nova/api/openstack/wsgi.py:792
+2015-10-28 18:34:49.939 INFO nova.osapi_compute.wsgi.server [req-65de2575-15aa-442e-bc45-3ca9729f4c8c admin admin] 192.168.122.8 "DELETE /v2.1/07e3db7cc3104b4e829affd65b64af53/flavors/Diana HTTP/1.1" status: 202 len: 272 time: 0.1139250
+
+```

@@ -694,18 +694,10 @@ Flavor: m1.small
 ```
 - Nova API logs of a flavor create and delete:
 ```
-2015-10-28 18:34:49.451 DEBUG nova.osapi_compute.wsgi.server [req-f4138fb1-e5e2-4295-a112-140ab2e989de admin admin] (13455) accepted ('192.
-168.122.8', 38553) from (pid=13455) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:826
-2015-10-28 18:34:49.459 DEBUG keystoneclient.session [req-f4138fb1-e5e2-4295-a112-140ab2e989de admin admin] REQ: curl -g -i --cacert "/opt/
-stack/data/ca-bundle.pem" -X GET http://192.168.122.8:35357/v3/auth/tokens -H "X-Subject-Token: {SHA1}aa2a4d09ac49a888ebc65eedb5a8e827427a1
-33d" -H "User-Agent: python-keystoneclient" -H "Accept: application/json" -H "X-Auth-Token: {SHA1}03d75e0cefb3c89dc1386111cbea9293b8649de5"
- from (pid=13455) _http_log_request /usr/lib/python2.7/site-packages/keystoneclient/session.py:198
-2015-10-28 18:34:49.603 DEBUG keystoneclient.session [req-f4138fb1-e5e2-4295-a112-140ab2e989de admin admin] RESP: [200] Content-Length: 484
-4 X-Subject-Token: {SHA1}aa2a4d09ac49a888ebc65eedb5a8e827427a133d Vary: X-Auth-Token Keep-Alive: timeout=5, max=100 Server: Apache/2.4.16 (
-Fedora) OpenSSL/1.0.1k-fips mod_wsgi/4.4.8 Python/2.7.10 Connection: Keep-Alive Date: Wed, 28 Oct 2015 18:34:49 GMT Content-Type: applicati
-on/json x-openstack-request-id: req-f3c0a468-f9ca-4946-ab48-5256bcde53db
-RESP BODY: {"token": {"methods": ["password", "token"], "roles": [{"id": "e316ece62e834dd5a413224b8052ba9d", "name": "admin"}], "expires_at": "2015-10-28T19:34:49.000000Z", "project": {"domain": {"id": "default", "name": "Default"}, "id": "07e3db7cc3104b4e829affd65b64af53", "name": "admin"}, "catalog": "<removed>", "extras": {}, "user": {"domain": {"id": "default", "name": "Default"}, "id": "630c0267189a4561a5510c69d01ee6d5", "name": "admin"}, "audit_ids": ["AmilqPT8Q824gmqHKcop_A"], "issued_at": "2015-10-28T18:34:49.429373"}}
- from (pid=13455) _http_log_response /usr/lib/python2.7/site-packages/keystoneclient/session.py:216
+2015-10-28 18:34:49.451 DEBUG nova.osapi_compute.wsgi.server [req-f4138fb1-e5e2-4295a112-140ab2e989de admin admin] (13455) accepted ('192.168.122.8', 38553) from (pid=13455) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:826
+
+2015-10-28 18:34:49.459 DEBUG keystoneclient.session [req-f4138fb1-e5e2-4295-a112-140ab2e989de admin admin] REQ: curl -g -i --cacert "/opt/stack/data/ca-bundle.pem" -X GET http://192.168.122.8:35357/v3/auth/tokens -H "X-Subject-Token: {SHA1}aa2a4d09ac49a888ebc65eedb5a8e827427a133d" -H "User-Agent: python-keystoneclient" -H "Accept: application/json" -H "X-Auth-Token: {SHA1}03d75e0cefb3c89dc1386111cbea9293b8649de5" from (pid=13455) _http_log_request /usr/lib/python2.7/site-packages/keystoneclient/session.py:198 2015-10-28 18:34:49.603 DEBUG keystoneclient.session [req-f4138fb1-e5e2-4295-a112-140ab2e989de admin admin] RESP: [200] Content-Length: 4844 X-Subject-Token {SHA1}aa2a4d09ac49a888ebc65eedb5a8e827427a133d Vary: X-Auth-Token Keep-Alive: timeout=5, max=100 Server: Apache/2.4.16 (
+Fedora) OpenSSL/1.0.1k-fips mod_wsgi/4.4.8 Python/2.7.10 Connection: Keep-Alive Date: Wed, 28 Oct 2015 18:34:49 GMT Content-Type: application/json x-openstack-request-id: req-f3c0a468-f9ca-4946-ab48-5256bcde53db RESP BODY: {"token": {"methods": ["password", "token"], "roles": [{"id": "e316ece62e834dd5a413224b8052ba9d", "name": "admin"}], "expires_at": "2015-10-28T19:34:49.000000Z", "project": {"domain": {"id": "default", "name": "Default"}, "id": "07e3db7cc3104b4e829affd65b64af53", "name": "admin"}, "catalog": "<removed>", "extras": {}, "user {"domain": {"id": "default", "name": "Default"}, "id": "630c0267189a4561a5510c69d01ee6d5", "name": "admin"}, "audit_ids": ["AmilqPT8Q824gmqHKcop_A"], "issued_at": "2015-10-28T18:34:49.429373"}} from (pid=13455) _http_log_response /usr/lib/python2.7/site-packages/keystoneclient/session.py:216
 
 
 2015-10-28 18:34:49.612 DEBUG nova.api.openstack.wsgi [req-6472b1de-987b-4b79-bb95-5be9c6e4ab08 admin admin] Calling method '<bound method VersionsController.show of <nova.api.openstack.compute.versionsV21.VersionsController object at 0x7fd35fcf4950>>' from (pid=13455) _process_stack /opt/stack/nova/nova/api/openstack/wsgi.py:792

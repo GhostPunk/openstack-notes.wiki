@@ -15,6 +15,7 @@
   * Bug #1510234 - [Heartbeats stop when time is changed](https://bugs.launchpad.net/oslo.service/+bug/1510234)
   * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com
 /show_bug.cgi?id=1255359) - [openstack flavor notes](openstack-flavors)
+  * Participate more upstream
 
 * Week of October 19, 2015
   * Create [linux exam study notes](linux) (work in progress)

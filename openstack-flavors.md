@@ -796,16 +796,10 @@ DER BY deleted ASC, id ASC
 ```
 - FOUND IT!
   - https://bugzilla.redhat.com/show_bug.cgi?id=1255359#c17
-    ```
-The following upstream change introduced the bug in Kilo:
-
-    https://bugs.launchpad.net/python-novaclient/+bug/1423885
-    https://review.openstack.org/#/c/158270/10/novaclient/v2/shell.py
-
-And the following upstream change fixed the bug in Liberty:
-
-    https://bugs.launchpad.net/python-novaclient/+bug/1446850
-    https://review.openstack.org/#/c/176106/1/novaclient/v2/shell.py
-
-Workaround: Use lower case or numeric flavor IDs only, or upgrade to Liberty.
-    ```
+  - The following upstream change introduced the bug in Kilo:
+    - https://bugs.launchpad.net/python-novaclient/+bug/1423885
+    - https://review.openstack.org/#/c/158270/10/novaclient/v2/shell.py
+  - And the following upstream change fixed the bug in Liberty:
+    - https://bugs.launchpad.net/python-novaclient/+bug/1446850
+    - https://review.openstack.org/#/c/176106/1/novaclient/v2/shell.py
+  - Workaround: Use lower case or numeric flavor IDs only, or upgrade to Liberty.

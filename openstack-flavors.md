@@ -794,3 +794,18 @@ pe_extra_specs_1.instance_type_id = anon_1.instance_types_id AND instance_type_e
 DER BY deleted ASC, id ASC
 2015-10-28 20:01:44.424 INFO sqlalchemy.engine.base.Engine [req-56aaa760-5f9a-4c0b-983e-cd8ec6b6c489 admin admin] ('capitalized', 1, 0)
 ```
+- FOUND IT!
+  - https://bugzilla.redhat.com/show_bug.cgi?id=1255359#c17
+    ```
+The following upstream change introduced the bug in Kilo:
+
+    https://bugs.launchpad.net/python-novaclient/+bug/1423885
+    https://review.openstack.org/#/c/158270/10/novaclient/v2/shell.py
+
+And the following upstream change fixed the bug in Liberty:
+
+    https://bugs.launchpad.net/python-novaclient/+bug/1446850
+    https://review.openstack.org/#/c/176106/1/novaclient/v2/shell.py
+
+Workaround: Use lower case or numeric flavor IDs only, or upgrade to Liberty.
+    ```

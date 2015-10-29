@@ -724,3 +724,26 @@ Flavor: m1.small
 
 2015-10-28 18:34:49.939 INFO nova.osapi_compute.wsgi.server [req-65de2575-15aa-442e-bc45-3ca9729f4c8c admin admin] 192.168.122.8 "DELETE /v2.1/07e3db7cc3104b4e829affd65b64af53/flavors/Diana HTTP/1.1" status: 202 len: 272 time: 0.1139250
 ```
+- FINALLY! I can reproduce this: devstack stable/kilo (and not master), case-sensitivity issue of some kind, not at all related to permissions:
+```
+[diana@localhost devstack]$ nova flavor-create Capitalized Capitalized 31024 10 2
++-------------+-------------+-----------+------+-----------+------+-------+-------------+-----------+
+| ID          | Name        | Memory_MB | Disk | Ephemeral | Swap | VCPUs | RXTX_Factor | Is_Public |
++-------------+-------------+-----------+------+-----------+------+-------+-------------+-----------+
+| Capitalized | Capitalized | 31024     | 10   | 0         |      | 2     | 1.0         | True      |
++-------------+-------------+-----------+------+-----------+------+-------+-------------+-----------+
+[diana@localhost devstack]$ nova flavor-delete Capitalized
+ERROR (BadRequest): The server could not comply with the request since it is either malformed or otherwise incorrect. (HTTP 400) (Request-ID: req-56aaa760-5f9a-4c0b-983e-cd8ec6b6c489)
+[diana@localhost devstack]$ nova flavor-create lowercase lowercase 31024 10 2
++-----------+-----------+-----------+------+-----------+------+-------+-------------+-----------+
+| ID        | Name      | Memory_MB | Disk | Ephemeral | Swap | VCPUs | RXTX_Factor | Is_Public |
++-----------+-----------+-----------+------+-----------+------+-------+-------------+-----------+
+| lowercase | lowercase | 31024     | 10   | 0         |      | 2     | 1.0         | True      |
++-----------+-----------+-----------+------+-----------+------+-------+-------------+-----------+
+[diana@localhost devstack]$ nova flavor-delete lowercase
++-----------+-----------+-----------+------+-----------+------+-------+-------------+-----------+
+| ID        | Name      | Memory_MB | Disk | Ephemeral | Swap | VCPUs | RXTX_Factor | Is_Public |
++-----------+-----------+-----------+------+-----------+------+-------+-------------+-----------+
+| lowercase | lowercase | 31024     | 10   | 0         |      | 2     | 1.0         | True      |
++-----------+-----------+-----------+------+-----------+------+-------+-------------+-----------+
+```

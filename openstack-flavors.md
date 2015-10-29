@@ -765,6 +765,7 @@ trib/flavor_access.py", line 82, in _extend_flavor
 em__'
 2015-10-28 20:01:44.433 TRACE nova.api.openstack.wsgi 
 ```
+```
 2015-10-28 20:02:14.856 INFO sqlalchemy.engine.base.Engine [req-046f1803-8f1e-4a75-98ba-75ec1b7ef32a admin admin] SELECT instance_types.created_at AS instance_types_created_at, instance_types.updated_at AS instance_types_updated_at, instance_types.deleted_at AS instance_types_deleted_at, instance_types.deleted AS instance_types_deleted, instance_types.id AS instance_types_id, instance_types.name AS instance_types_name, instance_types.memory_mb AS instance_types_memory_mb, instance_types.vcpus AS instance_types_vcpus, instance_types.root_gb AS instance_types_root_gb, instance_types.ephemeral_gb AS instance_types_ephemeral_gb, instance_types.flavorid AS instance_types_flavorid, instance_types.swap AS instance_types_swap, instance_types.rxtx_factor AS instance_types_rxtx_factor, instance_types.vcpu_weight AS instance_types_vcpu_weight, instance_types.disabled AS instance_types_disabled, instance_types.is_public AS instance_types_is_public 
 FROM instance_types 
 ce_types_root_gb AS anon_1_instance_types_root_gb, anon_1.instance_types_ephemeral_gb AS anon_1_instance_typ
@@ -792,6 +793,4 @@ WHERE instance_types.flavorid = %s ORDER BY deleted ASC, id ASC
 pe_extra_specs_1.instance_type_id = anon_1.instance_types_id AND instance_type_extra_specs_1.deleted = %s OR
 DER BY deleted ASC, id ASC
 2015-10-28 20:01:44.424 INFO sqlalchemy.engine.base.Engine [req-56aaa760-5f9a-4c0b-983e-cd8ec6b6c489 admin admin] ('capitalized', 1, 0)
-```
-
 ```

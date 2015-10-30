@@ -19,6 +19,7 @@
   * Bug #1502107 - [Method 'get_all' from servicegroup API doesn't implemented in drivers](https://bugs.launchpad.net/nova/+bug/1502107)
   * Patch - [Deprecated: timeutils.strtime & timeutils.isotime](https://review.openstack.org/#/c/240411/)
   * Patch - [Delete dead test code](https://review.openstack.org/#/c/240335/)
+  * Patch - [Deprecated: failIf](https://review.openstack.org/#/c/240586/)
   * Participate more upstream
 
 * Week of October 19, 2015

@@ -15,6 +15,10 @@
   * Bug #1510234 - [Heartbeats stop when time is changed](https://bugs.launchpad.net/oslo.service/+bug/1510234)
   * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com
 /show_bug.cgi?id=1255359) - [openstack flavor notes](openstack-flavors)
+  * Bug #1511487 - ['pause' is not explicitly defined in the hypervisor support matrix](https://bugs.launchpad.net/nova/+bug/1511487)
+  * Bug #1502107 - [Method 'get_all' from servicegroup API doesn't implemented in drivers](https://bugs.launchpad.net/nova/+bug/1502107)
+  * Patch - [Deprecated: timeutils.strtime & timeutils.isotime](https://review.openstack.org/#/c/240411/)
+  * Patch - [Delete dead test code](https://review.openstack.org/#/c/240335/)
   * Participate more upstream
 
 * Week of October 19, 2015

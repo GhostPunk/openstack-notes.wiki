@@ -22,6 +22,7 @@
   * Patch - [Remove IN-predicate warnings](https://review.openstack.org/#/c/240638/)
   * Patch - [Deprecated: failIf](https://review.openstack.org/#/c/240586/)
   * Patch - [Remove non-unicode bind param warnings](https://review.openstack.org/#/c/240667/)
+  * Patch - [Remove "Can't resolve label reference" warnings](https://review.openstack.org/240675)
   * Participate more upstream
 
 * Week of October 19, 2015

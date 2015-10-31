@@ -21,6 +21,7 @@
   * Patch - [Delete dead test code](https://review.openstack.org/#/c/240335/)
   * Patch - [Remove IN-predicate warnings](https://review.openstack.org/#/c/240638/)
   * Patch - [Deprecated: failIf](https://review.openstack.org/#/c/240586/)
+  * Patch - [Remove non-unicode bind param warnings](https://review.openstack.org/#/c/240667/)
   * Participate more upstream
 
 * Week of October 19, 2015

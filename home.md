@@ -12,9 +12,9 @@
   * Create [linux exam study notes](linux) (work in progress)
   * Systems Administration II - Chapters 6, 7, 8, 9, 10
   * Time warp bug - [notes](time-warp-bug)
-  * Bug #1510234 - [Heartbeats stop when time is changed](https://bugs.launchpad.net/oslo.service/+bug/1510234)
   * Red Hat Bug #1255359 - [Flavor cannot be deleted](https://bugzilla.redhat.com
 /show_bug.cgi?id=1255359) - [openstack flavor notes](openstack-flavors)
+  * Bug #1510234 - [Heartbeats stop when time is changed](https://bugs.launchpad.net/oslo.service/+bug/1510234)
   * Bug #1511487 - ['pause' is not explicitly defined in the hypervisor support matrix](https://bugs.launchpad.net/nova/+bug/1511487)
   * Bug #1502107 - [Method 'get_all' from servicegroup API doesn't implemented in drivers](https://bugs.launchpad.net/nova/+bug/1502107)
   * Patch - [Deprecated: timeutils.strtime & timeutils.isotime](https://review.openstack.org/#/c/240411/)

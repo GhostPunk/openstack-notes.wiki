@@ -129,6 +129,12 @@ $ ls -ld music
 drwxrwxr-x. 2 diana diana 4096 Oct 17 18:47 music
 ```
 
+- places `umask` might be set:
+  - `/etc/bashrc`
+  - `/etc/profile`
+  - `~/.bashrc`
+  - `~/.back_profile`
+
 - Jobs (`jobs`, `fg`, `bg`):
 ```
 $ ./eclipse &

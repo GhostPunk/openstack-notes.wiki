@@ -114,6 +114,12 @@ drwxrwxrwt. 12 root root 280 Oct 17 18:16 /tmp
     - `umask` changes only last for the terminal session
     - default permissions for a new file: `666`, minus the `umask`
     - default permissions for a new dir: `777`, minus the `umask`
+    - places `umask` might be set:
+      - `/etc/bashrc`
+      - `/etc/profile`
+      - `~/.bashrc`
+      - `~/.back_profile`
+
 ```
 $ umask                        (what they can't have)
 0002
@@ -128,12 +134,6 @@ $ mkdir music
 $ ls -ld music
 drwxrwxr-x. 2 diana diana 4096 Oct 17 18:47 music
 ```
-
-- places `umask` might be set:
-  - `/etc/bashrc`
-  - `/etc/profile`
-  - `~/.bashrc`
-  - `~/.back_profile`
 
 - Jobs (`jobs`, `fg`, `bg`):
 ```

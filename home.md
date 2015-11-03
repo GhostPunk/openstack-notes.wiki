@@ -8,6 +8,12 @@
 
 # OpenStack Journal
 
+* Week of November 2, 2015
+  * Create [linux exam study notes](linux) (work in progress)
+  * Systems Administration II - Chapters 7, 8, 9
+  * 3rd quarter goals
+  * Updated Stackalytics [company affiliation](https://review.openstack.org/#/c/241245/)
+
 * Week of October 26, 2015
   * Create [linux exam study notes](linux) (work in progress)
   * Systems Administration II - Chapter 6

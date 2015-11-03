@@ -13,6 +13,7 @@
   * Systems Administration II - Chapters 7, 8, 9
   * 3rd quarter goals
   * Updated Stackalytics [company affiliation](https://review.openstack.org/#/c/241245/)
+  * Bug #1510234 - [Heartbeats stop when time is changed](https://bugs.launchpad.net/oslo.service/+bug/1510234)
 
 * Week of October 26, 2015
   * Create [linux exam study notes](linux) (work in progress)

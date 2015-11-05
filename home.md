@@ -5,6 +5,8 @@
 * [OpenStack Links](links)
 * [DevStack Notes](devstack)
 * [Linux Study Notes](linux)
+* Bug #1479056 - [Fix usage of deprecated methods from oslo.utils.timeutils](https://bugs.launchpad.net/nova/+bug/1479056)
+* Bug #1506658 - [Loads of unit test failures in Python 3.5: OrderedDict mutated during iteration](https://bugs.launchpad.net/python-novaclient/+bug/1506658)
 
 # OpenStack Journal
 

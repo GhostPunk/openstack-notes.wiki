@@ -5,9 +5,6 @@
 * [OpenStack Links](links)
 * [DevStack Notes](devstack)
 * [Linux Study Notes](linux)
-* Bug #1479056 - [Fix usage of deprecated methods from oslo.utils.timeutils](https://bugs.launchpad.net/nova/+bug/1479056)
-* Bug #1506658 - [Loads of unit test failures in Python 3.5: OrderedDict mutated during iteration](https://bugs.launchpad.net/python-novaclient/+bug/1506658)
-
 # OpenStack Journal
 
 * Week of November 2, 2015
@@ -16,6 +13,8 @@
   * 3rd quarter goals
   * Updated Stackalytics [company affiliation](https://review.openstack.org/#/c/241245/)
   * Bug #1510234 - [Heartbeats stop when time is changed](https://bugs.launchpad.net/oslo.service/+bug/1510234)
+  * Bug #1479056 - [Fix usage of deprecated methods from oslo.utils.timeutils](https://bugs.launchpad.net/nova/+bug/1479056)
+  * Bug #1506658 - [Loads of unit test failures in Python 3.5: OrderedDict mutated during iteration](https://bugs.launchpad.net/python-novaclient/+bug/1506658)
 
 * Week of October 26, 2015
   * Create [linux exam study notes](linux) (work in progress)

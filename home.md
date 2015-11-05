@@ -5,6 +5,7 @@
 * [OpenStack Links](links)
 * [DevStack Notes](devstack)
 * [Linux Study Notes](linux)
+
 # OpenStack Journal
 
 * Week of November 2, 2015

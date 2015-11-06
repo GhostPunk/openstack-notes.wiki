@@ -17,6 +17,7 @@
   * Bug #1479056 - [Fix usage of deprecated methods from oslo.utils.timeutils](https://bugs.launchpad.net/nova/+bug/1479056)
   * Bug #1506658 - [Loads of unit test failures in Python 3.5: OrderedDict mutated during iteration](https://bugs.launchpad.net/python-novaclient/+bug/1506658)
   * Reviewing upstream patches (with and without actually adding a +1/0/-1)
+  * Reviewing bugs, looking for ones that are new contributor friendly
   * Review the Python 3 porting efforts so far, try to contribute next week
   * Reading: https://wiki.openstack.org/wiki/Nova/Mentoring (and its links)
 

@@ -15,6 +15,7 @@
     * Watch: https://www.youtube.com/watch?v=fowBDdLGBlU
     * https://etherpad.openstack.org/p/obh-debugging-openstack-gate
     * http://status.openstack.org/elastic-recheck/
+    * http://logstash.openstack.org/index.html
 
 * Week of November 2, 2015
   * Create [linux exam study notes](linux) (work in progress)

@@ -21,6 +21,7 @@
     * http://git.openstack.org/cgit/openstack-infra/elastic-recheck/tree/queries
     * Watch: https://www.openstack.org/summit/vancouver-2015/summit-videos/presentation/tales-from-the-gate-how-debugging-the-gate-helps-your-enterprise
     * http://status.openstack.org/elastic-recheck/data/uncategorized.html
+    * http://docs.openstack.org/infra/elastic-recheck/readme.html
     
 * Week of November 2, 2015
   * Create [linux exam study notes](linux) (work in progress)

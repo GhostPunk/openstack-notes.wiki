@@ -13,6 +13,7 @@
   * Learning to Debug the Gate:
     * Participate: http://lists.openstack.org/pipermail/openstack-dev/2015-November/078173.html
     * Watch: https://www.youtube.com/watch?v=fowBDdLGBlU
+    * https://etherpad.openstack.org/p/obh-debugging-openstack-gate
 
 * Week of November 2, 2015
   * Create [linux exam study notes](linux) (work in progress)

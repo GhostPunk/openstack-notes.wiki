@@ -8,6 +8,12 @@
 
 # OpenStack Journal
 
+* Week of November 9, 2015
+  * Shadowing DM related downstream issues
+  * Learning to Debug the Gate:
+    * Participate: http://lists.openstack.org/pipermail/openstack-dev/2015-November/078173.html
+    * Watch: https://www.youtube.com/watch?v=fowBDdLGBlU
+
 * Week of November 2, 2015
   * Create [linux exam study notes](linux) (work in progress)
   * Systems Administration II - Chapters 7, 8, 9

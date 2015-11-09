@@ -15,8 +15,12 @@
     * Watch: https://www.youtube.com/watch?v=fowBDdLGBlU
     * https://etherpad.openstack.org/p/obh-debugging-openstack-gate
     * http://status.openstack.org/elastic-recheck/
+    * http://status.openstack.org/zuul/
     * http://logstash.openstack.org/index.html
-
+    * Watch: https://www.elastic.co/blog/openstack-elastic-recheck-powered-elk-stack
+    * http://git.openstack.org/cgit/openstack-infra/elastic-recheck/tree/queries
+    * Watch: https://www.openstack.org/summit/vancouver-2015/summit-videos/presentation/tales-from-the-gate-how-debugging-the-gate-helps-your-enterprise
+    
 * Week of November 2, 2015
   * Create [linux exam study notes](linux) (work in progress)
   * Systems Administration II - Chapters 7, 8, 9

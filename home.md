@@ -12,21 +12,7 @@
   * Shadowing database related downstream issues
   * Bug #1483872 [RuntimeError: OrderedDict mutated during iteration](https://bugs.launchpad.net/python-keystoneclient/+bug/1483872)
   * Bug #1514863 [Scheduler driver should use Service object](https://bugs.launchpad.net/nova/+bug/1514863)
-  * Learning to Debug the Gate:
-    * Participate: http://lists.openstack.org/pipermail/openstack-dev/2015-November/078173.html
-    * Watched: https://www.youtube.com/watch?v=fowBDdLGBlU
-    * https://etherpad.openstack.org/p/obh-debugging-openstack-gate
-    * http://status.openstack.org/elastic-recheck/
-    * http://status.openstack.org/zuul/
-    * http://logstash.openstack.org/index.html
-    * Watched: https://www.elastic.co/blog/openstack-elastic-recheck-powered-elk-stack
-    * http://git.openstack.org/cgit/openstack-infra/elastic-recheck/tree/queries
-    * Watched: https://www.openstack.org/summit/vancouver-2015/summit-videos/presentation/tales-from-the-gate-how-debugging-the-gate-helps-your-enterprise
-    * http://status.openstack.org/elastic-recheck/data/uncategorized.html
-    * http://docs.openstack.org/infra/elastic-recheck/readme.html
-    * http://www.princessleia.com/presentations/2015/elastic-recheck-elasticon-sf-2015.pdf
-    * Merged examples: https://review.openstack.org/#/q/status:merged+project:openstack-infra/elastic-recheck,n,z
-    * https://git.openstack.org/cgit/openstack-infra/elastic-recheck
+  * Learning to Debug the Gate - [notes](elastic-recheck)
     
 * Week of November 2, 2015
   * Create [linux exam study notes](linux) (work in progress)

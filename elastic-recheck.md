@@ -13,3 +13,5 @@
     * http://www.princessleia.com/presentations/2015/elastic-recheck-elasticon-sf-2015.pdf
     * Merged examples: https://review.openstack.org/#/q/status:merged+project:openstack-infra/elastic-recheck,n,z
     * https://git.openstack.org/cgit/openstack-infra/elastic-recheck
+    * Definition of "gate" pipeline: http://git.openstack.org/cgit/openstack-infra/project-config/tree/zuul/layout.yaml#n34
+    * Definition of "uncategorized"? https://github.com/openstack-infra/elastic-recheck/blob/master/elastic_recheck/cmd/uncategorized_fails.py#L79

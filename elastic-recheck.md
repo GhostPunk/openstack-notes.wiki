@@ -15,3 +15,6 @@
     * https://git.openstack.org/cgit/openstack-infra/elastic-recheck
     * Definition of "gate" pipeline: http://git.openstack.org/cgit/openstack-infra/project-config/tree/zuul/layout.yaml#n34
     * Definition of "uncategorized"? https://github.com/openstack-infra/elastic-recheck/blob/master/elastic_recheck/cmd/uncategorized_fails.py#L79
+
+* How did this review get onto the uncategorized page (it's from the "check" pipeline, not the "gate" pipeline)?
+  * http://logs.openstack.org/82/243182/2/check/gate-oslo.config-python34/63d20ea/console.html#_2015-11-10_10_23_06_839

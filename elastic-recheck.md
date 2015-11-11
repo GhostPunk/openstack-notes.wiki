@@ -1,5 +1,4 @@
-Links
-=====
+* Learning to Debug the Gate:
     * Participate: http://lists.openstack.org/pipermail/openstack-dev/2015-November/078173.html
     * Watched: https://www.youtube.com/watch?v=fowBDdLGBlU
     * https://etherpad.openstack.org/p/obh-debugging-openstack-gate

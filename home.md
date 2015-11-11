@@ -26,6 +26,7 @@
     * http://docs.openstack.org/infra/elastic-recheck/readme.html
     * http://www.princessleia.com/presentations/2015/elastic-recheck-elasticon-sf-2015.pdf
     * Merged examples: https://review.openstack.org/#/q/status:merged+project:openstack-infra/elastic-recheck,n,z
+    * https://git.openstack.org/cgit/openstack-infra/elastic-recheck
     
 * Week of November 2, 2015
   * Create [linux exam study notes](linux) (work in progress)

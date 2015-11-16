@@ -11,12 +11,12 @@
 * Week of November 16, 2015
   * Maternity Leave
   * Watch: Red Hat Tech Talk - virt-v2v and virt-p2v (Richard Jones) 
-  * Bug #1514863 [Scheduler driver should use Service object](https://bugs.launchpad.net/nova/+bug/1514863)
+  * Bug #1514863 - [Scheduler driver should use Service object](https://bugs.launchpad.net/nova/+bug/1514863)
 
 * Week of November 9, 2015
   * Shadowing database related downstream issues
-  * Bug #1483872 [RuntimeError: OrderedDict mutated during iteration](https://bugs.launchpad.net/python-keystoneclient/+bug/1483872)
-  * Bug #1514863 [Scheduler driver should use Service object](https://bugs.launchpad.net/nova/+bug/1514863)
+  * Bug #1483872 - [RuntimeError: OrderedDict mutated during iteration](https://bugs.launchpad.net/python-keystoneclient/+bug/1483872)
+  * Bug #1514863 - [Scheduler driver should use Service object](https://bugs.launchpad.net/nova/+bug/1514863)
   * Learning to Debug the Gate - [notes](elastic-recheck)
   * Bug #1359808 - [extended_volumes slows down the nova instance list by 40..50%](https://bugs.launchpad.net/nova/+bug/1359808)
   * Bug #1479056 - [Fix usage of deprecated methods from oslo.utils.timeutils](https://bugs.launchpad.net/nova/+bug/1479056)

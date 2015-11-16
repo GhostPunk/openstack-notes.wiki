@@ -11,6 +11,7 @@
 * Week of November 16, 2015
   * Maternity Leave
   * Watch: Red Hat Tech Talk - virt-v2v and virt-p2v (Richard Jones) 
+  * Bug #1514863 [Scheduler driver should use Service object](https://bugs.launchpad.net/nova/+bug/1514863)
 
 * Week of November 9, 2015
   * Shadowing database related downstream issues

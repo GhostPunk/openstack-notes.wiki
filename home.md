@@ -8,7 +8,7 @@
 
 # OpenStack Journal
 
-* Week of November 9, 2015
+* Week of November 16, 2015
   * Maternity Leave
   * Watch: Red Hat Tech Talk - virt-v2v and virt-p2v (Richard Jones) 
 

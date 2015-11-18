@@ -381,6 +381,22 @@ Oct 21 17:14:21 localhost.localdomain kernel: Hypervisor detected: KVM
 # journalctl -o verbose        (shows all the meta tags you can query)
 ```
 
+- Time
+
+```
+# timedatectl list-timezones
+# timedatectl set-timezone
+# timedatectl set-time 11:00:00
+# timedatectl set-time "2013-01-01"
+# timedatectl set-ntp false
+# tzselect
+```
+
+``
+# cat /etc/chrony.conf         (time sync config)
+# systemctl restart chronyd
+``
+
 - TODO:
     - subscription manager?
     - yum grouplist/groupsinfo/groupinstall?

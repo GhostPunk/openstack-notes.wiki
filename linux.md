@@ -392,10 +392,10 @@ Oct 21 17:14:21 localhost.localdomain kernel: Hypervisor detected: KVM
 # tzselect
 ```
 
-``
+```
 # cat /etc/chrony.conf         (time sync config)
 # systemctl restart chronyd
-``
+```
 
 - TODO:
     - subscription manager?

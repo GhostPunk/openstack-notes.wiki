@@ -14,6 +14,7 @@
   * Bug #1514863 - [Scheduler driver should use Service object](https://bugs.launchpad.net/nova/+bug/1514863)
   * Patch - [Remove IN-predicate warnings](https://review.openstack.org/#/c/240638/)
   * Bug #1479056 - [Fix usage of deprecated methods from oslo.utils.timeutils](https://bugs.launchpad.net/nova/+bug/1479056)
+  * Create [linux exam study notes](linux) (work in progress)
 
 * Week of November 9, 2015
   * Shadowing database related downstream issues

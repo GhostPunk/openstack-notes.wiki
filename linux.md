@@ -416,7 +416,7 @@ $ sudo yum history undo 5
 # systemctl restart rsyslog
 # logger -p user.debug "testing debug messages"
     ```
-- Systemd Journal
+- Systemd Journal:
   - stored in `/run/log/`, cleared after reboot
   - or persisted in `/var/log/journal`
 

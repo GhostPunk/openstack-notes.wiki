@@ -11,7 +11,7 @@ $ date -d +30days
 Mon Nov 16 16:22:32 CST 2015
 ```
 
-- Expansion examples:
+- Expansion:
 ```
 $ mv foo.patch foo_$(date +%F).patch
 $ ls foo*
@@ -223,7 +223,7 @@ PermitRootLogin no
 PermitRootLogin without-password
     ```
 
-- Tar
+- Archives:
     - By default, the `umask` is subtracted during an extract (use the `p` option to override).
     - If extracted by root, `tar` will try to preserve the users and groups. 
   - `-p, --preserve-permissions`: extract  information  about  file permissions (default for superuser)
@@ -238,14 +238,14 @@ $ tar tvzf foo.tar.gz /etc     (table of contents)
 $ tar xvzf foo.tar.gz /etc
 ```
 
-- scp
+- Copying files:
 
 ```
 $ scp foo.txt diana@example.com:/etc/
 $ scp diana@example.com:/etc/foo.txt .
 ```
 
-- rsync
+- Syncing files:
 
   - you can rsync 2 local dirs (doesn't always need to be remote)
   - `-v, --verbose`
@@ -282,7 +282,46 @@ $ sudo du -h /var/log
 ...
 ```
 
-- Packages:
+- Repositories & packages:
+
+```
+$ rpm -q python
+python-2.7.5-18.el7_1.1.x86_64
+
+$ rpm -q python -i             (more info)
+Name        : python
+Version     : 2.7.5
+Release     : 18.el7_1.1
+Architecture: x86_64
+Install Date: Mon 14 Sep 2015 12:33:26 PM EDT
+
+$ rpm -q python -l             (list files)
+/usr/bin/pydoc
+/usr/bin/python
+/usr/bin/python2
+/usr/bin/python2.7
+/usr/share/doc/python-2.7.5
+/usr/share/doc/python-2.7.5/LICENSE
+/usr/share/doc/python-2.7.5/README
+/usr/share/man/man1/python.1.gz
+/usr/share/man/man1/python2.1.gz
+/usr/share/man/man1/python2.7.1.gz
+
+$ rpm -q python -l             (list files)
+/usr/bin/pydoc
+/usr/bin/python
+/usr/bin/python2
+/usr/bin/python2.7
+/usr/share/doc/python-2.7.5
+/usr/share/doc/python-2.7.5/LICENSE
+/usr/share/doc/python-2.7.5/README
+/usr/share/man/man1/python.1.gz
+/usr/share/man/man1/python2.1.gz
+/usr/share/man/man1/python2.7.1.gz
+
+$ rpm -q python --changelog
+$ rpm -q -p foo.rpm            (query uninstalled rpm by filename using -p)
+```
 
 ```
 $ sudo yum install foo
@@ -402,7 +441,7 @@ Oct 21 17:14:21 localhost.localdomain kernel: Hypervisor detected: KVM
 # journalctl -o verbose        (shows all the meta tags you can query)
 ```
 
-- Time
+- Date & Time:
 
 ```
 $ timedatectl                  (lists current settings)

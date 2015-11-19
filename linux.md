@@ -399,7 +399,11 @@ $ timedatectl list-timezones
 ```
 
 - Tar
-  - -p, --preserve-permissions: extract  information  about  file permissions (default for superuser)
+  - `-p, --preserve-permissions`: extract  information  about  file permissions (default for superuser)
+  - Compression types:
+    - `-z` (gzip)
+    - `-j` (bzip2)
+    - `-J` (xz)
 
 ```
 $ tar cvzf foo.tar.gz /etc

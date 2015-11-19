@@ -223,6 +223,41 @@ PermitRootLogin no
 PermitRootLogin without-password
     ```
 
+- Tar
+    - By default, the `umask` is subtracted during an extract (use the `p` option to override).
+    - If extracted by root, `tar` will try to preserve the users and groups. 
+  - `-p, --preserve-permissions`: extract  information  about  file permissions (default for superuser)
+  - Compression types
+    - `-z` (gzip)
+    - `-j` (bzip2)
+    - `-J` (xz)
+
+```
+$ tar cvzf foo.tar.gz /etc
+$ tar tvzf foo.tar.gz /etc     (table of contents)
+$ tar xvzf foo.tar.gz /etc
+```
+
+- scp
+
+```
+$ scp foo.txt diana@example.com:/etc/
+$ scp diana@example.com:/etc/foo.txt .
+```
+
+- rsync
+
+  - you can rsync 2 local dirs (doesn't always need to be remote)
+  - `-v, --verbose`
+  - `-a, --archive`: archive mode
+  - `-H, --hard-links`: preserve hard links
+  - `-n, --dry-run`: perform a trial run with no changes made
+  
+```
+$ rsync -av /var/log/ /tmp
+$ rsync -av root@example.com:/var/log /tmp
+```
+
 - Disk space:
 ```
 $ df -h
@@ -245,20 +280,6 @@ $ sudo du -h /var/log
 1.4M    /var/log/httpd
 4.0K    /var/log/sssd
 ...
-```
-
-- Archives:
-    - By default, the `umask` is subtracted during an extract (use the `p` option to override).
-    - If extracted by root, `tar` will try to preserve the users and groups. 
-```
-$ tar cvzf foo.tar.gz /etc
-$ tar xvzf foo.tar.gz
-$ tar tvzf foo.tar.gz          (table of contents)
-```
-
-- Synchronizing files:
-```
-TODO: rsync examples (local & remote)
 ```
 
 - Packages:
@@ -397,40 +418,6 @@ $ timedatectl list-timezones
 # cat /etc/chrony.conf         (time sync config)
 # systemctl restart chronyd
 ```
-
-- Tar
-  - `-p, --preserve-permissions`: extract  information  about  file permissions (default for superuser)
-  - Compression types
-    - `-z` (gzip)
-    - `-j` (bzip2)
-    - `-J` (xz)
-
-```
-$ tar cvzf foo.tar.gz /etc
-$ tar tvzf foo.tar.gz /etc     (table of contents)
-$ tar xvzf foo.tar.gz /etc
-```
-
-- scp
-
-```
-$ scp foo.txt diana@example.com:/etc/
-$ scp diana@example.com:/etc/foo.txt .
-```
-
-- rsync
-
-  - you can rsync 2 local dirs (doesn't always need to be remote)
-  - `-v, --verbose`
-  - `-a, --archive`: archive mode
-  - `-H, --hard-links`: preserve hard links
-  - `-n, --dry-run`: perform a trial run with no changes made
-  
-```
-$ rsync -av /var/log/ /tmp
-$ rsync -av root@example.com:/var/log /tmp
-```
-
 
 - TODO:
     - subscription manager?

@@ -384,18 +384,27 @@ Oct 21 17:14:21 localhost.localdomain kernel: Hypervisor detected: KVM
 - Time
 
 ```
-$ timedatectl                  (time sync config)
+$ timedatectl                  (lists current settings)
 $ timedatectl list-timezones
 # timedatectl set-timezone America/Toronto
 # timedatectl set-time 11:00:00
 # timedatectl set-time "2013-01-01"
 # timedatectl set-ntp false
-# tzselect
+# tzselect                     (helps you select a timezone)
 ```
 
 ```
 # cat /etc/chrony.conf         (time sync config)
 # systemctl restart chronyd
+```
+
+- Tar
+  - -p, --preserve-permissions: extract  information  about  file permissions (default for superuser)
+
+```
+$ tar cvzf foo.tar.gz /etc
+$ tar tvzf foo.tar.gz /etc     (table of contents)
+$ tar xvzf foo.tar.gz /etc
 ```
 
 - TODO:

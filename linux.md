@@ -400,7 +400,7 @@ $ timedatectl list-timezones
 
 - Tar
   - `-p, --preserve-permissions`: extract  information  about  file permissions (default for superuser)
-  - Compression types:
+  - Compression types
     - `-z` (gzip)
     - `-j` (bzip2)
     - `-J` (xz)
@@ -410,6 +410,27 @@ $ tar cvzf foo.tar.gz /etc
 $ tar tvzf foo.tar.gz /etc     (table of contents)
 $ tar xvzf foo.tar.gz /etc
 ```
+
+- scp
+
+```
+$ scp foo.txt diana@example.com:/etc/
+$ scp diana@example.com:/etc/foo.txt .
+```
+
+- rsync
+
+  - you can rsync 2 local dirs (doesn't always need to be remote)
+  - `-v, --verbose`
+  - `-a, --archive`: archive mode
+  - `-H, --hard-links`: preserve hard links
+  - `-n, --dry-run`: perform a trial run with no changes made
+  
+```
+$ rsync -av /var/log/ /tmp
+$ rsync -av root@example.com:/var/log /tmp
+```
+
 
 - TODO:
     - subscription manager?

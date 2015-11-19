@@ -384,8 +384,9 @@ Oct 21 17:14:21 localhost.localdomain kernel: Hypervisor detected: KVM
 - Time
 
 ```
-# timedatectl list-timezones
-# timedatectl set-timezone
+$ timedatectl                  (time sync config)
+$ timedatectl list-timezones
+# timedatectl set-timezone America/Toronto
 # timedatectl set-time 11:00:00
 # timedatectl set-time "2013-01-01"
 # timedatectl set-ntp false

@@ -8,6 +8,12 @@
 
 # OpenStack Journal
 
+* Week of November 23, 2015
+  * Maternity Leave
+  * Start contributing to SQLAlchemy again
+  * Pull request: [Postgres: Do not prefix table with schema in: "FOR UPDATE OF <table>"](https://github.com/zzzeek/sqlalchemy/pull/216)
+  * Pull request: [add autoescape option to startswith, endswith, and contains](https://github.com/zzzeek/sqlalchemy/pull/207)
+
 * Week of November 16, 2015
   * Maternity Leave
   * Watch: Red Hat Tech Talk - virt-v2v and virt-p2v (Richard Jones) 

@@ -473,8 +473,19 @@ $ timedatectl list-timezones
 ```
 
 - Links:
+  - if you remove the original file, the hardlink still exists
 
 ```
+$ ls -la hello.txt 
+-rw-rw-r--. 1 diana diana 6 Nov 26 16:31 hello.txt
+
+$ ln hello.txt hardlink.txt
+
+$ ls -la hello.txt 
+-rw-rw-r--. 2 diana diana 6 Nov 26 16:31 hello.txt
+
+$ ls -la hardlink.txt 
+-rw-rw-r--. 2 diana diana 6 Nov 26 16:31 hardlink.txt
 ```
 
 - TODO:

@@ -480,7 +480,6 @@ $ ls -la hello.txt
 -rw-rw-r--. 1 diana diana 6 Nov 26 16:31 hello.txt
 
 $ ln hello.txt hardlink.txt
-
 $ ln -s hello.txt symlink.txt
 
 $ ls -la hello.txt 

@@ -481,11 +481,16 @@ $ ls -la hello.txt
 
 $ ln hello.txt hardlink.txt
 
+$ ln -s hello.txt symlink.txt
+
 $ ls -la hello.txt 
 -rw-rw-r--. 2 diana diana 6 Nov 26 16:31 hello.txt
 
 $ ls -la hardlink.txt 
 -rw-rw-r--. 2 diana diana 6 Nov 26 16:31 hardlink.txt
+
+$ ls -la symlink.txt 
+lrwxrwxrwx. 1 diana diana 9 Nov 26 17:09 symlink.txt -> hello.txt
 ```
 
 - TODO:

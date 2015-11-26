@@ -458,6 +458,25 @@ $ timedatectl list-timezones
 # systemctl restart chronyd
 ```
 
+- Mounting:
+
+```
+# blkid
+/dev/vda1: UUID="11111111-2222-3333-444444444" TYPE="xfs"
+
+# mount /dev/vda1 /mnt/mydata
+    - or -
+# mount UUID="11111111-2222-3333-444444444" /mnt/mydata
+
+# lsof /mnt/mydata
+# umount /mnt/mydata
+```
+
+- Links:
+
+```
+```
+
 - TODO:
     - subscription manager?
     - yum grouplist/groupsinfo/groupinstall?

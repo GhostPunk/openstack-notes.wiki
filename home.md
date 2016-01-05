@@ -14,6 +14,7 @@
   * Patch - [Remove non-unicode bind param warnings](https://review.openstack.org/#/c/240667/)
   * Patch - [Remove boto deprecation warnings in the unit tests](https://review.openstack.org/#/c/263524/)
   * Create [linux exam study notes](linux) (work in progress)
+  * Systems Administration II - Chapters 7, 8, 9, 10
 
 * Week of November 23, 2015
   * Maternity Leave

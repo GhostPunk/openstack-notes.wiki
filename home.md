@@ -8,6 +8,14 @@
 
 # OpenStack Journal
 
+* Week of January 4, 2016
+  * Maternity Leave
+  * Cull unit test warnings again
+  * Patch - [Remove non-unicode bind param warnings](https://review.openstack.org/#/c/240667/)
+  * Create [linux exam study notes](linux) (work in progress)
+
+...
+
 * Week of November 23, 2015
   * Maternity Leave
   * Start contributing to SQLAlchemy again

@@ -12,6 +12,7 @@
   * Maternity Leave
   * Cull unit test warnings again
   * Patch - [Remove non-unicode bind param warnings](https://review.openstack.org/#/c/240667/)
+  * Patch - [Remove boto deprecation warnings in the unit tests](https://review.openstack.org/#/c/263524/)
   * Create [linux exam study notes](linux) (work in progress)
 
 * Week of November 23, 2015

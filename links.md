@@ -10,3 +10,12 @@
 - [Contribution to nova for the last 60 days](http://stackalytics.com/report/contribution/nova/60)
 - [Contribution to nova for the last 90 days](http://stackalytics.com/report/contribution/nova/90)
 - [Contribution to nova for the last 180 days](http://stackalytics.com/report/contribution/nova/180)
+
+# Quick Paste
+
+```
+Git commit messages should start with a short 50 character or less summary on a single line (without a period). Subsequent lines should be wrapped at 72 characters.
+
+http://docs.openstack.org/infra/manual/developers.html#committing-a-change
+https://wiki.openstack.org/wiki/GitCommitMessages
+```

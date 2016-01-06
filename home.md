@@ -15,7 +15,7 @@
   * Patch - [Remove boto deprecation warnings in the unit tests](https://review.openstack.org/#/c/263524/)
   * Create [linux exam study notes](linux) (work in progress)
   * Systems Administration II - Chapters 7, 8, 9, 10
-  * TODO: work on removing mox from nova (see: [stub_out](https://review.openstack.org/#/c/259096/)
+  * TODO: work on removing mox from nova (see: [stub_out](https://review.openstack.org/#/c/259096/))
 
 * Week of November 23, 2015
   * Maternity Leave

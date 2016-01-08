@@ -15,7 +15,8 @@
   * Patch - [Remove boto deprecation warnings in the unit tests](https://review.openstack.org/#/c/263524/)
   * Create [linux exam study notes](linux) (work in progress)
   * Systems Administration II - Chapters 7, 8, 9, 10
-  * Patch - [Replace stubs.Set with stub_out](https://review.openstack.org/#/c/264297/) (see: [stub_out](https://review.openstack.org/#/c/259096/))
+  * Patch - [Replace stubs.Set with stub_out (functional tests)](https://review.openstack.org/#/c/264297/)
+  * Patch - [Replace stubs.Set with stub_out (fakes)](https://review.openstack.org/#/c/265082/)
 
 * Week of November 23, 2015
   * Maternity Leave

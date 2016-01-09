@@ -13,11 +13,11 @@
   * Cull [unit test warnings](http://paste.openstack.org/show/482999/) again
   * Patch - [Remove non-unicode bind param warnings](https://review.openstack.org/#/c/240667/)
   * Patch - [Remove boto deprecation warnings in the unit tests](https://review.openstack.org/#/c/263524/)
-  * Create [linux exam study notes](linux) (work in progress)
-  * Systems Administration II - Chapters 7, 8, 9, 10
   * Patch - [Replace stubs.Set with stub_out (functional tests)](https://review.openstack.org/#/c/264297/)
   * Patch - [Replace stubs.Set with stub_out (fakes)](https://review.openstack.org/#/c/265082/)
   * Bug #1532340 - [No such file or directory: '/proc/self/mounts'](https://bugs.launchpad.net/nova/+bug/1532340)
+  * Create [linux exam study notes](linux) (work in progress)
+  * Systems Administration II - Chapters 7, 8
 
 * Week of November 23, 2015
   * Maternity Leave

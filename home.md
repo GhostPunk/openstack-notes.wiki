@@ -17,6 +17,7 @@
   * Systems Administration II - Chapters 7, 8, 9, 10
   * Patch - [Replace stubs.Set with stub_out (functional tests)](https://review.openstack.org/#/c/264297/)
   * Patch - [Replace stubs.Set with stub_out (fakes)](https://review.openstack.org/#/c/265082/)
+  * Bug #1532340 - [No such file or directory: '/proc/self/mounts'](https://bugs.launchpad.net/nova/+bug/1532340)
 
 * Week of November 23, 2015
   * Maternity Leave

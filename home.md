@@ -29,7 +29,7 @@
 
 * Week of November 23, 2015
   * Maternity Leave
-  * Start contributing to SQLAlchemy again
+  * Try to start contributing to SQLAlchemy again
   * SQLAlchemy Bug #2694 - [add autoescape option to startswith, endswith, and contains](https://github.com/zzzeek/sqlalchemy/pull/207)
   * SQLAlchemy Bug #3573 - [Postgres: Do not prefix table with schema in: "FOR UPDATE OF \<table\>"](https://github.com/zzzeek/sqlalchemy/pull/216)
   * Create [linux exam study notes](linux) (work in progress) & study

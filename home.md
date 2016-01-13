@@ -14,7 +14,7 @@
   * Patch - [Replace stubs.Set with stub_out (fakes)](https://review.openstack.org/#/c/265082/)
   * Bug #1532340 - [No such file or directory: '/proc/self/mounts'](https://bugs.launchpad.net/nova/+bug/1532340)
   * Create [linux exam study notes](linux) (work in progress) & study
-  * Systems Administration II - Chapters 8
+  * Systems Administration II - Chapter 8
 
 * Week of January 4, 2016
   * Maternity Leave
@@ -25,7 +25,7 @@
   * Patch - [Replace stubs.Set with stub_out (fakes)](https://review.openstack.org/#/c/265082/)
   * Bug #1532340 - [No such file or directory: '/proc/self/mounts'](https://bugs.launchpad.net/nova/+bug/1532340)
   * Create [linux exam study notes](linux) (work in progress) & study
-  * Systems Administration II - Chapters 7
+  * Systems Administration II - Chapter 7
 
 * Week of November 23, 2015
   * Maternity Leave

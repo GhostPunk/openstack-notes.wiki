@@ -8,6 +8,14 @@
 
 # OpenStack Journal
 
+* Week of January 11, 2016
+  * Maternity Leave
+  * Patch - [Replace stubs.Set with stub_out (functional tests)](https://review.openstack.org/#/c/264297/)
+  * Patch - [Replace stubs.Set with stub_out (fakes)](https://review.openstack.org/#/c/265082/)
+  * Bug #1532340 - [No such file or directory: '/proc/self/mounts'](https://bugs.launchpad.net/nova/+bug/1532340)
+  * Create [linux exam study notes](linux) (work in progress) & study
+  * Systems Administration II - Chapters 8
+
 * Week of January 4, 2016
   * Maternity Leave
   * Cull [unit test warnings](http://paste.openstack.org/show/482999/) again
@@ -16,15 +24,15 @@
   * Patch - [Replace stubs.Set with stub_out (functional tests)](https://review.openstack.org/#/c/264297/)
   * Patch - [Replace stubs.Set with stub_out (fakes)](https://review.openstack.org/#/c/265082/)
   * Bug #1532340 - [No such file or directory: '/proc/self/mounts'](https://bugs.launchpad.net/nova/+bug/1532340)
-  * Create [linux exam study notes](linux) (work in progress)
-  * Systems Administration II - Chapters 7, 8
+  * Create [linux exam study notes](linux) (work in progress) & study
+  * Systems Administration II - Chapters 7
 
 * Week of November 23, 2015
   * Maternity Leave
   * Start contributing to SQLAlchemy again
   * SQLAlchemy Bug #2694 - [add autoescape option to startswith, endswith, and contains](https://github.com/zzzeek/sqlalchemy/pull/207)
   * SQLAlchemy Bug #3573 - [Postgres: Do not prefix table with schema in: "FOR UPDATE OF \<table\>"](https://github.com/zzzeek/sqlalchemy/pull/216)
-  * Create [linux exam study notes](linux) (work in progress)
+  * Create [linux exam study notes](linux) (work in progress) & study
 
 * Week of November 16, 2015
   * Maternity Leave
@@ -32,7 +40,7 @@
   * Bug #1514863 - [Scheduler driver should use Service object](https://bugs.launchpad.net/nova/+bug/1514863)
   * Patch - [Remove IN-predicate warnings](https://review.openstack.org/#/c/240638/)
   * Bug #1479056 - [Fix usage of deprecated methods from oslo.utils.timeutils](https://bugs.launchpad.net/nova/+bug/1479056)
-  * Create [linux exam study notes](linux) (work in progress)
+  * Create [linux exam study notes](linux) (work in progress) & study
 
 * Week of November 9, 2015
   * Shadowing database related downstream issues
@@ -44,7 +52,6 @@
     
 * Week of November 2, 2015
   * Create [linux exam study notes](linux) (work in progress)
-  * Systems Administration II - Chapters 7, 8, 9
   * 3rd quarter goals
   * Updated Stackalytics [company affiliation](https://review.openstack.org/#/c/241245/)
   * Bug #1510234 - [Heartbeats stop when time is changed](https://bugs.launchpad.net/oslo.service/+bug/1510234)

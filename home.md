@@ -15,6 +15,8 @@
   * Patch - [Replace stubs.Set with stub_out (db)](https://review.openstack.org/#/c/267897/)
   * Patch - [Replace stubs.Set with stub_out (os)](https://review.openstack.org/#/c/267921/)
   * Patch - [Replace stubs.Set with stub_out (utils)](https://review.openstack.org/#/c/267950/)
+  * Patch - [Replace stubs.Set with stub_out (api)](https://review.openstack.org/#/c/268300/)
+  * Patch - [Replace stubs.Set with stub_out (compute api)](https://review.openstack.org/#/c/268591/)
   * Bug #1532340 - [No such file or directory: '/proc/self/mounts'](https://bugs.launchpad.net/nova/+bug/1532340)
   * Create [linux exam study notes](linux) (work in progress) & study
   * Systems Administration II - Chapter 8

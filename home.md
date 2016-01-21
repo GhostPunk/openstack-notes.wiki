@@ -10,6 +10,11 @@
 
 * Week of January 11, 2016
   * Maternity Leave
+  * Patch - [Stop using mox (scheduler)](https://review.openstack.org/#/c/268873/)
+  * Review other [mox -> mock patches](https://review.openstack.org/#/q/project:openstack/nova+branch:master+topic:bp/remove-mox)
+
+* Week of January 11, 2016
+  * Maternity Leave
   * Patch - [Replace stubs.Set with stub_out (functional tests)](https://review.openstack.org/#/c/264297/)
   * Patch - [Replace stubs.Set with stub_out (fakes)](https://review.openstack.org/#/c/265082/)
   * Patch - [Replace stubs.Set with stub_out (db)](https://review.openstack.org/#/c/267897/)

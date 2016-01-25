@@ -8,7 +8,11 @@
 
 # OpenStack Journal
 
-* Week of January 11, 2016
+* Week of January 25, 2016
+  * Maternity Leave
+  * Review other ["Remove mox patches"]
+
+* Week of January 18, 2016
   * Maternity Leave
   * Patch - [Stop using mox (scheduler)](https://review.openstack.org/#/c/268873/)
   * Review other ["Remove mox patches"](https://review.openstack.org/#/q/project:openstack/nova+branch:master+topic:bp/remove-mox)

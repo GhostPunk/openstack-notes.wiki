@@ -13,6 +13,8 @@
   * Patch - [Stop using mox (scheduler)](https://review.openstack.org/#/c/268873/)
   * Review other ["Remove mox patches"](https://review.openstack.org/#/q/project:openstack/nova+branch:master+topic:bp/remove-mox)
   * Bug #1537450 - [[gate] functional job fails with TypeError: an integer is required (eventlet)](https://bugs.launchpad.net/nova/+bug/1537450)
+  * Patch - [Enable pep8 rule E121](https://review.openstack.org/#/c/271878/)
+  * Patch - [Enable pep8 rule E251](https://review.openstack.org/#/c/271904/)
 
 * Week of January 11, 2016
   * Maternity Leave

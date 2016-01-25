@@ -10,7 +10,7 @@
 
 * Week of January 25, 2016
   * Maternity Leave
-  * Review other ["Remove mox patches"]
+  * Review other ["Remove mox patches"](https://review.openstack.org/#/q/project:openstack/nova+branch:master+topic:bp/remove-mox)
 
 * Week of January 18, 2016
   * Maternity Leave

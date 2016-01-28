@@ -10,7 +10,7 @@
 
 * Week of January 25, 2016
   * Maternity Leave
-  * Find something else to do ;)
+  * SQLAlchemy Bug #3629 - [SQLite reflection does not preserve primary key constraint names](https://github.com/zzzeek/sqlalchemy/pull/230)
 
 * Week of January 18, 2016
   * Maternity Leave

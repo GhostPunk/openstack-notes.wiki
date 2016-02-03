@@ -14,7 +14,7 @@
   * Bug #1533859 - [There should be a DB API test that ensures no new tables have soft-delete columns](https://bugs.launchpad.net/nova/+bug/1533859)
   * Start looking into the [top 100 slow tests](http://paste.openstack.org/show/485806/)
   * Patch babysitting (rebasing, answering code reviews, etc)
-  * Review & learn from other patches
+  * Review & learn from [other patches](https://review.openstack.org/#/q/project:openstack/nova)
 
 * Week of January 25, 2016
   * Maternity Leave

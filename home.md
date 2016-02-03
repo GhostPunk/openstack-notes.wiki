@@ -12,12 +12,14 @@
   * Maternity Leave
   * Patch - [Stop using mox (scheduler)](https://review.openstack.org/#/c/268873/)
   * Bug #1533859 - [There should be a DB API test that ensures no new tables have soft-delete columns](https://bugs.launchpad.net/nova/+bug/1533859)
+  * Start looking into the [top 100 slow tests](http://paste.openstack.org/show/485806/)
+  * Patch babysitting (rebasing, answering code reviews, etc)
   * Review & learn from other patches
 
 * Week of January 25, 2016
   * Maternity Leave
   * SQLAlchemy Bug #3629 - [SQLite reflection does not preserve primary key constraint names](https://github.com/zzzeek/sqlalchemy/pull/230)
-  # Patch babysitting (rebasing, answering code reviews, etc)
+  * Patch babysitting (rebasing, answering code reviews, etc)
 
 * Week of January 18, 2016
   * Maternity Leave

@@ -13,6 +13,7 @@
   * Patch - [Stop using mox (scheduler)](https://review.openstack.org/#/c/268873/)
   * Patch - [Database not needed for RPC serializer test classes](https://review.openstack.org/#/c/275981/)
   * Patch - [Database not needed for test class: PciGetInstanceDevs](https://review.openstack.org/#/c/275945/)
+  * Patch - [Database not needed for test class: ConsoleAPITestCase](https://review.openstack.org/#/c/276001/)
   * Bug #1533859 - [There should be a DB API test that ensures no new tables have soft-delete columns](https://bugs.launchpad.net/nova/+bug/1533859)
   * Start looking into the [top 100 slow tests](http://paste.openstack.org/show/485806/)
   * Audit tests that [hit the database](http://paste.openstack.org/show/485895/)

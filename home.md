@@ -19,7 +19,7 @@
   * Patch - [Database not needed for most nova manage tests](https://review.openstack.org/#/c/276064/)
   * Patch - [Database not needed for most cells messaging tests](https://review.openstack.org/#/c/276355/)
   * Bug #1533859 - [There should be a DB API test that ensures no new tables have soft-delete columns](https://bugs.launchpad.net/nova/+bug/1533859)
-  * Start looking into the [top 100 slow tests](http://paste.openstack.org/show/485806/)
+  * Start looking into the [top 100 slow tests](http://paste.openstack.org/show/485806/) ([proflie](http://paste.openstack.org/show/486026/))
   * Audit tests that [hit the database](http://paste.openstack.org/show/485895/)
   * Patch babysitting (rebasing, answering code reviews, etc)
   * Review & learn from [other patches](https://review.openstack.org/#/q/project:openstack/nova)

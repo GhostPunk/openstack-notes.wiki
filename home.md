@@ -8,7 +8,7 @@
 
 # OpenStack Journal
 
-* Week of February 1, 2016
+* Week of February 8, 2016
   * Maternity Leave
   * Patch - [Top 100 slow tests: api.openstack.compute.test_versions](https://review.openstack.org/#/c/277204/)
   * Patch - [Top 100 slow tests: api.openstack.compute.test_volumes](https://review.openstack.org/#/c/277205/)

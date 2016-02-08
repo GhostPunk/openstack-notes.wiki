@@ -10,6 +10,15 @@
 
 * Week of February 1, 2016
   * Maternity Leave
+  * Patch - [Top 100 slow tests: api.openstack.compute.test_versions](https://review.openstack.org/#/c/277204/)
+  * Patch - [Top 100 slow tests: api.openstack.compute.test_volumes](https://review.openstack.org/#/c/277205/)
+  * Patch - [Top 100 slow tests: api.openstack.compute.test_api](https://review.openstack.org/#/c/277208/)
+  * Patch - [Top 100 slow tests: api.openstack.compute.test_image_size](https://review.openstack.org/#/c/277210/)
+  * Patch - [Top 100 slow tests: legacy_v2.test_servers](https://review.openstack.org/#/c/277211/)
+  * Patch - [Top 100 slow tests: api.openstack.compute.test_flavor*](https://review.openstack.org/#/c/277213/)
+
+* Week of February 1, 2016
+  * Maternity Leave
   * Patch - [Stop using mox (scheduler)](https://review.openstack.org/#/c/268873/)
   * Patch - [Database not needed for test class: PciGetInstanceDevs](https://review.openstack.org/#/c/275945/)
   * Patch - [Database not needed for test class: ConsoleAPITestCase](https://review.openstack.org/#/c/276001/)

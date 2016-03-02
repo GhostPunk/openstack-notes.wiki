@@ -8,6 +8,17 @@
 
 # OpenStack Journal
 
+* Week of February 29, 2016
+  * Maternity Leave
+  * Bug #1510234 - [Heartbeats stop when time is changed](https://bugs.launchpad.net/oslo.service/+bug/1510234)
+  * Review/testing - [Fix Heartbeats stop when time is changed](https://review.openstack.org/#/c/286838/7)
+  * Edit OpenStack Python 3 porting blog post
+
+* Week of February 15, 2016
+  * Maternity Leave
+  * Patch - [rpc.init() is being called twice per test](https://review.openstack.org/#/c/280093/)
+  * Patch - [WIP: Skip fixtures that need config (where possible)](https://review.openstack.org/#/c/281442/)
+
 * Week of February 8, 2016
   * Maternity Leave
   * Patch - [Top 100 slow tests: api.openstack.compute.test_versions](https://review.openstack.org/#/c/277204/)

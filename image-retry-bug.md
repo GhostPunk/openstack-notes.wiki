@@ -1,0 +1,1 @@
+* https://github.com/openstack/nova/blob/master/nova/image/glance.py

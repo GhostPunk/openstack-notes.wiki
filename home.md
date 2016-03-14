@@ -8,6 +8,9 @@
 
 # OpenStack Journal
 
+* Week of Mach 14, 2016
+  * Back to work!
+
 * Week of February 29, 2016
   * Maternity Leave
   * Bug #1510234 - [Heartbeats stop when time is changed](https://bugs.launchpad.net/oslo.service/+bug/1510234)

@@ -1,1 +1,2 @@
+* https://bugzilla.redhat.com/show_bug.cgi?id=1313254
 * https://github.com/openstack/nova/blob/master/nova/image/glance.py

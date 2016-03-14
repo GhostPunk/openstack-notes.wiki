@@ -10,6 +10,7 @@
 
 * Week of Mach 14, 2016
   * Back to work!
+  * Red Hat Bug #1313254 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1313254)
 
 * Week of February 29, 2016
   * Maternity Leave

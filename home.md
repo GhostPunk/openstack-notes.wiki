@@ -12,6 +12,7 @@
   * Back to work!
   * [Red Hat Bug #1313254](https://bugzilla.redhat.com/show_bug.cgi?id=1313254) - no retry when using 'nova image-list' on next configured glance api_servers endpoint - [notes](image-retry-bug)
   * Hit - [pip install fails when using constraints on keystone](https://bugs.launchpad.net/devstack/+bug/1542545)
+  * Bug #1557584 - [Broken retry mechanism for 'nova image-list'](https://bugs.launchpad.net/nova/+bug/1557584)
 
 * Week of February 29, 2016
   * Maternity Leave

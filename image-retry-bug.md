@@ -4,6 +4,7 @@
 * This is returning a generator, so it will never raise an exception causing it to retry:
   * https://github.com/openstack/nova/blob/83261f3106a8bdde38d258a74da777add4956290/nova/image/glance.py#L249
   * https://github.com/openstack/python-glanceclient/blob/d59e341a4cd99a8488d5cf41052d9b218379ac87/glanceclient/v1/images.py#L268
+* Related? https://bugs.launchpad.net/openstack-ansible/+bug/1468393
 * The faulty logic is essentially the following (which just prints a generator & never retries):
 ```
 def call(exception):

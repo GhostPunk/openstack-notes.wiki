@@ -2,6 +2,7 @@
 
 - [Developer’s Guide](http://docs.openstack.org/infra/manual/developers.html)
 - [OpenStack APIs](http://developer.openstack.org/api-guide/quick-start/api-quick-start.html)
+- [Nova Priorities - Mitaka](https://etherpad.openstack.org/p/mitaka-nova-priorities-tracking)
 
 # Nova Reports
 

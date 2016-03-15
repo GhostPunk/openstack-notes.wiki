@@ -45,3 +45,25 @@ print images
 retrying...
 [1, 2, 3]
 ```
+* The DevStack config I used to manually test this:
+
+```
+$ cat local.conf 
+[[local|localrc]]
+DEST=/opt/stack/
+LOGDIR=$DEST/logs
+LOGFILE=$LOGDIR/stack.sh.log
+RABBIT_PASSWORD=123456
+MYSQL_PASSWORD=123456
+SERVICE_TOKEN=123456
+SERVICE_PASSWORD=123456
+ADMIN_PASSWORD=123456
+DATABASE_QUERY_LOGGING=True
+
+[[post-config|$NOVA_CONF]]
+[database]
+connection_debug=50
+[glance]
+api_servers=http://192.168.122.30:9292/v1,http://192.168.122.31:9292/v1
+num_retries = 5
+```

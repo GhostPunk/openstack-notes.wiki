@@ -24,3 +24,24 @@ print images
 ```
 <generator object call at 0x10a04e050>
 ```
+* The goal is something more like this:
+```
+def call(exception):
+    for x in [1, 2, 3]:
+        if exception:
+            raise Exception("BOOM!")
+        yield x
+
+try:
+   images = list(call(exception=True))
+except:
+   print 'retrying...'
+   images = list(call(exception=False))
+
+print images
+```
+
+```
+retrying...
+[1, 2, 3]
+```

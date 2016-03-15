@@ -4,3 +4,24 @@
 * This is returning a generator, so it will never raise an exception causing it to retry:
   * https://github.com/openstack/nova/blob/83261f3106a8bdde38d258a74da777add4956290/nova/image/glance.py#L249
   * https://github.com/openstack/python-glanceclient/blob/d59e341a4cd99a8488d5cf41052d9b218379ac87/glanceclient/v1/images.py#L268
+* The faulty logic is essentially:
+    ```
+def call(exception):
+    for x in [1, 2, 3]:
+        if exception:
+            raise Exception("BOOM!")
+        yield x
+
+try:
+   images = call(exception=True)
+except:
+   print 'retrying...'
+   images = call(exception=False)
+
+print images
+```
+
+
+```
+<generator object call at 0x10a04e050>
+```

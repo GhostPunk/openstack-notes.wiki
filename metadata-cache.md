@@ -32,3 +32,20 @@ Coverage for nova/api/metadata/password.py : 90%
 Coverage for nova/api/metadata/vendordata_json.py : 58%
 Coverage for nova/api/openstack/compute/image_metadata.py : 92%
     ```
+* Play with the metadata service on devstack for the first time:
+
+    ```
+$ curl http://0.0.0.0:8775
+1.0
+2007-01-19
+2007-03-01
+2007-08-29
+2007-10-10
+2007-12-15
+2008-02-01
+2008-09-01
+2009-04-04
+
+
+
+    ``` 

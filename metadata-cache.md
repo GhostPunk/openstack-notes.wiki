@@ -13,3 +13,5 @@
   * Bug #1549814 - [Metadata caching is fundamentally broken](https://bugs.launchpad.net/nova/+bug/1549814)
   * Patch - [Don't use memcached for caching metadata for now](https://review.openstack.org/285530)
   * Patch - [Avoid parallel DB queries of identical metadata](https://review.openstack.org/#/c/285562/)
+  * Commit - [Avoid lazy-loads in metadata requests](https://github.com/openstack/nova/commit/3a761270581d1ac61a3b4669c130d211f1ad5a17#diff-969229657f01b56c336e01497df732d7R1226)
+  * Commit - [Replace conductor get_ec2_ids() with new Instance.ec2_ids attribute](https://github.com/openstack/nova/commit/cc41015d463e11ac11bbaaac0b5c441329dc5f0b#diff-567f52edc17aff6c473d69c341a4cb0cR513)

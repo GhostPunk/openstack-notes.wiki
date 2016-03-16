@@ -21,3 +21,13 @@
 
 * What is config-drive?
   > You can configure OpenStack to write metadata to a special configuration drive that attaches to the instance when it boots. The instance can mount this drive and read files from it to get information that is normally available through the metadata service. http://docs.openstack.org/user-guide/cli_config_drive.html
+
+* What is the metadata test coverage like at the moment?
+    ```
+Coverage for nova/api/metadata/__init__.py : 100%
+Coverage for nova/api/metadata/base.py : 90%
+Coverage for nova/api/metadata/handler.py : 88%
+Coverage for nova/api/metadata/password.py : 90%
+Coverage for nova/api/metadata/vendordata_json.py : 58%
+Coverage for nova/api/openstack/compute/image_metadata.py : 92%
+    ```

@@ -68,3 +68,6 @@ connection_debug=50
 api_servers=http://192.168.122.30:9292/v1,http://192.168.122.31:9292/v1
 num_retries = 5
 ```
+* Resulting links:
+  * Issue: https://bugs.launchpad.net/nova/+bug/1557584
+  * Patch: https://review.openstack.org/#/c/293127/

@@ -98,10 +98,12 @@ Coverage for nova/api/openstack/compute/image_metadata.py : 92%
 cirros@10.0.0.2's password: 
 $ curl http://169.254.169.254/openstack/2012-08-10/meta_data.json
 {
-  "availability_zone": "nova",
-  "hostname": "instance-1.novalocal",
-  "launch_index": 0,
-  "uuid": "5a7ad0e0-c43c-4973-9d45-db7d734b31ee",
+  "random_seed": "pilKA8+oQBELT8E/bGz0JZgd8TXcirypbSURplefnVPr8wm2mA4uB0VxCike9/XS8GNkUgnxOV6XafBq4Gauqep7tVVkyC+H1Mv52j0PuzML4TJlA5ZAcv7HHvmv/LEE8/9z2miza8g4TN9uFcv1Db47efQefzj2DGrnCA8y+WXSMj3TM0edwPXezP1kgB2wcY6FwLrHZT55+geCKiTjepvy810J5hWy0b9MOZrIu0T31ZtdGHK3/mqmpwVDkbfu8YBJcq0uJhF4KFGjo61PpKY1rIqB0CISXiPC56aApq6WDenM2OPrvVLIgCz0chIxjTIEpIUpLX+yid7MI4I2a021ztoA9QkpMMQOhU3kM5fyomdc4vBTrD1LKoLz9viCRSsdEdqsyv2UqtJwCrGSO60pOv8iVa0qWGvOwY65CD2ifOGHSISsvJkAfZtA6JszGKnlrU+1sWI3TLB3ecg84Qbc/Jc1XGwvLVXZR+wWjUQKxhb3sHTvIeObGWEWOS5M83CrxFK54c4pHGmh5OpMVNgTBozENkHBKoG0SzPRbpC+Z6acqemhyhW0+WlLrFRXjfki9LTE+L/KRZzQLIhCJvYrT0BdtIeKa653ctUShjJr9rPxLyex2SdM5l0Aar8hFE6X1KyaXRn9wTeq+mL7IqMdM/s+2S5Qcnyj8oBO4Mw=", 
+  "uuid": "5a7ad0e0-c43c-4973-9d45-db7d734b31ee", 
+  "availability_zone": "nova", 
+  "hostname": "instance-1.novalocal",   
+  "launch_index": 0, 
+  "project_id": "3331f97515194082ab1b17a106a14846", 
   "name": "instance-1"
 }
     ```

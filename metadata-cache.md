@@ -91,7 +91,7 @@ Coverage for nova/api/openstack/compute/image_metadata.py : 92%
 | user_id                              | 9fc7088873c24cb3befb20aaf95e7b53                               |
 +--------------------------------------+----------------------------------------------------------------+
     ```
-  - ssh to instance and query the metadata:
+  - ssh to the instance and query the metadata:
 
     ```
 [diana@localhost devstack]$ ssh cirros@10.0.0.2

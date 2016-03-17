@@ -109,7 +109,7 @@ $ curl http://169.254.169.254/openstack/latest/meta_data.json
 }
     ```
 
-* Queries:
+  - Queries:
 
    ```
 2016-03-17 13:41:38.419 DEBUG nova.metadata.wsgi.server [req-f6772642-278f-4a32-9776-6f74fd5011f7 None None] (4796) accepted ('10.0.0.2', 49210) from (pid=4796) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:867

@@ -35,6 +35,16 @@ Coverage for nova/api/openstack/compute/image_metadata.py : 92%
 * Play with the metadata service on devstack for the first time:
 
     ```
+[diana@localhost devstack]$ cat local.conf 
+
+...
+
+[[post-config|$NOVA_CONF]]
+[DEFAULT]
+enabled_apis=metadata
+    ```
+
+    ```
 $ curl http://0.0.0.0:8775
 1.0
 2007-01-19

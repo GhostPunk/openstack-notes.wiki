@@ -153,4 +153,4 @@ Using cached metadata for 10.0.0.2 from (pid=4797) get_metadata_by_remote_addres
 
   - A metadata call takes between 0.04s and 0.08s, for cache hits and misses
 
-* Now play with the metadata service on devstack (liberty). Is it slower?
+* Now play with the metadata service on devstack (liberty).

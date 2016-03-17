@@ -36,7 +36,7 @@ Coverage for nova/api/openstack/compute/image_metadata.py : 92%
   - http://blog.oddbit.com/2014/01/14/direct-access-to-nova-metadata/
   - http://www.saltycrane.com/blog/2008/01/how-to-scroll-in-gnu-screen/
 
-* Play with the metadata service on devstack for the first time:
+* Play with the metadata service on devstack (master) for the first time:
   - No need to do anything to devstack, the metadata API is enabled by default
   - Create an instance:
 
@@ -152,3 +152,5 @@ Using cached metadata for 10.0.0.2 from (pid=4797) get_metadata_by_remote_addres
       - https://github.com/openstack/nova/blob/3ad46e3c7888f533745d4ba71fd3d4095d24e242/nova/api/metadata/handler.py#L85
 
   - A metadata call takes between 0.04s and 0.08s, for cache hits and misses
+
+* Now play with the metadata service on devstack (liberty). Is it slower?

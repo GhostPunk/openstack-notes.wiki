@@ -43,5 +43,11 @@ Coverage for nova/api/openstack/compute/image_metadata.py : 92%
 [diana@localhost devstack]$ ssh cirros@10.0.0.2
 cirros@10.0.0.2's password: 
 $ curl http://169.254.169.254/openstack/2012-08-10/meta_data.json
-{"availability_zone": "nova", "hostname": "instance-1.novalocal", "launch_index": 0, "uuid": "5a7ad0e0-c43c-4973-9d45-db7d734b31ee", "name": "instance-1"}
+{
+  "availability_zone": "nova",
+  "hostname": "instance-1.novalocal",
+  "launch_index": 0,
+  "uuid": "5a7ad0e0-c43c-4973-9d45-db7d734b31ee",
+  "name": "instance-1"
+}
     ```

@@ -38,6 +38,7 @@ Coverage for nova/api/openstack/compute/image_metadata.py : 92%
 * Play with the metadata service on devstack for the first time:
   - No need to do anything to devstack, the metadata API is enabled by default
   - Create an instance
+  - ssh to instance and query the metadata:
 
     ```
 [diana@localhost devstack]$ ssh cirros@10.0.0.2

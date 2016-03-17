@@ -37,7 +37,60 @@ Coverage for nova/api/openstack/compute/image_metadata.py : 92%
 
 * Play with the metadata service on devstack for the first time:
   - No need to do anything to devstack, the metadata API is enabled by default
-  - Create an instance
+  - Create an instance:
+
+    ```
+[diana@localhost devstack]$ nova list
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| ID                                   | Name       | Status | Task State | Power State | Networks         |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| 5a7ad0e0-c43c-4973-9d45-db7d734b31ee | instance-1 | ACTIVE | -          | Running     | private=10.0.0.2 |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+[diana@localhost devstack]$ nova show 5a7ad0e0-c43c-4973-9d45-db7d734b31ee
++--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                           |
+| OS-EXT-AZ:availability_zone          | nova                                                           |
+| OS-EXT-SRV-ATTR:host                 | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:hostname             | instance-1                                                     |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000001                                              |
+| OS-EXT-SRV-ATTR:kernel_id            | 2d00f4e0-7d63-4ef5-b8bc-b53309c57168                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 833d02c4-257f-4bcc-93ef-f1253ea9248a                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-if7nrs04                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                       |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 1                                                              |
+| OS-EXT-STS:task_state                | -                                                              |
+| OS-EXT-STS:vm_state                  | active                                                         |
+| OS-SRV-USG:launched_at               | 2016-03-17T15:56:59.000000                                     |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| config_drive                         | True                                                           |
+| created                              | 2016-03-17T15:56:26Z                                           |
+| description                          | instance-1                                                     |
+| flavor                               | m1.nano (42)                                                   |
+| hostId                               | 9413437868d0fceb8830a22725926417b3e0a9f8136ecabbd0a463ad       |
+| host_status                          | UP                                                             |
+| id                                   | 5a7ad0e0-c43c-4973-9d45-db7d734b31ee                           |
+| image                                | cirros-0.3.4-x86_64-uec (3e6394eb-05a8-49f8-b97b-98431af17425) |
+| key_name                             | -                                                              |
+| locked                               | False                                                          |
+| metadata                             | {}                                                             |
+| name                                 | instance-1                                                     |
+| os-extended-volumes:volumes_attached | []                                                             |
+| private network                      | 10.0.0.2                                                       |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | ACTIVE                                                         |
+| tenant_id                            | 3331f97515194082ab1b17a106a14846                               |
+| updated                              | 2016-03-17T15:56:59Z                                           |
+| user_id                              | 9fc7088873c24cb3befb20aaf95e7b53                               |
++--------------------------------------+----------------------------------------------------------------+
+    ```
   - ssh to instance and query the metadata:
 
     ```

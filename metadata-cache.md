@@ -206,3 +206,23 @@ Using cached metadata for 10.0.0.2 from (pid=4797) get_metadata_by_remote_addres
 | user_id                              | 7fd9a53ef9034b68ae7745c47f8edc0b                               |
 +--------------------------------------+----------------------------------------------------------------+
     ```
+
+  - ssh to the instance and query the metadata:
+    ```
+[diana@localhost devstack]$ ssh cirros@10.0.0.2 
+The authenticity of host '10.0.0.2 (10.0.0.2)' can't be established.
+RSA key fingerprint is SHA256:sikFfTbcPx9hjeuY1yPy9tndee5nzVCUUjvcz36sutY.
+Are you sure you want to continue connecting (yes/no)? yes
+Warning: Permanently added '10.0.0.2' (RSA) to the list of known hosts.
+cirros@10.0.0.2's password: 
+$ curl http://169.254.169.254/openstack/latest/meta_data.json
+{
+  "random_seed": "ZOeXV4wSNym9/udq8l7wk2FAg1MZnX9Yafa43OsbsCdz6UyGY8pVtp0mjnco7ThzI7ACeZ1yD58bmL/KCKCI/GKrzxxHuRnGFQ268xdDTnZ5P/J/+oTOMPEXQQ0WPzy95YHLm7YPQuMIhM2kvKvwy5JyEUxcDzb/Az6+7/W7vLfUond2lVU6+RHKUJAm7PO674DGm2HgGONlqOruKjfIPlXeNH/p8iD6jnzkFGj2BysqHKMgdpsNoAlhi99wwUy7IsGie6YRMrYI0WT1Nf2xSSa4D0huRJbirCtXh3CmUXxBm2Qy8JqiGVlN38pmiw4pbnA3AW/i5/7T4nCwlpb8Fnc08JPUYdj4h4vS+8Bd4Fi26cW+fZPUcuPEhduWGyoyx1wFhLRY9vn5iNpw35nWb+MQShT/PUBmsudQrkiFOhirXJxbf02m2wiNxjcIdjVuegrz/Zjj7I/IhdMcqF+P8bcqHz2uvWVF91PYFsPUw0gXqykDpHsK7qBR3kCawvdnngDIOE44Pipw8L7qsIyvNBlQUllcxTS4v1UcssIRc8ivG2DpfSrVgEyZuU1KUOhyZzx/v0jiw0OEFxIGslW4vEM9Jk0kiRhEfoUNNPu/AYZaDLPOACZQSIE7juusuCsA0ihiiZKdrYUnx1CoyOnIan4kKxa41+I1Ugpbtu2Pt/w=", 
+  "uuid": "d1542f40-9b9a-41a1-ac5d-3ec277f9d984", 
+  "availability_zone": "nova", 
+  "hostname": "instance-2.novalocal",
+  "launch_index": 0,
+  "project_id": "a379783483154bc3b93932b70f04b07f",
+  "name": "instance-2"
+}
+    ```

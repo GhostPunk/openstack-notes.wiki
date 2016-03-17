@@ -142,7 +142,7 @@ WHERE block_device_mapping.deleted = %(deleted_1)s AND block_device_mapping.inst
 2016-03-17 13:41:38.518 INFO sqlalchemy.engine.base.Engine [req-c57a9037-23f4-418c-ab4b-ef387419b432 None None] ROLLBACK
 2016-03-17 13:41:38.525 INFO nova.metadata.wsgi.server [req-c57a9037-23f4-418c-ab4b-ef387419b432 None None] 10.0.0.2 "GET /openstack/latest/meta_data.json HTTP/1.1" status: 200 len: 1031 time: 0.0830131
    ```
-  - It does use the cache if you hit it before it expires:
+  - It does use the cache if you query it again before it expires. No additional database queries are executed for cache hits.
 
     ```
     2016-03-17 14:00:27.887 DEBUG nova.api.metadata.handler [-]

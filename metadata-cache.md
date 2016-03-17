@@ -329,7 +329,7 @@ WHERE instances.deleted = %s AND instances.uuid = %s
 2016-03-17 15:25:48.376 INFO nova.metadata.wsgi.server [req-73543503-eb28-4ece-805c-40f4b3c6436f None None] 10.0.0.2 "GET /openstack/latest/meta_data.json HTTP/1.1" status: 200 len: 1031 time: 0.3652151    
     ```
 
-  - Double check:
+  - 6 Queries:
     ```
 
 2016-03-17 15:52:13.269 DEBUG nova.metadata.wsgi.server [-] (19372) accepted ('10.0.0.2', 58100) from (pid=19372) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:826

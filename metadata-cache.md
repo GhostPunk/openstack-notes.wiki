@@ -34,6 +34,7 @@ Coverage for nova/api/openstack/compute/image_metadata.py : 92%
     ```
 * Misc Links:
   - http://blog.oddbit.com/2014/01/14/direct-access-to-nova-metadata/
+  - http://www.saltycrane.com/blog/2008/01/how-to-scroll-in-gnu-screen/
 
 * Play with the metadata service on devstack for the first time:
   - No need to do anything to devstack, the metadata API is enabled by default

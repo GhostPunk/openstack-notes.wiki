@@ -32,33 +32,15 @@ Coverage for nova/api/metadata/password.py : 90%
 Coverage for nova/api/metadata/vendordata_json.py : 58%
 Coverage for nova/api/openstack/compute/image_metadata.py : 92%
     ```
-* Debug devstack/metadata service
+* Links
   - http://blog.oddbit.com/2014/01/14/direct-access-to-nova-metadata/
 
 * Play with the metadata service on devstack for the first time:
-  
+  - No need to do anything to devstack, the metadata API is enabled by default
+  - Create an instance
     ```
-[diana@localhost devstack]$ cat local.conf 
-
-...
-
-[[post-config|$NOVA_CONF]]
-[DEFAULT]
-enabled_apis=metadata
+[diana@localhost devstack]$ ssh cirros@10.0.0.2
+cirros@10.0.0.2's password: 
+$ curl http://169.254.169.254/openstack/2012-08-10/meta_data.json
+{"availability_zone": "nova", "hostname": "instance-1.novalocal", "launch_index": 0, "uuid": "5a7ad0e0-c43c-4973-9d45-db7d734b31ee", "name": "instance-1"}
     ```
-
-    ```
-$ curl http://0.0.0.0:8775
-1.0
-2007-01-19
-2007-03-01
-2007-08-29
-2007-10-10
-2007-12-15
-2008-02-01
-2008-09-01
-2009-04-04
-
-
-
-    ``` 

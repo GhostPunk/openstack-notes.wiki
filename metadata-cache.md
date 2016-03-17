@@ -32,9 +32,11 @@ Coverage for nova/api/metadata/password.py : 90%
 Coverage for nova/api/metadata/vendordata_json.py : 58%
 Coverage for nova/api/openstack/compute/image_metadata.py : 92%
     ```
-* Play with the metadata service on devstack for the first time:
+* Debug devstack/metadata service
   - http://blog.oddbit.com/2014/01/14/direct-access-to-nova-metadata/
 
+* Play with the metadata service on devstack for the first time:
+  
     ```
 [diana@localhost devstack]$ cat local.conf 
 

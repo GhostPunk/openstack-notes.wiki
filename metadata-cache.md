@@ -109,7 +109,7 @@ $ curl http://169.254.169.254/openstack/latest/meta_data.json
 }
     ```
 
-  - Queries:
+  - 3 Queries:
 
     ```
 2016-03-17 13:41:38.419 DEBUG nova.metadata.wsgi.server [req-f6772642-278f-4a32-9776-6f74fd5011f7 None None] (4796) accepted ('10.0.0.2', 49210) from (pid=4796) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:867
@@ -223,7 +223,7 @@ $ curl http://169.254.169.254/openstack/latest/meta_data.json
 }
     ```
 
-  - Queries:
+  - 11 Queries:
     ```
 2016-03-17 15:25:48.001 DEBUG nova.metadata.wsgi.server [-] (19372) accepted ('10.0.0.2', 58041) from (pid=19372) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:826
 2016-03-17 15:25:48.015 DEBUG nova.utils [req-73543503-eb28-4ece-805c-40f4b3c6436f None None] Reloading cached file /etc/nova/policy.json from (pid=19372) read_cached_file /opt/stack/nova/nova/utils.py:1525

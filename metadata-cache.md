@@ -150,3 +150,5 @@ Using cached metadata for 10.0.0.2 from (pid=4797) get_metadata_by_remote_addres
 /opt/stack/nova/nova/api/metadata/handler.py:85
     ```
       - https://github.com/openstack/nova/blob/3ad46e3c7888f533745d4ba71fd3d4095d24e242/nova/api/metadata/handler.py#L85
+
+  - A metadata call takes between 0.04s and 0.08s, for cache hits and misses

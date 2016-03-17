@@ -154,3 +154,55 @@ Using cached metadata for 10.0.0.2 from (pid=4797) get_metadata_by_remote_addres
   - A metadata call takes between 0.04s and 0.08s, for cache hits and misses
 
 * Now play with the metadata service on devstack (liberty).
+
+  - Create an instance:
+
+    ```
+[diana@localhost devstack]$ nova list
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| ID                                   | Name       | Status | Task State | Power State | Networks         |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| d1542f40-9b9a-41a1-ac5d-3ec277f9d984 | instance-2 | ACTIVE | -          | Running     | private=10.0.0.2 |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+[diana@localhost devstack]$ nova show d1542f40-9b9a-41a1-ac5d-3ec277f9d984
++--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                           |
+| OS-EXT-AZ:availability_zone          | nova                                                           |
+| OS-EXT-SRV-ATTR:host                 | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:hostname             | instance-2                                                     |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000001                                              |
+| OS-EXT-SRV-ATTR:kernel_id            | dd252ba8-3242-4728-9c47-3429fb430bd1                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 8f4bca54-3fd4-4994-9aea-9286cbc1ec61                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-i419t9nu                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                       |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 1                                                              |
+| OS-EXT-STS:task_state                | -                                                              |
+| OS-EXT-STS:vm_state                  | active                                                         |
+| OS-SRV-USG:launched_at               | 2016-03-17T19:20:35.000000                                     |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| config_drive                         | True                                                           |
+| created                              | 2016-03-17T19:20:04Z                                           |
+| flavor                               | m1.nano (42)                                                   |
+| hostId                               | c9e6f8ee8ae28cc69cf0d1ee4d37a59fcec7d12e79cfad513c955ab6       |
+| id                                   | d1542f40-9b9a-41a1-ac5d-3ec277f9d984                           |
+| image                                | cirros-0.3.4-x86_64-uec (7dd2249f-52f2-44c6-af02-196d683dd8a6) |
+| key_name                             | -                                                              |
+| metadata                             | {}                                                             |
+| name                                 | instance-2                                                     |
+| os-extended-volumes:volumes_attached | []                                                             |
+| private network                      | 10.0.0.2                                                       |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | ACTIVE                                                         |
+| tenant_id                            | a379783483154bc3b93932b70f04b07f                               |
+| updated                              | 2016-03-17T19:20:35Z                                           |
+| user_id                              | 7fd9a53ef9034b68ae7745c47f8edc0b                               |
++--------------------------------------+----------------------------------------------------------------+
+    ```

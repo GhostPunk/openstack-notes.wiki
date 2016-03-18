@@ -14,6 +14,23 @@
 - [Contribution to nova for the last 90 days](http://stackalytics.com/report/contribution/nova/90)
 - [Contribution to nova for the last 180 days](http://stackalytics.com/report/contribution/nova/180)
 
+# Nova Cores
+
+- (Intel) Alex Xu
+- (Mirantis) Andrew Laski
+- (Red Hat) Dan Smith
+- (Red Hat) Daniel Berrange
+- (Mirantis) Jay Pipes
+- (Rackspace) John Garbutt
+- (NEC) Ken'ichi Ohmichi
+- (Rackspace) Kevin L. Mitchell
+- (IBM) Matt Riedemann
+- (Rackspace) Michael Still
+- (Red Hat) Nikola Dipanov
+- (HP) Sean Dague
+- (Red Hat) Sylvain Bauza
+- (Yahoo) melanie witt
+
 # Quick Paste
 
 ```

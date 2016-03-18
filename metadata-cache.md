@@ -388,7 +388,6 @@ WHERE instances.deleted = %s AND instances.uuid = %s
 $ curl http://169.254.169.254/latest/meta-data/local-hostname
 instance-2.novalocal
     ```
-
     ```
 2016-03-18 13:53:54.489 DEBUG nova.metadata.wsgi.server [-] (19372) accepted ('10.0.0.2', 58104) from (pid=19372) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:826
 2016-03-18 13:53:54.505 INFO sqlalchemy.engine.base.Engine [req-cb9151bd-d9e7-4cc4-a1bd-a25f175f8ee1 None None] SELECT 1

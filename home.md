@@ -8,6 +8,10 @@
 
 # OpenStack Journal
 
+* Week of March 21, 2016
+  * Back port to Mitaka - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)
+  * Back port to Liberty - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295324/)
+
 * Week of March 14, 2016
   * Back to work!
   * [Red Hat Bug #1313254](https://bugzilla.redhat.com/show_bug.cgi?id=1313254) - no retry when using 'nova image-list' on next configured glance api_servers endpoint - [notes](image-retry-bug)

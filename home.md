@@ -9,8 +9,8 @@
 # OpenStack Journal
 
 * Week of March 21, 2016
-  * Back port to Mitaka - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)
-  * Back port to Liberty - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295324/)
+  * Backport to Mitaka - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)
+  * Backport to Liberty - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295324/)
 
 * Week of March 14, 2016
   * Back to work!

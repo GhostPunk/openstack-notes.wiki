@@ -1,2 +1,5 @@
 * What happens to the instance in the database when a [keystoneclient ConnectionRefused](https://github.com/openstack/python-keystoneclient/blob/8e9a810ebc3466ca7eb8505f74323b740de3d295/keystoneclient/session.py#L449) exception is raised [here](https://github.com/openstack/nova/blob/1906aa421433713c2719dcd1ce57c541fb46fbd2/nova/compute/manager.py#L2355)?
   - compute manager, do_terminate_instance, delete_instance, shutdown_instance, volume_api.detach
+  - The instance in the database will indeed be stuck in the deleting task state
+  - Perhaps the terminate_connection contract in cinderclient changed (cinder bug)?
+  - Perhaps it's inheriting the keystone error by mistake? Related? https://review.openstack.org/#/c/166351/

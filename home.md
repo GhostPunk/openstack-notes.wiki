@@ -14,6 +14,7 @@
   * Red Hat Bug #1313254 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1313254)
   * Patch - [Clean up the TestGlanceClientWrapper retry tests](https://review.openstack.org/#/c/296081/)
   * Debugging (pdb) Tests - https://wiki.openstack.org/wiki/Testr
+  * Patch - [Fix SAWarning in _flavor_get_by_flavor_id_from_db](https://review.openstack.org/296692)
 
 * Week of March 14, 2016
   * Back to work!

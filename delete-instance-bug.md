@@ -2,4 +2,6 @@
   - compute manager, do_terminate_instance, delete_instance, shutdown_instance, volume_api.detach
   - The instance in the database will indeed be stuck in the deleting task state
   - Perhaps the terminate_connection contract in cinderclient changed (cinder bug)?
-  - Perhaps it's inheriting the keystone error by mistake? Related? https://review.openstack.org/#/c/166351/
+  - Perhaps it's inheriting the keystone error by mistake?
+  - Related? https://review.openstack.org/#/c/166351/
+  - Related? https://github.com/openstack/python-cinderclient/commit/84af49ce97f481731939344c9c45752ea62db5af

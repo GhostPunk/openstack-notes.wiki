@@ -5,5 +5,5 @@
   - Perhaps it's inheriting the keystone error by mistake?
   - Related? https://review.openstack.org/#/c/166351/
   - Related? https://github.com/openstack/python-cinderclient/commit/84af49ce97f481731939344c9c45752ea62db5af
-  - https://github.com/openstack/python-cinderclient/search?utf8=%E2%9C%93&q=ClientException
-  - https://github.com/openstack/python-cinderclient/blob/635b14b058505e8e17ad8dbcfbf8c2a245b2dc5f/cinderclient/client.py#L306
+  - Where does ClientException appear? https://github.com/openstack/python-cinderclient/search?utf8=%E2%9C%93&q=ClientException
+  - Where is ClientException raised? https://github.com/openstack/python-cinderclient/blob/635b14b058505e8e17ad8dbcfbf8c2a245b2dc5f/cinderclient/client.py#L306

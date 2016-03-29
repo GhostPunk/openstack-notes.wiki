@@ -163,3 +163,50 @@ $ nova list
      ```
 
      - Hmmm... this isn't actually hitting the code in question ;(
+
+     - Trying again. I think I was looking at the wrong logs.
+     ```
+$ nova list
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| ID                                   | Name       | Status | Task State | Power State | Networks         |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| 70bca485-9244-4ada-8ee9-cb9657df839f | instance-c | ACTIVE | -          | Running     | private=10.0.0.4 |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+
+$ cinder list
++--------------------------------------+-----------+----------+------+-------------+----------+-------------+
+|                  ID                  |   Status  |   Name   | Size | Volume Type | Bootable | Attached to |
++--------------------------------------+-----------+----------+------+-------------+----------+-------------+
+| 98298ff3-7b5a-4167-aa1d-ba33bfcf3d83 | available | volume-c |  1   | lvmdriver-1 |  false   |             |
++--------------------------------------+-----------+----------+------+-------------+----------+-------------+
+
+$ nova volume-attach 70bca485-9244-4ada-8ee9-cb9657df839f 98298ff3-7b5a-4167-aa1d-ba33bfcf3d83
++----------+--------------------------------------+
+| Property | Value                                |
++----------+--------------------------------------+
+| device   | /dev/vdb                             |
+| id       | 98298ff3-7b5a-4167-aa1d-ba33bfcf3d83 |
+| serverId | 70bca485-9244-4ada-8ee9-cb9657df839f |
+| volumeId | 98298ff3-7b5a-4167-aa1d-ba33bfcf3d83 |
++----------+--------------------------------------+
+
+bring c-api down via screen
+
+$ nova delete 70bca485-9244-4ada-8ee9-cb9657df839f
+Request to delete server 70bca485-9244-4ada-8ee9-cb9657df839f has been accepted.
+
+2016-03-29 16:11:05.181 ERROR nova.compute.manager [req-051c3fa7-53bb-48f5-8400-
+6c023649a921 admin alt_demo] Connection to cinder host failed: Unable to establi
+sh connection to http://192.168.122.8:8776/v2/4d7ab515a49b47d98f6a72ea3d4c0ed8/v
+olumes/98298ff3-7b5a-4167-aa1d-ba33bfcf3d83/action
+
+$ nova list
++----+------+--------+------------+-------------+----------+
+| ID | Name | Status | Task State | Power State | Networks |
++----+------+--------+------------+-------------+----------+
++----+------+--------+------------+-------------+----------+
+
+The delete was successful because I added a diaper exception to this chain:
+
+https://github.com/openstack/nova/blob/1906aa421433713c2719dcd1ce57c541fb46fbd2/nova/compute/manager.py#L2355
+     ```

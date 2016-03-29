@@ -103,6 +103,7 @@ ERROR: Unable to establish connection to http://192.168.122.8:8776/v2/1dafdc28ec
      ```
 $ nova delete 51d9efbe-056e-4061-87ee-40ebdc78bc22
 Request to delete server 51d9efbe-056e-4061-87ee-40ebdc78bc22 has been accepted.
+
 [diana@localhost devstack]$ nova list
 +--------------------------------------+------------+--------+------------+-------------+------------------+
 | ID                                   | Name       | Status | Task State | Power State | Networks         |

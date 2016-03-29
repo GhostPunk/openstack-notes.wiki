@@ -112,3 +112,16 @@ Request to delete server 51d9efbe-056e-4061-87ee-40ebdc78bc22 has been accepted.
 +--------------------------------------+------------+--------+------------+-------------+------------------+
      ```
 
+     - Reset the instance state back to `ACTIVE`:
+     ```
+$ nova reset-state --active 51d9efbe-056e-4061-87ee-40ebdc78bc22
+Reset state for server 51d9efbe-056e-4061-87ee-40ebdc78bc22 succeeded; new state is active
+
+$ nova list
++--------------------------------------+------------+--------+------------+-------------+----------+
+| ID                                   | Name       | Status | Task State | Power State | Networks |
++--------------------------------------+------------+--------+------------+-------------+----------+
+| 51d9efbe-056e-4061-87ee-40ebdc78bc22 | instance-2 | ACTIVE | -          | NOSTATE     |          |
++--------------------------------------+------------+--------+------------+-------------+----------+ 
+     ```
+

@@ -210,3 +210,5 @@ $ nova list
      - The above delete was successful because I added a diaper exception to this chain: https://github.com/openstack/nova/blob/1906aa421433713c2719dcd1ce57c541fb46fbd2/nova/compute/manager.py#L2355
 
      - Conclusion: able to reproduce, submit a similar patch upstream
+
+     - Added upstream bug: https://bugs.launchpad.net/nova/+bug/1563547

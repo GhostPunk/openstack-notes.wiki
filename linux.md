@@ -495,10 +495,10 @@ lrwxrwxrwx. 1 diana diana 9 Nov 26 17:09 symlink.txt -> hello.txt
 - Locating files
 
 ```
-$ updatedb           (update the locate db, updated daily by cron)
-$ locate foo         (will match partial filenames)
-$ locate -i foo      (case insensitive)
-$ locate -n 5 foo    (only show 5 results)
+$ updatedb                     (update the locate db, updated daily by cron)
+$ locate foo                   (will match partial filenames)
+$ locate -i foo                (case insensitive)
+$ locate -n 5 foo              (only show 5 results)
 ```
 
 - TODO:

@@ -8,6 +8,10 @@
 
 # OpenStack Journal
 
+* Week of March 28, 2016
+  * [Red Hat Bug #1318883](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [notes](delete-instance-bug)
+  * Red Hat Bug #1318883 - ["nova flavor-show" and "nova flavor-delete" can't find the right flavor](https://bugzilla.redhat.com/show_bug.cgi?id=1291564)
+
 * Week of March 21, 2016
   * Backport to Mitaka - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)
   * Backport to Liberty - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295324/)
@@ -17,6 +21,7 @@
   * Patch - [Fix SAWarning in _flavor_get_by_flavor_id_from_db](https://review.openstack.org/296692)
   * [Red Hat Bug #1318883](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [notes](delete-instance-bug)
   * Submitted a nomination for the OpenStack Community Contributor Awards
+  * Look into improving the metadata cache - [notes](metadata-cache)
 
 * Week of March 14, 2016
   * Back to work!

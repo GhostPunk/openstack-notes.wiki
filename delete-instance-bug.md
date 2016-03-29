@@ -42,3 +42,14 @@ $ nova volume-attach 76eea290-5523-40ff-8ca5-90a19cb4d7e2 971c61ce-fa14-4749-964
 | volumeId | 971c61ce-fa14-4749-9646-8b2f441ea3b8 |
 +----------+--------------------------------------+
      ``` 
+
+     - Delete instance (success):
+     ```
+$ nova delete 76eea290-5523-40ff-8ca5-90a19cb4d7e2
+Request to delete server 76eea290-5523-40ff-8ca5-90a19cb4d7e2 has been accepted.
+[diana@localhost devstack]$ nova list
++----+------+--------+------------+-------------+----------+
+| ID | Name | Status | Task State | Power State | Networks |
++----+------+--------+------------+-------------+----------+
++----+------+--------+------------+-------------+----------+
+     ```

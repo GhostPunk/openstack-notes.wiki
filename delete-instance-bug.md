@@ -99,7 +99,7 @@ $ cinder list
 ERROR: Unable to establish connection to http://192.168.122.8:8776/v2/1dafdc28eced46bea0b4ef3fd1a19954/volumes/detail
      ```
 
-     - What happens when we delete the instance with the cinder API down?
+     - What happens when we delete the instance with the cinder API down? Yup, stuck in error state.
      ```
 $ nova delete 51d9efbe-056e-4061-87ee-40ebdc78bc22
 Request to delete server 51d9efbe-056e-4061-87ee-40ebdc78bc22 has been accepted.
@@ -207,4 +207,6 @@ $ nova list
 +----+------+--------+------------+-------------+----------+
       ```
 
-     - The delete was successful because I added a diaper exception to this chain: https://github.com/openstack/nova/blob/1906aa421433713c2719dcd1ce57c541fb46fbd2/nova/compute/manager.py#L2355
+     - The above delete was successful because I added a diaper exception to this chain: https://github.com/openstack/nova/blob/1906aa421433713c2719dcd1ce57c541fb46fbd2/nova/compute/manager.py#L2355
+
+     - Conclusion: able to reproduce, submit a similar patch upstream

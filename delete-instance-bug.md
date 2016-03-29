@@ -9,3 +9,23 @@
   - Related? "Allow cinderclient to handle exception response" (April 6, 2015) https://review.openstack.org/#/c/166351/
   - Fixed in master? Bug was reported in Juno which was released around Oct 16, 2014.
   - Hmmm: https://specs.openstack.org/openstack/cinder-specs/specs/liberty/implement-force-detach-for-safe-cleanup.html
+  - Reproduce:
+    - Create instance via dashboard:
+    ```
+$ nova list
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| ID                                   | Name       | Status | Task State | Power State | Networks         |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| 76eea290-5523-40ff-8ca5-90a19cb4d7e2 | instance-1 | ACTIVE | -          | Running     | private=10.0.0.2 |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+    ```
+
+     - Create volume via dashboard:
+     ```
+$ cinder list
++--------------------------------------+-----------+----------+------+-------------+----------+-------------+
+|                  ID                  |   Status  |   Name   | Size | Volume Type | Bootable | Attached to |
++--------------------------------------+-----------+----------+------+-------------+----------+-------------+
+| 971c61ce-fa14-4749-9646-8b2f441ea3b8 | available | volume-1 |  1   | lvmdriver-1 |  false   |             |
++--------------------------------------+-----------+----------+------+-------------+----------+-------------+
+    ```    

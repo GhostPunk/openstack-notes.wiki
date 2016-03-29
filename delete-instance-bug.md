@@ -161,3 +161,5 @@ $ nova list
 
 2016-03-29 13:19:50.169 INFO nova.osapi_compute.wsgi.server [req-8b9dfd45-5b24-44fd-abf4-4b6067828f8e admin demo] 192.168.122.8 "DELETE /v2.1/1dafdc28eced46bea0b4ef3fd1a19954/servers/b25f6951-c5c0-4bac-a3c0-c7ebecd93e5d HTTP/1.1" status: 204 len: 275 time: 0.6138361
      ```
+
+     - Hmmm... this isn't actually hitting the code in question ;(

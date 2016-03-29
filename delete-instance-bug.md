@@ -80,3 +80,34 @@ $ nova volume-attach 51d9efbe-056e-4061-87ee-40ebdc78bc22 971c61ce-fa14-4749-964
 | volumeId | 971c61ce-fa14-4749-9646-8b2f441ea3b8 |
 +----------+--------------------------------------+
      ```
+
+     - DevStack screen:
+
+     ```
+$ screen -ls
+There is a screen on:
+	11460.stack	(Detached)
+1 Socket in /var/run/screen/S-diana.
+$ screen -r 11460.stack
+     ```
+
+     - Bring down the cinder API via screen (`c-api`):
+
+     - This should now fail:
+     ```
+$ cinder list
+ERROR: Unable to establish connection to http://192.168.122.8:8776/v2/1dafdc28eced46bea0b4ef3fd1a19954/volumes/detail
+     ```
+
+     - What happens when we delete the instance with the cinder API down?
+     ```
+$ nova delete 51d9efbe-056e-4061-87ee-40ebdc78bc22
+Request to delete server 51d9efbe-056e-4061-87ee-40ebdc78bc22 has been accepted.
+[diana@localhost devstack]$ nova list
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| ID                                   | Name       | Status | Task State | Power State | Networks         |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| 51d9efbe-056e-4061-87ee-40ebdc78bc22 | instance-2 | ERROR  | -          | Running     | private=10.0.0.3 |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+     ```
+

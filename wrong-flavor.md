@@ -1,0 +1,1 @@
+- Context: Red Hat Bug #1318883 - ["nova flavor-show" and "nova flavor-delete" can't find the right flavor](https://bugzilla.redhat.com/show_bug.cgi?id=1291564)

@@ -15,7 +15,7 @@
   * Create [linux exam study notes](linux) (work in progress) & study
   * Copy & paste in screen: http://www.saltycrane.com/blog/2008/01/how-to-scroll-in-gnu-screen/#copy-paste
   * Hmmm... rejoin-stack.sh is dead: https://review.openstack.org/#/c/291453/
-  * Watched: [What's new in OpenStack Mitaka](https://vts.inxpo.com/scripts/Server.nxp?LASCmd=AI:4;F:QS!10100&ShowKey=31027&AffiliateData=rdhtstack)
+  * Watched: [What's New in OpenStack Mitaka](https://vts.inxpo.com/scripts/Server.nxp?LASCmd=AI:4;F:QS!10100&ShowKey=31027&AffiliateData=rdhtstack)
 
 * Week of March 21, 2016
   * Backport to Mitaka - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)

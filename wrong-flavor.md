@@ -100,3 +100,6 @@ $ nova flavor-show some-name
 - Note the initial 404 on `GET /v2.1/4d7ab515a49b47d98f6a72ea3d4c0ed8/flavors/some-name`, followed by a 200 on `flavors/some-id`.
 
 - The successful get by name happens here: https://github.com/openstack/python-novaclient/blob/91a70840674c05103db516151234ead6b4a84e01/novaclient/utils.py#L305
+
+- The `some-id` path uses the `manager.get` path and the `some-name` path uses the `manager.find` path.
+    - find: https://github.com/openstack/python-novaclient/blob/8c204ac1a27f7b645e151d67ee38a4c18dd2201b/novaclient/base.py#L394

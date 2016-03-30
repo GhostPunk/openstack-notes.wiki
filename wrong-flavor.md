@@ -66,5 +66,34 @@ $ nova flavor-show some-name
 | swap                       |           |
 | vcpus                      | 3         |
 +----------------------------+-----------+
+```
+- API logs when you query by name rather than Id
+```
+2016-03-30 13:29:46.578 DEBUG nova.osapi_compute.wsgi.server [req-e9b170ba-5d51-43dd-9f19-32c6b0fd0327 None None] (24234) accepted ('192.168.122.8', 46690) from (pid=24234) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:867
 
+2016-03-30 13:29:46.624 INFO nova.osapi_compute.wsgi.server [req-27601425-8ac8-44d6-b14e-ca4b524e4b17 admin alt_demo] 192.168.122.8 "GET /v2.1/4d7ab515a49b47d98f6a72ea3d4c0ed8 HTTP/1.1" status: 404 len: 264 time: 0.0451870
+
+2016-03-30 13:29:46.629 DEBUG nova.api.openstack.wsgi [req-776abe31-e1ef-40e9-a3a0-0778b6711b82 admin alt_demo] Calling method '<bound method VersionsController.show of <nova.api.openstack.compute.versionsV21.VersionsController object at 0x7fc589f4ef50>>' from (pid=24234) _process_stack /opt/stack/nova/nova/api/openstack/wsgi.py:699
+
+2016-03-30 13:29:46.637 INFO nova.osapi_compute.wsgi.server [req-776abe31-e1ef-40e9-a3a0-0778b6711b82 admin alt_demo] 192.168.122.8 "GET /v2.1/ HTTP/1.1" status: 200 len: 655 time: 0.0120058
+
+2016-03-30 13:29:46.800 DEBUG nova.api.openstack.wsgi [req-2830f8b4-90bd-4384-afe9-fa956fce4f56 admin alt_demo] Calling method '<bound method FlavorsController.show of <nova.api.openstack.compute.flavors.FlavorsController object at 0x7fc58a2c3810>>' from (pid=24234) _process_stack /opt/stack/nova/nova/api/openstack/wsgi.py:699
+
+2016-03-30 13:29:46.838 INFO nova.api.openstack.wsgi [req-2830f8b4-90bd-4384-afe9-fa956fce4f56 admin alt_demo] HTTP exception thrown: Flavor some-name could not be found.
+
+2016-03-30 13:29:46.841 DEBUG nova.api.openstack.wsgi [req-2830f8b4-90bd-4384-afe9-fa956fce4f56 admin alt_demo] Returning 404 to user: Flavor some-name could not be found. from (pid=24234) __call__ /opt/stack/nova/nova/api/openstack/wsgi.py:1070
+
+2016-03-30 13:29:46.849 INFO nova.osapi_compute.wsgi.server [req-2830f8b4-90bd-4384-afe9-fa956fce4f56 admin alt_demo] 192.168.122.8 "GET /v2.1/4d7ab515a49b47d98f6a72ea3d4c0ed8/flavors/some-name HTTP/1.1" status: 404 len: 372 time: 0.0527270
+
+2016-03-30 13:29:46.856 DEBUG nova.api.openstack.wsgi [req-e8644345-2bcf-4028-b1cd-804622631bc6 admin alt_demo] Calling method '<bound method FlavorsController.index of <nova.api.openstack.compute.flavors.FlavorsController object at 0x7fc58a2c3810>>' from (pid=24234) _process_stack /opt/stack/nova/nova/api/openstack/wsgi.py:699
+
+2016-03-30 13:29:46.902 INFO nova.osapi_compute.wsgi.server [req-e8644345-2bcf-4028-b1cd-804622631bc6 admin alt_demo] 192.168.122.8 "GET /v2.1/4d7ab515a49b47d98f6a72ea3d4c0ed8/flavors?is_public=None HTTP/1.1" status: 200 len: 2284 time: 0.0515521
+
+2016-03-30 13:29:46.907 DEBUG nova.api.openstack.wsgi [req-e7451464-765f-4b3d-8efb-23dfcc98b88a admin alt_demo] Calling method '<bound method FlavorsController.show of <nova.api.openstack.compute.flavors.FlavorsController object at 0x7fc58a2c3810>>' from (pid=24234) _process_stack /opt/stack/nova/nova/api/openstack/wsgi.py:699
+
+2016-03-30 13:29:46.955 INFO nova.osapi_compute.wsgi.server [req-e7451464-765f-4b3d-8efb-23dfcc98b88a admin alt_demo] 192.168.122.8 "GET /v2.1/4d7ab515a49b47d98f6a72ea3d4c0ed8/flavors/some-id HTTP/1.1" status: 200 len: 713 time: 0.0517120
+
+2016-03-30 13:29:46.968 DEBUG nova.api.openstack.wsgi [req-5994fba9-3852-4dee-bfec-d752b53602f2 admin alt_demo] Calling method '<bound method FlavorExtraSpecsController.index of <nova.api.openstack.compute.flavors_extraspecs.FlavorExtraSpecsController object at 0x7fc58a07c210>>' from (pid=24234) _process_stack /opt/stack/nova/nova/api/openstack/wsgi.py:699
+
+2016-03-30 13:29:47.043 INFO nova.osapi_compute.wsgi.server [req-5994fba9-3852-4dee-bfec-d752b53602f2 admin alt_demo] 192.168.122.8 "GET /v2.1/4d7ab515a49b47d98f6a72ea3d4c0ed8/flavors/some-id/os-extra_specs HTTP/1.1" status: 200 len: 287 time: 0.0851581
 ```

@@ -97,3 +97,4 @@ $ nova flavor-show some-name
 
 2016-03-30 13:29:47.043 INFO nova.osapi_compute.wsgi.server [req-5994fba9-3852-4dee-bfec-d752b53602f2 admin alt_demo] 192.168.122.8 "GET /v2.1/4d7ab515a49b47d98f6a72ea3d4c0ed8/flavors/some-id/os-extra_specs HTTP/1.1" status: 200 len: 287 time: 0.0851581
 ```
+- Note the initial 404 on `GET /v2.1/4d7ab515a49b47d98f6a72ea3d4c0ed8/flavors/some-name`

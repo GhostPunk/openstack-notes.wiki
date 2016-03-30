@@ -14,6 +14,7 @@
   * Bug #1563547 - [Unable to delete instance when cinder is down](https://bugs.launchpad.net/nova/+bug/1563547)
   * Create [linux exam study notes](linux) (work in progress) & study
   * Copy & paste in screen: http://www.saltycrane.com/blog/2008/01/how-to-scroll-in-gnu-screen/#copy-paste
+  * Hmmm... rejoin-stack.sh is dead: https://review.openstack.org/#/c/291453/
 
 * Week of March 21, 2016
   * Backport to Mitaka - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)

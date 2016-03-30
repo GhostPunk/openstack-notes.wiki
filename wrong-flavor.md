@@ -103,3 +103,5 @@ $ nova flavor-show some-name
 
 - The `some-id` path uses the `manager.get` path and the `some-name` path uses the `manager.find` path.
     - find: https://github.com/openstack/python-novaclient/blob/8c204ac1a27f7b645e151d67ee38a4c18dd2201b/novaclient/base.py#L394
+
+- python-novaclient has zero concept of deleted flavors

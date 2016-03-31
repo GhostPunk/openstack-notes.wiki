@@ -105,3 +105,5 @@ $ nova flavor-show some-name
     - find: https://github.com/openstack/python-novaclient/blob/8c204ac1a27f7b645e151d67ee38a4c18dd2201b/novaclient/base.py#L394
 
 - python-novaclient has zero concept of deleted flavors
+
+- "Flavors are being moved to a different database for CellsV2 and there is no concept of soft-delete there. Once it's gone it's gone." -- Comment from alaski, https://review.openstack.org/#/c/211809

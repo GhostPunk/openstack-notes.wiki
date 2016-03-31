@@ -23,7 +23,6 @@ Positional arguments:
 - do_flavor_delete: https://github.com/openstack/python-novaclient/blob/5f6d731f9300a7373763e7fa09bb45915aae58f4/novaclient/v2/shell.py#L781
 - _find_flavor: https://github.com/openstack/python-novaclient/blob/5f6d731f9300a7373763e7fa09bb45915aae58f4/novaclient/v2/shell.py#L2165
 - find_resource: https://github.com/openstack/python-novaclient/blob/8c204ac1a27f7b645e151d67ee38a4c18dd2201b/novaclient/utils.py#L276
-
 - Create a flavor using devstack master (currently newton):
 ```
 $ nova flavor-create some-name some-id 1 2 3

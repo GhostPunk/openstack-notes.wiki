@@ -17,6 +17,7 @@
   * Hmmm... rejoin-stack.sh is dead: https://review.openstack.org/#/c/291453/
   * Watched: [What's New in OpenStack Mitaka](https://vts.inxpo.com/scripts/Server.nxp?LASCmd=AI:4;F:QS!10100&ShowKey=31027&AffiliateData=rdhtstack)
   * Attended: [OpenStack Toronto - Introduction to OpenStack Trove & DBaaS](http://www.meetup.com/OpenStackTO/events/228782619/)
+  * TODO: https://www.percona.com/blog/2010/05/05/checking-for-a-live-database-connection-considered-harmful/
 
 * Week of March 21, 2016
   * Backport to Mitaka - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)

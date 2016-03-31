@@ -96,7 +96,7 @@ $ nova flavor-show some-name
 
 2016-03-30 13:29:47.043 INFO nova.osapi_compute.wsgi.server [req-5994fba9-3852-4dee-bfec-d752b53602f2 admin alt_demo] 192.168.122.8 "GET /v2.1/4d7ab515a49b47d98f6a72ea3d4c0ed8/flavors/some-id/os-extra_specs HTTP/1.1" status: 200 len: 287 time: 0.0851581
 ```
-- Note the initial 404 on `GET /v2.1/4d7ab515a49b47d98f6a72ea3d4c0ed8/flavors/some-name`, followed by a 200 on `flavors/some-id`.
+- Note the initial 404 on `GET /v2.1/4d7ab515a49b47d98f6a72ea3d4c0ed8/flavors/some-name`, followed by 200s on `/flavors?is_public=None` and `flavors/some-id`.
 - The successful get by name happens here: https://github.com/openstack/python-novaclient/blob/91a70840674c05103db516151234ead6b4a84e01/novaclient/utils.py#L305
 - The `some-id` path uses the `manager.get` path and the `some-name` path uses the `manager.find` path.
     - find: https://github.com/openstack/python-novaclient/blob/8c204ac1a27f7b645e151d67ee38a4c18dd2201b/novaclient/base.py#L394

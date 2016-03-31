@@ -1,2 +1,3 @@
 - Context: Red Hat Bug #1322407 - [nova reset-password command not able to reset password of instance having selinux in enforcing mode](https://bugzilla.redhat.com/show_bug.cgi?id=1322407)
-- https://bugzilla.redhat.com/show_bug.cgi?id=1174177
+- Policy for command setting root/administrator account password, https://bugzilla.redhat.com/show_bug.cgi?id=1243458
+- RFE: provide API for setting root/administrator account password via QEMU guest agent, https://bugzilla.redhat.com/show_bug.cgi?id=1174177

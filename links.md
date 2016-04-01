@@ -2,6 +2,8 @@
 
 - [Developer’s Guide](http://docs.openstack.org/infra/manual/developers.html)
 - [OpenStack APIs](http://developer.openstack.org/api-guide/quick-start/api-quick-start.html)
+- [Nova IRC Logs](http://eavesdrop.openstack.org/irclogs/%23openstack-nova/latest.log.html)
+- [Nova Meeting Minutes](http://eavesdrop.openstack.org/meetings/nova/2016/)
 - [Nova Priorities - Mitaka](https://etherpad.openstack.org/p/mitaka-nova-priorities-tracking)
 - [Nova Priorities - Newton](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)
 - [Summit Ideas - Newton](https://etherpad.openstack.org/p/newton-nova-summit-ideas)

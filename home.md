@@ -19,6 +19,7 @@
   * Attended: [OpenStack Toronto - Introduction to OpenStack Trove & DBaaS](http://www.meetup.com/OpenStackTO/events/228782619/)
   * TODO - Review history and status of: [Unnecessary "SELECT 1" statements](https://bugs.launchpad.net/oslo.db/+bug/1007027)
   * Red Hat Bug #1322407 - [nova reset-password command not able to reset password of instance having selinux in enforcing mode](https://bugzilla.redhat.com/show_bug.cgi?id=1322407) - [[notes](nova root-password)]
+  * https://github.com/sdague/failopotamus
 
 * Week of March 21, 2016
   * Backport to Mitaka - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)

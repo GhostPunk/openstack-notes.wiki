@@ -17,7 +17,7 @@
   * Hmmm... rejoin-stack.sh is dead: https://review.openstack.org/#/c/291453/
   * Watched: [What's New in OpenStack Mitaka](https://vts.inxpo.com/scripts/Server.nxp?LASCmd=AI:4;F:QS!10100&ShowKey=31027&AffiliateData=rdhtstack)
   * Attended: [OpenStack Toronto - Introduction to OpenStack Trove & DBaaS](http://www.meetup.com/OpenStackTO/events/228782619/)
-  * TODO: https://www.percona.com/blog/2010/05/05/checking-for-a-live-database-connection-considered-harmful/
+  * TODO - Review history and status of: [Unnecessary "SELECT 1" statements](https://bugs.launchpad.net/oslo.db/+bug/1007027)
   * Red Hat Bug #1322407 - [nova reset-password command not able to reset password of instance having selinux in enforcing mode](https://bugzilla.redhat.com/show_bug.cgi?id=1322407) - [[notes](nova root-password)]
 
 * Week of March 21, 2016

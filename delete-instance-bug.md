@@ -208,7 +208,12 @@ $ nova list
       ```
 
      - The above delete was successful because I added a diaper exception to this chain: https://github.com/openstack/nova/blob/1906aa421433713c2719dcd1ce57c541fb46fbd2/nova/compute/manager.py#L2355
-
      - Conclusion: able to reproduce, submit a similar patch upstream
-
      - Added upstream bug: https://bugs.launchpad.net/nova/+bug/1563547
+     - Example error message, post patch:
+       ```
+2016-04-01 09:28:50.236 WARNING nova.compute.manager [req-bcce6323-45bb-4b2e-9a59-d1d30559ac94 admin alt_demo
+] [instance: 60147f99-f604-460a-b127-7664a825c095] Ignoring unknown exception for volume b87f98e4-edf1-4fbe-b
+d12-0772e606d833: Connection to cinder host failed: Unable to establish connection to http://192.168.122.8:87
+76/v2/4d7ab515a49b47d98f6a72ea3d4c0ed8/volumes/b87f98e4-edf1-4fbe-bd12-0772e606d833/action
+       ```

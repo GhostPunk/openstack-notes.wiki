@@ -9,8 +9,8 @@
 # OpenStack Journal
 
 * Week of March 28, 2016
-  * Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [[notes]](delete-instance-bug)
-  * Red Hat Bug #1318883 - ["nova flavor-show" and "nova flavor-delete" can't find the right flavor](https://bugzilla.redhat.com/show_bug.cgi?id=1291564) - [[notes]](wrong-flavor)
+  * Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [notes](delete-instance-bug)
+  * Red Hat Bug #1318883 - ["nova flavor-show" and "nova flavor-delete" can't find the right flavor](https://bugzilla.redhat.com/show_bug.cgi?id=1291564) - [notes](wrong-flavor)
   * Bug #1563547 - [Unable to delete instance when cinder is down](https://bugs.launchpad.net/nova/+bug/1563547)
   * Create [linux exam study notes](linux) (work in progress) & study
   * Copy & paste in screen: http://www.saltycrane.com/blog/2008/01/how-to-scroll-in-gnu-screen/#copy-paste
@@ -18,7 +18,7 @@
   * Watched: [What's New in OpenStack Mitaka](https://vts.inxpo.com/scripts/Server.nxp?LASCmd=AI:4;F:QS!10100&ShowKey=31027&AffiliateData=rdhtstack)
   * Attended: [OpenStack Toronto - Introduction to OpenStack Trove & DBaaS](http://www.meetup.com/OpenStackTO/events/228782619/)
   * TODO: https://www.percona.com/blog/2010/05/05/checking-for-a-live-database-connection-considered-harmful/
-  * Red Hat Bug #1322407 - [nova reset-password command not able to reset password of instance having selinux in enforcing mode](https://bugzilla.redhat.com/show_bug.cgi?id=1322407) - [[notes]](nova root-password)
+  * Red Hat Bug #1322407 - [nova reset-password command not able to reset password of instance having selinux in enforcing mode](https://bugzilla.redhat.com/show_bug.cgi?id=1322407) - [notes](nova root-password)
 
 * Week of March 21, 2016
   * Backport to Mitaka - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)
@@ -27,16 +27,16 @@
   * Patch - [Clean up the TestGlanceClientWrapper retry tests](https://review.openstack.org/#/c/296081/)
   * Debugging (pdb) Tests - https://wiki.openstack.org/wiki/Testr
   * Patch - [Fix SAWarning in _flavor_get_by_flavor_id_from_db](https://review.openstack.org/296692)
-  * Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [[notes]](delete-instance-bug)
+  * Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [notes](delete-instance-bug)
   * Submitted a nomination for the OpenStack Community Contributor Awards
-  * Look into improving the metadata cache - [[notes]](metadata-cache)
+  * Look into improving the metadata cache - [notes](metadata-cache)
 
 * Week of March 14, 2016
   * Back to work!
-  * [Red Hat Bug #1313254](https://bugzilla.redhat.com/show_bug.cgi?id=1313254) - no retry when using 'nova image-list' on next configured glance api_servers endpoint - [[notes]](image-retry-bug)
+  * [Red Hat Bug #1313254](https://bugzilla.redhat.com/show_bug.cgi?id=1313254) - no retry when using 'nova image-list' on next configured glance api_servers endpoint - [notes](image-retry-bug)
   * Hit - [pip install fails when using constraints on keystone](https://bugs.launchpad.net/devstack/+bug/1542545)
   * Bug #1557584 - [Broken retry mechanism for 'nova image-list'](https://bugs.launchpad.net/nova/+bug/1557584)
-  * Look into improving the metadata cache - [[notes]](metadata-cache)
+  * Look into improving the metadata cache - [notes](metadata-cache)
 
 * Week of February 29, 2016
   * Maternity Leave

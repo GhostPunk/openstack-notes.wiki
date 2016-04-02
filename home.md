@@ -29,7 +29,6 @@
   * Debugging (pdb) Tests - https://wiki.openstack.org/wiki/Testr
   * Patch - [Fix SAWarning in _flavor_get_by_flavor_id_from_db](https://review.openstack.org/296692)
   * Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [[notes](delete-instance-bug)]
-  * Submitted a nomination for the OpenStack Community Contributor Awards
   * Look into improving the metadata cache - [[notes](metadata-cache)]
 
 * Week of March 14, 2016

@@ -19,6 +19,7 @@
   * Red Hat Bug #1322407 - [nova reset-password command not able to reset password of instance having selinux in enforcing mode](https://bugzilla.redhat.com/show_bug.cgi?id=1322407) - [[notes](nova root-password)]
   * https://github.com/sdague/failopotamus
   * Backport to Mitaka - [Fix: unable to delete instance when cinder is down](https://review.openstack.org/#/c/300785/)
+  * Backport to Liberty - [Fix: unable to delete instance when cinder is down](https://review.openstack.org/#/c/300841/)
 
 * Week of March 21, 2016
   * Backport to Mitaka - [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)

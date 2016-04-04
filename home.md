@@ -10,7 +10,6 @@
   * Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [[notes](delete-instance-bug)]
   * Red Hat Bug #1291564 - ["nova flavor-show" and "nova flavor-delete" can't find the right flavor](https://bugzilla.redhat.com/show_bug.cgi?id=1291564) - [[notes](wrong-flavor)]
   * Bug #1563547 - [Unable to delete instance when cinder is down](https://bugs.launchpad.net/nova/+bug/1563547)
-  * Create [linux exam study notes](linux) (work in progress) & study
   * Copy & paste in screen: http://www.saltycrane.com/blog/2008/01/how-to-scroll-in-gnu-screen/#copy-paste
   * Hmmm... rejoin-stack.sh is dead: https://review.openstack.org/#/c/291453/
   * Watched: [What's New in OpenStack Mitaka](https://vts.inxpo.com/scripts/Server.nxp?LASCmd=AI:4;F:QS!10100&ShowKey=31027&AffiliateData=rdhtstack)

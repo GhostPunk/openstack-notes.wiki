@@ -6,6 +6,9 @@
 
 # OpenStack Journal
 
+* Week of April 4, 2016
+  * Look into improving the metadata cache - [[notes](metadata-cache)]
+
 * Week of March 28, 2016
   * Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [[notes](delete-instance-bug)]
   * Red Hat Bug #1291564 - ["nova flavor-show" and "nova flavor-delete" can't find the right flavor](https://bugzilla.redhat.com/show_bug.cgi?id=1291564) - [[notes](wrong-flavor)]

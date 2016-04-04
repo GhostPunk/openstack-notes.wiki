@@ -7,6 +7,7 @@
 # OpenStack Journal
 
 * Week of April 4, 2016
+  * Do some upstream reviews
   * Look into improving the metadata cache - [[notes](metadata-cache)]
 
 * Week of March 28, 2016

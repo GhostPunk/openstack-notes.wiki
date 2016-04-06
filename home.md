@@ -11,7 +11,7 @@
     - https://review.openstack.org/#/c/300751/
   * Look into improving the metadata cache - [[notes](metadata-cache)]
   * Rally: https://wiki.openstack.org/wiki/Rally
-  * SQLAlchemy Issue #3448 - [don't load deferred columns on unexpire for merge with load=False](https://github.com/zzzeek/sqlalchemy/pull/256)
+  * SQLAlchemy Issue #3488 - [don't load deferred columns on unexpire for merge with load=False](https://github.com/zzzeek/sqlalchemy/pull/256)
   * Change the number of slow tests to show [here](https://github.com/testing-cabal/testrepository/blob/2173ae70261029b49e99208c1d6470ef9833c7a5/testrepository/commands/slowest.py#L31) (`DEFAULT_ROWS_SHOWN`)
   * I think the unit tests are slower... [today](http://paste.openstack.org/show/493182/) vs [Feb 5th](http://paste.openstack.org/show/493185/)
   * https://www.mirantis.com/blog/openstack-user-tip-add-new-image-openstack/

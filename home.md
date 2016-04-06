@@ -85,7 +85,7 @@
 
 * Week of January 25, 2016
   * Maternity Leave
-  * SQLAlchemy Bug #3629 - [SQLite reflection does not preserve primary key constraint names](https://github.com/zzzeek/sqlalchemy/pull/230)
+  * SQLAlchemy Issue #3629 - [SQLite reflection does not preserve primary key constraint names](https://github.com/zzzeek/sqlalchemy/pull/230)
   * Patch babysitting (rebasing, answering code reviews, etc)
 
 * Week of January 18, 2016
@@ -123,8 +123,8 @@
 * Week of November 23, 2015
   * Maternity Leave
   * Try to start contributing to SQLAlchemy again
-  * SQLAlchemy Bug #2694 - [add autoescape option to startswith, endswith, and contains](https://github.com/zzzeek/sqlalchemy/pull/207)
-  * SQLAlchemy Bug #3573 - [Postgres: Do not prefix table with schema in: "FOR UPDATE OF \<table\>"](https://github.com/zzzeek/sqlalchemy/pull/216)
+  * SQLAlchemy Issue #2694 - [add autoescape option to startswith, endswith, and contains](https://github.com/zzzeek/sqlalchemy/pull/207)
+  * SQLAlchemy Issue #3573 - [Postgres: Do not prefix table with schema in: "FOR UPDATE OF \<table\>"](https://github.com/zzzeek/sqlalchemy/pull/216)
   * Create [linux exam study notes](linux) (work in progress) & study
 
 * Week of November 16, 2015

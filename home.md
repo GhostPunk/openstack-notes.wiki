@@ -11,6 +11,7 @@
     - https://review.openstack.org/#/c/300751/
   * Look into improving the metadata cache - [[notes](metadata-cache)]
   * Rally: https://wiki.openstack.org/wiki/Rally
+  * I think the unit tests are slower... [today](http://paste.openstack.org/show/493182/)
 
 * Week of March 28, 2016
   * Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [[notes](delete-instance-bug)]

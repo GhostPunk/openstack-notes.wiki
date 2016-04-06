@@ -12,7 +12,7 @@
   * Look into improving the metadata cache - [[notes](metadata-cache)]
   * Rally: https://wiki.openstack.org/wiki/Rally
   * Change the number of slow tests show here (`DEFAULT_ROWS_SHOWN`): https://github.com/testing-cabal/testrepository/blob/2173ae70261029b49e99208c1d6470ef9833c7a5/testrepository/commands/slowest.py
-  * I think the unit tests are slower... [today](http://paste.openstack.org/show/493182/)
+  * I think the unit tests are slower... [today](http://paste.openstack.org/show/493182/) vs [Feb 5th](http://paste.openstack.org/show/493185/)
 
 * Week of March 28, 2016
   * Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [[notes](delete-instance-bug)]

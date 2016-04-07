@@ -31,7 +31,7 @@
 - (Red Hat) Nikola Dipanov
 - (HP) Sean Dague
 - (Red Hat) Sylvain Bauza
-- (Yahoo) melanie witt
+- (Red Hat) melanie witt
 
 # Quick Paste
 

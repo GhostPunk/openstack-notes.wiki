@@ -78,7 +78,7 @@ $ nova show instance-5
 +--------------------------------------+----------------------------------------------------------+
 ```
 
-- Hmmmm... try injecting a password
+- Hmmmm... try injecting a password (actually, that's probably not going to work - see note about Ubuntu Cloud Images)
 
 ```
 [[local|localrc]]

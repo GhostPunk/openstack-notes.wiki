@@ -2,6 +2,10 @@ The other GitHub wiki page keeps dying when I edit it...
 
 * Use non-cirros image with devstack for the first time:
 
+  - https://www.mirantis.com/blog/openstack-user-tip-add-new-image-openstack/
+  - https://developer.rackspace.com/blog/spinning-up-your-first-instance-on-rackspace-private-cloud/
+  - http://docs.openstack.org/user-guide/dashboard_launch_instances.html
+
 ```
 $ nova image-show ubuntu
 +----------------------+--------------------------------------+

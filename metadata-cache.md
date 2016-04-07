@@ -32,11 +32,11 @@ Coverage for nova/api/metadata/password.py : 90%
 Coverage for nova/api/metadata/vendordata_json.py : 58%
 Coverage for nova/api/openstack/compute/image_metadata.py : 92%
     ```
-* Misc Links:
+* Misc Links (as I troubleshoot):
   - http://blog.oddbit.com/2014/01/14/direct-access-to-nova-metadata/
   - http://www.saltycrane.com/blog/2008/01/how-to-scroll-in-gnu-screen/
   - https://www.mirantis.com/blog/openstack-user-tip-add-new-image-openstack/
-
+  - https://developer.rackspace.com/blog/spinning-up-your-first-instance-on-rackspace-private-cloud/
 
 * Play with the metadata service on devstack (master) for the first time:
   - No need to do anything to devstack, the metadata API is enabled by default

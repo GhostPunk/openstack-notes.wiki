@@ -3,6 +3,7 @@
   - https://www.mirantis.com/blog/openstack-user-tip-add-new-image-openstack/
   - https://developer.rackspace.com/blog/spinning-up-your-first-instance-on-rackspace-private-cloud/
   - http://docs.openstack.org/user-guide/dashboard_launch_instances.html
+  - http://docs.openstack.org/admin-guide/compute-admin-password-injection.html
 
 ```
 $ nova image-show ubuntu

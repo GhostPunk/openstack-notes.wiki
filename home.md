@@ -1,3 +1,9 @@
+# OpenStack Notes
+
+* [Diana - Patches](https://review.openstack.org/#/q/owner:%22Diana+Clarke+%253Cdiana.joan.clarke%2540gmail.com%253E%22,n,z)
+* [Diana - Stackalytics](http://stackalytics.com/?user_id=diana-clarke&release=all&metric=commits)
+* [OpenStack Links](links)
+
 # OpenStack Journal
 
 * Week of April 4, 2016

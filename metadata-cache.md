@@ -35,6 +35,8 @@ Coverage for nova/api/openstack/compute/image_metadata.py : 92%
 * Misc Links:
   - http://blog.oddbit.com/2014/01/14/direct-access-to-nova-metadata/
   - http://www.saltycrane.com/blog/2008/01/how-to-scroll-in-gnu-screen/
+  - https://www.mirantis.com/blog/openstack-user-tip-add-new-image-openstack/
+
 
 * Play with the metadata service on devstack (master) for the first time:
   - No need to do anything to devstack, the metadata API is enabled by default
@@ -441,5 +443,3 @@ WHERE instances.deleted = %s AND instances.uuid = %s
     ```  
   * ApacheBench liberty vs mitaka with and without memcached:
     - TODO
-
-testing

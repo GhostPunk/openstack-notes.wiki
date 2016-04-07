@@ -18,6 +18,7 @@
   * I think the unit tests are slower... [today](http://paste.openstack.org/show/493182/) vs [Feb 5th](http://paste.openstack.org/show/493185/)
   * [This test uses methods that set internal oslo_db state, but it does not claim to use the database.](http://paste.openstack.org/show/493256/)
   * Red Hat Bug #1324238 - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/1324238)
+  * Backport to Kilo - [Revert "nova flavor-show command is inconsistent"](https://review.openstack.org/#/c/303051/)
 
 * Week of March 28, 2016
   * Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [[notes](delete-instance-bug)]

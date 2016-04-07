@@ -3,6 +3,23 @@ The other GitHub wiki page keeps dying when I edit it...
 * Use non-cirros image with devstack for the first time:
 
 ```
+$ nova image-show ubuntu
++----------------------+--------------------------------------+
+| Property             | Value                                |
++----------------------+--------------------------------------+
+| OS-EXT-IMG-SIZE:size | 259392000                            |
+| created              | 2016-03-29T15:04:58Z                 |
+| id                   | 13b2ec30-4714-4e08-9455-023f04535a7d |
+| minDisk              | 0                                    |
+| minRam               | 0                                    |
+| name                 | ubuntu                               |
+| progress             | 100                                  |
+| status               | ACTIVE                               |
+| updated              | 2016-03-29T15:05:05Z                 |
++----------------------+--------------------------------------+
+```
+
+```
 $ nova keypair-list
 +----------+------+-------------------------------------------------+
 | Name     | Type | Fingerprint                                     |

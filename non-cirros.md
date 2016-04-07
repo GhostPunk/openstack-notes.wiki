@@ -1,5 +1,3 @@
-The other GitHub wiki page keeps dying when I edit it...
-
 * Use non-cirros image with devstack for the first time:
 
   - https://www.mirantis.com/blog/openstack-user-tip-add-new-image-openstack/

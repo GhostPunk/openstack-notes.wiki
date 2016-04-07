@@ -19,6 +19,7 @@
   * [This test uses methods that set internal oslo_db state, but it does not claim to use the database.](http://paste.openstack.org/show/493256/)
   * Red Hat Bug #1324238 - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/1324238)
   * Backport to Kilo - [Revert "nova flavor-show command is inconsistent"](https://review.openstack.org/#/c/303051/)
+  * Review [other downstream python-novaclient bugs](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&bug_status=POST&bug_status=MODIFIED&bug_status=ON_DEV&bug_status=ON_QA&bug_status=VERIFIED&bug_status=RELEASE_PENDING&bug_status=CLOSED&classification=Red%20Hat&component=python-novaclient&list_id=4917787&product=Red%20Hat%20OpenStack&query_format=advanced) to see how they are answered etc
 
 * Week of March 28, 2016
   * Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [[notes](delete-instance-bug)]

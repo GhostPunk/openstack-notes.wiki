@@ -78,6 +78,11 @@ $ nova show instance-5
 +--------------------------------------+----------------------------------------------------------+
 ```
 
+```
+$ ssh -i devstack.pub ubuntu@10.0.0.3
+ssh: connect to host 10.0.0.3 port 22: Connection refused
+```
+
 - Hmmmm... try injecting a password (actually, that's probably not going to work - see note about Ubuntu Cloud Images)
 
 ```

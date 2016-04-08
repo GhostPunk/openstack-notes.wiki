@@ -22,6 +22,7 @@
   * Review [other downstream python-novaclient bugs](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&bug_status=POST&bug_status=MODIFIED&bug_status=ON_DEV&bug_status=ON_QA&bug_status=VERIFIED&bug_status=RELEASE_PENDING&bug_status=CLOSED&classification=Red%20Hat&component=python-novaclient&list_id=4917787&product=Red%20Hat%20OpenStack&query_format=advanced) to see how they are answered etc
   * TODO: a trivial downstream backport of ANYTHING ;)
   * Red Hat Bug #1323654 - [Flavor %(id)d extra spec cannot be updated](https://bugzilla.redhat.com/show_bug.cgi?id=1323654)
+* Backport to Liberty - [Fix incorrect format string](https://review.openstack.org/#/c/303558/)
 
 * Week of March 28, 2016
   * Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883) - [[notes](delete-instance-bug)]

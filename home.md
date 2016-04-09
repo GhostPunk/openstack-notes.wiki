@@ -16,7 +16,7 @@
   * SQLAlchemy Issue #3488 - [don't load deferred columns on unexpire for merge with load=False](https://github.com/zzzeek/sqlalchemy/pull/256)
   * Change the number of slow tests to show [here](https://github.com/testing-cabal/testrepository/blob/2173ae70261029b49e99208c1d6470ef9833c7a5/testrepository/commands/slowest.py#L31) (`DEFAULT_ROWS_SHOWN`)
   * I think the unit tests are slower... [today](http://paste.openstack.org/show/493182/) vs [Feb 5th](http://paste.openstack.org/show/493185/)
-  * [This test uses methods that set internal oslo_db state, but it does not claim to use the database.](http://paste.openstack.org/show/493256/)
+  * Patch - [Fix database poison warnings](https://review.openstack.org/#/c/303669)
   * Red Hat Bug #1324238 - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/1324238)
   * Backport to Kilo - [Revert "nova flavor-show command is inconsistent"](https://review.openstack.org/#/c/303051/)
   * Review [other downstream python-novaclient bugs](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&bug_status=POST&bug_status=MODIFIED&bug_status=ON_DEV&bug_status=ON_QA&bug_status=VERIFIED&bug_status=RELEASE_PENDING&bug_status=CLOSED&classification=Red%20Hat&component=python-novaclient&list_id=4917787&product=Red%20Hat%20OpenStack&query_format=advanced) to see how they are answered etc

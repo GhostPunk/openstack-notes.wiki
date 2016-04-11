@@ -8,6 +8,10 @@
 
 # OpenStack Journal
 
+* Week of April 11, 2016
+  * Patch babysitting
+  * Bug #1568292 - [broken review priorities link in devref](https://bugs.launchpad.net/nova/+bug/1568292)
+
 * Week of April 4, 2016
   * Do some upstream reviews:
     - https://review.openstack.org/#/c/300751/

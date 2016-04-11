@@ -14,7 +14,7 @@
   * Downstream backport candidates:
     - (status: not started) [Fix incorrect format string](https://review.openstack.org/#/c/303558/)
       - this was originally fixed in master (which became Mitaka)
-      - there is an upstream backport patch for stable/liberty (not yet merged)
+      - there is an upstream [backport patch for stable/liberty]((https://review.openstack.org/#/c/303558/)) (not yet merged)
       - so backport this to downstream kilo (OSP7)
     - (status: not started) [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)
     - (status: not started) [Fix: unable to delete instance when cinder is down](https://review.openstack.org/#/c/300785/)

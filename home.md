@@ -13,9 +13,9 @@
   * Bug #1568292 - [broken review priorities link in devref](https://bugs.launchpad.net/nova/+bug/1568292)
   * Downstream backport candidates:
     - Red Hat Bug #1323654 - [Flavor %(id)d extra spec cannot be updated](https://bugzilla.redhat.com/show_bug.cgi?id=1323654)
-      - this was originally [fixed in master](https://github.com/openstack/nova/commit/c85cd57c5c156b479db75c9f14fd916f7b64298e) (which became Mitaka/OSP9)
-      - there is an upstream [backport patch for stable/liberty](https://review.openstack.org/#/c/303558/) (merged)
-      - so backport this to [downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/71911/)
+      - [originally fixed in master](https://github.com/openstack/nova/commit/c85cd57c5c156b479db75c9f14fd916f7b64298e) (which became Mitaka/OSP9)
+      - [backport upstream stable/liberty](https://review.openstack.org/#/c/303558/) (merged)
+      - [backport downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/71911/)
     - Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883)
     - Red Hat Bug #1313254 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1313254)
     - Red Hat Bug #1324238 - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/1324238)

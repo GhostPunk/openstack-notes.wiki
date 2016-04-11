@@ -26,6 +26,7 @@
     - Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883)
       - Patch thread - Fix: unable to delete instance when cinder is down
     - Red Hat Bug #1324238 - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/1324238)
+      - Patch thread - Revert "nova flavor-show command is inconsistent"
 
 * Week of April 4, 2016
   * Do some upstream reviews:

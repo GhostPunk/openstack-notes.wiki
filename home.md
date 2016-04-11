@@ -16,7 +16,7 @@
       - this was originally [fixed in master](https://github.com/openstack/nova/commit/c85cd57c5c156b479db75c9f14fd916f7b64298e) (which became Mitaka/OSP9)
       - there is an upstream [backport patch for stable/liberty](https://review.openstack.org/#/c/303558/) (not yet merged)
       - so backport this to [downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/71911/)
-    - (status: not started) [Fix: unable to delete instance when cinder is down](https://review.openstack.org/#/c/300785/)
+    - (status: not started) Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883)
     - (status: not started) [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)
     - (status: not started) [Revert "nova flavor-show command is inconsistent"](https://review.openstack.org/#/c/303051/)
 * Week of April 4, 2016

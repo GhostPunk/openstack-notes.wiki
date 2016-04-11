@@ -27,7 +27,7 @@
       - [originally fixed in master](https://review.openstack.org/#/c/298997/) (Newton/OSP10)
       - [backport upstream stable/mitaka](https://review.openstack.org/#/c/300785/) (merged)
       - [backport upstream stable/liberty](https://review.openstack.org/#/c/300841/) (not yet merged)
-      - [backport downstream Kilo/OSP7]() (TODO) 
+      - backport downstream Kilo/OSP7? (It's missing another backport first)
     - Red Hat Bug #1324238 - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/1324238)
       - Patch thread - Revert "nova flavor-show command is inconsistent"
 

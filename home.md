@@ -18,6 +18,9 @@
       - [backport downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/71911/) (not yet merged)
     - Red Hat Bug #1313254 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1313254)
       - [originally fixed in master](https://github.com/openstack/nova/commit/ae6d868e2f13f90d9f97c982fdbbccdc6fb8b9c9) (Newton/OSP10)
+      - [backport upstream stable/mitaka](https://review.openstack.org/#/c/295319/) (merged)
+      - [backport upstream stable/liberty](https://review.openstack.org/#/c/295324/) (not yet merged)
+      - backport downstream Kilo/OSP7
     - Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883)
     - Red Hat Bug #1324238 - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/1324238)
 

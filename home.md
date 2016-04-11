@@ -17,7 +17,7 @@
       - there is an upstream [backport patch for stable/liberty](https://review.openstack.org/#/c/303558/) (not yet merged)
       - so backport this to [downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/71911/)
     - Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883)
-    - Red Hat Bug #1291564 - ["nova flavor-show" and "nova flavor-delete" can't find the right flavor](https://bugzilla.redhat.com/show_bug.cgi?id=1291564)
+    - Red Hat Bug #1313254 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1313254)
     - Red Hat Bug #1324238 - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/1324238)
 
 * Week of April 4, 2016

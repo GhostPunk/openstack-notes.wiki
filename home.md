@@ -11,22 +11,23 @@
 * Week of April 11, 2016
   * Bug #1568292 - [broken review priorities link in devref](https://bugs.launchpad.net/nova/+bug/1568292)
   * Downstream backport candidates:
-
     - Red Hat Bug #1323654 - [Flavor %(id)d extra spec cannot be updated](https://bugzilla.redhat.com/show_bug.cgi?id=1323654)
       - Patch thread - Fix incorrect format string
       - [originally fixed in master](https://github.com/openstack/nova/commit/c85cd57c5c156b479db75c9f14fd916f7b64298e) (Mitaka/OSP9)
       - [backport upstream stable/liberty](https://review.openstack.org/#/c/303558/) (merged)
       - [backport downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/71911/) (not yet merged)
-
     - Red Hat Bug #1313254 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1313254)
       - Patch thread - Fix retry mechanism for generator results
       - [originally fixed in master](https://review.openstack.org/#/c/293127/) (Newton/OSP10)
       - [backport upstream stable/mitaka](https://review.openstack.org/#/c/295319/) (merged)
       - [backport upstream stable/liberty](https://review.openstack.org/#/c/295324/) (not yet merged)
       - [backport downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/71919/) (not yet merged) 
-
     - Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883)
       - Patch thread - Fix: unable to delete instance when cinder is down
+      - [originally fixed in master](https://review.openstack.org/#/c/298997/) (Newton/OSP10)
+      - [backport upstream stable/mitaka](https://review.openstack.org/#/c/300785/) (merged)
+      - [backport upstream stable/liberty](https://review.openstack.org/#/c/300841/) (not yet merged)
+      - [backport downstream Kilo/OSP7]() (TODO) 
     - Red Hat Bug #1324238 - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/1324238)
       - Patch thread - Revert "nova flavor-show command is inconsistent"
 

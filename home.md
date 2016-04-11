@@ -18,7 +18,8 @@
       - so backport this to [downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/71911/)
     - (status: not started) Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883)
     - (status: not started) [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)
-    - (status: not started) [Revert "nova flavor-show command is inconsistent"](https://review.openstack.org/#/c/303051/)
+    - (status: not started) Red Hat Bug #1324238 - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/1324238)
+
 * Week of April 4, 2016
   * Do some upstream reviews:
     - https://review.openstack.org/#/c/300751/

@@ -13,7 +13,7 @@
   * Bug #1568292 - [broken review priorities link in devref](https://bugs.launchpad.net/nova/+bug/1568292)
   * Downstream backport candidates:
     - (status: not started) [Fix incorrect format string](https://review.openstack.org/#/c/303558/)
-      - this was originally [fixed in master](https://github.com/openstack/nova/commit/c85cd57c5c156b479db75c9f14fd916f7b64298e) (which became Mitaka)
+      - this was originally [fixed in master](https://github.com/openstack/nova/commit/c85cd57c5c156b479db75c9f14fd916f7b64298e) (which became Mitaka/OSP9)
       - there is an upstream [backport patch for stable/liberty](https://review.openstack.org/#/c/303558/) (not yet merged)
       - so backport this to downstream Kilo/OSP7
     - (status: not started) [Fix retry mechanism for generator results](https://review.openstack.org/#/c/295319/)

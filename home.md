@@ -12,7 +12,7 @@
   * Patch babysitting
   * Bug #1568292 - [broken review priorities link in devref](https://bugs.launchpad.net/nova/+bug/1568292)
   * Downstream backport candidates:
-    - (status: waiting on downstream review) [Fix incorrect format string](https://review.openstack.org/#/c/303558/)
+    - (status: waiting on downstream review) Red Hat Bug #1323654 - [Flavor %(id)d extra spec cannot be updated](https://bugzilla.redhat.com/show_bug.cgi?id=1323654)
       - this was originally [fixed in master](https://github.com/openstack/nova/commit/c85cd57c5c156b479db75c9f14fd916f7b64298e) (which became Mitaka/OSP9)
       - there is an upstream [backport patch for stable/liberty](https://review.openstack.org/#/c/303558/) (not yet merged)
       - so backport this to [downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/71911/)

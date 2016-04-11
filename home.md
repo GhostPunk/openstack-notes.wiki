@@ -9,7 +9,7 @@
 # OpenStack Journal
 
 * Week of April 11, 2016
-  * Patch babysitting
+  * Patch babysitting (upstream)
   * Bug #1568292 - [broken review priorities link in devref](https://bugs.launchpad.net/nova/+bug/1568292)
   * Downstream backport candidates:
     - Red Hat Bug #1323654 - [Flavor %(id)d extra spec cannot be updated](https://bugzilla.redhat.com/show_bug.cgi?id=1323654)

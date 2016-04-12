@@ -15,7 +15,7 @@
       - Patch thread - Fix incorrect format string
       - [originally fixed in master](https://github.com/openstack/nova/commit/c85cd57c5c156b479db75c9f14fd916f7b64298e) (Mitaka/OSP9)
       - [backport upstream stable/liberty](https://review.openstack.org/#/c/303558/) (merged)
-      - [backport downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/71911/) (not yet merged)
+      - [backport downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/71911/) (openstack-nova-2015.1.3-12.el7ost)
     - Red Hat Bug #1313254 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1313254)
       - Patch thread - Fix retry mechanism for generator results
       - [originally fixed in master](https://review.openstack.org/#/c/293127/) (Newton/OSP10)

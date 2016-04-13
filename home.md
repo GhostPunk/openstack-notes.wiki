@@ -13,6 +13,7 @@
   * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)
   * Red Hat Bug #1293235 - [The instance cannot be deleted if some error occurs in the state of block_device_mapping](https://bugzilla.redhat.com/show_bug.cgi?id=1293235)
   * Red Hat Bug #1260426 - [when instance fails to launch, attempt to delete it with "nova delete" fails](https://bugzilla.redhat.com/show_bug.cgi?id=1260426)
+  * Red Hat Bug #1217389 - [Faulty status information of OpenStack services after changing the system time](https://bugzilla.redhat.com/show_bug.cgi?id=1217389)
   * Downstream backport candidates:
     - Red Hat Bug #1323654 - [Flavor %(id)d extra spec cannot be updated](https://bugzilla.redhat.com/show_bug.cgi?id=1323654)
       - Patch thread - Fix incorrect format string

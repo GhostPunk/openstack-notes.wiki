@@ -12,6 +12,7 @@
   * Bug #1568292 - [broken review priorities link in devref](https://bugs.launchpad.net/nova/+bug/1568292)
   * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)
   * Red Hat Bug #1293235 - [The instance cannot be deleted if some error occurs in the state of block_device_mapping](https://bugzilla.redhat.com/show_bug.cgi?id=1293235)
+  * Red Hat #1260426 - [Instances stuck in Status DELETED Task State deleting](https://bugzilla.redhat.com/show_bug.cgi?id=1260426)
   * Downstream backport candidates:
     - Red Hat Bug #1323654 - [Flavor %(id)d extra spec cannot be updated](https://bugzilla.redhat.com/show_bug.cgi?id=1323654)
       - Patch thread - Fix incorrect format string

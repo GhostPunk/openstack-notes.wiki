@@ -4,6 +4,12 @@
   - https://developer.rackspace.com/blog/spinning-up-your-first-instance-on-rackspace-private-cloud/
   - http://docs.openstack.org/user-guide/dashboard_launch_instances.html
   - http://docs.openstack.org/admin-guide/compute-admin-password-injection.html
+  - https://isurues.wordpress.com/tag/devstack/
+
+
+
+Old Notes
+=========
 
 ```
 $ nova image-show ubuntu

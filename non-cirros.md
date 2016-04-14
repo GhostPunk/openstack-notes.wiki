@@ -5,6 +5,7 @@
   - http://docs.openstack.org/user-guide/dashboard_launch_instances.html
   - http://docs.openstack.org/admin-guide/compute-admin-password-injection.html
   - https://isurues.wordpress.com/tag/devstack/
+  - http://docs.openstack.org/openstack-ops/content/security_groups.html
 
 * Add an image via the dashboard
 ```

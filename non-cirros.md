@@ -75,14 +75,14 @@ $ nova show instance-abc
 | OS-EXT-SRV-ATTR:reservation_id       | r-6cz96tt5                                               |
 | OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                 |
 | OS-EXT-SRV-ATTR:user_data            | -                                                        |
-| OS-EXT-STS:power_state               | 0                                                        |
-| OS-EXT-STS:task_state                | spawning                                                 |
-| OS-EXT-STS:vm_state                  | building                                                 |
-| OS-SRV-USG:launched_at               | -                                                        |
+| OS-EXT-STS:power_state               | 1                                                        |
+| OS-EXT-STS:task_state                | -                                                        |
+| OS-EXT-STS:vm_state                  | active                                                   |
+| OS-SRV-USG:launched_at               | 2016-03-29T15:53:35.000000                               |
 | OS-SRV-USG:terminated_at             | -                                                        |
 | accessIPv4                           |                                                          |
 | accessIPv6                           |                                                          |
-| config_drive                         |                                                          |
+| config_drive                         | True                                                     |
 | created                              | 2016-03-29T15:52:41Z                                     |
 | description                          | instance-abc                                             |
 | flavor                               | m1.nano (42)                                             |
@@ -98,9 +98,9 @@ $ nova show instance-abc
 | private network                      | 10.0.0.2                                                 |
 | progress                             | 0                                                        |
 | security_groups                      | default                                                  |
-| status                               | BUILD                                                    |
+| status                               | ACTIVE                                                   |
 | tenant_id                            | 1dafdc28eced46bea0b4ef3fd1a19954                         |
-| updated                              | 2016-03-29T15:52:44Z                                     |
+| updated                              | 2016-03-29T15:53:35Z                                     |
 | user_id                              | e2b98906b1a0432bb892ae37ca89b2fe                         |
 +--------------------------------------+----------------------------------------------------------+
 ```

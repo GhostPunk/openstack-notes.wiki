@@ -6,7 +6,38 @@
   - http://docs.openstack.org/admin-guide/compute-admin-password-injection.html
   - https://isurues.wordpress.com/tag/devstack/
 
+* Add an image via the dashboard
+```
+$ nova image-show ubuntu
++----------------------+--------------------------------------+
+| Property             | Value                                |
++----------------------+--------------------------------------+
+| OS-EXT-IMG-SIZE:size | 259392000                            |
+| created              | 2016-03-29T15:24:31Z                 |
+| id                   | bc27cbf6-14c5-4a40-a73b-d6ced96488da |
+| minDisk              | 0                                    |
+| minRam               | 0                                    |
+| name                 | ubuntu                               |
+| progress             | 100                                  |
+| status               | ACTIVE                               |
+| updated              | 2016-03-29T15:24:37Z                 |
++----------------------+--------------------------------------+
+```
 
+* Add a keypair via the dashboard
+
+```
+$ ssh-keygen -t rsa -f devstack.key
+
+(add public key to dashboard)
+
+$ nova keypair-list
++----------+------+-------------------------------------------------+
+| Name     | Type | Fingerprint                                     |
++----------+------+-------------------------------------------------+
+| devstack | ssh  | 37:14:e2:4c:b4:42:82:1e:ea:04:0f:88:31:88:2d:ae |
++----------+------+-------------------------------------------------+
+```
 
 Old Notes
 =========

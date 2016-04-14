@@ -56,102 +56,51 @@ $ nova secgroup-list-rules default
 +-------------+-----------+---------+-----------+--------------+
 ```
 
-Old Notes
-=========
-
+* Launch instance via the dashboard
 ```
-$ nova image-show ubuntu
-+----------------------+--------------------------------------+
-| Property             | Value                                |
-+----------------------+--------------------------------------+
-| OS-EXT-IMG-SIZE:size | 259392000                            |
-| created              | 2016-03-29T15:04:58Z                 |
-| id                   | 13b2ec30-4714-4e08-9455-023f04535a7d |
-| minDisk              | 0                                    |
-| minRam               | 0                                    |
-| name                 | ubuntu                               |
-| progress             | 100                                  |
-| status               | ACTIVE                               |
-| updated              | 2016-03-29T15:05:05Z                 |
-+----------------------+--------------------------------------+
-```
-
-```
-$ nova keypair-list
-+----------+------+-------------------------------------------------+
-| Name     | Type | Fingerprint                                     |
-+----------+------+-------------------------------------------------+
-| devstack | ssh  | 9c:b7:81:13:4a:71:9f:4d:10:cf:8d:f4:6f:5d:f5:84 |
-+----------+------+-------------------------------------------------+
-```
-
-```
-$ nova show instance-5
+$ nova show instance-abc
 +--------------------------------------+----------------------------------------------------------+
 | Property                             | Value                                                    |
 +--------------------------------------+----------------------------------------------------------+
 | OS-DCF:diskConfig                    | AUTO                                                     |
 | OS-EXT-AZ:availability_zone          | nova                                                     |
 | OS-EXT-SRV-ATTR:host                 | localhost.localdomain                                    |
-| OS-EXT-SRV-ATTR:hostname             | instance-5                                               |
+| OS-EXT-SRV-ATTR:hostname             | instance-abc                                             |
 | OS-EXT-SRV-ATTR:hypervisor_hostname  | localhost.localdomain                                    |
-| OS-EXT-SRV-ATTR:instance_name        | instance-00000005                                        |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000001                                        |
 | OS-EXT-SRV-ATTR:kernel_id            |                                                          |
 | OS-EXT-SRV-ATTR:launch_index         | 0                                                        |
 | OS-EXT-SRV-ATTR:ramdisk_id           |                                                          |
-| OS-EXT-SRV-ATTR:reservation_id       | r-f924li0j                                               |
+| OS-EXT-SRV-ATTR:reservation_id       | r-6cz96tt5                                               |
 | OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                 |
 | OS-EXT-SRV-ATTR:user_data            | -                                                        |
-| OS-EXT-STS:power_state               | 1                                                        |
-| OS-EXT-STS:task_state                | -                                                        |
-| OS-EXT-STS:vm_state                  | active                                                   |
-| OS-SRV-USG:launched_at               | 2016-03-29T19:47:00.000000                               |
+| OS-EXT-STS:power_state               | 0                                                        |
+| OS-EXT-STS:task_state                | spawning                                                 |
+| OS-EXT-STS:vm_state                  | building                                                 |
+| OS-SRV-USG:launched_at               | -                                                        |
 | OS-SRV-USG:terminated_at             | -                                                        |
 | accessIPv4                           |                                                          |
 | accessIPv6                           |                                                          |
-| config_drive                         | True                                                     |
-| created                              | 2016-03-29T19:46:50Z                                     |
-| description                          | instance-5                                               |
+| config_drive                         |                                                          |
+| created                              | 2016-03-29T15:52:41Z                                     |
+| description                          | instance-abc                                             |
 | flavor                               | m1.nano (42)                                             |
 | hostId                               | 2ca76a1133d5b9ede8bc79e38596b1c6dadd150d1d2bbf2e770bf612 |
 | host_status                          | UP                                                       |
-| id                                   | 94cd7ce5-c54d-4f12-8492-678d8d0ac116                     |
-| image                                | ubuntu (13b2ec30-4714-4e08-9455-023f04535a7d)            |
+| id                                   | 0f294687-bd82-453a-b0cd-c16495ab5020                     |
+| image                                | ubuntu (bc27cbf6-14c5-4a40-a73b-d6ced96488da)            |
 | key_name                             | devstack                                                 |
 | locked                               | False                                                    |
 | metadata                             | {}                                                       |
-| name                                 | instance-5                                               |
+| name                                 | instance-abc                                             |
 | os-extended-volumes:volumes_attached | []                                                       |
-| private network                      | 10.0.0.3                                                 |
+| private network                      | 10.0.0.2                                                 |
 | progress                             | 0                                                        |
 | security_groups                      | default                                                  |
-| status                               | ACTIVE                                                   |
+| status                               | BUILD                                                    |
 | tenant_id                            | 1dafdc28eced46bea0b4ef3fd1a19954                         |
-| updated                              | 2016-03-29T19:47:00Z                                     |
+| updated                              | 2016-03-29T15:52:44Z                                     |
 | user_id                              | e2b98906b1a0432bb892ae37ca89b2fe                         |
 +--------------------------------------+----------------------------------------------------------+
 ```
 
-```
-$ ssh -i devstack.pub ubuntu@10.0.0.3
-ssh: connect to host 10.0.0.3 port 22: Connection refused
-```
-
-- Hmmmm... try injecting a password (actually, that's probably not going to work - see note about Ubuntu Cloud Images)
-
-```
-[[local|localrc]]
-DEST=/opt/stack/
-LOGDIR=$DEST/logs
-LOGFILE=$LOGDIR/stack.sh.log
-RABBIT_PASSWORD=123456
-MYSQL_PASSWORD=123456
-SERVICE_TOKEN=123456
-SERVICE_PASSWORD=123456
-ADMIN_PASSWORD=123456
-DATABASE_QUERY_LOGGING=True
-
-[[post-config|$NOVA_CONF]]
-[libvirt]
-inject_password=true
-```

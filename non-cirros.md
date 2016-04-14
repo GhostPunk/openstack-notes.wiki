@@ -110,9 +110,3 @@ $ nova show instance-abc
 $ ssh -i devstack.key ubuntu@10.0.0.2
 ssh_dispatch_run_fatal: Connection reset by peer
 ```
-
-* Hmmm... this warning appears in the instance logs
-```
-ubuntu login: Cloud-init v. 0.7.5 running 'modules:final' at Thu, 14 Apr 2016 15:43:38 +0000. Up 748.52 seconds.
-2016-04-14 15:43:43,647 - util.py[WARNING]: Running ssh-authkey-fingerprints (<module 'cloudinit.config.cc_ssh_authkey_fingerprints' from '/usr/lib/python2.7/dist-packages/cloudinit/config/cc_ssh_authkey_fingerprints.pyc'>) failed
-```

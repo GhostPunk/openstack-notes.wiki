@@ -269,4 +269,5 @@ $ nova flavor-show friday
 +----------------------------+--------------------------------------+
 ```
 
-Nope... same error: "No valid host was found"
+* Nope... same error: "No valid host was found"
+

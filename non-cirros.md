@@ -268,3 +268,5 @@ $ nova flavor-show flavor-99
 | vcpus                      | 1                                    |
 +----------------------------+--------------------------------------+
 ```
+
+Nope: http://paste.openstack.org/show/494271/

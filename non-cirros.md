@@ -119,7 +119,7 @@ $ ssh -i devstack.key ubuntu@10.0.0.3
 ssh: connect to host 10.0.0.3 port 22: No route to host
 ```
 
-* Try again with a Fedora iamge...
+* Try again with a fedora image...
 ```
 ]$ nova image-list
 +--------------------------------------+---------------------------------+--------+--------+

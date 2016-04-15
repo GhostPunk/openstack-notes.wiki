@@ -186,4 +186,16 @@ $ ssh -i devstack.key fedora@10.0.0.4
 ssh: connect to host 10.0.0.4 port 22: No route to host
 ```
 
+* Does cirros still work for me? Yup.
+
+```
+$ ssh cirros@10.0.0.5
+The authenticity of host '10.0.0.5 (10.0.0.5)' can't be established.
+RSA key fingerprint is SHA256:3Q9U9XCjPaGl6n60X22YU6qez1fCxvRNwrDnb3rtbg0.
+Are you sure you want to continue connecting (yes/no)? yes
+Warning: Permanently added '10.0.0.5' (RSA) to the list of known hosts.
+cirros@10.0.0.5's password: 
+$
+```
+
 diana is a dum-dum :(

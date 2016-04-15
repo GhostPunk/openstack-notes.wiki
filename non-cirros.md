@@ -219,7 +219,7 @@ diana is a dum-dum :(
 * Wrong flavor?
   - nano (1, 64 MB, 0 GB): kernel panic (OOM)
   - tiny (1, 512 MB, 1 GB): disk too small error
-  - small (1, 2 GB, 20 GB): no host error
+  - small (1, 2 GB, 20 GB): No valid host was found
 
 ```
     No valid host was found. There are not enough hosts available.
@@ -233,4 +233,40 @@ File "/opt/stack/nova/nova/scheduler/rpcapi.py", line 126, in select_destination
 File "/usr/lib/python2.7/site-packages/oslo_messaging/rpc/client.py", line 158, in call retry=self.retry)
 File "/usr/lib/python2.7/site-packages/oslo_messaging/transport.py", line 90, in _send timeout=timeout, retry=retry) File "/usr/lib/python2.7/site-packages/oslo_messaging/_drivers/amqpdriver.py", line 470, in send retry=retry)
 File "/usr/lib/python2.7/site-packages/oslo_messaging/_drivers/amqpdriver.py", line 461, in _send raise result 
+```
+
+* Create custom flavor
+
+```
+$ nova flavor-list
++--------------------------------------+-----------+-----------+------+-----------+------+-------+-------------+-----------+
+| ID                                   | Name      | Memory_MB | Disk | Ephemeral | Swap | VCPUs | RXTX_Factor | Is_Public |
++--------------------------------------+-----------+-----------+------+-----------+------+-------+-------------+-----------+
+| 1                                    | m1.tiny   | 512       | 1    | 0         |      | 1     | 1.0         | True      |
+| 2                                    | m1.small  | 2048      | 20   | 0         |      | 1     | 1.0         | True      |
+| 2e44d99c-b545-4918-b8de-89a16800cd71 | custom    | 1         | 1    | 0         |      | 1     | 1.0         | True      |
+| 3                                    | m1.medium | 4096      | 40   | 0         |      | 2     | 1.0         | True      |
+| 4                                    | m1.large  | 8192      | 80   | 0         |      | 4     | 1.0         | True      |
+| 42                                   | m1.nano   | 64        | 0    | 0         |      | 1     | 1.0         | True      |
+| 5                                    | m1.xlarge | 16384     | 160  | 0         |      | 8     | 1.0         | True      |
+| 84                                   | m1.micro  | 128       | 0    | 0         |      | 1     | 1.0         | True      |
++--------------------------------------+-----------+-----------+------+-----------+------+-------+-------------+-----------+
+
+$ nova flavor-show custom
++----------------------------+--------------------------------------+
+| Property                   | Value                                |
++----------------------------+--------------------------------------+
+| OS-FLV-DISABLED:disabled   | False                                |
+| OS-FLV-EXT-DATA:ephemeral  | 0                                    |
+| disk                       | 1                                    |
+| extra_specs                | {}                                   |
+| id                         | 2e44d99c-b545-4918-b8de-89a16800cd71 |
+| name                       | custom                               |
+| os-flavor-access:is_public | True                                 |
+| ram                        | 1                                    |
+| rxtx_factor                | 1.0                                  |
+| swap                       |                                      |
+| vcpus                      | 1                                    |
++----------------------------+--------------------------------------+
+
 ```

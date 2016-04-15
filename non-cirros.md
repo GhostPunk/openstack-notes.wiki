@@ -238,103 +238,34 @@ File "/usr/lib/python2.7/site-packages/oslo_messaging/_drivers/amqpdriver.py", l
 * Create custom flavor via the dashboard
 ```
 $ nova flavor-list
-+--------------------------------------+-----------+-----------+------+-----------+------+-------+-------------+-----------+
-| ID                                   | Name      | Memory_MB | Disk | Ephemeral | Swap | VCPUs | RXTX_Factor | Is_Public |
-+--------------------------------------+-----------+-----------+------+-----------+------+-------+-------------+-----------+
-| 1                                    | m1.tiny   | 512       | 1    | 0         |      | 1     | 1.0         | True      |
-| 2                                    | m1.small  | 2048      | 20   | 0         |      | 1     | 1.0         | True      |
-| 3                                    | m1.medium | 4096      | 40   | 0         |      | 2     | 1.0         | True      |
-| 4                                    | m1.large  | 8192      | 80   | 0         |      | 4     | 1.0         | True      |
-| 42                                   | m1.nano   | 64        | 0    | 0         |      | 1     | 1.0         | True      |
-| 5                                    | m1.xlarge | 16384     | 160  | 0         |      | 8     | 1.0         | True      |
-| 84                                   | m1.micro  | 128       | 0    | 0         |      | 1     | 1.0         | True      |
-| 91202226-058b-4730-ba31-b078e9cf6d6a | friday    | 1         | 5    | 0         |      | 1     | 1.0         | True      |
-+--------------------------------------+-----------+-----------+------+-----------+------+-------+-------------+-----------+
++--------------------------------------+------------+-----------+------+-----------+------+-------+-------------+-----------+
+| ID                                   | Name       | Memory_MB | Disk | Ephemeral | Swap | VCPUs | RXTX_Factor | Is_Public |
++--------------------------------------+------------+-----------+------+-----------+------+-------+-------------+-----------+
+| 1                                    | m1.tiny    | 512       | 1    | 0         |      | 1     | 1.0         | True      |
+| 2                                    | m1.small   | 2048      | 20   | 0         |      | 1     | 1.0         | True      |
+| 3                                    | m1.medium  | 4096      | 40   | 0         |      | 2     | 1.0         | True      |
+| 4                                    | m1.large   | 8192      | 80   | 0         |      | 4     | 1.0         | True      |
+| 42                                   | m1.nano    | 64        | 0    | 0         |      | 1     | 1.0         | True      |
+| 5                                    | m1.xlarge  | 16384     | 160  | 0         |      | 8     | 1.0         | True      |
+| 84                                   | m1.micro   | 128       | 0    | 0         |      | 1     | 1.0         | True      |
+| d7f7258c-58ae-44b7-931f-9d12accf7a19 | flavor-100 | 1024      | 1    | 0         |      | 1     | 1.0         | True      |
++--------------------------------------+------------+-----------+------+-----------+------+-------+-------------+-----------+
 
-$ nova flavor-show friday
+$ nova flavor-show flavor-100
 +----------------------------+--------------------------------------+
 | Property                   | Value                                |
 +----------------------------+--------------------------------------+
 | OS-FLV-DISABLED:disabled   | False                                |
 | OS-FLV-EXT-DATA:ephemeral  | 0                                    |
-| disk                       | 5                                    |
+| disk                       | 1                                    |
 | extra_specs                | {}                                   |
-| id                         | 91202226-058b-4730-ba31-b078e9cf6d6a |
-| name                       | friday                               |
+| id                         | d7f7258c-58ae-44b7-931f-9d12accf7a19 |
+| name                       | flavor-100                           |
 | os-flavor-access:is_public | True                                 |
-| ram                        | 1                                    |
+| ram                        | 1024                                 |
 | rxtx_factor                | 1.0                                  |
 | swap                       |                                      |
 | vcpus                      | 1                                    |
 +----------------------------+--------------------------------------+
-```
 
-* Nope... same error: "No valid host was found"
-
-```
-$ nova show instance-friday
-+--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Property                             | Value                                                                                                                                                                                     |
-+--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| OS-DCF:diskConfig                    | AUTO                                                                                                                                                                                      |
-| OS-EXT-AZ:availability_zone          | nova                                                                                                                                                                                      |
-| OS-EXT-SRV-ATTR:host                 | -                                                                                                                                                                                         |
-| OS-EXT-SRV-ATTR:hostname             | instance-friday                                                                                                                                                                           |
-| OS-EXT-SRV-ATTR:hypervisor_hostname  | -                                                                                                                                                                                         |
-| OS-EXT-SRV-ATTR:instance_name        | instance-00000009                                                                                                                                                                         |
-| OS-EXT-SRV-ATTR:kernel_id            |                                                                                                                                                                                           |
-| OS-EXT-SRV-ATTR:launch_index         | 0                                                                                                                                                                                         |
-| OS-EXT-SRV-ATTR:ramdisk_id           |                                                                                                                                                                                           |
-| OS-EXT-SRV-ATTR:reservation_id       | r-wwfhsui4                                                                                                                                                                                |
-| OS-EXT-SRV-ATTR:root_device_name     | -                                                                                                                                                                                         |
-| OS-EXT-SRV-ATTR:user_data            | -                                                                                                                                                                                         |
-| OS-EXT-STS:power_state               | 0                                                                                                                                                                                         |
-| OS-EXT-STS:task_state                | -                                                                                                                                                                                         |
-| OS-EXT-STS:vm_state                  | error                                                                                                                                                                                     |
-| OS-SRV-USG:launched_at               | -                                                                                                                                                                                         |
-| OS-SRV-USG:terminated_at             | -                                                                                                                                                                                         |
-| accessIPv4                           |                                                                                                                                                                                           |
-| accessIPv6                           |                                                                                                                                                                                           |
-| config_drive                         |                                                                                                                                                                                           |
-| created                              | 2016-03-29T22:07:24Z                                                                                                                                                                      |
-| description                          | instance-friday                                                                                                                                                                           |
-| fault                                | {"message": "No valid host was found. There are not enough hosts available.", "code": 500, "details": "  File \"/opt/stack/nova/nova/conductor/manager.py\", line 419, in build_instances |
-|                                      |     context, request_spec, filter_properties)                                                                                                                                             |
-|                                      |   File \"/opt/stack/nova/nova/conductor/manager.py\", line 465, in _schedule_instances                                                                                                    |
-|                                      |     hosts = self.scheduler_client.select_destinations(context, spec_obj)                                                                                                                  |
-|                                      |   File \"/opt/stack/nova/nova/scheduler/utils.py\", line 372, in wrapped                                                                                                                  |
-|                                      |     return func(*args, **kwargs)                                                                                                                                                          |
-|                                      |   File \"/opt/stack/nova/nova/scheduler/client/__init__.py\", line 51, in select_destinations                                                                                             |
-|                                      |     return self.queryclient.select_destinations(context, spec_obj)                                                                                                                        |
-|                                      |   File \"/opt/stack/nova/nova/scheduler/client/__init__.py\", line 37, in __run_method                                                                                                    |
-|                                      |     return getattr(self.instance, __name)(*args, **kwargs)                                                                                                                                |
-|                                      |   File \"/opt/stack/nova/nova/scheduler/client/query.py\", line 32, in select_destinations                                                                                                |
-|                                      |     return self.scheduler_rpcapi.select_destinations(context, spec_obj)                                                                                                                   |
-|                                      |   File \"/opt/stack/nova/nova/scheduler/rpcapi.py\", line 126, in select_destinations                                                                                                     |
-|                                      |     return cctxt.call(ctxt, 'select_destinations', **msg_args)                                                                                                                            |
-|                                      |   File \"/usr/lib/python2.7/site-packages/oslo_messaging/rpc/client.py\", line 158, in call                                                                                               |
-|                                      |     retry=self.retry)                                                                                                                                                                     |
-|                                      |   File \"/usr/lib/python2.7/site-packages/oslo_messaging/transport.py\", line 90, in _send                                                                                                |
-|                                      |     timeout=timeout, retry=retry)                                                                                                                                                         |
-|                                      |   File \"/usr/lib/python2.7/site-packages/oslo_messaging/_drivers/amqpdriver.py\", line 470, in send                                                                                      |
-|                                      |     retry=retry)                                                                                                                                                                          |
-|                                      |   File \"/usr/lib/python2.7/site-packages/oslo_messaging/_drivers/amqpdriver.py\", line 461, in _send                                                                                     |
-|                                      |     raise result                                                                                                                                                                          |
-|                                      | ", "created": "2016-03-29T22:07:25Z"}                                                                                                                                                     |
-| flavor                               | friday (91202226-058b-4730-ba31-b078e9cf6d6a)                                                                                                                                             |
-| hostId                               |                                                                                                                                                                                           |
-| host_status                          |                                                                                                                                                                                           |
-| id                                   | 69168639-145e-4112-b965-7bbe51922694                                                                                                                                                      |
-| image                                | fedora (2b783b13-44ea-490a-b5e6-af67e3e6faa8)                                                                                                                                             |
-| key_name                             | devstack                                                                                                                                                                                  |
-| locked                               | False                                                                                                                                                                                     |
-| metadata                             | {}                                                                                                                                                                                        |
-| name                                 | instance-friday                                                                                                                                                                           |
-| os-extended-volumes:volumes_attached | []                                                                                                                                                                                        |
-| security_groups                      | default                                                                                                                                                                                   |
-| status                               | ERROR                                                                                                                                                                                     |
-| tenant_id                            | 1dafdc28eced46bea0b4ef3fd1a19954                                                                                                                                                          |
-| updated                              | 2016-03-29T22:07:25Z                                                                                                                                                                      |
-| user_id                              | e2b98906b1a0432bb892ae37ca89b2fe                                                                                                                                                          |
-+--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 ```

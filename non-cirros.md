@@ -115,7 +115,7 @@ ssh_dispatch_run_fatal: Connection reset by peer
 
 * Try again with a different ubuntu image
 ```
-$ ssh -i ~/.ssh/devstack.key ubuntu@10.0.0.3
+$ ssh -i devstack.key ubuntu@10.0.0.3
 ssh: connect to host 10.0.0.3 port 22: No route to host
 ```
 

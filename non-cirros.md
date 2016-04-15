@@ -133,3 +133,50 @@ ssh: connect to host 10.0.0.3 port 22: No route to host
 | 31d20334-bf35-40c7-8555-638ec3860922 | ubuntu-2                        | ACTIVE |        |
 +--------------------------------------+---------------------------------+--------+--------+
 ```
+
+```
+$ nova show instance-friday
++--------------------------------------+----------------------------------------------------------+
+| Property                             | Value                                                    |
++--------------------------------------+----------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                     |
+| OS-EXT-AZ:availability_zone          | nova                                                     |
+| OS-EXT-SRV-ATTR:host                 | localhost.localdomain                                    |
+| OS-EXT-SRV-ATTR:hostname             | instance-friday                                          |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | localhost.localdomain                                    |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000003                                        |
+| OS-EXT-SRV-ATTR:kernel_id            |                                                          |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                        |
+| OS-EXT-SRV-ATTR:ramdisk_id           |                                                          |
+| OS-EXT-SRV-ATTR:reservation_id       | r-ds73ptvd                                               |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                 |
+| OS-EXT-SRV-ATTR:user_data            | -                                                        |
+| OS-EXT-STS:power_state               | 1                                                        |
+| OS-EXT-STS:task_state                | -                                                        |
+| OS-EXT-STS:vm_state                  | active                                                   |
+| OS-SRV-USG:launched_at               | 2016-03-29T17:28:44.000000                               |
+| OS-SRV-USG:terminated_at             | -                                                        |
+| accessIPv4                           |                                                          |
+| accessIPv6                           |                                                          |
+| config_drive                         | True                                                     |
+| created                              | 2016-03-29T17:28:15Z                                     |
+| description                          | instance-friday                                          |
+| flavor                               | m1.nano (42)                                             |
+| hostId                               | 2ca76a1133d5b9ede8bc79e38596b1c6dadd150d1d2bbf2e770bf612 |
+| host_status                          | UP                                                       |
+| id                                   | 2a78f483-7105-4e59-9e29-5c536878d8c2                     |
+| image                                | fedora (2b783b13-44ea-490a-b5e6-af67e3e6faa8)            |
+| key_name                             | devstack                                                 |
+| locked                               | False                                                    |
+| metadata                             | {}                                                       |
+| name                                 | instance-friday                                          |
+| os-extended-volumes:volumes_attached | []                                                       |
+| private network                      | 10.0.0.4                                                 |
+| progress                             | 0                                                        |
+| security_groups                      | default                                                  |
+| status                               | ACTIVE                                                   |
+| tenant_id                            | 1dafdc28eced46bea0b4ef3fd1a19954                         |
+| updated                              | 2016-03-29T17:28:44Z                                     |
+| user_id                              | e2b98906b1a0432bb892ae37ca89b2fe                         |
++--------------------------------------+----------------------------------------------------------+
+```

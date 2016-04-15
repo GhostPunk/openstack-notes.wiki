@@ -120,3 +120,16 @@ ssh: connect to host 10.0.0.3 port 22: No route to host
 ```
 
 * Try again with a Fedora iamge...
+```
+]$ nova image-list
++--------------------------------------+---------------------------------+--------+--------+
+| ID                                   | Name                            | Status | Server |
++--------------------------------------+---------------------------------+--------+--------+
+| 728ab5f3-223f-4163-80df-a63100e70af3 | cirros-0.3.4-x86_64-uec         | ACTIVE |        |
+| 0044745f-a6d7-43fe-8980-f85e6ed21557 | cirros-0.3.4-x86_64-uec-kernel  | ACTIVE |        |
+| 7129f483-42fe-4612-b16b-37bbba67a40b | cirros-0.3.4-x86_64-uec-ramdisk | ACTIVE |        |
+| 2b783b13-44ea-490a-b5e6-af67e3e6faa8 | fedora                          | ACTIVE |        |
+| bc27cbf6-14c5-4a40-a73b-d6ced96488da | ubuntu                          | ACTIVE |        |
+| 31d20334-bf35-40c7-8555-638ec3860922 | ubuntu-2                        | ACTIVE |        |
++--------------------------------------+---------------------------------+--------+--------+
+```

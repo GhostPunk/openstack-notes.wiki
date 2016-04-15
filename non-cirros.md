@@ -108,7 +108,7 @@ $ nova show instance-abc
 +--------------------------------------+----------------------------------------------------------+
 ```
 
-* Test that you can ssh to the new instance
+* Test sshing to the new instance
 ```
 $ ssh -i devstack.key fedora@10.0.0.2
 The authenticity of host '10.0.0.2 (10.0.0.2)' can't be established.

@@ -15,6 +15,7 @@
   * Red Hat Bug #1260426 - [when instance fails to launch, attempt to delete it with "nova delete" fails](https://bugzilla.redhat.com/show_bug.cgi?id=1260426)
   * Red Hat Bug #1217389 - [Faulty status information of OpenStack services after changing the system time](https://bugzilla.redhat.com/show_bug.cgi?id=1217389)
   * Attended: [OpenStack Toronto: Update on Red Hat's OpenStack Platform 8](http://www.meetup.com/OpenStackTO/events/228783769/)
+  * DevStack and non-cirros instances - [[notes](non-cirros)]
   * Downstream backport candidates:
     - Red Hat Bug #1323654 - [Flavor %(id)d extra spec cannot be updated](https://bugzilla.redhat.com/show_bug.cgi?id=1323654)
       - Patch thread - Fix incorrect format string

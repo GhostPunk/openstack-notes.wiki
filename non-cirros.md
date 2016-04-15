@@ -180,3 +180,10 @@ $ nova show instance-friday
 | user_id                              | e2b98906b1a0432bb892ae37ca89b2fe                         |
 +--------------------------------------+----------------------------------------------------------+
 ```
+
+```
+$ ssh -i devstack.key fedora@10.0.0.4
+ssh: connect to host 10.0.0.4 port 22: No route to host
+```
+
+diana is a dum-dum :(

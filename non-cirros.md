@@ -392,3 +392,65 @@ NoValidHost: No valid host was found. There are not enough hosts available.
 2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task
 2016-03-29 19:20:00.669 WARNING oslo.service.loopingcall [-] Function 'nova.servicegroup.drivers.db.DbDriver._report_state' run outlasted interval by 50.00 sec
 ```
+* I dunno, man. Start again with a fresh VM, fresh DevStack etc.
+
+```
+$ nova list
++--------------------------------------+--------------+--------+------------+-------------+------------------+
+| ID                                   | Name         | Status | Task State | Power State | Networks         |
++--------------------------------------+--------------+--------+------------+-------------+------------------+
+| 7070c90c-7df0-4419-b27f-d46e76868353 | instance-abc | ACTIVE | -          | Running     | private=10.0.0.2 |
++--------------------------------------+--------------+--------+------------+-------------+------------------+
+
+$ nova show instance-abc
++--------------------------------------+----------------------------------------------------------+
+| Property                             | Value                                                    |
++--------------------------------------+----------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                     |
+| OS-EXT-AZ:availability_zone          | nova                                                     |
+| OS-EXT-SRV-ATTR:host                 | localhost.localdomain                                    |
+| OS-EXT-SRV-ATTR:hostname             | instance-abc                                             |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | localhost.localdomain                                    |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000001                                        |
+| OS-EXT-SRV-ATTR:kernel_id            |                                                          |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                        |
+| OS-EXT-SRV-ATTR:ramdisk_id           |                                                          |
+| OS-EXT-SRV-ATTR:reservation_id       | r-0e0gnanq                                               |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                 |
+| OS-EXT-SRV-ATTR:user_data            | -                                                        |
+| OS-EXT-STS:power_state               | 1                                                        |
+| OS-EXT-STS:task_state                | -                                                        |
+| OS-EXT-STS:vm_state                  | active                                                   |
+| OS-SRV-USG:launched_at               | 2016-04-15T21:10:54.000000                               |
+| OS-SRV-USG:terminated_at             | -                                                        |
+| accessIPv4                           |                                                          |
+| accessIPv6                           |                                                          |
+| config_drive                         | True                                                     |
+| created                              | 2016-04-15T21:09:59Z                                     |
+| description                          | instance-abc                                             |
+| flavor                               | ds1G (d2)                                                |
+| hostId                               | 11f262edbfd66aeac438df805e1c53edfb32d0dc451c05eb767c9dbd |
+| host_status                          | UP                                                       |
+| id                                   | 7070c90c-7df0-4419-b27f-d46e76868353                     |
+| image                                | fedora (7c0cb52b-dd52-48aa-b37a-ee1c224fd561)            |
+| key_name                             | devstack                                                 |
+| locked                               | False                                                    |
+| metadata                             | {}                                                       |
+| name                                 | instance-abc                                             |
+| os-extended-volumes:volumes_attached | []                                                       |
+| private network                      | 10.0.0.2                                                 |
+| progress                             | 0                                                        |
+| security_groups                      | default                                                  |
+| status                               | ACTIVE                                                   |
+| tenant_id                            | 162df2e9319041029c8886f07911e9c7                         |
+| updated                              | 2016-04-15T21:10:54Z                                     |
+| user_id                              | d83e39dacfc549449c58987c3c99d379                         |
++--------------------------------------+----------------------------------------------------------+
+
+$ ssh -i devstack.key fedora@10.0.0.2
+The authenticity of host '10.0.0.2 (10.0.0.2)' can't be established.
+ECDSA key fingerprint is SHA256:W2YPvugw9E9x1537r7lJ1bfm2IjMICcj5eQWbQ3DktA.
+Are you sure you want to continue connecting (yes/no)? yes
+Warning: Permanently added '10.0.0.2' (ECDSA) to the list of known hosts.
+[fedora@instance-abc ~]$ 
+```

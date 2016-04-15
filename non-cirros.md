@@ -7,6 +7,7 @@
   - https://isurues.wordpress.com/tag/devstack/
   - http://docs.openstack.org/openstack-ops/content/security_groups.html
   - http://blog.yarwood.me.uk/2014/07/10/devstack-getting-started-with-devstack-on-fedora-20/
+  - https://getfedora.org/cloud/download/
 
 * Add an image via the dashboard
 ```

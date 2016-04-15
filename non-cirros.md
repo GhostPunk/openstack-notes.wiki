@@ -106,6 +106,7 @@ $ nova show instance-abc
 | updated                              | 2016-04-15T21:10:54Z                                     |
 | user_id                              | d83e39dacfc549449c58987c3c99d379                         |
 +--------------------------------------+----------------------------------------------------------+
+```
 
 * Test that you can ssh to the new instance
 ```

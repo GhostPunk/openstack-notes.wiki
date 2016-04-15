@@ -338,3 +338,57 @@ $ nova show instance-99
 | user_id                              | e2b98906b1a0432bb892ae37ca89b2fe                                                                                                                                                          |
 +--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 ```
+
+* Logs?
+
+```
+2016-03-29 19:16:52.425 WARNING nova.scheduler.utils [req-aa5bd9b2-eaff-4c2a-983
+5-a5aec2d5b735 admin demo] Failed to compute_task_build_instances: No valid host was found. There are not enough hosts available.
+Traceback (most recent call last):
+
+  File "/usr/lib/python2.7/site-packages/oslo_messaging/rpc/server.py", line 150, in inner
+    return func(*args, **kwargs)
+
+  File "/opt/stack/nova/nova/scheduler/manager.py", line 104, in select_destinations
+    dests = self.driver.select_destinations(ctxt, spec_obj)
+
+  File "/opt/stack/nova/nova/scheduler/filter_scheduler.py", line 74, in select_destinations
+    raise exception.NoValidHost(reason=reason)
+
+NoValidHost: No valid host was found. There are not enough hosts available.
+
+2016-03-29 19:16:52.429 WARNING nova.scheduler.utils [req-aa5bd9b2-eaff-4c2a-9835-a5aec2d5b735 admin demo] [instance: c84b1fab-b441-4664-b188-3bc586f04db5] Setting instance to ERROR state.
+```
+
+```
+2016-03-29 19:19:00.665 WARNING nova.servicegroup.drivers.db [-] Lost connection to nova-conductor for reporting service status.
+2016-03-29 19:19:00.665 WARNING oslo.service.loopingcall [-] Function 'nova.servicegroup.drivers.db.DbDriver._report_state' run outlasted interval by 50.00 sec
+2016-03-29 19:19:00.666 DEBUG oslo_messaging._drivers.amqpdriver [-] CALL msg_id: 90844a5bdd3c4709980fa97a2573a955 exchange 'nova' topic 'conductor' from (pid=26531) _send /usr/lib/python2.7/site-packages/oslo_messaging/_drivers/amqpdriver.py:454
+2016-03-29 19:19:46.114 ERROR oslo_service.periodic_task [req-a067aa60-31a9-42e3-bce4-80e12b16d40b None None] Error during FlatDHCPManager._disassociate_stale_fixed_ips
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task Traceback (most recent call last):
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task   File "/usr/lib/python2.7/site-packages/oslo_service/periodic_task.py", line 220, in run_periodic_tasks
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task     task(self, context)
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task   File "/opt/stack/nova/nova/network/manager.py", line 271, in _disassociate_stale_fixed_ips
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task     time)
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task   File "/opt/stack/nova/nova/objects/fixed_ip.py", line 175, in disassociate_all_by_timeout
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task     utils.isotime(time))
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task   File "/usr/lib/python2.7/site-packages/oslo_versionedobjects/base.py", line 174, in wrapper
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task     args, kwargs)
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task   File "/opt/stack/nova/nova/conductor/rpcapi.py", line 241, in object_class_action_versions
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task     args=args, kwargs=kwargs)
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task   File "/usr/lib/python2.7/site-packages/oslo_messaging/rpc/client.py", line 158, in call
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task     retry=self.retry)
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task   File "/usr/lib/python2.7/site-packages/oslo_messaging/transport.py", line 90, in _send
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task     timeout=timeout, retry=retry)
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task   File "/usr/lib/python2.7/site-packages/oslo_messaging/_drivers/amqpdriver.py", line 470, in send
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task     retry=retry)
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task   File "/usr/lib/python2.7/site-packages/oslo_messaging/_drivers/amqpdriver.py", line 459, in _send
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task     result = self._waiter.wait(msg_id, timeout)
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task   File "/usr/lib/python2.7/site-packages/oslo_messaging/_drivers/amqpdriver.py", line 342, in wait
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task     message = self.waiters.get(msg_id, timeout=timeout)
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task   File "/usr/lib/python2.7/site-packages/oslo_messaging/_drivers/amqpdriver.py", line 244, in get
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task     'to message ID %s' % msg_id)
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task MessagingTimeout: Timed out waiting for a reply to message ID 7b1ee88879df40a4aa76fa4e6f8718aa
+2016-03-29 19:19:46.114 TRACE oslo_service.periodic_task
+2016-03-29 19:20:00.669 WARNING oslo.service.loopingcall [-] Function 'nova.servicegroup.drivers.db.DbDriver._report_state' run outlasted interval by 50.00 sec
+```

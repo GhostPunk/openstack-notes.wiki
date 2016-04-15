@@ -198,4 +198,20 @@ cirros@10.0.0.5's password:
 $
 ```
 
+* How about a new keypair, and a new instance?
+
+```
+$ nova list
++--------------------------------------+----------------------+--------+------------+-------------+------------------+
+| ID                                   | Name                 | Status | Task State | Power State | Networks         |
++--------------------------------------+----------------------+--------+------------+-------------+------------------+
+| 60cbdbd6-44e8-494c-8a10-f03728e444c3 | instance-new-keypair | ACTIVE | -          | Running     | private=10.0.0.6 |
++--------------------------------------+----------------------+--------+------------+-------------+------------------+
+
+$ ssh -i keypair2.pem fedora@10.0.0.6
+ssh: connect to host 10.0.0.6 port 22: No route to host
+```
+
+No dice...
+
 diana is a dum-dum :(

@@ -53,7 +53,7 @@ $ nova keypair-list
 +----------+------+-------------------------------------------------+
 ```
 
-* Launch instance via the dashboard
+* Launch instance via the dashboard (using about image & keypair)
 ```
 $ nova list
 +--------------------------------------+--------------+--------+------------+-------------+------------------+

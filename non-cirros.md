@@ -9,7 +9,7 @@
   - http://blog.yarwood.me.uk/2014/07/10/devstack-getting-started-with-devstack-on-fedora-20/
   - https://getfedora.org/cloud/download/
 
-* Add a fedora cloud image via the dashboard
+* Add a fedora cloud image via the dashboard (Fedora-Cloud-Base-23-20151030.x86_64.qcow2)
 
 ```
 $ nova image-list

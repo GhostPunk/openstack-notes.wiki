@@ -16,7 +16,8 @@
   * Red Hat Bug #1217389 - [Faulty status information of OpenStack services after changing the system time](https://bugzilla.redhat.com/show_bug.cgi?id=1217389)
   * Attended: [OpenStack Toronto: Update on Red Hat's OpenStack Platform 8](http://www.meetup.com/OpenStackTO/events/228783769/)
   * DevStack and non-cirros instances - [[notes](non-cirros)]
-  * Downstream backport candidates:
+  * Patch - [Fix database poison warnings](https://review.openstack.org/#/c/306676/)
+  * First downstream backports!:
     - Red Hat Bug #1323654 - [Flavor %(id)d extra spec cannot be updated](https://bugzilla.redhat.com/show_bug.cgi?id=1323654)
       - Patch thread - Fix incorrect format string
       - [originally fixed in master](https://github.com/openstack/nova/commit/c85cd57c5c156b479db75c9f14fd916f7b64298e) (Mitaka/OSP9)

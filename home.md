@@ -27,7 +27,7 @@
       - Patch thread - Fix retry mechanism for generator results
       - [originally fixed in master](https://review.openstack.org/#/c/293127/) (Newton/OSP10)
       - [backport upstream stable/mitaka](https://review.openstack.org/#/c/295319/) (merged)
-      - [backport upstream stable/liberty](https://review.openstack.org/#/c/295324/) (not yet merged)
+      - [backport upstream stable/liberty](https://review.openstack.org/#/c/295324/) (not yet merged) <---- !!!!
       - [backport downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/71919/) (openstack-nova-2015.1.3-11.el7ost) 
     - Red Hat Bug #1318883 - [Nova deletes an instance, but doesn't update the database](https://bugzilla.redhat.com/show_bug.cgi?id=1318883)
       - Patch thread - Fix: unable to delete instance when cinder is down

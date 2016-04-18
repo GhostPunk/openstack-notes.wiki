@@ -4,9 +4,11 @@
 * [Diana - Stackalytics](http://stackalytics.com/?user_id=diana-clarke&release=all&metric=commits)
 * [OpenStack Links](links)
 
-
-
 # OpenStack Journal
+
+* Week of April 18, 2016
+  * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)
+  * Red Hat Bug #1324238 - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/1324238)
 
 * Week of April 11, 2016
   * Bug #1568292 - [broken review priorities link in devref](https://bugs.launchpad.net/nova/+bug/1568292)
@@ -36,8 +38,6 @@
       - [backport upstream stable/mitaka](https://review.openstack.org/#/c/300785/) (merged)
       - [backport upstream stable/liberty](https://review.openstack.org/#/c/300841/) (merged)
       - [backport downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/72011) (openstack-nova-2015.1.3-13.el7ost)
-    - Red Hat Bug #1324238 - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/1324238)
-      - Patch thread - Revert "nova flavor-show command is inconsistent"
 
 * Week of April 4, 2016
   * Do some upstream reviews:

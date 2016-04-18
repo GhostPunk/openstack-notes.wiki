@@ -439,4 +439,65 @@ WHERE instances.deleted = %s AND instances.uuid = %s
 2016-03-18 13:53:54.654 INFO nova.metadata.wsgi.server [req-cb9151bd-d9e7-4cc4-a1bd-a25f175f8ee1 None None] 10.0.0.2 "GET /latest/meta-data/local-hostname HTTP/1.1" status: 200 len: 137 time: 0.1514549
     ```  
   * ApacheBench liberty vs mitaka with and without memcached:
-    - TODO
+```
+$ sudo yum install httpd-tools
+
+$ curl http://169.254.169.254/latest/meta-data/local-hostname
+instance-abc.novalocal
+
+
+$ ab -c 10 -n 1000 http://169.254.169.254/latest/meta-data/local-hostname
+This is ApacheBench, Version 2.3 <$Revision: 1706008 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 169.254.169.254 (be patient)
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Completed 600 requests
+Completed 700 requests
+Completed 800 requests
+Completed 900 requests
+Completed 1000 requests
+Finished 1000 requests
+
+
+Server Software:        
+Server Hostname:        169.254.169.254
+Server Port:            80
+
+Document Path:          /latest/meta-data/local-hostname
+Document Length:        22 bytes
+
+Concurrency Level:      10
+Time taken for tests:   11.167 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      158000 bytes
+HTML transferred:       22000 bytes
+Requests per second:    89.55 [#/sec] (mean)
+Time per request:       111.674 [ms] (mean)
+Time per request:       11.167 [ms] (mean, across all concurrent requests)
+Transfer rate:          13.82 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        1   15  13.2     14      73
+Processing:     2   94 708.9     24    7685
+Waiting:        0   87 708.7     16    7672
+Total:          3  109 710.4     44    7724
+
+Percentage of the requests served within a certain time (ms)
+  50%     44
+  66%     53
+  75%     59
+  80%     62
+  90%     77
+  95%     94
+  98%    113
+  99%   2653
+ 100%   7724 (longest request)
+```

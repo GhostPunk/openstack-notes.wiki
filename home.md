@@ -17,7 +17,7 @@
   * Attended: [OpenStack Toronto: Update on Red Hat's OpenStack Platform 8](http://www.meetup.com/OpenStackTO/events/228783769/)
   * DevStack and non-cirros instances - [[notes](non-cirros)]
   * Patch - [Fix database poison warnings, part 2](https://review.openstack.org/#/c/306676/)
-  * Patch [Fix database poison warnings, part 3](https://review.openstack.org/#/c/306887/)
+  * Patch - [Fix database poison warnings, part 3](https://review.openstack.org/#/c/306887/)
   * First downstream backports! :)
     - Red Hat Bug #1323654 - [Flavor %(id)d extra spec cannot be updated](https://bugzilla.redhat.com/show_bug.cgi?id=1323654)
       - Patch thread - Fix incorrect format string

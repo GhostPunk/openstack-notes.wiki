@@ -12,8 +12,8 @@
   * Red Hat Bug #1324238 - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/1324238)
       - Patch thread - Revert "nova flavor-show command is inconsistent"
       - [originally fixed in master](https://review.openstack.org/#/c/176106/) (Liberty/OSP8)
-      - [backport upstream stable/kilo](https://review.openstack.org/#/c/303051/) (unlikely to merged)
-      - [backport downstream Kilo/OSP7]() (TODO.el7ost)
+      - [backport upstream stable/kilo](https://review.openstack.org/#/c/303051/) (unlikely to merge)
+      - [backport downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/72550/) (TODO.el7ost)
 
 * Week of April 11, 2016
   * Bug #1568292 - [broken review priorities link in devref](https://bugs.launchpad.net/nova/+bug/1568292)

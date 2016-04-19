@@ -13,7 +13,7 @@
       - Patch thread - Revert "nova flavor-show command is inconsistent"
       - [originally fixed in master](https://review.openstack.org/#/c/176106/) (Liberty/OSP8)
       - [backport upstream stable/kilo](https://review.openstack.org/#/c/303051/) (unlikely to merge)
-      - [backport downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/72550/) (TODO.el7ost)
+      - [backport downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/72550/) (python-novaclient-2.23.0-4.el7ost)
 
 * Week of April 11, 2016
   * Bug #1568292 - [broken review priorities link in devref](https://bugs.launchpad.net/nova/+bug/1568292)

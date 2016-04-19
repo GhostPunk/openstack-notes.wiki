@@ -439,7 +439,7 @@ WHERE instances.deleted = %s AND instances.uuid = %s
 2016-03-18 13:53:54.654 INFO nova.metadata.wsgi.server [req-cb9151bd-d9e7-4cc4-a1bd-a25f175f8ee1 None None] 10.0.0.2 "GET /latest/meta-data/local-hostname HTTP/1.1" status: 200 len: 137 time: 0.1514549
     ```  
   * ApacheBench:
-```
+    ```
 $ sudo yum install httpd-tools
 
 $ curl http://169.254.169.254/latest/meta-data/local-hostname

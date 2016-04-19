@@ -500,4 +500,7 @@ Percentage of the requests served within a certain time (ms)
   99%   2653
  100%   7724 (longest request)
 ```
+  * How do you change the metadata caching approach?
+    - By default, devstack appears to use this one (`oslo_cache.dict`): https://github.com/openstack/nova/blob/e276284791be5ee203a11283887d5cdfd2bd064e/nova/cache_utils.py#L100
+  
   * ApacheBench liberty vs mitaka with and without memcached: TODO

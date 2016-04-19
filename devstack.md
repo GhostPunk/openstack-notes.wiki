@@ -2,7 +2,7 @@
 
 * http://docs.openstack.org/developer/devstack/
 
-* A successful `.stack.sh` results in something like the following.
+* A successful `./stack.sh` results in something like the following.
     ```
 This is your host IP address: 192.168.122.97
 This is your host IPv6 address: ::1

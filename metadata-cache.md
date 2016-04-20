@@ -533,3 +533,6 @@ public_interface = br100
 
   * ApacheBench liberty vs mitaka with and without memcached:
     - http://paste.openstack.org/show/494825/
+    - Requests per second, Time per request
+        - Master (circa April 2016, with memcached): 118.65 [#/sec] (mean), 84.282 [ms] (mean) 
+        - Master (circa April 2016, without memcached): 147.21 [#/sec] (mean), 67.930 [ms] (mean)

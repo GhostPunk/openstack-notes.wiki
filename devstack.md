@@ -37,7 +37,26 @@ The password: 123456
     ```
 
 * Can I change local.conf values after running `./stack.sh`?
- - TODO
+ - Nope! You'll need to edit them in the resulting configuration and then restart the relevant components via screen. For example, the nova conf can be found here: `/etc/nova/nova.conf`.
+
+    ```
+$ cat /etc/nova/nova.conf 
+
+[DEFAULT]
+memcached_servers=127.0.0.1:11211
+flat_interface = ens3
+flat_network_bridge = br100
+vlan_interface = ens3
+public_interface = br100
+network_manager = nova.network.manager.FlatDHCPManager
+firewall_driver = nova.virt.libvirt.firewall.IptablesFirewallDriver
+compute_driver = libvirt.LibvirtDriver
+default_ephemeral_format = ext4
+dhcpbridge_flagfile = /etc/nova/nova-dhcpbridge.conf
+graceful_shutdown_timeout = 5
+metadata_workers = 2
+osapi_compute_workers = 2
+``` 
 
 * How do I turn on database query logging in DevStack?
 

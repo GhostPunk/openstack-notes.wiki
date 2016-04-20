@@ -605,7 +605,7 @@ public_interface = br100
         - `Liberty (- memcached): 117.62 #/sec, 85.017 ms`
     - Those numbers look suspiciously swapped. Repeat just in case.
 
-  * Second pass (double check)
+  * Second pass (double check the above numbers):
     - Master: http://paste.openstack.org/show/494881/
     - Liberty: http://paste.openstack.org/show/494880/
     - "Requests per second (mean)", "Time per request (mean)"

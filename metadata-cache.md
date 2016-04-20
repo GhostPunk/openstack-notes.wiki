@@ -500,11 +500,36 @@ Percentage of the requests served within a certain time (ms)
   99%   2653
  100%   7724 (longest request)
 ```
-  * How do you change the metadata caching approach?
+  * How do you change the metadata caching approach using devstack?
     - By default, devstack appears to use this one (`oslo_cache.dict`): https://github.com/openstack/nova/blob/e276284791be5ee203a11283887d5cdfd2bd064e/nova/cache_utils.py#L100
-  
+    - Pre-stack, you can set `memcached_servers` in `local.conf`:
+     ```
+[[local|localrc]]
+DEST=/opt/stack/
+LOGDIR=$DEST/logs
+LOGFILE=$LOGDIR/stack.sh.log
+RABBIT_PASSWORD=123456
+
+...
+
+[[post-config|$NOVA_CONF]]
+[DEFAULT]
+memcached_servers=127.0.0.1:11211
+```
+    - Post-stack, you can edit `memcached_servers` in `/etc/nova/nova.conf` (and restart `n-api`):
+    ```
+[DEFAULT]
+memcached_servers=127.0.0.1:11211
+flat_interface = ens3
+flat_network_bridge = br100
+vlan_interface = ens3
+public_interface = br100
+
+...
+```
   * Hmmm...
     - http://www.cybera.ca/news-and-events/tech-radar/using-memcached-openstack-nova/
     - https://bugs.launchpad.net/nova/+bug/1293794
 
-  * ApacheBench liberty vs mitaka with and without memcached: TODO
+  * ApacheBench liberty vs mitaka with and without memcached:
+    - http://paste.openstack.org/show/494825/

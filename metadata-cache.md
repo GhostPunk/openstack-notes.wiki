@@ -516,7 +516,7 @@ RABBIT_PASSWORD=123456
 [DEFAULT]
 memcached_servers=127.0.0.1:11211
 ```  
-    - Post-stack, you can edit `memcached_servers` in `/etc/nova/nova.conf` (and restart `n-api`):
+     - Post-stack, you can edit `memcached_servers` in `/etc/nova/nova.conf` (and restart `n-api`):
      ```
 [DEFAULT]
 memcached_servers=127.0.0.1:11211

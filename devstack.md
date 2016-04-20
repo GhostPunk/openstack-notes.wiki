@@ -37,7 +37,7 @@ The password: 123456
     ```
 
 * Can I change local.conf values after running `./stack.sh`?
- - Nope! You'll need to edit them in the resulting configuration and then restart the relevant components via screen. For example, the nova conf can be found here: `/etc/nova/nova.conf`.
+ - Nope! You'll need to edit them in the resulting configuration and then restart the relevant components via screen. For example, the nova conf can be found here:
 
  ```
 $ cat /etc/nova/nova.conf 

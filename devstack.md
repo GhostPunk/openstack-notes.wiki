@@ -36,6 +36,9 @@ The default users are: admin and demo
 The password: 123456
     ```
 
+* Can I change local.conf values after running `./stack.sh`?
+ - TODO
+
 * How do I turn on database query logging in DevStack?
 
     ```

@@ -41,10 +41,10 @@ The password: 123456
     ```
 $ cat /home/diana/devstack/local.conf
 
-...
-
 [[local|localrc]]
 DATABASE_QUERY_LOGGING=True
+
+...
 
     ```
 

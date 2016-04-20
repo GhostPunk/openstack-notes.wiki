@@ -2,7 +2,7 @@
 
 * http://docs.openstack.org/developer/devstack/
 
-- What's in your simple DevStack setup? Note: `./stack.sh` takes me about 18 minutes.
+- What's in your simple DevStack setup? Note: `./stack.sh` takes me about 25 minutes.
     ```
 $ git clone https://git.openstack.org/openstack-dev/devstack
 $ cd devstack

@@ -527,7 +527,7 @@ public_interface = br100
 
 ...
 ```
-  * Hmmm...
+  * Hmmm... anything useful in here?
     - http://www.cybera.ca/news-and-events/tech-radar/using-memcached-openstack-nova/
     - https://bugs.launchpad.net/nova/+bug/1293794
 

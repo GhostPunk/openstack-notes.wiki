@@ -1,4 +1,4 @@
-**Nevermind**: it's magically working again
+**Nevermind**: it's magically working again. When it happens again, log notes here.
 
 * Why the heck do I keep running into this error?!
   - Often starting from scratch with a new VM and devstack fixes it, but that's really time consuming.

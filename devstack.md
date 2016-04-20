@@ -36,7 +36,7 @@ The default users are: admin and demo
 The password: 123456
     ```
 
-* Can I change local.conf values after running `./stack.sh`?
+* Can I change `local.conf` values after running `./stack.sh`?
  - Nope! You'll need to edit them in the resulting configuration files and then restart the relevant components via screen. For example, the nova conf can be found here:
 
  ```

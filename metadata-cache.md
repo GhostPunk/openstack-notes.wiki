@@ -613,3 +613,8 @@ public_interface = br100
         - `Master  (- memcached): 168.95 #/sec, 59.190 ms`
         - `Liberty (+ memcached): 153.29 #/sec, 65.236 ms`
         - `Liberty (- memcached): 185.31 #/sec, 53.965 ms`
+
+  * And how do those numbers compare to the bug report?
+     - Bug #1244852
+        - `Version? (+ memcached): 41.99 #/sec, 238.137 ms`
+        - `Version? (- memcached): 1636.23 #/sec, 6.112 ms`

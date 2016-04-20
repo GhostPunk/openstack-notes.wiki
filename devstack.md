@@ -83,6 +83,21 @@ $ nova list
   - Kilo: Fedora 20 & Fedora 21 - [stask.sh](https://github.com/openstack-dev/devstack/blob/b37ae29fe35f61fafb123fd38382ad7e52e99bb5/stack.sh#L176)
   - Juno: Fedora 19 & Fedora 20 - [stask.sh](https://github.com/openstack-dev/devstack/blob/6f91538d1dce400e7fe14528a62682e4555be514/stack.sh#L95)
 
+* Getting to know screen is a must for devstack
+
+    ```
+2016-04-19 09:21:46.576 INFO nova.metadata.wsgi.server [-] 10.0.0.2 "GET /latest/meta-data/local-hostname HTTP/1.0" status: 200 len: 158 time: 0.0010998
+2016-04-19 09:21:46.577 DEBUG nova.api.metadata.handler [-] Using cached metadata for 10.0.0.2 from (pid=9135) get_metadata_by_remote_address /opt/stack/nova/nova/api/metadata/handler.py:85
+2016-04-19 09:21:46.577 DEBUG nova.api.metadata.handler [-] Using cached metadata for 10.0.0.2 from (pid=9136) get_metadata_by_remote_address /opt/stack/nova/nova/api/metadata/handler.py:85
+2016-04-19 09:21:46.578 INFO nova.metadata.wsgi.server [-] 10.0.0.2 "GET /latest/meta-data/local-hostname HTTP/1.0" status: 200 len: 158 time: 0.0008659
+2016-04-19 09:21:46.579 DEBUG nova.api.metadata.handler [-] Using cached metadata for 10.0.0.2 from (pid=9136) get_metadata_by_remote_address /opt/stack/nova/nova/api/metadata/handler.py:85
+2016-04-19 09:21:46.579 INFO nova.metadata.wsgi.server [-] 10.0.0.2 "GET /latest/meta-data/local-hostname HTTP/1.0" status: 200 len: 158 time: 0.0008540
+2016-04-19 09:21:46.580 INFO nova.metadata.wsgi.server [-] 10.0.0.2 "GET /latest/meta-data/local-hostname HTTP/1.0" status: 200 len: 158 time: 0.0037520
+2016-04-19 09:21:46.581 DEBUG nova.api.metadata.handler [-] Using cached metadata for 10.0.0.2 from (pid=9135) get_metadata_by_remote_address /opt/stack/nova/nova/api/metadata/handler.py:85
+2016-04-19 09:21:46.582 INFO nova.metadata.wsgi.server [-] 10.0.0.2 "GET /latest/meta-data/local-hostname HTTP/1.0" status: 200 len: 158 time: 0.0012169
+
+ 6$(L) n-api*  7$(L) n-cond  8$(L) n-net  9$(L) n-sch  10$(L) n-novnc  11$(L) n-
+```
 
 * How do you use the Nova client Python API to explore a running DevStack sandbox?
     - http://docs.openstack.org/developer/python-novaclient/api.html

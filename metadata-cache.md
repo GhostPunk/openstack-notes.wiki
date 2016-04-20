@@ -606,9 +606,10 @@ public_interface = br100
     - Those numbers look suspiciously swapped. Repeat just in case.
 
   * Second pass (double check)
+    - Master: http://paste.openstack.org/show/494881/
     - Liberty: http://paste.openstack.org/show/494880/
     - "Requests per second (mean)", "Time per request (mean)"
-        - `Master  (+ memcached): `
-        - `Master  (- memcached): `
+        - `Master  (+ memcached): 129.52 #/sec, 77.208 ms`
+        - `Master  (- memcached): 168.95 #/sec, 59.190 ms`
         - `Liberty (+ memcached): 153.29 #/sec, 65.236 ms`
         - `Liberty (- memcached): 185.31 #/sec, 53.965 ms`

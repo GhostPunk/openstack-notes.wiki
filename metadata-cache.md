@@ -502,6 +502,7 @@ Percentage of the requests served within a certain time (ms)
 ```
   * How do you change the metadata caching approach using devstack?
     - By default, devstack appears to use this one (`oslo_cache.dict`): https://github.com/openstack/nova/blob/e276284791be5ee203a11283887d5cdfd2bd064e/nova/cache_utils.py#L100
+    - With `memcached_servers` set, you use this one (`dogpile.cache.memcached`): https://github.com/openstack/nova/blob/e276284791be5ee203a11283887d5cdfd2bd064e/nova/cache_utils.py#L89
     - Pre-stack, you can set `memcached_servers` in `local.conf`:
      ```
 [[local|localrc]]

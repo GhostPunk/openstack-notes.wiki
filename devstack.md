@@ -83,7 +83,7 @@ $ nova list
   - Kilo: Fedora 20 & Fedora 21 - [stask.sh](https://github.com/openstack-dev/devstack/blob/b37ae29fe35f61fafb123fd38382ad7e52e99bb5/stack.sh#L176)
   - Juno: Fedora 19 & Fedora 20 - [stask.sh](https://github.com/openstack-dev/devstack/blob/6f91538d1dce400e7fe14528a62682e4555be514/stack.sh#L95)
 
-* Getting to know screen is a must for devstack
+* Here's what it looks like devstack's screen session looks like:
 
     ```
 2016-04-19 09:21:46.576 INFO nova.metadata.wsgi.server [-] 10.0.0.2 "GET /latest/meta-data/local-hostname HTTP/1.0" status: 200 len: 158 time: 0.0010998

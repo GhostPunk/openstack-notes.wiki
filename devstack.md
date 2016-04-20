@@ -43,7 +43,6 @@ The password: 123456
 $ cat /etc/nova/nova.conf 
 
 [DEFAULT]
-memcached_servers=127.0.0.1:11211
 flat_interface = ens3
 flat_network_bridge = br100
 vlan_interface = ens3

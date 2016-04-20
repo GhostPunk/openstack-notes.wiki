@@ -438,7 +438,7 @@ WHERE instances.deleted = %s AND instances.uuid = %s
 2016-03-18 13:53:54.654 INFO nova.api.ec2 [-] 0.150574s 10.0.0.2 GET /latest/meta-data/local-hostname None:None 200 [curl/7.24.0 (x86_64-pc-linux-gnu) libcurl/7.24.0 OpenSSL/1.0.0j zlib/1.2.6] text/plain text/plain
 2016-03-18 13:53:54.654 INFO nova.metadata.wsgi.server [req-cb9151bd-d9e7-4cc4-a1bd-a25f175f8ee1 None None] 10.0.0.2 "GET /latest/meta-data/local-hostname HTTP/1.1" status: 200 len: 137 time: 0.1514549
     ```  
-  * ApacheBench:
+  * ApacheBench (master, fedora):
     ```
 $ sudo yum install httpd-tools
 
@@ -500,6 +500,69 @@ Percentage of the requests served within a certain time (ms)
   99%   2653
  100%   7724 (longest request)
 ```
+  * ApacheBench (liberty, ubuntu):
+    ```
+$ sudo apt-get install apache2-utils
+
+$ curl http://169.254.169.254/latest/meta-data/local-hostname
+instance-foo.novalocal
+
+$ ab -c 10 -n 1000 http://169.254.169.254/latest/meta-data/local-hostname
+This is ApacheBench, Version 2.3 <$Revision: 1528965 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 169.254.169.254 (be patient)
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Completed 600 requests
+Completed 700 requests
+Completed 800 requests
+Completed 900 requests
+Completed 1000 requests
+Finished 1000 requests
+
+
+Server Software:        
+Server Hostname:        169.254.169.254
+Server Port:            80
+
+Document Path:          /latest/meta-data/local-hostname
+Document Length:        22 bytes
+
+Concurrency Level:      10
+Time taken for tests:   8.502 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      158000 bytes
+HTML transferred:       22000 bytes
+Requests per second:    117.62 [#/sec] (mean)
+Time per request:       85.017 [ms] (mean)
+Time per request:       8.502 [ms] (mean, across all concurrent requests)
+Transfer rate:          18.15 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    9  10.4      7     129
+Processing:     4   74 481.2     20    5215
+Waiting:        1   69 480.8     16    5212
+Total:          6   83 487.5     30    5317
+
+Percentage of the requests served within a certain time (ms)
+  50%     30
+  66%     37
+  75%     42
+  80%     46
+  90%     58
+  95%     69
+  98%     92
+  99%   4394
+ 100%   5317 (longest request)
+```
+
   * How do you change the metadata caching approach using devstack?
     - By default, devstack appears to use this one (`oslo_cache.dict`): https://github.com/openstack/nova/blob/e276284791be5ee203a11283887d5cdfd2bd064e/nova/cache_utils.py#L100
     - With `memcached_servers` set, you use this one (`dogpile.cache.memcached`): https://github.com/openstack/nova/blob/e276284791be5ee203a11283887d5cdfd2bd064e/nova/cache_utils.py#L89

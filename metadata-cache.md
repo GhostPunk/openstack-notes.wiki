@@ -615,6 +615,6 @@ public_interface = br100
         - `Liberty (- memcached): 185.31 #/sec, 53.965 ms`
 
   * And how do those numbers compare to the bug report?
-     - Bug #1244852
+     - Red Hat Bug #1244852 - [metadata service is surprisingly slow with memcached](https://bugzilla.redhat.com/show_bug.cgi?id=1244852)
         - `Version? (+ memcached): 41.99 #/sec, 238.137 ms`
         - `Version? (- memcached): 1636.23 #/sec, 6.112 ms`

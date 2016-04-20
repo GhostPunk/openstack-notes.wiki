@@ -595,8 +595,12 @@ public_interface = br100
     - http://www.cybera.ca/news-and-events/tech-radar/using-memcached-openstack-nova/
     - https://bugs.launchpad.net/nova/+bug/1293794
 
-  * ApacheBench liberty vs mitaka with and without memcached:
-    - http://paste.openstack.org/show/494825/
+  * ApacheBench liberty vs master with and without memcached:
+    - Master (Newton): http://paste.openstack.org/show/494825/
+    - Liberty: http://paste.openstack.org/show/494872/
     - "Requests per second (mean)", "Time per request (mean)"
-        - Master (circa April 2016, with memcached): 118.65 #/sec, 84.282 ms
-        - Master (circa April 2016, without memcached): 147.21 #/sec, 67.930 ms
+        - Master  (+ memcached): 118.65 #/sec, 84.282 ms
+        - Master  (- memcached): 147.21 #/sec, 67.930 ms
+        - Liberty (+ memcached): 147.27 #/sec, 67.904 ms
+        - Liberty (- memcached): 117.62 #/sec, 85.017 ms
+    - Those numbers look suspiciously swapped. Repeat just in case.

@@ -5,9 +5,6 @@
 * This time I'm seeing it on the devstack stable/liberty branch when I try to create a non-cirros instance
 * That error comes from the scheduler, what's in those logs?
 ```
-2016-04-20 11:21:23.857 DEBUG nova.quota [req-660ad237-9257-4485-9c87-cccd606311
-27 admin admin] Committed reservations [u'1f9526ed-f4e8-43a4-9b76-59ba4cbe5fc5']
- from (pid=13974) commit /opt/stack/nova/nova/quota.py:1371
 2016-04-20 11:21:26.371 ERROR nova.scheduler.utils [req-660ad237-9257-4485-9c87-
 cccd60631127 admin admin] [instance: cb18a4fe-4288-4dbc-8b6c-f98793680a18] Error
  from last host: localhost.localdomain (node localhost.localdomain): [u'Tracebac

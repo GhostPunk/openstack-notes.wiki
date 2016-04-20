@@ -599,8 +599,16 @@ public_interface = br100
     - Master (Newton): http://paste.openstack.org/show/494825/
     - Liberty: http://paste.openstack.org/show/494872/
     - "Requests per second (mean)", "Time per request (mean)"
-        - Master  (+ memcached): 118.65 #/sec, 84.282 ms
-        - Master  (- memcached): 147.21 #/sec, 67.930 ms
-        - Liberty (+ memcached): 147.27 #/sec, 67.904 ms
-        - Liberty (- memcached): 117.62 #/sec, 85.017 ms
+        - `Master  (+ memcached): 118.65 #/sec, 84.282 ms`
+        - `Master  (- memcached): 147.21 #/sec, 67.930 ms`
+        - `Liberty (+ memcached): 147.27 #/sec, 67.904 ms`
+        - `Liberty (- memcached): 117.62 #/sec, 85.017 ms`
     - Those numbers look suspiciously swapped. Repeat just in case.
+
+  * Second pass (double check)
+    - Liberty: http://paste.openstack.org/show/494880/
+    - "Requests per second (mean)", "Time per request (mean)"
+        - `Master  (+ memcached): `
+        - `Master  (- memcached): `
+        - `Liberty (+ memcached): 153.29 #/sec, 65.236 ms`
+        - `Liberty (- memcached): 185.31 #/sec, 53.965 ms`

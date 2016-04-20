@@ -15,7 +15,6 @@
       - [backport upstream stable/kilo](https://review.openstack.org/#/c/303051/) (unlikely to merge)
       - [backport downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/72550/) (python-novaclient-2.23.0-4.el7ost)
    * Look into improving the metadata cache - [[notes](metadata-cache)]
-   * The dreaded "No valid host was found" error - [[notes](no-valid-host)]
 
 * Week of April 11, 2016
   * Bug #1568292 - [broken review priorities link in devref](https://bugs.launchpad.net/nova/+bug/1568292)

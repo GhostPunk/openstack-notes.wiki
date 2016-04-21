@@ -12,8 +12,8 @@
 
 - https://wiki.openstack.org/wiki/Newton_Release_Schedule
 - https://wiki.openstack.org/wiki/Mitaka_Release_Schedule
-- https://wiki.openstack.org/wiki/Liberty_Release_Schedule
-- https://wiki.openstack.org/wiki/Kilo_Release_Schedule
+- October 2015, https://wiki.openstack.org/wiki/Liberty_Release_Schedule
+- April 2015, https://wiki.openstack.org/wiki/Kilo_Release_Schedule
  
 # Nova Reports
 

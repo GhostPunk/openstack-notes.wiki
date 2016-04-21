@@ -8,6 +8,13 @@
 - [Nova Priorities - Newton](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)
 - [Summit Ideas - Newton](https://etherpad.openstack.org/p/newton-nova-summit-ideas)
 
+# Nova Releases:
+
+- https://wiki.openstack.org/wiki/Newton_Release_Schedule
+- https://wiki.openstack.org/wiki/Mitaka_Release_Schedule
+- https://wiki.openstack.org/wiki/Liberty_Release_Schedule
+- https://wiki.openstack.org/wiki/Kilo_Release_Schedule
+ 
 # Nova Reports
 
 - [Open change requests in nova](http://stackalytics.com/report/reviews/nova/open)

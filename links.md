@@ -10,10 +10,10 @@
 
 # Nova Releases:
 
-- https://wiki.openstack.org/wiki/Newton_Release_Schedule
-- https://wiki.openstack.org/wiki/Mitaka_Release_Schedule
-- October 2015, https://wiki.openstack.org/wiki/Liberty_Release_Schedule
-- April 2015, https://wiki.openstack.org/wiki/Kilo_Release_Schedule
+- Newton: October 2015
+- Mitaka: April 2016
+- [Liberty: October 2015](https://wiki.openstack.org/wiki/Liberty_Release_Schedule)
+- [Kilo: April 2015](https://wiki.openstack.org/wiki/Kilo_Release_Schedule)
  
 # Nova Reports
 

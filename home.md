@@ -15,6 +15,8 @@
       - [backport upstream stable/kilo](https://review.openstack.org/#/c/303051/) (unlikely to merge)
       - [backport downstream Kilo/OSP7](https://code.engineering.redhat.com/gerrit/#/c/72550/) (python-novaclient-2.23.0-4.el7ost)
    * Look into improving the metadata cache - [[notes](metadata-cache)]
+   * Attempt to backport this to OSP8/Liberty - [
+VMware: Use Port Group and Key in binding details](https://review.openstack.org/#/c/288076/11)
 
 * Week of April 11, 2016
   * Bug #1568292 - [broken review priorities link in devref](https://bugs.launchpad.net/nova/+bug/1568292)

@@ -10,7 +10,7 @@
 
 # Nova Release Dates
 
-- Newton: October 2015
+- Newton: October 2016
 - Mitaka: April 2016
 - [Liberty: October 2015](https://wiki.openstack.org/wiki/Liberty_Release_Schedule)
 - [Kilo: April 2015](https://wiki.openstack.org/wiki/Kilo_Release_Schedule)

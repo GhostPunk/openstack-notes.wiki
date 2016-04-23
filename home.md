@@ -18,6 +18,8 @@
    * Attempt to backport this to OSP8/Liberty (the code has diverged a bunch) - [
 VMware: Use Port Group and Key in binding details](https://review.openstack.org/#/c/288076/11)
      - Here's a first pass: http://paste.openstack.org/show/495036/
+   * Patch - [Fix database poison warnings, part 4](https://review.openstack.org/#/c/309644)
+   * Patch - [Trivial: fix mock decorator order](https://review.openstack.org/#/c/309634/)
 
 * Week of April 11, 2016
   * Bug #1568292 - [broken review priorities link in devref](https://bugs.launchpad.net/nova/+bug/1568292)

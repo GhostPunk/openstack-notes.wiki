@@ -6,6 +6,13 @@
 
 # OpenStack Journal
 
+* Week of April 25, 2016
+  * Learn how to do a scratch build
+  * Watched: The summit keynotes (in the background)
+  * Testing machine quote from CDW
+  * Red Hat Bug #1329018 - [VMware: Use Port Group and Key in binding details](https://bugzilla.redhat.com/show_bug.cgi?id=1329018)
+  * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)
+
 * Week of April 18, 2016
   * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)
   * Nova bug clean-up day

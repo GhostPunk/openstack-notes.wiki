@@ -13,8 +13,8 @@
   * Red Hat Bug #1329018 - [VMware: Use Port Group and Key in binding details](https://bugzilla.redhat.com/show_bug.cgi?id=1329018)
     - Scratch build (openstack-nova-12.0.3-2.el7.bz1329018)
   * Red Hat Bug #1330628 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1330628)
-  * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)
     - Backport to OSP8/Liberty
+  * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)
 
 * Week of April 18, 2016
   * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)

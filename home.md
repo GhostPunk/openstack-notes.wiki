@@ -16,6 +16,8 @@
     - Patch thread - Fix retry mechanism for generator results
     - [backport downstream Liberty/OSP8](https://code.engineering.redhat.com/gerrit/#/c/73063/) (TODO.el7ost) 
   * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)
+  * Patch - [Fix database poison warnings, part 5](https://review.openstack.org/#/c/310325/)
+  * Patch - [Fix database poison warnings, part 6](https://review.openstack.org/#/c/310334/)
 
 * Week of April 18, 2016
   * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)

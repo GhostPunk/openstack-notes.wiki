@@ -20,6 +20,7 @@
   * Patch - [Fix database poison warnings, part 6](https://review.openstack.org/#/c/310334/)
   * Summit etherpads: https://wiki.openstack.org/wiki/Design_Summit/Newton/Etherpads
   * Purple IRC bot: https://anticdent.org/purple-irc-bot.html
+  * Patch - [Wrong mock, wrong mock order](https://review.openstack.org/#/c/310550/)
 
 * Week of April 18, 2016
   * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)

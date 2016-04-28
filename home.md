@@ -23,7 +23,7 @@
   * Patch - [Wrong mock, wrong mock order](https://review.openstack.org/#/c/310550/)
   * Patch - [Fix database poison warnings, part 7](https://review.openstack.org/#/c/310631/)
   * Watch summit videos: https://www.youtube.com/user/OpenStackFoundation
-  * TODO: checkout OSIC
+  * TODO: checkout OSIC (OpenStack Innovation Center)
 
 * Week of April 18, 2016
   * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)

@@ -7,7 +7,7 @@
 # OpenStack Journal
 
 * Week of April 25, 2016
-  * Learn how to do a scratch build
+  * Learned how to do a scratch build
   * Watched: Summit keynotes (in the background)
   * Testing machine quote from CDW
   * Red Hat Bug #1329018 - [VMware: Use Port Group and Key in binding details](https://bugzilla.redhat.com/show_bug.cgi?id=1329018)

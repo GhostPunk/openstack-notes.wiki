@@ -7,8 +7,10 @@
 # OpenStack Journal
 
 * Week of May 2, 2016
+  * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)
   * Patch - [Retain instance metadata for 'evacuate' on shared storage](https://review.openstack.org/#/c/309440)
   * Patch - [Fixing a few more ComputeDriver mocks](https://review.openstack.org/#/c/311824)
+  * Patch - [Fix database poison warnings, part 8](https://review.openstack.org/#/c/311866/)
 
 * Week of April 25, 2016
   * Learned how to do a scratch build

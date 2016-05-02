@@ -11,6 +11,7 @@
   * Patch - [Retain instance metadata for 'evacuate' on shared storage](https://review.openstack.org/#/c/309440)
   * Patch - [Fixing a few more ComputeDriver mocks](https://review.openstack.org/#/c/311824)
   * Patch - [Fix database poison warnings, part 8](https://review.openstack.org/#/c/311866/)
+  * Patch - [Trivial: dead code](https://review.openstack.org/#/c/311873/)
 
 * Week of April 25, 2016
   * Learned how to do a scratch build

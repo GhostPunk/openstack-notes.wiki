@@ -8,6 +8,7 @@
 
 * Week of May 2, 2016
   * Patch - [Retain instance metadata for 'evacuate' on shared storage](https://review.openstack.org/#/c/309440)
+  * Patch - [Fixing a few more ComputeDriver mocks](https://review.openstack.org/#/c/311824)
 
 * Week of April 25, 2016
   * Learned how to do a scratch build

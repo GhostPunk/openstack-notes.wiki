@@ -6,6 +6,9 @@
 
 # OpenStack Journal
 
+* Week of May 2, 2016
+  * Patch - [Retain instance metadata for 'evacuate' on shared storage](https://review.openstack.org/#/c/309440)
+
 * Week of April 25, 2016
   * Learned how to do a scratch build
   * Watched: Summit keynotes (in the background)
@@ -24,7 +27,7 @@
   * Patch - [Fix database poison warnings, part 7](https://review.openstack.org/#/c/310631/)
   * Watch summit videos: https://www.youtube.com/user/OpenStackFoundation
   * TODO: checkout OSIC (OpenStack Innovation Center)
-  * Review: [Retain instance metadata for 'evacuate' on shared storage](https://review.openstack.org/#/c/309440)
+  * Review/co-author: [Retain instance metadata for 'evacuate' on shared storage](https://review.openstack.org/#/c/309440)
 
 * Week of April 18, 2016
   * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)

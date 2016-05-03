@@ -13,5 +13,3 @@
   - Refactor the instance storage code
   - Adapt to use storage pools for the instance storage
   - Use storage pools to drive resize/migration
-
-* Where is the storage pool code in nova"?

@@ -16,3 +16,6 @@
 
 * Current code:
   - `Image.cache()`: https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L217
+    - Split `cache` method into 2 separate methods:
+      - `create_from_image(image_id)`
+      - `create_from_template(format, size)`

@@ -21,3 +21,6 @@
       - `create_from_template(format, size)`
   - `BlockDeviceMapping`: https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/objects/block_device.py#L43
     - Add `driver_info` field to the `BlockDeviceMapping` object
+
+* Notes:
+> An 'image' in this code refers either to the thing which glance stores, or an instance's disk. This is confusing in any case, and especially confusing when the word has both meanings in the same block of code, for example in create_image (which downloads a glance image and creates an instance disk, which it also calls an image). Image in the latter context has come about because that's what libvirt calls it. However, as it's overloaded in nova we should never have used it. At some point I'd like to rename these all to 'disk'. -- https://review.openstack.org/#/c/270998/

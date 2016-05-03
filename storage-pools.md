@@ -8,7 +8,7 @@
   - [Use libvirt storage pools](https://review.openstack.org/#/c/310505)
   - [Migrate libvirt volumes](https://review.openstack.org/#/c/310538)
 
-* The plan - three stages (from http://lists.openstack.org/pipermail/openstack-dev/2016-April/093538.html):
+* The plan - three stages (from [Live Migration: Austin summit update](http://lists.openstack.org/pipermail/openstack-dev/2016-April/093538.html)):
   - Refactor the instance storage code
   - Adapt to use storage pools for the instance storage
   - Use storage pools to drive resize/migration

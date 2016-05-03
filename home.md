@@ -13,6 +13,7 @@
   * Patch - [Fix database poison warnings, part 8](https://review.openstack.org/#/c/311866/)
   * Patch - [Trivial: dead code](https://review.openstack.org/#/c/311873/)
   * [Nova Live Migration Meetings](https://wiki.openstack.org/wiki/Meetings/NovaLiveMigration)
+  * Review: [Persist libvirt instance storage metadata](https://review.openstack.org/#/c/302117/3/specs/newton/approved/libvirt-instance-storage.rst)
 
 * Week of April 25, 2016
   * Learned how to do a scratch build

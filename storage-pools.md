@@ -4,7 +4,7 @@
   -- https://libvirt.org/storage.html
 
 * Review:
-  - [Persist libvirt instance storage metadata](https://review.openstack.org/#/c/302117)
+  - [Persist libvirt instance storage metadata](https://review.openstack.org/#/c/302117) (spec)
   - [Use libvirt storage pools](https://review.openstack.org/#/c/310505)
   - [Migrate libvirt volumes](https://review.openstack.org/#/c/310538)
 

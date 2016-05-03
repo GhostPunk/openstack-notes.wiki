@@ -14,7 +14,6 @@
   * Patch - [Trivial: dead code](https://review.openstack.org/#/c/311873/)
   * Add to calendar: [Nova Live Migration Meeting](https://wiki.openstack.org/wiki/Meetings/NovaLiveMigration)
   * Add to calendar: [Nova Meeting](https://wiki.openstack.org/wiki/Meetings/Nova)
-  * Review: [Persist libvirt instance storage metadata](https://review.openstack.org/#/c/302117/3/specs/newton/approved/libvirt-instance-storage.rst)
   * TODO: Watch - [Boots trapping Hour](https://wiki.openstack.org/wiki/BootstrappingHour)
   * storage pools - [[notes](storage pools)]
 

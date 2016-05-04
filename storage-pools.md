@@ -1,7 +1,7 @@
 * What's a storage pool?
 
   > A <b>storage pool</b> is a quantity of storage set aside by an administrator, often a dedicated storage administrator, for use by virtual machines. Storage pools are divided into <b>storage volumes</b> either by the storage administrator or the system administrator, and the volumes are assigned to VMs as <b>block devices</b>.
-  -- https://libvirt.org/storage.html
+  --https://libvirt.org/storage.html
 
 * Review storage pool specs & related patches:
   - [Persist libvirt instance storage metadata](https://review.openstack.org/#/c/302117)
@@ -23,7 +23,7 @@
     - Add `driver_info` field to the `BlockDeviceMapping` object
 
 * "Image" vs "Disk":
-> An 'image' in this code refers either to the thing which glance stores, or an instance's disk. This is confusing in any case, and especially confusing when the word has both meanings in the same block of code, for example in create_image (which downloads a glance image and creates an instance disk, which it also calls an image). Image in the latter context has come about because that's what libvirt calls it. However, as it's overloaded in nova we should never have used it. At some point I'd like to rename these all to 'disk'. -- https://review.openstack.org/#/c/270998/
+> An 'image' in this code refers either to the thing which glance stores, or an instance's disk. This is confusing in any case, and especially confusing when the word has both meanings in the same block of code, for example in create_image (which downloads a glance image and creates an instance disk, which it also calls an image). Image in the latter context has come about because that's what libvirt calls it. However, as it's overloaded in nova we should never have used it. At some point I'd like to rename these all to 'disk'. --https://review.openstack.org/#/c/270998/
 
 * Read this commit to understand the motivation:
  > The libvirt driver was calling images.convert_image during snapshot to
@@ -37,4 +37,4 @@ host. When convert_image ran during snapshot, this would then write
 the contents of the backing file to glance, which is then available to
 the user. If the setup uses an LVM backend this conversion runs as
 root, meaning the user can exfiltrate any file on the host, including
-raw disks. -- [Fix format conversion in libvirt snapshot](https://github.com/openstack/nova/commit/820430b62aa5e87a8f7750f1b9873f56c4822452)
+raw disks. --[Fix format conversion in libvirt snapshot](https://github.com/openstack/nova/commit/820430b62aa5e87a8f7750f1b9873f56c4822452)

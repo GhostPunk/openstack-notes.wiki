@@ -37,5 +37,4 @@ host. When convert_image ran during snapshot, this would then write
 the contents of the backing file to glance, which is then available to
 the user. If the setup uses an LVM backend this conversion runs as
 root, meaning the user can exfiltrate any file on the host, including
-raw disks.
-   - [Fix format conversion in libvirt snapshot](https://github.com/openstack/nova/commit/820430b62aa5e87a8f7750f1b9873f56c4822452)
+raw disks. -- [Fix format conversion in libvirt snapshot](https://github.com/openstack/nova/commit/820430b62aa5e87a8f7750f1b9873f56c4822452)

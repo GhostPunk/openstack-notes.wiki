@@ -7,6 +7,7 @@
 - [Nova Priorities - Mitaka](https://etherpad.openstack.org/p/mitaka-nova-priorities-tracking)
 - [Nova Priorities - Newton](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)
 - [Summit Ideas - Newton](https://etherpad.openstack.org/p/newton-nova-summit-ideas)
+- [Nova Priorities - Newton](https://specs.openstack.org/openstack/nova-specs/priorities/newton-priorities.html)
 
 # Nova Release Dates
 

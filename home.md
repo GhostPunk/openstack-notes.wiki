@@ -19,8 +19,9 @@
   * Coverage from Zuul? Yes! Example: [\<first-2-digits-of-sha1\>/\<sha1\>/post/nova-coverage-db](http://logs.openstack.org/9b/9b2329d10021a7fa5f43b9fd8be3c833dd7212d0/post/nova-coverage-db/799bcac/cover/)
   * OSP7/Kilo backport - [Retain instance metadata for 'evacuate' on shared storage](https://code.engineering.redhat.com/gerrit/#/c/73627/)
   * Red Hat Bug #1331286 - [LibvirtError occurs during evacuation when nfs volume is used](https://bugzilla.redhat.com/show_bug.cgi?id=1331286)
-    - [Creating VM image fails under the race condition with detaching volume](https://bugs.launchpad.net/nova/+bug/1421550)
-    - [Rollback of live-migration fails in the case of cinder with the NFS driver](https://bugs.launchpad.net/nova/+bug/1500337)
+    - Bug #1421550 - [Creating VM image fails under the race condition with detaching volume](https://bugs.launchpad.net/nova/+bug/1421550)
+        - Abandoned Patch - [libvirt: fix race condition in detach volume and create image](https://review.openstack.org/#/c/166152/)
+    - Bug #1500337 [Rollback of live-migration fails in the case of cinder with the NFS driver](https://bugs.launchpad.net/nova/+bug/1500337)
 
 * Week of April 25, 2016
   * Learned how to do a scratch build

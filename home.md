@@ -15,9 +15,10 @@
   * Add to calendar: [Nova Live Migration Meeting](https://wiki.openstack.org/wiki/Meetings/NovaLiveMigration)
   * Add to calendar: [Nova Meeting](https://wiki.openstack.org/wiki/Meetings/Nova)
   * TODO: Watch - [Boots trapping Hour](https://wiki.openstack.org/wiki/BootstrappingHour)
-  * storage pools - [[notes](storage pools)]
+  * Storage pools - [[notes](storage pools)]
   * Coverage from Zuul? Yes! Example: [\<first-2-digits-of-sha1\>/\<sha1\>/post/nova-coverage-db](http://logs.openstack.org/9b/9b2329d10021a7fa5f43b9fd8be3c833dd7212d0/post/nova-coverage-db/799bcac/cover/)
   * OSP7/Kilo backport - [Retain instance metadata for 'evacuate' on shared storage](https://code.engineering.redhat.com/gerrit/#/c/73627/)
+  * Red Hat Bug #1331286 - [LibvirtError occurs during evacuation when nfs volume is used](https://bugzilla.redhat.com/show_bug.cgi?id=1331286)
 
 * Week of April 25, 2016
   * Learned how to do a scratch build

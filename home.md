@@ -22,7 +22,8 @@
     - Bug #1421550 - [Creating VM image fails under the race condition with detaching volume](https://bugs.launchpad.net/nova/+bug/1421550)
         - Abandoned Patch - [libvirt: fix race condition in detach volume and create image](https://review.openstack.org/#/c/166152/)
         - Newer patch - [libvirt: fix detach volume race condition](https://review.openstack.org/#/c/290510/)
-    - Bug #1500337 [Rollback of live-migration fails in the case of cinder with the NFS driver](https://bugs.launchpad.net/nova/+bug/1500337)
+    - Bug #1461081 - [SMBFS volume attach race condition](https://bugs.launchpad.net/nova/+bug/1461081)
+        - Merged Patch - [Hyper-V: Fix SMBFS volume attach race condition](https://review.openstack.org/#/c/187673/)
 
 * Week of April 25, 2016
   * Learned how to do a scratch build

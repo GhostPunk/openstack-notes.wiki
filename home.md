@@ -23,7 +23,7 @@
         - Abandoned patch - [libvirt: fix race condition in detach volume and create image](https://review.openstack.org/#/c/166152/)
         - Newer patch - [libvirt: fix detach volume race condition](https://review.openstack.org/#/c/290510/)
     - Bug #1461081 - [SMBFS volume attach race condition](https://bugs.launchpad.net/nova/+bug/1461081)
-        - Merged Patch - [Hyper-V: Fix SMBFS volume attach race condition](https://review.openstack.org/#/c/187673/)
+        - Merged patch - [Hyper-V: Fix SMBFS volume attach race condition](https://review.openstack.org/#/c/187673/)
 
 * Week of April 25, 2016
   * Learned how to do a scratch build

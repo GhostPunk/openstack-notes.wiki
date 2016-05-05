@@ -41,3 +41,4 @@ raw disks. --[Fix format conversion in libvirt snapshot](https://github.com/open
 
 * Links
   - https://kashyapc.com/2013/03/03/openstack-nova-dealing-with-unused-base-images/
+  - http://www.pixelbeat.org/docs/openstack_libvirt_images/

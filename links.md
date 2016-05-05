@@ -11,7 +11,7 @@
 
 # Red Hat Links:
 
-- Triage: https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&bug_status=POST&bug_status=MODIFIED&bug_status=ON_DEV&bug_status=ON_QA&bug_status=VERIFIED&bug_status=RELEASE_PENDING&bug_status=CLOSED&classification=Red%20Hat&f1=cf_devel_whiteboard&list_id=5070904&o1=substring&product=Red%20Hat%20OpenStack&query_format=advanced&v1=dclarke
+- [Triage with dclarke](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&bug_status=POST&bug_status=MODIFIED&bug_status=ON_DEV&bug_status=ON_QA&bug_status=VERIFIED&bug_status=RELEASE_PENDING&bug_status=CLOSED&classification=Red%20Hat&f1=cf_devel_whiteboard&list_id=5070904&o1=substring&product=Red%20Hat%20OpenStack&query_format=advanced&v1=dclarke)
 
 # Nova Release Dates
 

@@ -43,3 +43,6 @@ raw disks. --[Fix format conversion in libvirt snapshot](https://github.com/open
   - https://kashyapc.com/2013/03/03/openstack-nova-dealing-with-unused-base-images/
   - http://www.pixelbeat.org/docs/openstack_libvirt_images/
   - https://kashyapc.com/2013/02/24/novas-way-of-using-a-disk-image-when-it-boots-a-guest-for-first-time/
+
+* Scratch Patches:
+  - [add tests for Rbd.test_remove_volume_on_error](http://paste.openstack.org/show/496296/)

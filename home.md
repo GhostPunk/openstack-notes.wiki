@@ -19,11 +19,6 @@
   * Coverage from Zuul? Yes! Example: [\<first-2-digits-of-sha1\>/\<sha1\>/post/nova-coverage-db](http://logs.openstack.org/9b/9b2329d10021a7fa5f43b9fd8be3c833dd7212d0/post/nova-coverage-db/799bcac/cover/)
   * OSP7/Kilo backport - [Retain instance metadata for 'evacuate' on shared storage](https://code.engineering.redhat.com/gerrit/#/c/73627/)
   * Red Hat Bug #1331286 - [LibvirtError occurs during evacuation when nfs volume is used](https://bugzilla.redhat.com/show_bug.cgi?id=1331286)
-    - Bug #1421550 - [Creating VM image fails under the race condition with detaching volume](https://bugs.launchpad.net/nova/+bug/1421550)
-        - Abandoned patch - [libvirt: fix race condition in detach volume and create image](https://review.openstack.org/#/c/166152/)
-        - Newer patch - [libvirt: fix detach volume race condition](https://review.openstack.org/#/c/290510/)
-    - Bug #1461081 - [SMBFS volume attach race condition](https://bugs.launchpad.net/nova/+bug/1461081)
-        - Merged patch - [Hyper-V: Fix SMBFS volume attach race condition](https://review.openstack.org/#/c/187673/)
 
 * Week of April 25, 2016
   * Learned how to do a scratch build

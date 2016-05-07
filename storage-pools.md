@@ -47,4 +47,4 @@ raw disks. --[Fix format conversion in libvirt snapshot](https://github.com/open
 * Scratch Patches:
   - [add tests for Rbd.test_remove_volume_on_error](http://paste.openstack.org/show/496296/)  <--- wrong!!
   - [add tests for Rbd.test_remove_volume_on_error](http://paste.openstack.org/show/496389/)
-  - [add tests for Rbd.create_from_image](http://paste.openstack.org/show/496408/)
+  - [add tests for Rbd.create_from_image](http://paste.openstack.org/show/496408/) <--- lots of duplication

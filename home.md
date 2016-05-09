@@ -7,7 +7,7 @@
 # OpenStack Journal
 
 * Week of May 9, 2016
-  * Review - [Retain instance metadata for 'evacuate' on shared storage](https://review.openstack.org/#/c/314012/)
+  * Review, OSP8/Liberty backport - [Retain instance metadata for 'evacuate' on shared storage](https://review.openstack.org/#/c/314012/)
 
 * Week of May 2, 2016
   * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)

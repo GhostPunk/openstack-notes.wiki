@@ -45,6 +45,7 @@ raw disks. --[Fix format conversion in libvirt snapshot](https://github.com/open
   - https://kashyapc.com/2013/02/24/novas-way-of-using-a-disk-image-when-it-boots-a-guest-for-first-time/
 
 * Scratch Patches:
+  - https://github.com/mdbooth/nova/commits/diana_working
   - [add tests for Rbd.test_remove_volume_on_error](http://paste.openstack.org/show/496296/)  <--- wrong!!
   - [add tests for Rbd.test_remove_volume_on_error](http://paste.openstack.org/show/496389/)
   - [add tests for Rbd.create_from_image](http://paste.openstack.org/show/496408/) <--- lots of duplication

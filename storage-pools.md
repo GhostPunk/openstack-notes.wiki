@@ -50,3 +50,5 @@ raw disks. --[Fix format conversion in libvirt snapshot](https://github.com/open
   - [add tests for Rbd.test_remove_volume_on_error](http://paste.openstack.org/show/496389/)
   - [add tests for Rbd.create_from_image](http://paste.openstack.org/show/496408/) <--- lots of duplication
   - An attempt to reduce the duplication: http://paste.openstack.org/show/496606/
+  - A futher attempt: http://paste.openstack.org/show/496609/
+  - [Do these helper context managers make things more readable?](http://paste.openstack.org/show/496610/)

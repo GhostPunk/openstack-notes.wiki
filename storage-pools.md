@@ -58,7 +58,7 @@ raw disks. --[Fix format conversion in libvirt snapshot](https://github.com/open
   - libvirt `driver.py` is the only consumer of `Image.cache()`
     - [`driver._create_image`](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/driver.py#L3103)
     - [`driver._try_fetch_image_cache`](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/driver.py#L6732)
-    - [`driver. _create_images_and_backing`](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/driver.py#L6760)
+    - [`driver._create_images_and_backing`](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/driver.py#L6760)
   - TODO: What about `resize_image()` and `fallocate()` after we create the image using the new code? Who will do that now?
     - [code](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L246)
 

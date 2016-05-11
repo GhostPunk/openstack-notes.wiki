@@ -45,6 +45,24 @@ raw disks. --[Fix format conversion in libvirt snapshot](https://github.com/open
   - https://kashyapc.com/2013/02/24/novas-way-of-using-a-disk-image-when-it-boots-a-guest-for-first-time/
 
 * Understanding the goal
+  > The cache() interface does not provide the backend with any metadata about
+  disk image it is being given to import. Consequently it must either infer it
+  heuristically or inspect it. Both methods are prone to error and potential
+  security bugs. The replacement for cache() must allow the backend to
+  determine in advance the format and size of the disk it is importing.
+
+  > The imagebackend code uses a single method, cache(), to create both disks
+  from glance images, and disks from templates (i.e. blank filesystems or swap
+  disks). These are then handled differently by different backends. Writing to
+  the image cache is done by the individual backends, which use the image cache
+  differently due to their different natures. To do this, backends must
+  differentiate between glance images and templates, but the interface does not
+  permit them to do this directly. The Raw backend greps 'image_id' from the
+  argument passed to its template function. The LVM backend uses
+  'ephemeral_size'. The Ploop backend uses 'context' and 'image_id', and
+  independently fetches glance metadata. The cache() interface needs to be
+  changed to reflect its usage.
+
   - `Image.cache()`
     - `def cache(self, fetch_func, filename, size=None, *args, **kwargs):`
   - [`Image.cache()` calls `self.create_image()`](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L243)

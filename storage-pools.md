@@ -45,18 +45,17 @@ raw disks. --[Fix format conversion in libvirt snapshot](https://github.com/open
   - https://kashyapc.com/2013/02/24/novas-way-of-using-a-disk-image-when-it-boots-a-guest-for-first-time/
 
 * Understanding the goal
-  - `Image.cache()` calls `self.create_image()`
+  - `Image.cache()`
     - `def cache(self, fetch_func, filename, size=None, *args, **kwargs):`
-    - [code](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L243)
+  - [`Image.cache()` calls `self.create_image()`](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L243)
   - Each backend implements `create_image()`
-    - `def create_image(self, prepare_template, base, size, *args, **kwargs):`
-    - [code](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L126)
-      - [raw](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L507)
-      - [qcow2](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L569)
-     - [lvm](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L690)
-     - [rbd](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L864)
-     - [ploop](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L1030)
-  - libvirt driver.py is the only consumer of Image.cache()
+    - [`def create_image(self, prepare_template, base, size, *args, **kwargs):`](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L126)
+    - [raw](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L507)
+    - [qcow2](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L569)
+    - [lvm](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L690)
+    - [rbd](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L864)
+    - [ploop](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L1030)
+  - libvirt `driver.py` is the only consumer of `Image.cache()`
     - [`driver._create_image`](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/driver.py#L3103)
     - [`driver._try_fetch_image_cache`](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/driver.py#L6732)
     - [`driver. _create_images_and_backing`](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/driver.py#L6760)

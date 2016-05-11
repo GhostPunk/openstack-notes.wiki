@@ -77,6 +77,7 @@ raw disks. --[Fix format conversion in libvirt snapshot](https://github.com/open
       - Things that don't looked ported:
           - "Image is not raw format" check in `Rbd.clone()`
           - `driver.resize()` in `Rbd.create_image()`
+          - the `exists()` checks in `Rbd.create_image()`
     - [ploop](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L1030)
   - libvirt `driver.py` is the only consumer of `Image.cache()`
     - [`driver._create_image`](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/driver.py#L3103)

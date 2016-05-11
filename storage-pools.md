@@ -72,8 +72,11 @@ raw disks. --[Fix format conversion in libvirt snapshot](https://github.com/open
     - [qcow2](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L569)
     - [lvm](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L690)
     - [rbd](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L864)
-      - looks like the goal is to delete the following: `Rbd.clone()` and `Rbd.create_image()`
-      - rbd is the only backend that `SUPPORTS_CLONE`, which was folded into the new `create_from_image`, perhaps to remove this [special case](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/driver.py#L3172).
+      - looks like the goal is to delete the following: `Rbd.clone()` and `Rbd.create_image()` and `Image.clone()`
+      - rbd is the only backend that `SUPPORTS_CLONE`, `Rbd.clone()` functionality was folded into the new `create_from_image()`, perhaps to remove this [special case](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/driver.py#L3172).
+      - Things that don't looked ported:
+          - "Image is not raw format" check in `Rbd.clone()`
+          - `driver.resize()` in `Rbd.create_image()`
     - [ploop](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/imagebackend.py#L1030)
   - libvirt `driver.py` is the only consumer of `Image.cache()`
     - [`driver._create_image`](https://github.com/openstack/nova/blob/8185dcb57e55f7579b60040649fcd0588177d714/nova/virt/libvirt/driver.py#L3103)

@@ -14,6 +14,7 @@
   * Red Hat Bug #1330628 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1330628)
     - Patch thread - Fix retry mechanism for generator results
     - Abandoned - [backport downstream Liberty/OSP8](https://code.engineering.redhat.com/gerrit/#/c/73063/) (b/c it merged upstream in stable/liberty)
+  * Red Har Bug #1329502 - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
 
 * Week of May 2, 2016
   * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)

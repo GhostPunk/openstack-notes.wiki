@@ -8,6 +8,8 @@
 
 * Week of May 9, 2016
   * Review, OSP8/Liberty backport - [Retain instance metadata for 'evacuate' on shared storage](https://review.openstack.org/#/c/314012/)
+  * Briefly revisited the metadata cache - [[notes](metadata-cache)]
+    - TODO: update notes to recap discussions
   * Storage pools - [[notes](storage pools)]
   * Red Hat Bug #1330628 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1330628)
     - Patch thread - Fix retry mechanism for generator results

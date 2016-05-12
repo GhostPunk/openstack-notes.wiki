@@ -9,6 +9,7 @@
 * Week of May 9, 2016
   * Review, OSP8/Liberty backport - [Retain instance metadata for 'evacuate' on shared storage](https://review.openstack.org/#/c/314012/)
   * Storage pools - [[notes](storage pools)]
+  * Abandoned - [backport downstream Liberty/OSP8](https://code.engineering.redhat.com/gerrit/#/c/73063/) (b/c it merged upstream in stable/liberty)
 
 * Week of May 2, 2016
   * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)

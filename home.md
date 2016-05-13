@@ -26,9 +26,9 @@
         - Spec (status: -1 in Mitaka) - [Get quota and usage from neutron for limit APIs spec](https://review.openstack.org/#/c/206735/)
         - Mailing list thread - [proxy quota/limits info from neutron](http://lists.openstack.org/pipermail/openstack-dev/2015-July/069513.html)
   * Friday downstream bug clean-up:
-    - Closed (`DUPLICATE`) [The instance cannot be deleted if some error occurs in the state of block_device_mapping](https://bugzilla.redhat.com/show_bug.cgi?id=1293235)
-    - Closed (`DUPLICATE`) [when instance fails to launch, attempt to delete it with "nova delete" fails](https://bugzilla.redhat.com/show_bug.cgi?id=1260426)
-    - Added missing 'async' so it moves from `MODIFIED` [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/show_bug.cgi?id=1324238)
+    - Closed (`DUPLICATE`) - [The instance cannot be deleted if some error occurs in the state of block_device_mapping](https://bugzilla.redhat.com/show_bug.cgi?id=1293235)
+    - Closed (`DUPLICATE`) - [when instance fails to launch, attempt to delete it with "nova delete" fails](https://bugzilla.redhat.com/show_bug.cgi?id=1260426)
+    - Added missing 'async' so it moves from `MODIFIED` - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/show_bug.cgi?id=1324238)
     - Closed (`WONTFIX`) - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
   * TODO:
     - Ask for an upstream release to be cut for stable/liberty, so I can close the following bug:

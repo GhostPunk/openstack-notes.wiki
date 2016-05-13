@@ -15,7 +15,7 @@
     - Patch thread - Fix retry mechanism for generator results
     - Abandoned - [backport downstream Liberty/OSP8](https://code.engineering.redhat.com/gerrit/#/c/73063/) (b/c it merged upstream in stable/liberty)
   * Red Hat Bug #1329502 - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
-    - If I've understood correctly, when you use `neutron` rather than `nova-network`, some statics are incorrect from `nova quota-show` like `floating_ips`. There's been a lot of discussion about this, for example:
+    - (for pre-triage) If I've understood correctly, when you use `neutron` rather than `nova-network`, some statics are incorrect from `nova quota-show` like `floating_ips`. There's been a lot of discussion about this, for example:
         - Bug #1263628 - [nova floatingip quota conflicts with neutron floating ip quota](https://bugs.launchpad.net/nova/+bug/1263628)
         - Bug #1186354 - [Limits API doesn't work with Neutron](https://bugs.launchpad.net/nova/+bug/1186354)
         - Spec (status: -1 in Mitaka) - [Get quota and usage from neutron for limit APIs spec](https://review.openstack.org/#/c/206735/)

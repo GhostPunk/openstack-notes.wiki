@@ -4,6 +4,11 @@
 * [Diana - Stackalytics](http://stackalytics.com/?user_id=diana-clarke&release=all&metric=commits)
 * [OpenStack Links](links)
 
+# Workflow Goals
+- Do 90 minutes of upstream reviews daily
+- Review downstream bugs every Friday to keep the ball moving
+- Update Trello every Friday to reflect progress on high level tasks
+
 # OpenStack Journal
 
 * Week of May 9, 2016

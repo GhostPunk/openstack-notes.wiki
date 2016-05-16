@@ -32,7 +32,7 @@
     - preallocate: maybe <--- dead?
     - _can_fallocate: NO
 * rbd
-  - Should resize? **YES** Does it? [**TODO**]
+  - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
       - Before: `if size and size > self.get_disk_size` from `Rbd.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
       - After:  `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
@@ -40,7 +40,7 @@
     - preallocate: NO
     - _can_fallocate: NO
 * ploop
-  - Should resize? **YES** Does it? [**TODO**]
+  - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
       - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
       - After:  `if size is not None:` (`create_from_image` case only)

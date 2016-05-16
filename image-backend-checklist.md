@@ -50,3 +50,9 @@
   - Should preallocate? **NO**
     - preallocate: NO
     - _can_fallocate: maybe (inherited)
+  - [**TODO**]:
+    - The old code used to short circuit if `self.path` already existed.
+      ```
+        if os.path.exists(self.path):
+            return
+      ```

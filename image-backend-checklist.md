@@ -1,29 +1,31 @@
 * checklist
   - Should preallocate?
-    - create_from_func?
-    - create_from_image?
+    - I think only the `create_from_image` case. 
   - Should resize?
-    - create_from_func? NO
-    - create_from_image? YES
-
+    - I think only the `create_from_image` case. 
 
 * nobacking
+  - Should resize? **YES** Does it? [**TODO**]
   - Should preallocate? **YES** Does it? [**TODO**]
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
 * qcow2
+  - Should resize? **YES** Does it? [**TODO**]
   - Should preallocate? **YES** Does it? [**TODO**]
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
 * lvm
+  - Should resize? **YES** Does it? [**TODO**]
   - Should preallocate? **NO**
     - preallocate: maybe <--- dead?
     - _can_fallocate: NO
 * rbd
+  - Should resize? **YES** Does it? [**TODO**]
   - Should preallocate? **NO**
     - preallocate: NO
     - _can_fallocate: NO
 * ploop
+  - Should resize? **YES** Does it? [**TODO**]
   - Should preallocate? **NO**
     - preallocate: NO
     - _can_fallocate: maybe (inherited)

@@ -41,7 +41,7 @@
     - When? Confirm correct: [**TODO**]
       - Before: `if size:` (both from image and from func)
       - After:  `if size is not None:` (only from image case)
-        - [**TODO**] Why the `not None`?
+        - [**TODO**] Why the `not None`? Why not just always resize? Is size ever `None` or zero?
   - Should preallocate? **NO**
     - preallocate: NO
     - _can_fallocate: maybe (inherited)

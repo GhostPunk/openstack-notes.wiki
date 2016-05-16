@@ -9,6 +9,7 @@
   - Whose job is it to `ensure_tree(self.path)`?
 
 * nobacking
+  - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
       - Before: 
@@ -17,6 +18,7 @@
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
 * qcow2
+  - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
       - Before: 
@@ -25,6 +27,7 @@
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
 * lvm
+  - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
       - Before: 
@@ -33,6 +36,7 @@
     - preallocate: maybe <--- dead?
     - _can_fallocate: NO
 * rbd
+  - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
   - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
       - Before: `if size and size > self.get_disk_size` from `Rbd.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
@@ -42,6 +46,10 @@
     - preallocate: NO
     - _can_fallocate: NO
 * ploop
+  - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
+      - Before: yes
+      - After: yes
+      - Tested: [**TODO**]
   - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
       - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`

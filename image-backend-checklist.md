@@ -6,26 +6,42 @@
 
 * nobacking
   - Should resize? **YES** Does it? [**TODO**]
+    - When? Confirm correct: [**TODO**]
+      - Before: 
+      - After:  
   - Should preallocate? **YES** Does it? [**TODO**]
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
 * qcow2
   - Should resize? **YES** Does it? [**TODO**]
+    - When? Confirm correct: [**TODO**]
+      - Before: 
+      - After:  
   - Should preallocate? **YES** Does it? [**TODO**]
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
 * lvm
   - Should resize? **YES** Does it? [**TODO**]
+    - When? Confirm correct: [**TODO**]
+      - Before: 
+      - After:  
   - Should preallocate? **NO**
     - preallocate: maybe <--- dead?
     - _can_fallocate: NO
 * rbd
   - Should resize? **YES** Does it? [**TODO**]
+    - When? Confirm correct: [**TODO**]
+      - Before: 
+      - After:  
   - Should preallocate? **NO**
     - preallocate: NO
     - _can_fallocate: NO
 * ploop
   - Should resize? **YES** Does it? [**TODO**]
+    - When? Confirm correct: [**TODO**]
+      - Before: `if size:` (both from image and from func)
+      - After:  `if size is not None:` (only from image case)
+        - [**TODO**] Why the `not None`?
   - Should preallocate? **NO**
     - preallocate: NO
     - _can_fallocate: maybe (inherited)

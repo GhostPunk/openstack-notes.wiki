@@ -34,8 +34,8 @@
 * rbd
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
-      - Before: 
-      - After:  
+      - Before: `if size and size > self.get_disk_size` from `Rbd.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
+      - After:  `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
   - Should preallocate? **NO**
     - preallocate: NO
     - _can_fallocate: NO

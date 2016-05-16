@@ -39,7 +39,7 @@
 * ploop
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
-      - Before: `if size:` from `create_image`, plus `if size > self.get_disk_size` from `cache()`
+      - Before: `if size:` from `Ploop.create_image()`, plus `if size > self.get_disk_size` from `Image.cache()`
       - After:  `if size is not None:` (only from image case)
         - [**TODO**] Why the `not None`? Why not just always resize? Is size ever None or zero?
   - Should preallocate? **NO**

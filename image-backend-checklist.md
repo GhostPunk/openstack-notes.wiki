@@ -6,6 +6,7 @@
     - perhaps it should always be: `if size > cached_image.virtual_size:`? [**TODO**]
   - Verify base size?
     - I think only the `create_from_image` case    
+  - Whose job is it to `ensure_tree(self.path)`?
 
 * nobacking
   - Should resize? **YES** Does it? [**TODO**]

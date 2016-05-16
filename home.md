@@ -11,6 +11,14 @@
 
 # OpenStack Journal
 
+* Week of May 16, 2016
+  * [[image backend checklist](image backend checklist)]
+  * TODO:
+    - Ask for an upstream release to be cut for stable/liberty, so I can close the following bug:
+        - Red Hat Bug #1313254 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1313254)
+    - Add more documentation around:
+        - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
+
 * Week of May 9, 2016
   * Review, OSP8/Liberty backport - [Retain instance metadata for 'evacuate' on shared storage](https://review.openstack.org/#/c/314012/)
   * Briefly revisited the metadata cache & memcached issue - [[notes](metadata-cache)]
@@ -30,11 +38,6 @@
     - Closed (`DUPLICATE`) - [when instance fails to launch, attempt to delete it with "nova delete" fails](https://bugzilla.redhat.com/show_bug.cgi?id=1260426)
     - Added missing 'async' so it moves from `MODIFIED` - [When a flavor ID has capital letters, booting a VM will fail with CLI but succeeds with dashboard](https://bugzilla.redhat.com/show_bug.cgi?id=1324238)
     - Closed (`WONTFIX`) - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
-  * TODO:
-    - Ask for an upstream release to be cut for stable/liberty, so I can close the following bug:
-        - Red Hat Bug #1313254 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1313254)
-    - Add more documentation around:
-        - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
 
 * Week of May 2, 2016
   * Bug #1568414 - [Database Poison Warnings](https://bugs.launchpad.net/nova/+bug/1568414)

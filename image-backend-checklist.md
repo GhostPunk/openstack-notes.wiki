@@ -2,7 +2,8 @@
   - Should preallocate?
     - I think only the `create_from_image` case. 
   - Should resize?
-    - I think only the `create_from_image` case. 
+    - I think only the `create_from_image` case.
+    - perhaps it should always be: `if size > cached_image.virtual_size:`? [**TODO**]
 
 * nobacking
   - Should resize? **YES** Does it? [**TODO**]

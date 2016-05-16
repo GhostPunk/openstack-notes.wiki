@@ -1,9 +1,11 @@
 * checklist
   - Should preallocate?
-    - I think only the `create_from_image` case. 
+    - I think only the `create_from_image` case
   - Should resize?
-    - I think only the `create_from_image` case.
+    - I think only the `create_from_image` case
     - perhaps it should always be: `if size > cached_image.virtual_size:`? [**TODO**]
+  - Verify base size?
+    - I think only the `create_from_image` case    
 
 * nobacking
   - Should resize? **YES** Does it? [**TODO**]
@@ -41,7 +43,7 @@
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
       - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
-      - After:  `if size is not None:` (only from image case)
+      - After:  `if size is not None:` (`create_from_image` case only)
         - [**TODO**] Why the `not None`? Why not just always resize? Is size ever None or zero?
   - Should preallocate? **NO**
     - preallocate: NO

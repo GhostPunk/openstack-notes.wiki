@@ -8,22 +8,22 @@
 
 
 * nobacking
-  - Should preallocate?
-    - preallocate:
-    - _can_fallocate:
-* lvm
-  - Should preallocate?
-    - preallocate:
-    - _can_fallocate:
+  - Should preallocate? **YES** Does it? [**TODO**]
+    - preallocate: maybe
+    - _can_fallocate: maybe (inherited)
 * qcow2
-  - Should preallocate?
-    - preallocate:
-    - _can_fallocate:
+  - Should preallocate? **YES** Does it? [**TODO**]
+    - preallocate: maybe
+    - _can_fallocate: maybe (inherited)
+* lvm
+  - Should preallocate? **NO**
+    - preallocate: maybe <--- dead?
+    - _can_fallocate: NO
 * rbd
-  - Should preallocate?
-    - preallocate:
-    - _can_fallocate:
-* ploop 
-  - Should preallocate?
-    - preallocate:
-    - _can_fallocate:
+  - Should preallocate? **NO**
+    - preallocate: NO
+    - _can_fallocate: NO
+* ploop
+  - Should preallocate? **NO**
+    - preallocate: NO
+    - _can_fallocate: maybe (inherited)

@@ -59,7 +59,7 @@
     - preallocate: NO
     - _can_fallocate: maybe (inherited)
   - [**TODO**]:
-    - The old code used to short circuit if `self.path` already existed.
+    - The old code used to short circuit if `self.path` already existed. That is, if `instances/instance-uuid/disk` already existed, if wouldn't attempt a `libvirt_utils.copy_image(cached_path, target)`.
       ```
         if os.path.exists(self.path):
             return

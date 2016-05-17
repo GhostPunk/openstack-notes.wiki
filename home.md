@@ -13,6 +13,9 @@
 
 * Week of May 16, 2016
   * [image backend checklist](image backend checklist)
+  * Patch - [Ploop: add create_from_image & create_from_func](https://review.openstack.org/317689)
+  * Patch - [Rbd: add create_from_image & create_from_func](https://review.openstack.org/#/c/317694/)
+  * Patch - [Flat: add create_from_image & create_from_func](https://review.openstack.org/#/c/317701/)
   * http://docs.openstack.org/infra/manual/developers.html#adding-a-dependency
   * TODO:
     - Review downstream metadata change

@@ -141,12 +141,12 @@
      target: instances/instance-uuid/disk/root.hds
     ```
   - Locking [**TODO**]
-  - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
+  - Should `ensure_tree(self.path)`? **YES**
     - Before: yes
-    - After: yes
+    - After: yes, b/c the backend nests one level deeper than the others
     - Tested: [**TODO**]
-  - Should `remove_path_on_error(self.path)`? **Yes**
-    - Why the special remove function? Answer: b/c this backend nests one level deeper than the others.
+  - Should `remove_path_on_error(self.path)`? **YES**
+    - Why the special remove function? Answer: b/c this backend nests one level deeper than the others
     - Before: yes
     - After: yes
     - Tested: [**TODO**]

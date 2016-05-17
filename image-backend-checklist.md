@@ -1,15 +1,12 @@
-* checklist
+* Generic Questions?
   - Should preallocate?
-    - I think only the `create_from_image` case
+    - I think only the `create_from_image` case? [**TODO**]
   - Should resize?
-    - I think only the `create_from_image` case
+    - I think only the `create_from_image` case? [**TODO**]
     - perhaps it should always be: `if size > cached_image.virtual_size:`? [**TODO**]
   - Verify base size?
-    - I think only the `create_from_image` case    
-  - `ensure_tree(self.path)`?
-  - `fileutils.remove_path_on_error(self.path)`?
-  - `os.path.exists(self.path)` checks?
-  - Locking
+    - I think only the `create_from_image` case? [**TODO**]   
+  - Locking?
 
 * base
   - What about this short circuit case in `Image.cache()`?
@@ -65,7 +62,7 @@
       - Before: 
       - After:  
   - Should preallocate? **NO**
-    - preallocate: maybe <--- dead?
+    - preallocate: maybe **<--- dead?**
     - _can_fallocate: NO
 * rbd
   - Example paths:
@@ -134,3 +131,4 @@
   - Should preallocate? **NO**
     - preallocate: NO
     - _can_fallocate: maybe (inherited)
+    - But! There are preallocate unit tests for ploop... why? [**TODO**]

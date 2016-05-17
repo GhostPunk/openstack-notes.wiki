@@ -1,17 +1,17 @@
-* Generic Questions?
+* Generic Questions
   - Should preallocate?
     - I think only the `create_from_image` case or both? [**BOTH**]
   - Should resize?
-    - I think only the `create_from_image` case? [**TODO**]
-    - perhaps it should always be: `if size > cached_image.virtual_size:`? [**TODO**]
+    - I think only the `create_from_image` case? **YES**
+    - perhaps it should always be: `if size > cached_image.virtual_size:`? **YES**
   - Verify base size?
-    - I think only the `create_from_image` case? [**TODO**]   
+    - I think only the `create_from_image` case? **YES**   
   - Locking?
   - Audit things Matt added that I removed [**TODO**]
   - What about `max_size` in the original? [**TODO**]
 
 * base
-  - What about this short circuit case in `Image.cache()`?
+  - What about this short circuit case in `Image.cache()`? Answer: assume the caller will only call these new methods when they actually want to create something. That is, feel free to ditch the abort logic.
 
    ```
         # If self.path doesn't exist or base doesn't exit...

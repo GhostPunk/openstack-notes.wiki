@@ -8,6 +8,7 @@
     - I think only the `create_from_image` case? [**TODO**]   
   - Locking?
   - Audit things Matt added that I removed [**TODO**]
+  - What about `max_size` in the original? [**TODO**]
 
 * base
   - What about this short circuit case in `Image.cache()`?
@@ -21,6 +22,15 @@
    ```
 
 * nobacking
+  - Example paths:
+
+    ```
+       NoBacking(instance, disk_name='disk')
+
+       base: instances/_base/sha1-image-uuid
+       path: instances/instance-uuid/disk
+     target: instances/instance-uuid/disk
+    ```
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
     - Before: no
@@ -44,7 +54,6 @@
     - _can_fallocate: maybe (inherited)
   - Matt's was quite different. Why? [**TODO**]
     - Especially the `libvirt_utils.create_image()` call
-    - What about `max_size` in the original? [**TODO**]
 * qcow2
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]

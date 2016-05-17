@@ -11,6 +11,7 @@
   - Locking
 
 * nobacking
+  - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
   - Should resize? **YES** Does it? [**TODO**]
@@ -21,6 +22,7 @@
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
 * qcow2
+  - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
   - Should resize? **YES** Does it? [**TODO**]
@@ -31,6 +33,7 @@
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
 * lvm
+  - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
   - Should resize? **YES** Does it? [**TODO**]
@@ -41,6 +44,7 @@
     - preallocate: maybe <--- dead?
     - _can_fallocate: NO
 * rbd
+  - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
   - Should resize? **YES** Does it? **YES**
@@ -61,6 +65,7 @@
        path: instances/instance-uuid/disk
      target: instances/instance-uuid/disk/root.hds
     ```
+  - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
     - Before: yes
     - After: yes

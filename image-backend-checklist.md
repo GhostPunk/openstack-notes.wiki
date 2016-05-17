@@ -43,7 +43,8 @@
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
   - Matt's was quite different. Why? [**TODO**]
-    - Especially the `libvirt_utils.create_image()` call.
+    - Especially the `libvirt_utils.create_image()` call
+    - What about `max_size` in the original? [**TODO**]
 * qcow2
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]

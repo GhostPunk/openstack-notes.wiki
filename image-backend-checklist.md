@@ -49,9 +49,10 @@
     - When? Confirm correct: [**TODO**]
       - Before: `if size:`, plus `if size and size > self.get_disk_size` from `Image.cache()`
       - After: `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
-  - Should preallocate? **YES** Does it? [**TODO**]
+  - Should preallocate? **YES** Does it? **YES**
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
+    - Tested: yes, but not full branch coverage
   - Matt's was quite different. Why? [**TODO**]
     - Especially the `libvirt_utils.create_image()` call
 * qcow2

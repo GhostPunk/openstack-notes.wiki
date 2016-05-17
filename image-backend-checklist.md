@@ -145,20 +145,19 @@
     - Before: yes
     - After: yes
     - Tested: [**TODO**]
-  - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
+  - Should `remove_path_on_error(self.path)`? **Yes**
     - Why the special remove function? Answer: b/c this backend nests one level deeper than the others.
     - Before: yes
     - After: yes
     - Tested: [**TODO**]
-  - Should `os.path.exists(self.path)` short circuit? Confirm correct: **NO**
+  - Should `os.path.exists(self.path)` short circuit? **NO**
     - Before: yes
     - After: no, we are intentionally not short circuiting on `self.path` anymore
     - Tested: [**TODO**]
   - Verify base size? **YES**
   - Should resize? **YES** Does it? **YES**
-    - When? Confirm correct: **YES**
-      - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
-      - After:  `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
+     - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
+     - After:  `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
   - Should preallocate? **NO**
     - preallocate: NO
     - _can_fallocate: maybe (inherited)

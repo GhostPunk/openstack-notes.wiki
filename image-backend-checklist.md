@@ -46,6 +46,13 @@
     - preallocate: NO
     - _can_fallocate: NO
 * ploop
+  - Example paths:
+
+    ```
+       base: instances/_base/sha1-image-uuid
+       path: instances/instance-uuid/disk
+     target: instances/instance-uuid/disk/root.hds
+    ```
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
       - Before: yes
       - After: yes

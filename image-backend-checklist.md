@@ -35,7 +35,7 @@
     - After: 
     - Tested: [**TODO**]
   - Verify base size? **Yes**
-  - Should resize? **YES** Does it? **Yes**
+  - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
       - Before: `if size:`, plus `if size and size > self.get_disk_size` from `Image.cache()`
       - After: `if size and size > cached_image.virtual_size:` (`create_from_image` case only)

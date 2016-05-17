@@ -49,6 +49,8 @@
   - Example paths:
 
     ```
+       Ploop(instance, disk_name='disk')
+
        base: instances/_base/sha1-image-uuid
        path: instances/instance-uuid/disk
      target: instances/instance-uuid/disk/root.hds

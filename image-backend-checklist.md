@@ -7,6 +7,7 @@
   - Verify base size?
     - I think only the `create_from_image` case? [**TODO**]   
   - Locking?
+  - Audit things Matt added that I removed [**TODO**]
 
 * base
   - What about this short circuit case in `Image.cache()`?

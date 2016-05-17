@@ -119,7 +119,6 @@
   - Should `os.path.exists(self.rbd_name)` short circuit? **NO**
     - Before: yes
     - After: no, we are intentionally not short circuiting on `self.rbd_name` anymore
-    - Tested: [**TODO**]
   - Verify base size? **YES**
   - Should resize? **YES**
     - Before: `if size and size > self.get_disk_size` from `Rbd.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
@@ -151,7 +150,6 @@
   - Should `os.path.exists(self.path)` short circuit? **NO**
     - Before: yes
     - After: no, we are intentionally not short circuiting on `self.path` anymore
-    - Tested: [**TODO**]
   - Verify base size? **YES**
   - Should resize? **YES**
      - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`

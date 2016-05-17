@@ -118,7 +118,7 @@
     - It didn't before, but perhaps it should using `remove_volume_on_error`. The clone case calls `remove_volume_on_error`. Should the `create_from_image` and `create_from_func` cases do that too? [**TODO**]
   - Should `os.path.exists(self.rbd_name)` short circuit? **NO**
     - Before: yes
-    - After: no, we are intentionally not short circuiting on `self.rbd_name` anymore
+    - After: no, we are intentionally not short circuiting on `self.rbd_name` exists anymore
   - Verify base size? **YES**
   - Should resize? **YES**
     - Before: `if size and size > self.get_disk_size` from `Rbd.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
@@ -149,7 +149,7 @@
     - Tested: [**TODO**]
   - Should `os.path.exists(self.path)` short circuit? **NO**
     - Before: yes
-    - After: no, we are intentionally not short circuiting on `self.path` anymore
+    - After: no, we are intentionally not short circuiting on `self.path` exists anymore
   - Verify base size? **YES**
   - Should resize? **YES**
      - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`

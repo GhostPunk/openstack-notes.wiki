@@ -12,7 +12,7 @@
   - What about `max_size` in the original? [**TODO**]
 
 * base
-  - What about this short circuit case in `Image.cache()`? Answer: assume the caller will only call these new methods when they actually want to create something. That is, feel free to ditch the abort logic.
+  - What about this short circuit case in `Image.cache()`? **Answer**: assume the caller will only call these new methods when they actually want to create something. That is, feel free to ditch the abort logic.
 
    ```
         # If self.path doesn't exist or base doesn't exit...

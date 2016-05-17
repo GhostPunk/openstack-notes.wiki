@@ -146,13 +146,13 @@
     - After: yes
     - Tested: [**TODO**]
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
-    - Why the special remove function? [**TODO**]
+    - Why the special remove function? Answer: b/c this backend nests one level deeper than the others.
     - Before: yes
     - After: yes
     - Tested: [**TODO**]
-  - Should `os.path.exists(self.path)` short circuit? Confirm correct: [**TODO**]
+  - Should `os.path.exists(self.path)` short circuit? Confirm correct: **NO**
     - Before: yes
-    - After: no  **<---!!!**
+    - After: no, we are intentionally not short circuiting on `self.path` anymore
     - Tested: [**TODO**]
   - Verify base size? **YES**
   - Should resize? **YES** Does it? **YES**

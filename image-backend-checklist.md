@@ -1,6 +1,6 @@
 * Generic Questions
   - Should preallocate?
-    - I think only the `create_from_image` case or both? [**BOTH**]
+    - Only the `create_from_image` case or both? [**BOTH**]
   - Should resize?
     - I think only the `create_from_image` case? **YES**
     - perhaps it should always be: `if size > cached_image.virtual_size:`? **YES**
@@ -35,22 +35,19 @@
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: **NO**
     - Before: no
-    - After: no
-    - Tested: [**TODO**]
+    - After: no, this really only makes sense for ploop
   - Should `remove_path_on_error(self.path)`? **YES**
     - Before: sometimes 
-    - After: yes **<---!!!**
+    - After: yes, we should cleanup on error
     - Tested: [**TODO**]
-  - Should `os.path.exists(self.path)` short circuit? Confirm correct: [**TODO**]
-    - Before: 
-    - After: 
-    - Tested: [**TODO**]
+  - Should `os.path.exists(self.path)` short circuit? Confirm correct: **NO**
+    - Before: yes
+    - After: no, we are intentionally not short circuiting on `self.path` exists anymore
   - Verify base size? **YES**
     - `create_from_image` case only
-  - Should resize? **YES** Does it? **YES**
-    - When? Confirm correct: [**TODO**]
-      - Before: `if size:`, plus `if size and size > self.get_disk_size` from `Image.cache()`
-      - After: `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
+  - Should resize? **YES**
+    - Before: `if size:`, plus `if size and size > self.get_disk_size` from `Image.cache()`
+    - After: `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
   - Should preallocate? **YES** Does it? **YES**
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)

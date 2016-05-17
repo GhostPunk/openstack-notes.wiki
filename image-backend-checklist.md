@@ -98,9 +98,9 @@
     ```
   - Locking [**TODO**]
     - Note that the clone case has a nested `lock()` call, revisit that [**TODO**]
-  - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
+  - Should `ensure_tree(self.path)`?
     - I don't think so since it didn't before and they are not regular paths
-  - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
+  - Should `remove_path_on_error(self.path)`?
     - I don't think so since it didn't before and they are not regular paths
     - But! The clone case calls `remove_volume_on_error`. Should the `create_from_image` and `create_from_func` cases do that too? [**TODO**]
   - Should `os.path.exists(self.rbd_name)` short circuit? Confirm correct: [**TODO**]

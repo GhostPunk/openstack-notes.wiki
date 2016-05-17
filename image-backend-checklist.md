@@ -33,11 +33,11 @@
      target: instances/instance-uuid/disk
     ```
   - Locking [**TODO**]
-  - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
+  - Should `ensure_tree(self.path)`? Confirm correct: **NO**
     - Before: no
     - After: no
     - Tested: [**TODO**]
-  - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
+  - Should `remove_path_on_error(self.path)`? **YES**
     - Before: sometimes 
     - After: yes **<---!!!**
     - Tested: [**TODO**]

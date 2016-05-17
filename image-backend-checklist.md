@@ -23,7 +23,13 @@
 * nobacking
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
+    - Before: 
+    - After: 
+    - Tested: [**TODO**]
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
+    - Before: 
+    - After: 
+    - Tested: [**TODO**]
   - Should `os.path.exists(self.path)` short circuit? Confirm correct: [**TODO**]
     - Before: 
     - After: 
@@ -38,7 +44,13 @@
 * qcow2
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
+    - Before: 
+    - After: 
+    - Tested: [**TODO**]
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
+    - Before: 
+    - After: 
+    - Tested: [**TODO**]
   - Should `os.path.exists(self.path)` short circuit? Confirm correct: [**TODO**]
     - Before: 
     - After: 
@@ -53,7 +65,13 @@
 * lvm
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
+    - Before: 
+    - After: 
+    - Tested: [**TODO**]
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
+    - Before: 
+    - After: 
+    - Tested: [**TODO**]
   - Should `os.path.exists(self.path)` short circuit? Confirm correct: [**TODO**]
     - Before: 
     - After: 

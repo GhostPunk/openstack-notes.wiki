@@ -61,11 +61,14 @@
      target: instances/instance-uuid/disk/root.hds
     ```
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
-      - Before: yes
-      - After: yes
-      - Tested: [**TODO**]
+    - Before: yes
+    - After: yes
+    - Tested: [**TODO**]
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
-    - Why the special remove function?
+    - Why the special remove function? [**TODO**]
+    - Before: yes
+    - After: yes
+    - Tested: [**TODO**]
   - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
       - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`

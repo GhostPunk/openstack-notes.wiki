@@ -8,6 +8,7 @@
     - I think only the `create_from_image` case    
   - `ensure_tree(self.path)`?
   - `fileutils.remove_path_on_error(self.path)`?
+  - `os.path.exists(self.path)` checks?
   - Locking
 
 * base
@@ -99,6 +100,16 @@
     - Before: yes
     - After: yes
     - Tested: [**TODO**]
+  - Should `os.path.exists(self.path)` short circuit? Confirm correct: [**TODO**]
+    - Before: yes
+    - After: no  <---!!!
+    - Tested: [**TODO**]    
+    - The old code used to short circuit if `self.path` already existed. That is, if `instances/instance-uuid/disk` already existed, if wouldn't attempt a `libvirt_utils.copy_image(cached_path, target)`.
+
+      ```
+        if os.path.exists(self.path):
+            return
+      ```
   - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
       - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
@@ -107,10 +118,3 @@
   - Should preallocate? **NO**
     - preallocate: NO
     - _can_fallocate: maybe (inherited)
-  - [**TODO**]:
-    - The old code used to short circuit if `self.path` already existed. That is, if `instances/instance-uuid/disk` already existed, if wouldn't attempt a `libvirt_utils.copy_image(cached_path, target)`.
-
-      ```
-        if os.path.exists(self.path):
-            return
-      ```

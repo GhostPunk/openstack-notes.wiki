@@ -48,7 +48,7 @@
   - Should resize? **YES**
     - Before: `if size:`, plus `if size and size > self.get_disk_size` from `Image.cache()`
     - After: `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
-  - Should preallocate? **YES** Does it? **YES**
+  - Should preallocate? **YES**
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
     - Tested: yes, but not full branch coverage

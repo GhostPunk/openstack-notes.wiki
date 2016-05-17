@@ -46,6 +46,7 @@
     - After: 
     - Tested: [**TODO**]
   - Verify base size? **YES**
+    - `create_from_image` case only
   - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
       - Before: `if size:`, plus `if size and size > self.get_disk_size` from `Image.cache()`
@@ -71,6 +72,7 @@
     - After: 
     - Tested: [**TODO**]
   - Verify base size? [**TODO**]
+    - `create_from_image` case only
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
       - Before: 
@@ -93,6 +95,7 @@
     - After: 
     - Tested: [**TODO**]
   - Verify base size? [**TODO**]
+    - `create_from_image` case only
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
       - Before: 
@@ -120,6 +123,7 @@
     - Before: yes
     - After: no, we are intentionally not short circuiting on `self.rbd_name` exists anymore
   - Verify base size? **YES**
+    - `create_from_image` case only
   - Should resize? **YES**
     - Before: `if size and size > self.get_disk_size` from `Rbd.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
     - After:  `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
@@ -151,6 +155,7 @@
     - Before: yes
     - After: no, we are intentionally not short circuiting on `self.path` exists anymore
   - Verify base size? **YES**
+    - `create_from_image` case only
   - Should resize? **YES**
      - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
      - After:  `if size and size > cached_image.virtual_size:` (`create_from_image` case only)

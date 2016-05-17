@@ -44,7 +44,7 @@
     - Before: 
     - After: 
     - Tested: [**TODO**]
-  - Verify base size? **Yes**
+  - Verify base size? **YES**
   - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
       - Before: `if size:`, plus `if size and size > self.get_disk_size` from `Image.cache()`

@@ -5,7 +5,8 @@
     - I think only the `create_from_image` case? **YES**
     - perhaps it should always be: `if size > cached_image.virtual_size:`? **YES**
   - Verify base size?
-    - I think only the `create_from_image` case? **YES**   
+    - I think only the `create_from_image` case? **YES**
+  - What about the original `os.access(self.path, os.W_OK)`? [**TODO**]
   - Locking?
   - Audit things Matt added that I removed [**TODO**]
   - What about `max_size` in the original? [**TODO**]

@@ -75,7 +75,7 @@
      rbd_name: instance-uuid_disk
     ```
   - Locking [**TODO**]
-    - Note that the clone case has a nested `lock()` call, revisit that
+    - Note that the clone case has a nested `lock()` call, revisit that [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
     - I don't think so since it didn't before and they are not regular paths
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]

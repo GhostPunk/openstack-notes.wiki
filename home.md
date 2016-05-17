@@ -13,6 +13,7 @@
 
 * Week of May 16, 2016
   * [image backend checklist](image backend checklist)
+  * http://docs.openstack.org/infra/manual/developers.html#adding-a-dependency
   * TODO:
     - Review downstream metadata change
     - Order testing machine

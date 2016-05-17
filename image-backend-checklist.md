@@ -155,7 +155,7 @@
     - After: no, we are intentionally not short circuiting on `self.path` anymore
     - Tested: [**TODO**]
   - Verify base size? **YES**
-  - Should resize? **YES** Does it? **YES**
+  - Should resize? **YES**
      - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
      - After:  `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
   - Should preallocate? **NO**

@@ -1,6 +1,6 @@
 * Generic Questions
   - Should preallocate?
-    - Only the `create_from_image` case or both? [**BOTH**]
+    - Only the `create_from_image` case or both? **BOTH**
   - Should resize?
     - I think only the `create_from_image` case? **YES**
     - perhaps it should always be: `if size > cached_image.virtual_size:`? **YES**

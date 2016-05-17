@@ -26,6 +26,10 @@
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
+  - Should `os.path.exists(self.path)` short circuit? Confirm correct: [**TODO**]
+    - Before: 
+    - After: 
+    - Tested: [**TODO**]
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
       - Before: 
@@ -37,6 +41,10 @@
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
+  - Should `os.path.exists(self.path)` short circuit? Confirm correct: [**TODO**]
+    - Before: 
+    - After: 
+    - Tested: [**TODO**]
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
       - Before: 
@@ -48,6 +56,10 @@
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
+  - Should `os.path.exists(self.path)` short circuit? Confirm correct: [**TODO**]
+    - Before: 
+    - After: 
+    - Tested: [**TODO**]
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
       - Before: 
@@ -72,6 +84,10 @@
   - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
     - I don't think so since it didn't before and they are not regular paths
     - But! The clone case calls `remove_volume_on_error`. Should the `create_from_image` and `create_from_func` cases do that too? [**TODO**]
+  - Should `os.path.exists(self.path)` short circuit? Confirm correct: [**TODO**]
+    - Before: 
+    - After: 
+    - Tested: [**TODO**]
   - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
       - Before: `if size and size > self.get_disk_size` from `Rbd.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
@@ -102,8 +118,8 @@
     - Tested: [**TODO**]
   - Should `os.path.exists(self.path)` short circuit? Confirm correct: [**TODO**]
     - Before: yes
-    - After: no  <---!!!
-    - Tested: [**TODO**]    
+    - After: no  **<---!!!**
+    - Tested: [**TODO**]
     - The old code used to short circuit if `self.path` already existed. That is, if `instances/instance-uuid/disk` already existed, if wouldn't attempt a `libvirt_utils.copy_image(cached_path, target)`.
 
       ```

@@ -34,6 +34,7 @@
     - Before: 
     - After: 
     - Tested: [**TODO**]
+  - Verify base size? [**TODO**]
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
       - Before: 
@@ -55,6 +56,7 @@
     - Before: 
     - After: 
     - Tested: [**TODO**]
+  - Verify base size? [**TODO**]
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
       - Before: 
@@ -76,6 +78,7 @@
     - Before: 
     - After: 
     - Tested: [**TODO**]
+  - Verify base size? [**TODO**]
   - Should resize? **YES** Does it? [**TODO**]
     - When? Confirm correct: [**TODO**]
       - Before: 
@@ -104,6 +107,7 @@
     - Before: yes
     - After: no **<---!!!**
     - Tested: [**TODO**]
+  - Verify base size? **YES**
   - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
       - Before: `if size and size > self.get_disk_size` from `Rbd.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
@@ -136,6 +140,7 @@
     - Before: yes
     - After: no  **<---!!!**
     - Tested: [**TODO**]
+  - Verify base size? **YES**
   - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
       - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`

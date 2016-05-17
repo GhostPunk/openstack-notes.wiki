@@ -42,6 +42,8 @@
   - Should preallocate? **YES** Does it? [**TODO**]
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
+  - Matt's was quite different. Why? [**TODO**]
+    - Especially the `libvirt_utils.create_image()` call.
 * qcow2
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]

@@ -10,6 +10,17 @@
   - `fileutils.remove_path_on_error(self.path)`?
   - Locking
 
+* base
+  - What about this short circuit case in `Image.cache()`?
+
+   ```
+        # If self.path doesn't exist or base doesn't exit...
+
+        if not self.exists() or not os.path.exists(base):
+            self.create_image(fetch_func_sync, base, size,
+                              *args, **kwargs)
+   ```
+
 * nobacking
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]

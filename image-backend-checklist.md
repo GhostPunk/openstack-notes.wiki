@@ -156,10 +156,9 @@
     - Tested: [**TODO**]
   - Verify base size? **YES**
   - Should resize? **YES** Does it? **YES**
-    - When? Confirm correct: [**TODO**]
+    - When? Confirm correct: **YES**
       - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
-      - After:  `if size is not None:` (`create_from_image` case only)
-        - [**TODO**] Why the `not None`? Why not just always resize? Is size ever None or zero? Or why not always `if size and size > cached_image.virtual_size:`?
+      - After:  `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
   - Should preallocate? **NO**
     - preallocate: NO
     - _can_fallocate: maybe (inherited)

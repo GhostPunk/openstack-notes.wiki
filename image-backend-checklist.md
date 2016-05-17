@@ -8,6 +8,7 @@
     - I think only the `create_from_image` case    
   - `ensure_tree(self.path)`?
   - `fileutils.remove_path_on_error(self.path)`?
+  - Locking
 
 * nobacking
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]

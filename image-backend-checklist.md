@@ -112,21 +112,19 @@
     ```
   - Locking [**TODO**]
     - Note that the clone case has a nested `lock()` call, revisit that [**TODO**]
-  - Should `ensure_tree(self.path)`?
+  - Should `ensure_tree(self.path)`? **NO**
     - I don't think so since it didn't before and they are not regular paths
-  - Should `remove_path_on_error(self.path)`?
-    - I don't think so since it didn't before and they are not regular paths
-    - But! The clone case calls `remove_volume_on_error`. Should the `create_from_image` and `create_from_func` cases do that too? [**TODO**]
-  - Should `os.path.exists(self.rbd_name)` short circuit? Confirm correct: [**TODO**]
+  - Should `remove_path_on_error(self.path)`? [**TODO**]
+    - The clone case calls `remove_volume_on_error`. Should the `create_from_image` and `create_from_func` cases do that too? [**TODO**]
+  - Should `os.path.exists(self.rbd_name)` short circuit? **NO**
     - Before: yes
-    - After: no **<---!!!**
+    - After: no, we are intentionally not short circuiting on `self.rbd_name` anymore
     - Tested: [**TODO**]
   - Verify base size? **YES**
-  - Should resize? **YES** Does it? **YES**
-    - When? Confirm correct: [**TODO**]
-      - Before: `if size and size > self.get_disk_size` from `Rbd.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
-      - After:  `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
-      - What about the clone case? It does not resize, should it? [**TODO**]
+  - Should resize? **YES**
+    - Before: `if size and size > self.get_disk_size` from `Rbd.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
+    - After:  `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
+    - What about the clone case? It does not resize, should it? [**TODO**]
   - Should preallocate? **NO**
     - preallocate: NO
     - _can_fallocate: NO

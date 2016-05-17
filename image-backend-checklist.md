@@ -83,7 +83,7 @@
     - But! The clone case calls `remove_volume_on_error`. Should the `create_from_image` and `create_from_func` cases do that too? [**TODO**]
   - Should `os.path.exists(self.rbd_name)` short circuit? Confirm correct: [**TODO**]
     - Before: yes
-    - After: no **<---!!**
+    - After: no **<---!!!**
     - Tested: [**TODO**]
   - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
@@ -117,17 +117,11 @@
     - Before: yes
     - After: no  **<---!!!**
     - Tested: [**TODO**]
-    - The old code used to short circuit if `self.path` already existed. That is, if `instances/instance-uuid/disk` already existed, if wouldn't attempt a `libvirt_utils.copy_image(cached_path, target)`.
-
-      ```
-        if os.path.exists(self.path):
-            return
-      ```
   - Should resize? **YES** Does it? **YES**
     - When? Confirm correct: [**TODO**]
       - Before: `if size:` from `Ploop.create_image()`, plus `if size and size > self.get_disk_size` from `Image.cache()`
       - After:  `if size is not None:` (`create_from_image` case only)
-        - [**TODO**] Why the `not None`? Why not just always resize? Is size ever None or zero?
+        - [**TODO**] Why the `not None`? Why not just always resize? Is size ever None or zero? Or why not always `if size and size > cached_image.virtual_size:`?
   - Should preallocate? **NO**
     - preallocate: NO
     - _can_fallocate: maybe (inherited)

@@ -17,6 +17,7 @@
   * Patch - [Rbd: add create_from_image & create_from_func](https://review.openstack.org/#/c/317694/)
   * Patch - [Flat: add create_from_image & create_from_func](https://review.openstack.org/#/c/317701/)
   * http://docs.openstack.org/infra/manual/developers.html#adding-a-dependency
+  * Downstream review: [Retain instance metadata for 'evacuate' on shared storage](https://code.engineering.redhat.com/gerrit/#/c/74362/)
   * Red Hat Bug #1331286 - [LibvirtError occurs during evacuation when nfs volume is used](https://bugzilla.redhat.com/show_bug.cgi?id=1331286)
   * Red Hat Bug #1329018 - [Request for Backport to use Port Group and Key in binding details in vmwareapi](https://bugzilla.redhat.com/show_bug.cgi?id=1329018)
     - OSP8/Liberty, `openstack-nova-12.0.3-4.el7ost`

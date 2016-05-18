@@ -18,8 +18,10 @@
   * Patch - [Flat: add create_from_image & create_from_func](https://review.openstack.org/#/c/317701/)
   * http://docs.openstack.org/infra/manual/developers.html#adding-a-dependency
   * Red Hat Bug #1331286 - [LibvirtError occurs during evacuation when nfs volume is used](https://bugzilla.redhat.com/show_bug.cgi?id=1331286)
-  * Red Hat Bug #1329018 - [VMware: Use Port Group and Key in binding details](https://bugzilla.redhat.com/show_bug.cgi?id=1329018) - OSP8/Liberty
-  * Red Hat Bug #1329250 - [Request for Backport to use Port Group and Key in binding details in vmwareapi](https://bugzilla.redhat.com/show_bug.cgi?id=1329250) - OSP9/Mitaka
+  * Red Hat Bug #1329018 - [Request for Backport to use Port Group and Key in binding details in vmwareapi](https://bugzilla.redhat.com/show_bug.cgi?id=1329018)
+    - OSP8/Liberty, `openstack-nova-12.0.3-4.el7ost`
+  * Red Hat Bug #1329250 - [Request for Backport to use Port Group and Key in binding details in vmwareapi](https://bugzilla.redhat.com/show_bug.cgi?id=1329250)
+    - OSP9/Mitaka, `openstack-nova-13.0.0-5.el7ost`
   * TODO:
     - Review downstream metadata change
     - Order testing machine

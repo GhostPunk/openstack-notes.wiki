@@ -23,9 +23,9 @@
   * Red Hat Bug #1331286 - [LibvirtError occurs during evacuation when nfs volume is used](https://bugzilla.redhat.com/show_bug.cgi?id=1331286)
     - Pinged mdbooth & danpb about the upstream review
   * Red Hat Bug #1329018 - [Request for Backport to use Port Group and Key in binding details in vmwareapi](https://bugzilla.redhat.com/show_bug.cgi?id=1329018)
-    - OSP8/Liberty, `openstack-nova-12.0.3-4.el7ost`
+    - packaged `openstack-nova-12.0.3-4.el7ost` (OSP8/Liberty)
   * Red Hat Bug #1329250 - [Request for Backport to use Port Group and Key in binding details in vmwareapi](https://bugzilla.redhat.com/show_bug.cgi?id=1329250)
-    - OSP9/Mitaka, `openstack-nova-13.0.0-5.el7ost`
+    - packaged `openstack-nova-13.0.0-5.el7ost` (OSP9/Mitaka)
   * TODO:
     - Order testing machine
     - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]

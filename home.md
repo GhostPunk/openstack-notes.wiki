@@ -24,6 +24,7 @@
   * Patch - [Ploop: add create_from_image & create_from_func](https://review.openstack.org/317689)
   * Patch - [Rbd: add create_from_image & create_from_func](https://review.openstack.org/#/c/317694/)
   * Patch - [Flat: add create_from_image & create_from_func](https://review.openstack.org/#/c/317701/)
+  * Patch - [Image: add create_from_image & create_from_func](https://review.openstack.org/#/c/318948/)
   * http://docs.openstack.org/infra/manual/developers.html#adding-a-dependency
   * Downstream review: [Retain instance metadata for 'evacuate' on shared storage](https://code.engineering.redhat.com/gerrit/#/c/74362/)
   * Red Hat Bug #1313254 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1313254)

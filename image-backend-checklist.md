@@ -10,7 +10,7 @@
   - Locking?
   - Audit things Matt added that I removed [**TODO**]
   - What about `max_size` in the original? [**TODO**]
-  - Where is the `fileutils.ensure_tree(base_dir)` check in `Image.cache` going to go,post refactor?
+  - Where is the `fileutils.ensure_tree(base_dir)` check in `Image.cache` going to go, post refactor?
 
 * base
   - What about this short circuit case in `Image.cache()`? **Answer**: assume the caller will only call these new methods when they actually want to create something. That is, feel free to ditch the abort logic.
@@ -60,21 +60,18 @@
   - Should `ensure_tree(self.path)`? **NO**
     - Before: no
     - After: no, this really only makes sense for ploop
-    - Tested: [**TODO**]
   - Should `remove_path_on_error(self.path)`? **YES**
     - Before: yes
     - After: yes
     - Tested: [**TODO**]
-  - Should `os.path.exists(self.path)` short circuit? **TODO**
-    - Before: ???
+  - Should `os.path.exists(self.path)` short circuit? **NO**
+    - Before: no
     - After: no, we are intentionally not short circuiting on `self.path` exists anymore
-    - Tested: [**TODO**]
   - Verify base size? **YES**
     - `create_from_image` case only
   - Should resize? **YES**
-    - When? [**TODO**]
-      - Before: 
-      - After:  
+    - Before: `if size:`, plus `if size and size > self.get_disk_size` from `Image.cache()`
+    - After: `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
   - Should preallocate? **YES**
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)

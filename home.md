@@ -12,6 +12,7 @@
 # OpenStack Journal
 
 * Week of May 23, 2016
+  * [image backend checklist](image backend checklist)
   * TODO:
     - Order testing machine
     - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]

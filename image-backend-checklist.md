@@ -86,6 +86,14 @@
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
 * lvm
+  - Example paths:
+
+    ```
+       Lvm(instance, disk_name='disk')
+
+       base: instances/_base/sha1-image-uuid
+       path: /dev/some-volume-group/instance-uuid_disk
+    ```
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
     - Before: 

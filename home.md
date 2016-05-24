@@ -11,6 +11,13 @@
 
 # OpenStack Journal
 
+* Week of May 23, 2016
+  * TODO:
+    - Order testing machine
+    - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]
+    - Add more documentation around:
+        - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
+
 * Week of May 16, 2016
   * [image backend checklist](image backend checklist)
   * Patch - [Ploop: add create_from_image & create_from_func](https://review.openstack.org/317689)
@@ -26,11 +33,6 @@
     - packaged `openstack-nova-12.0.3-4.el7ost` (OSP8/Liberty)
   * Red Hat Bug #1329250 - [Request for Backport to use Port Group and Key in binding details in vmwareapi](https://bugzilla.redhat.com/show_bug.cgi?id=1329250)
     - packaged `openstack-nova-13.0.0-5.el7ost` (OSP9/Mitaka)
-  * TODO:
-    - Order testing machine
-    - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]
-    - Add more documentation around:
-        - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
 
 * Week of May 9, 2016
   * Review, OSP8/Liberty backport - [Retain instance metadata for 'evacuate' on shared storage](https://review.openstack.org/#/c/314012/)

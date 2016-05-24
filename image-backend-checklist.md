@@ -31,7 +31,6 @@
 
        base: instances/_base/sha1-image-uuid
        path: instances/instance-uuid/disk
-     target: instances/instance-uuid/disk
     ```
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? **NO**
@@ -63,7 +62,6 @@
 
        base: instances/_base/sha1-image-uuid
        path: instances/instance-uuid/disk
-     target: instances/instance-uuid/disk
     ```
 
   - Locking [**TODO**]

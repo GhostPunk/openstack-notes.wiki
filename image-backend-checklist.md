@@ -56,6 +56,16 @@
   - Matt's was quite different. Why? [**TODO**]
     - Especially the `libvirt_utils.create_image()` call
 * qcow2
+  - Example paths:
+
+    ```
+       Qcow2(instance, disk_name='disk')
+
+       base: instances/_base/sha1-image-uuid
+       path: instances/instance-uuid/disk
+     target: instances/instance-uuid/disk
+    ```
+
   - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? **NO**
     - Before: no

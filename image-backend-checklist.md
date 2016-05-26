@@ -34,6 +34,7 @@
        path: instances/instance-uuid/disk
     ```
   - Locking [**TODO**]
+  - Shouldn't use the image cache for create_from_func [**TODO**]
   - Should `ensure_tree(self.path)`? **NO**
     - Before: no
     - After: no, this really only makes sense for ploop
@@ -94,6 +95,7 @@
        path: /dev/some-volume-group/instance-uuid_disk
     ```
   - Locking [**TODO**]
+  - Shouldn't use the image cache for create_from_func [**TODO**]
   - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
     - Before: 
     - After: 

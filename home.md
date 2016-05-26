@@ -13,6 +13,8 @@
 
 * Week of May 23, 2016
   * [image backend checklist](image backend checklist)
+  * Patch - [Qcow2: add create_from_image & create_from_func](https://review.openstack.org/#/c/320610/)
+  * Patch - [LVM: add create_from_image & create_from_func](https://review.openstack.org/#/c/320611/)
   * TODO:
     - Order testing machine
     - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]

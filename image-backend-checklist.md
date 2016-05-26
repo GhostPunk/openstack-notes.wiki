@@ -96,22 +96,21 @@
     ```
   - Locking [**TODO**]
   - Shouldn't use the image cache for create_from_func [**TODO**]
-  - Should `ensure_tree(self.path)`? Confirm correct: [**TODO**]
-    - Before: 
-    - After: 
+  - Should `ensure_tree(self.path)`? **NO**
+    - Before: no
+    - After: no, this really only makes sense for ploop
+  - Should `self.remove_volume_on_error(self.path)`? **YES**
+    - Before: yes
+    - After: yes
     - Tested: [**TODO**]
-  - Should `remove_path_on_error(self.path)`? Confirm correct: [**TODO**]
-    - Before: 
-    - After: 
+  - Should `os.path.exists(self.path)` short circuit? **NO**
+    - Before: [**TODO**]
+    - After: no, we are intentionally not short circuiting on `self.path` exists anymore
     - Tested: [**TODO**]
-  - Should `os.path.exists(self.path)` short circuit? Confirm correct: [**TODO**]
-    - Before: 
-    - After: 
-    - Tested: [**TODO**]
-  - Verify base size? [**TODO**]
+  - Verify base size? **YES**
     - `create_from_image` case only
-  - Should resize? **YES** Does it? [**TODO**]
-    - When? Confirm correct: [**TODO**]
+  - Should resize? **YES**
+    - When?
       - Before: 
       - After:  
   - Should preallocate? **NO**

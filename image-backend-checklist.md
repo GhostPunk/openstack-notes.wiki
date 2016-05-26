@@ -7,7 +7,7 @@
   - Verify base size?
     - I think only the `create_from_image` case? **YES**
   - What about the original `os.access(self.path, os.W_OK)`? [**TODO**]
-  - Locking?
+  - Locking? [**TODO**]
   - Audit things Matt added that I removed [**TODO**]
   - What about `max_size` in the original? [**TODO**]
   - Where is the `fileutils.ensure_tree(base_dir)` check in `Image.cache` going to go, post refactor?
@@ -33,7 +33,6 @@
        base: instances/_base/sha1-image-uuid
        path: instances/instance-uuid/disk
     ```
-  - Locking [**TODO**]
   - Shouldn't use the image cache for create_from_func [**TODO**]
   - Should `ensure_tree(self.path)`? **NO**
     - Before: no
@@ -66,7 +65,6 @@
        path: instances/instance-uuid/disk
     ```
 
-  - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? **NO**
     - Before: no
     - After: no, this really only makes sense for ploop
@@ -94,7 +92,6 @@
        base: instances/_base/sha1-image-uuid
        path: /dev/some-volume-group/instance-uuid_disk
     ```
-  - Locking [**TODO**]
   - Shouldn't use the image cache for create_from_func [**TODO**]
   - Should `ensure_tree(self.path)`? **NO**
     - Before: no
@@ -125,7 +122,6 @@
          path: rbd:FakePool/instance-uuid_disk:id=FakeUser:conf=FakeConf
      rbd_name: instance-uuid_disk
     ```
-  - Locking [**TODO**]
     - Note that the clone case has a nested `lock()` call, revisit that [**TODO**]
   - Should `ensure_tree`? **NO**
     - I don't think so since it didn't before and they are not regular file paths
@@ -156,7 +152,6 @@
        path: instances/instance-uuid/disk
      target: instances/instance-uuid/disk/root.hds
     ```
-  - Locking [**TODO**]
   - Should `ensure_tree(self.path)`? **YES**
     - Before: yes
     - After: yes, b/c the backend nests one level deeper than the others

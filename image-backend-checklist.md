@@ -24,7 +24,7 @@
                               *args, **kwargs)
    ```
 
-* nobacking
+* flat
   - Example paths:
 
     ```
@@ -99,11 +99,10 @@
   - Should `self.remove_volume_on_error(self.path)`? **YES**
     - Before: yes
     - After: yes
-    - Tested: [**TODO**]
+    - Tested: ish, on key manager KeyError [**TODO**]
   - Should `os.path.exists(self.path)` short circuit? **NO**
     - Before: no
     - After: no, we are intentionally not short circuiting on `self.path` exists anymore
-    - Tested: [**TODO**]
   - Verify base size? **YES**
     - `create_from_image` case only
   - Should resize? **YES**

@@ -104,15 +104,14 @@
     - After: yes
     - Tested: [**TODO**]
   - Should `os.path.exists(self.path)` short circuit? **NO**
-    - Before: [**TODO**]
+    - Before: no
     - After: no, we are intentionally not short circuiting on `self.path` exists anymore
     - Tested: [**TODO**]
   - Verify base size? **YES**
     - `create_from_image` case only
   - Should resize? **YES**
-    - When?
-      - Before: 
-      - After:  
+    - Before: `if resize:`, plus `if size and size > self.get_disk_size` from `Image.cache()`
+    - After: `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
   - Should preallocate? **NO**
     - preallocate: maybe **<--- dead?**
     - _can_fallocate: NO

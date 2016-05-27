@@ -15,6 +15,8 @@
   * [image backend checklist](image backend checklist)
   * Patch - [Qcow2: add create_from_image & create_from_func](https://review.openstack.org/#/c/320610/)
   * Patch - [LVM: add create_from_image & create_from_func](https://review.openstack.org/#/c/320611/)
+  * Started on `check_backing_from_func` & `check_backing_from_image`
+  * Started to delete the old `imagebackend` methods and audit the resulting test failures.
   * TODO:
     - Order testing machine
     - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]

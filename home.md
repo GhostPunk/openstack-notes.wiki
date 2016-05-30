@@ -14,6 +14,7 @@
 * Week of May 30, 2016
   * Patch - [Delete old imagebackend methods & tests](https://review.openstack.org/#/c/322974/)
     - known failing tests as a result (until rebase onto Matt's branch) http://paste.openstack.org/show/506351/
+  * Patch - [Remove the last bits of mox from test_imagebackend](https://review.openstack.org/#/c/323038/)
   * [image backend checklist](image backend checklist)
   * TODO:
     - Order testing machine

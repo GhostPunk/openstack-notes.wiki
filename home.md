@@ -12,9 +12,15 @@
 # OpenStack Journal
 
 * Week of May 30, 2016
-- Patch - [Delete old imagebackend methods & tests](https://review.openstack.org/#/c/322974/)
-   - known failing tests as a result http://paste.openstack.org/show/506351/
-   - imagebackend coverage: 94% (which is better than it was: 85%)
+  * Patch - [Delete old imagebackend methods & tests](https://review.openstack.org/#/c/322974/)
+    - known failing tests as a result http://paste.openstack.org/show/506351/
+    - imagebackend coverage: 94% (which is better than it was: 85%)
+  * [image backend checklist](image backend checklist)
+  * TODO:
+    - Order testing machine
+    - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]
+    - Add more documentation around:
+        - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
 
 * Week of May 23, 2016
   * [image backend checklist](image backend checklist)
@@ -22,11 +28,6 @@
   * Patch - [LVM: add create_from_image & create_from_func](https://review.openstack.org/#/c/320611/)
   * Started on `check_backing_from_func` & `check_backing_from_image`
   * Started to delete the old `imagebackend` methods and audit the resulting test failures.
-  * TODO:
-    - Order testing machine
-    - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]
-    - Add more documentation around:
-        - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
 
 * Week of May 16, 2016
   * [image backend checklist](image backend checklist)

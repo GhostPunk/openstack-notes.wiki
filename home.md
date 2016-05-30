@@ -14,7 +14,6 @@
 * Week of May 30, 2016
   * Patch - [Delete old imagebackend methods & tests](https://review.openstack.org/#/c/322974/)
     - known failing tests as a result http://paste.openstack.org/show/506351/
-    - imagebackend coverage: 94% (which is better than it was: 85%)
   * [image backend checklist](image backend checklist)
   * TODO:
     - Order testing machine

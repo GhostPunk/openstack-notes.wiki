@@ -8,6 +8,7 @@
     - I think only the `create_from_image` case? **YES**
   - What about the original `os.access(self.path, os.W_OK)`? [**TODO**]
     - [Persist image format to a file, to prevent attacks based on changing it](https://github.com/openstack/nova/commit/dc8de426066969a3f0624fdc2a7b29371a2d55bf)
+      - https://review.openstack.org/#/c/82840/
     - [Image format not enforced when using rescue (CVE-2014-0134)](https://bugs.launchpad.net/nova/+bug/1221190)
   - Locking? [**TODO**]
   - Audit things Matt added that I removed [**TODO**]

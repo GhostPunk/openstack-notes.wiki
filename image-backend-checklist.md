@@ -16,13 +16,15 @@
       - [Image format not enforced when using rescue (CVE-2014-0134)](https://bugs.launchpad.net/nova/+bug/1221190)
   - Locking? [**TODO**]
   - Audit things Matt added that I removed [**TODO**]
+  - Don't use the cache for a few backends? [**TODO**]
   - What about `max_size` in the original? [**TODO**]
   - Where is the `fileutils.ensure_tree(base_dir)` check in `Image.cache` going to go, post refactor?
   - Do we need the `if size` in `if size and size > image_info.virtual_size:`?
   - Consider adding back check Matt added: [**TODO**]
     - `"Qcow2 disk has backing file which is not in the image cache"`
+    - And: `if cached_image.path == backing_path:`
   - safe vs unsafe calls [**TODO**]
-  - revisit preallocate testing, `should_preallocate`? 
+  - revisit preallocate testing, `should_preallocate`, negative fallocate tests? [**TODO**]
   - what about this old clone code?
 
     ```

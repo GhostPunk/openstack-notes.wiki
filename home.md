@@ -12,11 +12,12 @@
 # OpenStack Journal
 
 * Week of May 30, 2016
+  * [image backend checklist](image backend checklist)
   * Patch - [Add check_backing_from_func & check_backing_from_image](https://review.openstack.org/#/c/322285/)
   * Patch - [Delete old imagebackend methods & tests](https://review.openstack.org/#/c/322974/)
     - known failing tests as a result (until rebase onto Matt's branch) http://paste.openstack.org/show/506351/
   * Patch - [Remove the last bits of mox from test_imagebackend](https://review.openstack.org/#/c/323038/)
-  * [image backend checklist](image backend checklist)
+  * Red Hat Bug # 1340996 - [Block Device Mapping corrupt occasionally during volume attaching](https://bugzilla.redhat.com/show_bug.cgi?id=1340996)
   * TODO:
     - Order testing machine
     - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]

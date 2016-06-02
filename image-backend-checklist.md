@@ -21,6 +21,8 @@
   - Do we need the `if size` in `if size and size > image_info.virtual_size:`?
   - Consider adding back check Matt added: [**TODO**]
     - `"Qcow2 disk has backing file which is not in the image cache"`
+  - safe vs unsafe calls [**TODO**]
+  - revisit preallocate testing, `should_preallocate`?
 
 * base
   - What about this short circuit case in `Image.cache()`? **Answer**: assume the caller will only call these new methods when they actually want to create something. That is, feel free to ditch the abort logic.

@@ -25,6 +25,7 @@
     - And: `if cached_image.path == backing_path:`
   - safe vs unsafe calls [**TODO**]
   - revisit preallocate testing, `should_preallocate`, negative fallocate tests? [**TODO**]
+  - answer these questions: https://review.openstack.org/#/c/318948/3/nova/virt/libvirt/imagebackend.py
   - what about this old clone code?
 
     ```

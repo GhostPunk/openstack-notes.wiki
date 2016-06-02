@@ -22,8 +22,9 @@
   - Consider adding back check Matt added: [**TODO**]
     - `"Qcow2 disk has backing file which is not in the image cache"`
   - safe vs unsafe calls [**TODO**]
-  - revisit preallocate testing, `should_preallocate`?
+  - revisit preallocate testing, `should_preallocate`? 
   - what about this old clone code?
+
     ```
         if image_meta.get('disk_format') not in ['raw', 'iso']:
             reason = _('Image is not raw format')

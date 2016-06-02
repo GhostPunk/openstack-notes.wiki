@@ -13,6 +13,7 @@
 
 * Week of May 30, 2016
   * [image backend checklist](image backend checklist)
+  * High-level comparison of image backend create methods: http://paste.openstack.org/show/507360/
   * Patch - [Add check_backing_from_func & check_backing_from_image](https://review.openstack.org/#/c/322285/)
   * Patch - [Delete old imagebackend methods & tests](https://review.openstack.org/#/c/322974/)
     - known failing tests as a result (until rebase onto Matt's branch) http://paste.openstack.org/show/506351/

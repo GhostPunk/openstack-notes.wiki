@@ -6,7 +6,8 @@
     - perhaps it should always be: `if size > cached_image.virtual_size:`? **YES**
   - Verify base size?
     - I think only the `create_from_image` case? **YES**
-  - What about the original `os.access(self.path, os.W_OK)`? [**TODO**]
+  - What about the original `os.access(self.path, os.W_OK)`. Add back? **YES**
+    - unit tested? [**TODO**]
     - [fallocate image only when user has write access](https://github.com/openstack/nova/commit/c246fb37e20197be27264a36515725233085df1d)
       - https://review.openstack.org/#/c/40864/
       - [hard reboot fails with preallocate_images=performance](https://bugs.launchpad.net/nova/+bug/1200113)

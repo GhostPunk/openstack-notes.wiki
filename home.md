@@ -18,6 +18,9 @@
     - known failing tests as a result (until rebase onto Matt's branch) http://paste.openstack.org/show/506351/
   * Patch - [Remove the last bits of mox from test_imagebackend](https://review.openstack.org/#/c/323038/)
   * Red Hat Bug # 1340996 - [Block Device Mapping corrupt occasionally during volume attaching](https://bugzilla.redhat.com/show_bug.cgi?id=1340996)
+      - For bug triage:
+        - [Race condition in quickly attaching / deleting volumes](https://bugs.launchpad.net/nova/+bug/1335889)
+        - [Unnecessary bdm entry is created if same volume is attached twice to an instance](https://bugs.launchpad.net/nova/+bug/1427060)
   * TODO:
     - Order testing machine
     - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]

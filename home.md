@@ -11,6 +11,12 @@
 
 # OpenStack Journal
 
+* TODO:
+  - Order testing machine
+  - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]
+  - Add more documentation around:
+      - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
+
 * Week of May 30, 2016
   * [image backend checklist](image backend checklist)
   * High-level comparison of image backend create methods: http://paste.openstack.org/show/507360/
@@ -22,11 +28,6 @@
       - For bug triage:
         - [Race condition in quickly attaching / deleting volumes](https://bugs.launchpad.net/nova/+bug/1335889)
         - [Unnecessary bdm entry is created if same volume is attached twice to an instance](https://bugs.launchpad.net/nova/+bug/1427060)
-  * TODO:
-    - Order testing machine
-    - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]
-    - Add more documentation around:
-        - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
 
 * Week of May 23, 2016
   * [image backend checklist](image backend checklist)

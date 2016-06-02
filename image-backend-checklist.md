@@ -32,7 +32,13 @@
                                               reason=reason)
     ```
 
+  - and this old clone code?
 
+    ```
+        reason = _('No image locations are accessible')
+        raise exception.ImageUnacceptable(image_id=image_id_or_uri,
+                                          reason=reason)
+    ```
 
 * base
   - What about this short circuit case in `Image.cache()`? **Answer**: assume the caller will only call these new methods when they actually want to create something. That is, feel free to ditch the abort logic.

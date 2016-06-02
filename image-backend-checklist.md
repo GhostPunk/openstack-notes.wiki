@@ -23,6 +23,15 @@
     - `"Qcow2 disk has backing file which is not in the image cache"`
   - safe vs unsafe calls [**TODO**]
   - revisit preallocate testing, `should_preallocate`?
+  - what about this old clone code?
+    ```
+        if image_meta.get('disk_format') not in ['raw', 'iso']:
+            reason = _('Image is not raw format')
+            raise exception.ImageUnacceptable(image_id=image_id_or_uri,
+                                              reason=reason)
+    ```
+
+
 
 * base
   - What about this short circuit case in `Image.cache()`? **Answer**: assume the caller will only call these new methods when they actually want to create something. That is, feel free to ditch the abort logic.

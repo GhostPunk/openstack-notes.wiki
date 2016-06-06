@@ -27,7 +27,7 @@
   - Consider adding back check Matt added: [**TODO**]
     - `"Qcow2 disk has backing file which is not in the image cache"`
     - And: `if cached_image.path == backing_path:`
-  - safe vs unsafe calls [**TODO**]
+  - safe vs unsafe calls **DONE**
     - Don't need the unsafe call anymore, add it to the delete patch.
   - revisit preallocate testing, `should_preallocate`, negative fallocate tests? **Done**
   - answer these questions: https://review.openstack.org/#/c/318948/3/nova/virt/libvirt/imagebackend.py

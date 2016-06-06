@@ -17,6 +17,9 @@
   - Add more documentation around:
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
 
+* Week of June 6, 2016
+  * [image backend checklist](image backend checklist)
+
 * Week of May 30, 2016
   * [image backend checklist](image backend checklist)
   * High-level comparison of image backend create methods: http://paste.openstack.org/show/507360/

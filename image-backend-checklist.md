@@ -67,7 +67,7 @@
        base: instances/_base/sha1-image-uuid
        path: instances/instance-uuid/disk
     ```
-  - Shouldn't use the image cache for create_from_func [**TODO**]
+  - Shouldn't use the image cache for create_from_func **DONE**
   - Should `ensure_tree(self.path)`? **NO**
     - Before: no
     - After: no, this really only makes sense for ploop
@@ -87,7 +87,7 @@
     - preallocate: maybe
     - _can_fallocate: maybe (inherited)
     - Tested: yes, but not full branch coverage
-  - Matt's was quite different. Why? [**TODO**]
+  - Matt's was quite different. Why? **DONE**
     - Especially the `libvirt_utils.create_image()` call
 * qcow2
   - Example paths:
@@ -126,7 +126,7 @@
        base: instances/_base/sha1-image-uuid
        path: /dev/some-volume-group/instance-uuid_disk
     ```
-  - Shouldn't use the image cache for create_from_func [**TODO**]
+  - Shouldn't use the image cache for create_from_func **DONE**
   - Should `ensure_tree(self.path)`? **NO**
     - Before: no
     - After: no, this really only makes sense for ploop
@@ -143,7 +143,7 @@
     - Before: `if resize:`, plus `if size and size > self.get_disk_size` from `Image.cache()`
     - After: `if size and size > cached_image.virtual_size:` (`create_from_image` case only)
   - Should preallocate? **NO**
-    - preallocate: maybe **<--- dead?**
+    - preallocate: maybe **<--- dead?** [**TODO**]
     - _can_fallocate: NO
 * rbd
   - Example paths:
@@ -155,7 +155,8 @@
          path: rbd:FakePool/instance-uuid_disk:id=FakeUser:conf=FakeConf
      rbd_name: instance-uuid_disk
     ```
-    - Note that the clone case has a nested `lock()` call, revisit that [**TODO**]
+    - Note that the clone case has a nested `lock()` call, revisit that **N/A**
+        - no longer has the lock
   - Should `ensure_tree`? **NO**
     - I don't think so since it didn't before and they are not regular file paths
   - Should `remove_path_on_error`? **YES**

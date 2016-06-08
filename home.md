@@ -19,6 +19,7 @@
 
 * Week of June 6, 2016
   * [image backend checklist](image backend checklist)
+  * Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]
 
 * Week of May 30, 2016
   * [image backend checklist](image backend checklist)

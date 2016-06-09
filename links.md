@@ -1,6 +1,7 @@
 # OpenStack Links
 
 - [Developer’s Guide](http://docs.openstack.org/infra/manual/developers.html)
+- [API Ref](http://developer.openstack.org/api-ref/compute/)
 - [OpenStack APIs](http://developer.openstack.org/api-guide/quick-start/api-quick-start.html)
 - [Nova IRC Logs](http://eavesdrop.openstack.org/irclogs/%23openstack-nova/latest.log.html)
 - [Nova Meeting Minutes](http://eavesdrop.openstack.org/meetings/nova/2016/)

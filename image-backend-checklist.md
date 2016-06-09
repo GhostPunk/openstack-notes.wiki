@@ -19,7 +19,8 @@
   - Audit things Matt added that I removed [**TODO**]
   - Don't use the cache for a few backends? **DONE**
     - removed cache calls for the `create_from_func` case for LVM & Flat
-  - What about `max_size` in the original? [**TODO**]
+  - What about `max_size` in the original? **DONE**
+    - Matt removed `max_size`: https://review.openstack.org/#/c/326947/
   - Where is the `fileutils.ensure_tree(base_dir)` check in `Image.cache` going to go, post refactor?
     - The image cache handles this now.
   - Do we need the `if size` in `if size and size > image_info.virtual_size:`?

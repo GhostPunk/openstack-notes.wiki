@@ -20,6 +20,12 @@
 * Week of June 6, 2016
   * [image backend checklist](image backend checklist)
   * Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]
+  * Downstream bug cleanup:
+    - Red Hat Bug # 1330628 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1330628)
+      - moved to `MODIFIED` (stable liberty release was cut upstream)
+    - Red Hat Bug # 1329018 - [Request for Backport to use Port Group and Key in binding details in vmwareapi](https://bugzilla.redhat.com/show_bug.cgi?id=1329018)
+      - answered QA
+    - Red Hat Big # - []()
 
 * Week of May 30, 2016
   * [image backend checklist](image backend checklist)

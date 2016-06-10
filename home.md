@@ -26,7 +26,7 @@
     - Red Hat Bug #1329018 - [Request for Backport to use Port Group and Key in binding details in vmwareapi](https://bugzilla.redhat.com/show_bug.cgi?id=1329018)
       - answered QA
     - Red Hat Big #1344173 - [nova-compute failed to cleanup deleted instances](https://bugzilla.redhat.com/show_bug.cgi?id=1344173)
-      - TODO: triage
+      - triage: requested access to parent bug (cloned from)
 
 * Week of May 30, 2016
   * [image backend checklist](image backend checklist)

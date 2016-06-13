@@ -17,6 +17,9 @@
   - Add more documentation around:
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
 
+* Week of June 13, 2016
+  * These tests are using the old methods still: http://paste.openstack.org/show/515777/
+
 * Week of June 6, 2016
   * [image backend checklist](image backend checklist)
   * Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]

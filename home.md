@@ -28,6 +28,7 @@
     - Red Hat Big #1344173 - [nova-compute failed to cleanup deleted instances](https://bugzilla.redhat.com/show_bug.cgi?id=1344173)
       - triage: requested access to parent bug (cloned from kilo bug)
       - now with access: Red Hat Bug #1337471 - [nova-compute failed to cleanup deleted instances](https://bugzilla.redhat.com/show_bug.cgi?id=1337471)
+      - perhaps related? Bug #1412285 - [InstanceInfoCacheNotFound exception](https://bugs.launchpad.net/nova/+bug/1412285)
 
 * Week of May 30, 2016
   * [image backend checklist](image backend checklist)

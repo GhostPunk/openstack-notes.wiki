@@ -20,6 +20,7 @@
 * Week of June 13, 2016
   * These tests are using the old methods still: http://paste.openstack.org/show/515777/
   * Scratch (remove cache_name from check_backing): http://paste.openstack.org/show/515793/ 
+    - but then the caches keys will differ `disk.swap` vs `swap_20` etc... 
 
 * Week of June 6, 2016
   * [image backend checklist](image backend checklist)

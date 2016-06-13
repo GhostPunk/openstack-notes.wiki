@@ -1,5 +1,8 @@
 * Generic Questions
-  - Add back pre-gizzly stuff [**TODO**]
+  - Add back pre-gizzly stuff **DONE**
+    - added back for only the "from image" case (not "from func" case too)
+    - Matt's scratch code from before: http://paste.openstack.org/show/506660/
+    - The old code from master: http://paste.openstack.org/show/506691/
   - Should preallocate?
     - Only the `create_from_image` case or both? **BOTH**
   - Should resize?

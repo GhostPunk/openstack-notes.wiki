@@ -19,6 +19,7 @@
 
 * Week of June 13, 2016
   * These tests are using the old methods still: http://paste.openstack.org/show/515777/
+  * Revisit missing backing files for the nth time
 
 * Week of June 6, 2016
   * [image backend checklist](image backend checklist)

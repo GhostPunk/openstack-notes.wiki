@@ -29,11 +29,11 @@
     - from June 8th (before `is not` check was added)
       - http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/10/check/check-dsvm-tempest-vz7-exe-minimal/01e0f25/logs/screen-g-api.txt.gz
          ```
-    2016-06-08 11:55:47.914 45798 INFO eventlet.wsgi.server [req-082a033b-6cda-4c05-8edf-5248ff681205 40a3db55881241c494ba04e31ce5136f ff15e06a9c464e41ad37e1b3a8ad6f94 - - -] 127.0.0.1 - - [08/Jun/2016 11:55:47] "GET /v1/images/ HTTP/1.1" 404 266 0.007275
+    2016-06-08 11:55:47.914 45798 INFO eventlet.wsgi.server "GET /v1/images/ HTTP/1.1" 404 266 0.007275
          ```
        - http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/10/check/check-dsvm-tempest-vz7-exe-minimal/01e0f25/logs/screen-n-cpu.txt.gz
          ```
-    2016-06-08 11:55:47.945 50785 ERROR nova.compute.manager [instance: e917b724-37bf-4cb1-9869-a59e074cacae] ImageNotFound: Image  could not be found.
+    2016-06-08 11:55:47.945 50785 ERROR nova.compute.manager Image  could not be found.
          ```
 
 * Week of June 6, 2016

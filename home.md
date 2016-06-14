@@ -37,6 +37,7 @@
          - full traceback: http://paste.openstack.org/show/516034/
   * Flat CI:
     - [DNM: use libvirt.images_type=flat by default](https://review.openstack.org/#/c/318262/)
+  *  "mriedem: any idea on how hard it would be to add a functional test for https://review.openstack.org/#/c/279669/"
 
 * Week of June 6, 2016
   * [image backend checklist](image backend checklist)

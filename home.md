@@ -28,9 +28,9 @@
   * Virtuozz Errors:
     - from June 8th (before `is not` check was added)
       - http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/10/check/check-dsvm-tempest-vz7-exe-minimal/01e0f25/logs/screen-g-api.txt.gz
-         `GET /v1/images/ HTTP/1.1" 404`
+         - `GET /v1/images/ HTTP/1.1" 404`
        - http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/10/check/check-dsvm-tempest-vz7-exe-minimal/01e0f25/logs/screen-n-cpu.txt.gz
-         `ERROR nova.compute.manager Image  could not be found.`
+         - `ERROR nova.compute.manager Image  could not be found.`
 
 * Week of June 6, 2016
   * [image backend checklist](image backend checklist)

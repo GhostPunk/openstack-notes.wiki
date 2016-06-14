@@ -33,9 +33,8 @@
          - `ERROR nova.compute.manager Image  could not be found.`
     - June 10
        - http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/11/check/check-dsvm-tempest-vz7-exe-minimal/9c8e3c9/logs/screen-n-cpu.txt.gz
-         - `Invalid disk path`
-         - `sudo nova-rootwrap /etc/nova/rootwrap.conf prl_disk_tool resize --size 3072M --resize_partition --hdd /opt/stack/data/nova/instances/b3991156-71e8-4794-ad5c-1b64d83b8af7/disk`
-         - via `self._resize_disk(size, image_info.virtual_size)`
+         - `Invalid disk path: sudo nova-rootwrap /etc/nova/rootwrap.conf prl_disk_tool resize --size 3072M --resize_partition --hdd /opt/stack/data/nova/instances/b3991156-71e8-4794-ad5c-1b64d83b8af7/disk`
+         - full traceback: http://paste.openstack.org/show/516034/
 
 * Week of June 6, 2016
   * [image backend checklist](image backend checklist)

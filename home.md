@@ -22,6 +22,8 @@
   * Revisit missing backing files for the nth time
   * [image backend checklist](image backend checklist)
   * Red Hat Bug #1346236 - [Error unable to retrieve hypervisor information is coming in horizon dashboard](https://bugzilla.redhat.com/show_bug.cgi?id=1346236)
+    - Bug with `None` `service_ref`:
+      - Bug #1331537 [nova service-list shows nova-compute as down and is required to be restarted frequently in order to provision new vms](https://bugs.launchpad.net/nova/+bug/1331537)
 
 * Week of June 6, 2016
   * [image backend checklist](image backend checklist)

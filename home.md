@@ -28,9 +28,6 @@
       - [`index`](https://github.com/openstack/nova/blob/044154de11ddd0d250e3486718843642ddaf579a/nova/api/openstack/compute/contrib/hypervisors.py#L183)
       - [`_view_hypervisor`](https://github.com/openstack/nova/blob/044154de11ddd0d250e3486718843642ddaf579a/nova/api/openstack/compute/contrib/hypervisors.py#L147)
       - [`compute_node_get_all`](https://github.com/openstack/nova/blob/044154de11ddd0d250e3486718843642ddaf579a/nova/db/sqlalchemy/api.py#L591)
-    - Bug with `None` `service_ref`:
-      - Bug #1331537 [nova service-list shows nova-compute as down and is required to be restarted frequently in order to provision new vms](https://bugs.launchpad.net/nova/+bug/1331537)
-    - Bug #1505471 - [Service group's DB driver dies if local conductor is used](https://bugs.launchpad.net/nova/+bug/1505471)
   * Virtuozzo Errors:
     - June 8th (before `is not` check was added)
       - http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/10/check/check-dsvm-tempest-vz7-exe-minimal/01e0f25/logs/screen-g-api.txt.gz

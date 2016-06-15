@@ -28,9 +28,9 @@
       - [`compute_node_get_all`](https://github.com/openstack/nova/blob/044154de11ddd0d250e3486718843642ddaf579a/nova/db/sqlalchemy/api.py#L591)
   * Virtuozzo Errors:
     - June 8th (before `is not` check was added)
-      - [screen-g-api](http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/10/check/check-dsvm-tempest-vz7-exe-minimal/01e0f25/logs/screen-g-api.txt.gz)
+      - [screen-g-api logs](http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/10/check/check-dsvm-tempest-vz7-exe-minimal/01e0f25/logs/screen-g-api.txt.gz)
          - `GET /v1/images/ HTTP/1.1" 404`
-       - [screen-n-cpu](http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/10/check/check-dsvm-tempest-vz7-exe-minimal/01e0f25/logs/screen-n-cpu.txt.gz)
+       - [screen-n-cpu logs](http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/10/check/check-dsvm-tempest-vz7-exe-minimal/01e0f25/logs/screen-n-cpu.txt.gz)
          - `ERROR nova.compute.manager Image  could not be found.`
     - June 10
        - [screen-n-cpu logs](http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/11/check/check-dsvm-tempest-vz7-exe-minimal/9c8e3c9/logs/screen-n-cpu.txt.gz)

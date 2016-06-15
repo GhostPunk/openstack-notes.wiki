@@ -36,9 +36,10 @@
        - http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/11/check/check-dsvm-tempest-vz7-exe-minimal/9c8e3c9/logs/screen-n-cpu.txt.gz
          - `Invalid disk path: sudo nova-rootwrap /etc/nova/rootwrap.conf prl_disk_tool resize --size 3072M --resize_partition --hdd /opt/stack/data/nova/instances/b3991156-71e8-4794-ad5c-1b64d83b8af7/disk`
          - full traceback: http://paste.openstack.org/show/516034/
+     - http://lists.openstack.org/pipermail/openstack-dev/2016-June/097371.html
   * Flat CI:
-    - [DNM: use libvirt.images_type=flat by default](https://review.openstack.org/#/c/318262/)
-  *  "mriedem: any idea on how hard it would be to add a functional test for https://review.openstack.org/#/c/279669/"
+    - TODO [DNM: use libvirt.images_type=flat by default](https://review.openstack.org/#/c/318262/)
+  *  TODO "mriedem: any idea on how hard it would be to add a functional test for https://review.openstack.org/#/c/279669/"
 
 * Week of June 6, 2016
   * [image backend checklist](image backend checklist)

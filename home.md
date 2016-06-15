@@ -22,8 +22,6 @@
   * Revisit missing backing files for the nth time
   * [image backend checklist](image backend checklist)
   * Red Hat Bug #1346236 - [Error unable to retrieve hypervisor information is coming in horizon dashboard](https://bugzilla.redhat.com/show_bug.cgi?id=1346236)
-    - `host` column was added to the `compute_noteds` table in this series:
-      - https://review.openstack.org/#/q/topic:bp/detach-service-from-computenode
     - Juno code:
       - [`index`](https://github.com/openstack/nova/blob/044154de11ddd0d250e3486718843642ddaf579a/nova/api/openstack/compute/contrib/hypervisors.py#L183)
       - [`_view_hypervisor`](https://github.com/openstack/nova/blob/044154de11ddd0d250e3486718843642ddaf579a/nova/api/openstack/compute/contrib/hypervisors.py#L147)

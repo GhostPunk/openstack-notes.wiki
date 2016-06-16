@@ -40,6 +40,7 @@
   * Flat CI:
     - TODO [DNM: use libvirt.images_type=flat by default](https://review.openstack.org/#/c/318262/)
   *  TODO "mriedem: any idea on how hard it would be to add a functional test for https://review.openstack.org/#/c/279669/"
+  * TODO: read - http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html
 
 * Week of June 6, 2016
   * [image backend checklist](image backend checklist)

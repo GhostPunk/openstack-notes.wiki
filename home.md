@@ -22,6 +22,7 @@
   * Revisit missing backing files for the nth time
   * These tests are using the old methods still: http://paste.openstack.org/show/515777/
   * [image backend checklist](image backend checklist)
+  * Read - http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html
   * Red Hat Bug #1346236 - [Error unable to retrieve hypervisor information is coming in horizon dashboard](https://bugzilla.redhat.com/show_bug.cgi?id=1346236)
     - Juno code:
       - [`index`](https://github.com/openstack/nova/blob/044154de11ddd0d250e3486718843642ddaf579a/nova/api/openstack/compute/contrib/hypervisors.py#L183)
@@ -41,7 +42,6 @@
   * Flat CI:
     - TODO [DNM: use libvirt.images_type=flat by default](https://review.openstack.org/#/c/318262/)
   *  TODO "mriedem: any idea on how hard it would be to add a functional test for https://review.openstack.org/#/c/279669/"
-  * TODO: read - http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html
   * TODO: https://github.com/openstack/tempest
 
 * Week of June 6, 2016

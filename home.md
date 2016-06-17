@@ -18,8 +18,9 @@
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
 
 * Week of June 13, 2016
-  * These tests are using the old methods still: http://paste.openstack.org/show/515777/
+  * Subteams reviews, answering reviews, rebasing this patch series, etc
   * Revisit missing backing files for the nth time
+  * These tests are using the old methods still: http://paste.openstack.org/show/515777/
   * [image backend checklist](image backend checklist)
   * Red Hat Bug #1346236 - [Error unable to retrieve hypervisor information is coming in horizon dashboard](https://bugzilla.redhat.com/show_bug.cgi?id=1346236)
     - Juno code:

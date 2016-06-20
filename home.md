@@ -18,7 +18,7 @@
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
 
 * Week of June 20, 2016
-  * Rebase all the things
+  * Subteam reviews, answering reviews, rebasing this patch series, etc
   * Red Hat Bug #1346236 - [Error unable to retrieve hypervisor information is coming in horizon dashboard](https://bugzilla.redhat.com/show_bug.cgi?id=1346236)
   * Re-visit resize of existing disks (not via the `create_` paths)
     - adding `resize` to `Image`: would need the `virtual_size` or the `cache_path` from driver
@@ -26,7 +26,7 @@
   * Re-visit the [original spec](https://review.openstack.org/#/c/302117), start on persistence phase
 
 * Week of June 13, 2016
-  * Subteams reviews, answering reviews, rebasing this patch series, etc
+  * Subteam reviews, answering reviews, rebasing this patch series, etc
   * Revisit missing backing files for the nth time
   * These tests are using the old methods still: http://paste.openstack.org/show/515777/
   * [image backend checklist](image backend checklist)

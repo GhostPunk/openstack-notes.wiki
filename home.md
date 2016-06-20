@@ -18,6 +18,7 @@
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
 
 * Week of June 20, 2016
+  * Red Hat Bug #1346236 - [Error unable to retrieve hypervisor information is coming in horizon dashboard](https://bugzilla.redhat.com/show_bug.cgi?id=1346236)
   * Re-visit resize of existing disks (not via the `create_` paths)
     - adding `resize` to `Image`: would need the `virtual_size` or the `cache_path`
 

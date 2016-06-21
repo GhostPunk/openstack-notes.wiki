@@ -23,6 +23,8 @@
   * Re-visit resize of existing disks (not via the `create_` paths)
     - adding `resize` to `Image`: would need the `virtual_size` or the `cache_path` from driver
   * Review CI coverage, in particular: flat & ploop 
+    * Are these [flat CI errors](http://logs.openstack.org/80/282580/15/check/gate-tempest-dsvm-multinode-full/0bfe29f/console.html#_2016-06-20_20_07_56_943348) related?
+    * Virtuozzo CI doesn't appear tobe back up yet...
   * Re-visit the [original spec](https://review.openstack.org/#/c/302117), start on persistence phase
   * TODO: Current unit test times: http://paste.openstack.org/raw/520831/
   * TODO: Next 4 database poison warnings: http://paste.openstack.org/show/520843/

@@ -24,6 +24,7 @@
     - adding `resize` to `Image`: would need the `virtual_size` or the `cache_path` from driver
   * Review CI coverage, in particular: flat & ploop 
   * Re-visit the [original spec](https://review.openstack.org/#/c/302117), start on persistence phase
+  * Current unit test times: http://paste.openstack.org/raw/520831/
 
 * Week of June 13, 2016
   * Subteam reviews, answering reviews, rebasing this patch series, etc

@@ -21,7 +21,7 @@
   * Subteam reviews, answering reviews, rebasing this patch series, etc
   * Red Hat Bug #1346236 - [Error unable to retrieve hypervisor information is coming in horizon dashboard](https://bugzilla.redhat.com/show_bug.cgi?id=1346236)
   * Re-visit resize of existing disks (not via the `create_` paths)
-    - adding `resize` to `Image`: would need the `virtual_size` or the `cache_path` from driver
+    - Patch: https://review.openstack.org/#/c/332416/
   * Review CI coverage, in particular: flat & ploop & lvm
     * Are these [flat CI errors](http://logs.openstack.org/80/282580/15/check/gate-tempest-dsvm-multinode-full/0bfe29f/console.html#_2016-06-20_20_07_56_943348) related?
     * Virtuozzo CI doesn't appear tobe back up yet...

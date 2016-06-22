@@ -74,7 +74,7 @@ Sum of execute time for each test: 0.0000 sec.
 * `#openstack-qa` suggested I try here next: http://docs.openstack.org/developer/tempest/configuration.html#tempest-configuration
 
 * TODO:
-The :ref:`tempest-configuration` link is broken (points to https://github.com/openstack/tempest#id3) on https://github.com/openstack/tempest
+The `:ref:`tempest-configuration`` link is broken (points to https://github.com/openstack/tempest#id3) on https://github.com/openstack/tempest
 ```
 Detailed configuration of Tempest is beyond the scope of this
 document see :ref:`tempest-configuration` for more details on configuring

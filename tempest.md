@@ -52,3 +52,10 @@ Sum of execute time for each test: 0.0000 sec.
     Details: Credentials are: {'username': None, 'project_name': None, 'user_id': None, 'tenant_name': None, 'tenant_id': None, 'project_id': None} Password is not defined.
     
 ```
+
+* Copy the sample over?
+```
+(tempest) diana:cloud-01 diana$ cp etc/tempest.conf etc/tempest.conf.bak
+(tempest) diana:cloud-01 diana$ cp etc/tempest.conf.sample etc/tempest.conf
+(tempest) diana:cloud-01 diana$ ostestr --regex '(?!.*\[.*\bslow\b.*\])(^tempest\.(api|scenario))'
+```

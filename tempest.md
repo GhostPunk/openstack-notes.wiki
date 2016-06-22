@@ -10,8 +10,7 @@ $ tempest init cloud-01
 $ cd cloud-01/
 $ ostestr --regex '(?!.*\[.*\bslow\b.*\])(^tempest\.(api|scenario))'
 
-setUpClass (tempest.scenario.test_volume_boot_pattern.TestVolumeBootPatternV2)
-------------------------------------------------------------------------------
+tempest.scenario.test_volume_boot_pattern.TestVolumeBootPatternV2
 
 Captured traceback:
 ~~~~~~~~~~~~~~~~~~~

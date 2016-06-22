@@ -30,6 +30,7 @@
           - `No such file or directory: ploop grow -s 3145728K /opt/stack/data/nova/instances/46555273-589a-460d-9117-def64261ba65/disk/DiskDescriptor.xml`
     * LVM?
   * Re-visit the [original spec](https://review.openstack.org/#/c/302117), start on persistence phase
+  * Increase tempest coverage for image backends - [[notes](tempest)]
   * TODO: Current unit test times: http://paste.openstack.org/raw/520831/
   * TODO: Next 4 database poison warnings: http://paste.openstack.org/show/520843/
 

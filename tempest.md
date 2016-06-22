@@ -53,9 +53,20 @@ Sum of execute time for each test: 0.0000 sec.
     
 ```
 
-* Copy the sample over?
+* Copy the sample over? Nope
 ```
 (tempest) diana:cloud-01 diana$ cp etc/tempest.conf etc/tempest.conf.bak
 (tempest) diana:cloud-01 diana$ cp etc/tempest.conf.sample etc/tempest.conf
 (tempest) diana:cloud-01 diana$ ostestr --regex '(?!.*\[.*\bslow\b.*\])(^tempest\.(api|scenario))'
+
+======
+Totals
+======
+Ran: 326 tests in 6.0000 sec.
+ - Passed: 0
+ - Skipped: 90
+ - Expected Fail: 0
+ - Unexpected Success: 0
+ - Failed: 236
+Sum of execute time for each test: 0.0000 sec.
 ```

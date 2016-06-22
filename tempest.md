@@ -10,38 +10,6 @@ $ tempest init cloud-01
 $ cd cloud-01/
 $ ostestr --regex '(?!.*\[.*\bslow\b.*\])(^tempest\.(api|scenario))'
 
-tempest.scenario.test_volume_boot_pattern.TestVolumeBootPatternV2
-
-Captured traceback:
-~~~~~~~~~~~~~~~~~~~
-    Traceback (most recent call last):
-      File "/Users/diana/envs/tempest/lib/python2.7/site-packages/tempest/test.py", line 279, in setUpClass
-        six.reraise(etype, value, trace)
-      File "/Users/diana/envs/tempest/lib/python2.7/site-packages/tempest/test.py", line 267, in setUpClass
-        cls.setup_credentials()
-      File "/Users/diana/envs/tempest/lib/python2.7/site-packages/tempest/test.py", line 367, in setup_credentials
-        credential_type=credentials_type)
-      File "/Users/diana/envs/tempest/lib/python2.7/site-packages/tempest/test.py", line 525, in get_client_manager
-        cred_provider = cls._get_credentials_provider()
-      File "/Users/diana/envs/tempest/lib/python2.7/site-packages/tempest/test.py", line 503, in _get_credentials_provider
-        identity_version=cls.get_identity_version())
-      File "/Users/diana/envs/tempest/lib/python2.7/site-packages/tempest/common/credentials_factory.py", line 77, in get_credentials_provider
-        fill_in=True, identity_version=identity_version)
-      File "/Users/diana/envs/tempest/lib/python2.7/site-packages/tempest/common/credentials_factory.py", line 185, in get_configured_admin_credentials
-        identity_version=identity_version, **params)
-      File "/Users/diana/envs/tempest/lib/python2.7/site-packages/tempest/common/credentials_factory.py", line 218, in get_credentials
-        **params)
-      File "/Users/diana/envs/tempest/lib/python2.7/site-packages/tempest/lib/auth.py", line 637, in get_credentials
-        ca_certs=ca_certs, trace_requests=trace_requests)
-      File "/Users/diana/envs/tempest/lib/python2.7/site-packages/tempest/lib/auth.py", line 264, in __init__
-        super(KeystoneAuthProvider, self).__init__(credentials, scope)
-      File "/Users/diana/envs/tempest/lib/python2.7/site-packages/tempest/lib/auth.py", line 93, in __init__
-        raise exceptions.InvalidCredentials(message)
-    tempest.lib.exceptions.InvalidCredentials: Invalid Credentials
-    Details: Credentials are: {'username': None, 'project_name': None, 'user_id': None, 'tenant_name': None, 'tenant_id': None, 'project_id': None} Password is not defined.
-    
-
-
 ======
 Totals
 ======

@@ -27,7 +27,7 @@
     * Virtuozzo CI errors:
         - [n-cpu logs](http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/15/check/check-dsvm-tempest-vz7-exe-minimal/a77daa1/logs/screen-n-cpu.txt.gz)
         - traceback: http://paste.openstack.org/show/521172/
-          - `ploop grow -s 3145728K /opt/stack/data/nova/instances/46555273-589a-460d-9117-def64261ba65/disk/DiskDescriptor.xml`
+          - `No such file or directory: ploop grow -s 3145728K /opt/stack/data/nova/instances/46555273-589a-460d-9117-def64261ba65/disk/DiskDescriptor.xml`
     * LVM?
   * Re-visit the [original spec](https://review.openstack.org/#/c/302117), start on persistence phase
   * TODO: Current unit test times: http://paste.openstack.org/raw/520831/

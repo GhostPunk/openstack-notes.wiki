@@ -118,5 +118,122 @@ log_file = tempest.log
 
 [oslo_concurrency]
 lock_path = /home/diana/cloud-01/tempest_lock
+
+$ cp etc/tempest.conf etc/tempest.conf.bak
+$ cp /opt/stack/tempest/etc/tempest.conf etc/tempest.conf
+
+$ cat etc/tempest.conf
+
+[DEFAULT]
+debug = True
+log_file = tempest.log
+use_stderr = False
+use_syslog = False
+
+[oslo_concurrency]
+lock_path = /opt/stack/data/tempest
+
+[compute]
+fixed_network_name = private
+ssh_connect_method = floating
+flavor_ref_alt = 84
+flavor_ref = 42
+image_alt_ssh_user = cirros
+image_ref_alt = ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a
+image_ref = ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a
+ssh_user = cirros
+build_timeout = 196
+
+[volume]
+build_timeout = 196
+
+[identity]
+auth_version = v2
+uri_v3 = http://192.168.122.82:5000/v3
+uri = http://192.168.122.82:5000/v2.0/
+
+[auth]
+use_dynamic_credentials = True
+tempest_roles = Member
+admin_domain_name = Default
+admin_tenant_id = 162df2e9319041029c8886f07911e9c7
+admin_tenant_name = admin
+admin_password = 123456
+admin_username = admin
+
+[image-feature-enabled]
+deactivate_image = True
+
+[validation]
+network_for_ssh = private
+image_ssh_user = cirros
+ssh_timeout = 196
+ip_version_for_ssh = 4
+run_validation = False
+connect_method = floating
+
+[compute-feature-enabled]
+api_extensions = all
+allow_duplicate_networks = True
+attach_encrypted_volume = True
+live_migrate_paused_instances = True
+preserve_ports = True
+block_migration_for_live_migration = False
+change_password = False
+live_migration = False
+resize = True
+max_microversion = latest
+
+[network]
+default_network = 10.0.0.0/24
+public_router_id = 
+public_network_id = 
+tenant_networks_reachable = false
+api_version = 2.0
+
+[network-feature-enabled]
+api_extensions = all
+ipv6_subnet_attributes = True
+ipv6 = True
+
+[scenario]
+large_ops_number = 0
+img_file = cirros-0.3.4-x86_64-disk.img
+aki_img_file = cirros-0.3.4-x86_64-vmlinuz
+ari_img_file = cirros-0.3.4-x86_64-initrd
+ami_img_file = cirros-0.3.4-x86_64-blank.img
+img_dir = /home/diana/devstack/files/images/cirros-0.3.4-x86_64-uec
+
+[telemetry-feature-enabled]
+events = True
+
+[volume-feature-enabled]
+api_extensions = all
+backup = False
+volume_services = True
+incremental_backup_force = True
+
+[dashboard]
+dashboard_url = http://192.168.122.82/
+
+[cli]
+cli_dir = /usr/bin
+
+[service_available]
+trove = False
+ironic = False
+sahara = False
+horizon = True
+ceilometer = False
+heat = False
+swift = False
+cinder = True
+neutron = False
+nova = True
+glance = True
+key = True
+
+[object-storage-feature-enabled]
+discoverable_apis = all
 ```
 

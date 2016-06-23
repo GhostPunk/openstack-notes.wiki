@@ -254,4 +254,12 @@ Ran: 1148 tests in 3872.0000 sec.
 Sum of execute time for each test: 6793.8867 sec.
 ```
 
-* The failing tests: http://pastebin.com/vaTk0cUE
+* The failing test logs: http://pastebin.com/vaTk0cUE
+
+```
+tempest.api.compute.admin.test_migrations.MigrationsAdminTest.test_resize_server_revert_deleted_flavor[id-33f1fec3-ba18-4470-8e4e-1d888e7c3593]
+
+tempest.api.compute.certificates.test_certificates.CertificatesV2TestJSON.test_create_root_certificate[id-c070a441-b08e-447e-a733-905909535b1b]
+
+tempest.api.compute.certificates.test_certificates.CertificatesV2TestJSON.test_get_root_certificate[id-3ac273d0-92d2-4632-bdfc-afbc21d4606c]
+```

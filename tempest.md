@@ -71,11 +71,12 @@ Ran: 326 tests in 6.0000 sec.
 Sum of execute time for each test: 0.0000 sec.
 ```
 
-* `#openstack-qa` suggested I try here next: http://docs.openstack.org/developer/tempest/configuration.html#tempest-configuration
+* `#openstack-qa` suggested I try here next:
+ - http://docs.openstack.org/developer/tempest/configuration.html#tempest-configuration
 
 * Oh! Something like this might be the easiest way:
-http://www.rushiagr.com/blog/2013/03/20/openstack-tempest-quick-start-with-devstack/
-http://blog.coolsvap.net/2014/04/28/writing-my-first-openstack-tempest-test-case/
+ - http://www.rushiagr.com/blog/2013/03/20/openstack-tempest-quick-start-with-devstack/
+ - http://blog.coolsvap.net/2014/04/28/writing-my-first-openstack-tempest-test-case/
 
 * TODO:
 The `tempest-configuration` link is broken (points to https://github.com/openstack/tempest#id3) on https://github.com/openstack/tempest

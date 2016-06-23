@@ -109,8 +109,9 @@ $ git clone http://git.openstack.org/openstack/tempest
 $ pip install tempest/
 $ tempest init cloud-01
 $ cd cloud-01/
-$ ostestr --regex '(?!.*\[.*\bslow\b.*\])(^tempest\.(api|scenario))'
+```
 
+```
 $ cat etc/tempest.conf
 [DEFAULT]
 log_dir = /home/diana/cloud-01/logs
@@ -118,12 +119,13 @@ log_file = tempest.log
 
 [oslo_concurrency]
 lock_path = /home/diana/cloud-01/tempest_lock
+```
 
+```
 $ cp etc/tempest.conf etc/tempest.conf.bak
 $ cp /opt/stack/tempest/etc/tempest.conf etc/tempest.conf
 
 $ cat etc/tempest.conf
-
 [DEFAULT]
 debug = True
 log_file = tempest.log
@@ -235,5 +237,9 @@ key = True
 
 [object-storage-feature-enabled]
 discoverable_apis = all
+```
+
+```
+$ ostestr --regex '(?!.*\[.*\bslow\b.*\])(^tempest\.(api|scenario))'
 ```
 

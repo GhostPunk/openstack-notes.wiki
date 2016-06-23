@@ -82,6 +82,11 @@ Sum of execute time for each test: 0.0000 sec.
   - OpenStack QA - Walkthrough of Processes, Tools, and Code:
     - https://docs.google.com/presentation/d/1M3XhAco_0u7NZQn3Gz53z9VOHHrkQBzEs5gt43ZvhOc/edit?usp=sharing
 
+* Example tests to model image backend tests after:
+  - https://github.com/openstack/tempest/blob/534a8dc60dfef116156b8f9ee60071a9bf4e4f90/tempest/scenario/test_volume_boot_pattern.py#L112
+ - https://github.com/openstack/tempest/blob/4982cde29f2ea5c8a87f2c958a3d800c63ef89bc/tempest/scenario/test_server_advanced_ops.py#L54
+
+
 * TODO:
 The `tempest-configuration` link is broken (points to https://github.com/openstack/tempest#id3) on https://github.com/openstack/tempest
 ```

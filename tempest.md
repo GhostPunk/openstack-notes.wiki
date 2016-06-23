@@ -105,5 +105,12 @@ $ tempest init cloud-01
 $ cd cloud-01/
 $ ostestr --regex '(?!.*\[.*\bslow\b.*\])(^tempest\.(api|scenario))'
 
+$ cat etc/tempest.conf
+[DEFAULT]
+log_dir = /home/diana/cloud-01/logs
+log_file = tempest.log
+
+[oslo_concurrency]
+lock_path = /home/diana/cloud-01/tempest_lock
 ```
 

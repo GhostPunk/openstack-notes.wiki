@@ -78,6 +78,10 @@ Sum of execute time for each test: 0.0000 sec.
  - http://www.rushiagr.com/blog/2013/03/20/openstack-tempest-quick-start-with-devstack/
  - http://blog.coolsvap.net/2014/04/28/writing-my-first-openstack-tempest-test-case/
 
+* Links
+  - OpenStack QA - Walkthrough of Processes, Tools, and Code
+   - https://docs.google.com/presentation/d/1M3XhAco_0u7NZQn3Gz53z9VOHHrkQBzEs5gt43ZvhOc/edit?usp=sharing
+
 * TODO:
 The `tempest-configuration` link is broken (points to https://github.com/openstack/tempest#id3) on https://github.com/openstack/tempest
 ```

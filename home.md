@@ -33,6 +33,7 @@
     * LVM?
       - TODO
     * experimental queue errors: [n-cpu logs](http://logs.openstack.org/80/282580/16/experimental/gate-tempest-dsvm-neutron-multinode-full/0177b99/logs/screen-n-cpu.txt.gz?level=ERROR)
+      - Similar to this this? https://bugs.launchpad.net/nova/+bug/1261442
       - TODO
   * Re-visit the [original spec](https://review.openstack.org/#/c/302117), start on persistence phase
   * Increase tempest coverage for image backends - [[notes](tempest)]

@@ -241,5 +241,17 @@ discoverable_apis = all
 
 ```
 $ ostestr --regex '(?!.*\[.*\bslow\b.*\])(^tempest\.(api|scenario))'
+
+======
+Totals
+======
+Ran: 1148 tests in 3872.0000 sec.
+ - Passed: 1008
+ - Skipped: 137
+ - Expected Fail: 0
+ - Unexpected Success: 0
+ - Failed: 3
+Sum of execute time for each test: 6793.8867 sec.
 ```
 
+* The failing tests: http://pastebin.com/vaTk0cUE

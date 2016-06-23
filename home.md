@@ -24,13 +24,16 @@
     - Patch: https://review.openstack.org/#/c/332416/
   * Review CI coverage, in particular: flat & ploop & lvm
     * Are these [flat CI errors](http://logs.openstack.org/80/282580/15/check/gate-tempest-dsvm-multinode-full/0bfe29f/console.html#_2016-06-20_20_07_56_943348) related?
+      - I don't think so
     * Virtuozzo CI errors:
         - [n-cpu logs](http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/15/check/check-dsvm-tempest-vz7-exe-minimal/a77daa1/logs/screen-n-cpu.txt.gz)
         - traceback: http://paste.openstack.org/show/521172/
           - `No such file or directory: ploop grow -s 3145728K /opt/stack/data/nova/instances/46555273-589a-460d-9117-def64261ba65/disk/DiskDescriptor.xml`
+        - fixed
     * LVM?
       - TODO
     * experimental queue errors: [n-cpu logs](http://logs.openstack.org/80/282580/16/experimental/gate-tempest-dsvm-neutron-multinode-full/0177b99/logs/screen-n-cpu.txt.gz?level=ERROR)
+      - TODO
   * Re-visit the [original spec](https://review.openstack.org/#/c/302117), start on persistence phase
   * Increase tempest coverage for image backends - [[notes](tempest)]
   * TODO: Current unit test times: http://paste.openstack.org/raw/520831/

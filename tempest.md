@@ -84,3 +84,26 @@ document see :ref:`tempest-configuration` for more details on configuring
 Tempest. The etc/tempest.conf.sample attempts to be a self-documenting version
 of the configuration.
 ```
+
+* On a VM with DevStack:
+
+```
+This is your host IP address: 192.168.122.82
+This is your host IPv6 address: ::1
+Horizon is now available at http://192.168.122.82/dashboard
+Keystone is serving at http://192.168.122.82:5000/
+The default users are: admin and demo
+The password: 123456
+
+$ cd envs/
+$ virtualenv tempest
+$ source tempest/bin/activate
+$ cd workspace/
+$ git clone http://git.openstack.org/openstack/tempest
+$ pip install tempest/
+$ tempest init cloud-01
+$ cd cloud-01/
+$ ostestr --regex '(?!.*\[.*\bslow\b.*\])(^tempest\.(api|scenario))'
+
+```
+

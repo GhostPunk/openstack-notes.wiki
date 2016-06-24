@@ -37,7 +37,7 @@
       - TODO
   * Re-visit the [original spec](https://review.openstack.org/#/c/302117), start on persistence phase
   * Increase tempest coverage for image backends - [[notes](tempest)]
-  * TODO: Review [Matt's recent patch series](https://review.openstack.org/#/q/topic:bp/libvirt-instance-storage)
+  * TODO: Review [Matt's recent patch series](https://review.openstack.org/#/q/owner:mbooth%2540redhat.com+status:open)
   * TODO: Current unit test times: http://paste.openstack.org/raw/520831/
   * TODO: Next 4 database poison warnings: http://paste.openstack.org/show/520843/
 

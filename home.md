@@ -40,6 +40,7 @@
   * TODO: Review [Matt's recent patch series](https://review.openstack.org/#/q/owner:mbooth%2540redhat.com+status:open)
   * TODO: Current unit test times: http://paste.openstack.org/raw/520831/
   * TODO: Next 4 database poison warnings: http://paste.openstack.org/show/520843/
+  * An OpenStack Compute (Nova) Deep Dive with John Garbutt (johnthetubaguy) - https://www.youtube.com/watch?v=zyJYC8ak_88
 
 * Week of June 13, 2016
   * Subteam reviews, answering reviews, rebasing this patch series, etc

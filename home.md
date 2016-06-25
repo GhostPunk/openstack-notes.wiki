@@ -30,10 +30,8 @@
         - traceback: http://paste.openstack.org/show/521172/
           - `No such file or directory: ploop grow -s 3145728K /opt/stack/data/nova/instances/46555273-589a-460d-9117-def64261ba65/disk/DiskDescriptor.xml`
         - fixed
-    * LVM?
-      - TODO
+    * LVM: lvm job in the experimental queue is running fine
     * experimental queue errors: [n-cpu logs](http://logs.openstack.org/80/282580/16/experimental/gate-tempest-dsvm-neutron-multinode-full/0177b99/logs/screen-n-cpu.txt.gz?level=ERROR)
-      - Similar to this this? https://bugs.launchpad.net/nova/+bug/1261442
       - TODO
   * Re-visit the [original spec](https://review.openstack.org/#/c/302117), start on persistence phase
   * Increase tempest coverage for image backends - [[notes](tempest)]

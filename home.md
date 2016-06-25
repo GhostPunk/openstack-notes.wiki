@@ -16,6 +16,7 @@
   - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]
   - Add more documentation around:
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
+  - Next 4 database poison warnings: http://paste.openstack.org/show/520843/
 
 * Week of June 20, 2016
   * Subteam reviews, answering reviews, rebasing this patch series, etc
@@ -29,15 +30,14 @@
         - [n-cpu logs](http://openstack-3rd-party-virtuozzo-ci-logs.virtuozzo.com/80/282580/15/check/check-dsvm-tempest-vz7-exe-minimal/a77daa1/logs/screen-n-cpu.txt.gz)
         - traceback: http://paste.openstack.org/show/521172/
           - `No such file or directory: ploop grow -s 3145728K /opt/stack/data/nova/instances/46555273-589a-460d-9117-def64261ba65/disk/DiskDescriptor.xml`
-        - fixed
+        - fixed, CI caught legit error in my ploop impl
     * LVM: lvm job in the experimental queue is running fine
     * experimental queue errors: [n-cpu logs](http://logs.openstack.org/80/282580/16/experimental/gate-tempest-dsvm-neutron-multinode-full/0177b99/logs/screen-n-cpu.txt.gz?level=ERROR)
       - TODO
-  * Re-visit the [original spec](https://review.openstack.org/#/c/302117), start on persistence phase
+  * Re-visit the [original spec](https://review.openstack.org/#/c/302117) as a refresher
   * Increase tempest coverage for image backends - [[notes](tempest)]
   * TODO: Review [Matt's recent patch series](https://review.openstack.org/#/q/owner:mbooth%2540redhat.com+status:open)
-  * TODO: Current unit test times: http://paste.openstack.org/raw/520831/
-  * TODO: Next 4 database poison warnings: http://paste.openstack.org/show/520843/
+  * Current unit test times: http://paste.openstack.org/raw/520831/
   * An OpenStack Compute (Nova) Deep Dive with John Garbutt (johnthetubaguy) - https://www.youtube.com/watch?v=zyJYC8ak_88
 
 * Week of June 13, 2016

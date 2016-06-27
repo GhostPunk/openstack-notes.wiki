@@ -19,6 +19,7 @@
   - Next 4 database poison warnings: http://paste.openstack.org/show/520843/
 
 * Week of June 20, 2016
+* Week of June 20, 2016
   * Subteam reviews, answering reviews, rebasing this patch series, etc
   * Red Hat Bug #1346236 - [Error unable to retrieve hypervisor information is coming in horizon dashboard](https://bugzilla.redhat.com/show_bug.cgi?id=1346236)
   * Re-visit resize of existing disks (not via the `create_` paths)

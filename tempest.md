@@ -268,3 +268,23 @@ tempest.api.compute.certificates.test_certificates.CertificatesV2TestJSON.test_c
 
 tempest.api.compute.certificates.test_certificates.CertificatesV2TestJSON.test_get_root_certificate[id-3ac273d0-92d2-4632-bdfc-afbc21d4606c]
 ```
+
+* Running a single test:
+
+```
+(tempest) [diana@localhost cloud-01]$ time testr run tempest.api.compute.admin.test_servers.ServersAdminTestJSON.test_rebuild_server_in_error_state
+running=OS_STDOUT_CAPTURE=${OS_STDOUT_CAPTURE:-1} \
+OS_STDERR_CAPTURE=${OS_STDERR_CAPTURE:-1} \
+OS_TEST_TIMEOUT=${OS_TEST_TIMEOUT:-500} \
+${PYTHON:-python} -m subunit.run discover -t /home/diana/envs/tempest/lib/python2.7/site-packages/tempest /home/diana/envs/tempest/lib/python2.7/site-packages/tempest/test_discover --list 
+running=OS_STDOUT_CAPTURE=${OS_STDOUT_CAPTURE:-1} \
+OS_STDERR_CAPTURE=${OS_STDERR_CAPTURE:-1} \
+OS_TEST_TIMEOUT=${OS_TEST_TIMEOUT:-500} \
+${PYTHON:-python} -m subunit.run discover -t /home/diana/envs/tempest/lib/python2.7/site-packages/tempest /home/diana/envs/tempest/lib/python2.7/site-packages/tempest/test_discover  --load-list /tmp/tmpw4kxBt
+Ran 1 tests in 54.509s (+24.539s)
+PASSED (id=7)
+
+real	1m3.279s
+user	0m2.422s
+sys	0m0.283s
+```

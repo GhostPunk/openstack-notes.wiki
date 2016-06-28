@@ -682,4 +682,101 @@ $ nova flavor-show m1.micro
 | vcpus                      | 1                                    |
 +----------------------------+--------------------------------------+
 
+$ nova list
++--------------------------------------+------------+--------+------------+-------------+--------------------+
+| ID                                   | Name       | Status | Task State | Power State | Networks           |
++--------------------------------------+------------+--------+------------+-------------+--------------------+
+| 16451180-3336-4f78-a04f-aa97c43139c6 | instance-1 | ACTIVE | -          | Running     | private=10.0.0.111 |
+| f8761e9b-515b-4415-b6da-7300056e4194 | instance-4 | ACTIVE | -          | Running     | private=10.0.0.114 |
++--------------------------------------+------------+--------+------------+-------------+--------------------+
+
+$ nova show f8761e9b-515b-4415-b6da-7300056e4194
++--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                           |
+| OS-EXT-AZ:availability_zone          | nova                                                           |
+| OS-EXT-SRV-ATTR:host                 | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:hostname             | instance-4                                                     |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000078                                              |
+| OS-EXT-SRV-ATTR:kernel_id            | 08c625c9-e0d8-4197-bf13-e8ec3cbed615                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 5e6b021a-2e7d-4193-a0c8-1c6fa298510d                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-0zohcmt9                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                       |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 1                                                              |
+| OS-EXT-STS:task_state                | -                                                              |
+| OS-EXT-STS:vm_state                  | active                                                         |
+| OS-SRV-USG:launched_at               | 2016-04-21T10:48:28.000000                                     |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| config_drive                         | True                                                           |
+| created                              | 2016-04-21T10:48:16Z                                           |
+| description                          | instance-4                                                     |
+| flavor                               | m1.micro (a08ce472-c6bf-41bb-8a06-f0c7d54a3d36)                |
+| hostId                               | 11f262edbfd66aeac438df805e1c53edfb32d0dc451c05eb767c9dbd       |
+| host_status                          | UP                                                             |
+| id                                   | f8761e9b-515b-4415-b6da-7300056e4194                           |
+| image                                | cirros-0.3.4-x86_64-uec (ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a) |
+| key_name                             | -                                                              |
+| locked                               | False                                                          |
+| metadata                             | {}                                                             |
+| name                                 | instance-4                                                     |
+| os-extended-volumes:volumes_attached | []                                                             |
+| private network                      | 10.0.0.114                                                     |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | ACTIVE                                                         |
+| tenant_id                            | 162df2e9319041029c8886f07911e9c7                               |
+| updated                              | 2016-04-21T10:48:28Z                                           |
+| user_id                              | d83e39dacfc549449c58987c3c99d379                               |
++--------------------------------------+----------------------------------------------------------------+
+
+$ ls -lah /opt/stack/data/nova/instances/f8761e9b-515b-4415-b6da-7300056e4194/
+total 20M
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 21 05:48 .
+drwxr-xr-x. 7 diana root     4.0K Apr 21 05:48 ..
+-rw-rw----. 1 qemu  qemu      20K Apr 21 05:48 console.log
+-rw-r--r--. 1 qemu  qemu      11M Apr 21 05:49 disk
+-rw-rw-r--. 1 qemu  qemu     422K Apr 21 05:48 disk.config
+-rw-r--r--. 1 qemu  qemu     384K Apr 21 05:48 disk.eph0
+-rw-r--r--. 1 diana libvirtd  527 Apr 21 05:48 disk.info
+-rw-r--r--. 1 qemu  qemu     193K Apr 21 05:48 disk.swap
+-rw-rw-r--. 1 qemu  qemu     4.8M Apr 21 05:48 kernel
+-rw-rw-r--. 1 diana libvirtd 3.5K Apr 21 05:48 libvirt.xml
+-rw-rw-r--. 1 qemu  qemu     3.6M Apr 21 05:48 ramdisk
+
+$ ls -lah /opt/stack/data/nova/instances/_base/       
+total 98M
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 21 05:48 .
+drwxr-xr-x. 7 diana root     4.0K Apr 21 05:48 ..
+-rw-rw-r--. 1 qemu  qemu      24M Apr 21 05:48 04faffa97ef02f0459451a02b56cbac0090cef27
+-rw-rw-r--. 1 diana libvirtd 4.8M Apr 21 05:48 2a8b2549de39c18ef6f7c895272708afb26a8918
+-rw-rw-r--. 1 diana libvirtd 3.6M Apr 21 05:48 eba9647fc092586c584b809eb350f030751d9460
+-rw-r--r--. 1 qemu  qemu     3.0G Apr 21 05:48 ephemeral_3_40d1d2c
+-rw-r--r--. 1 qemu  qemu     4.0M Apr 21 05:48 swap_4
+
+$ ls -lah /opt/stack/data/nova/instances/      
+total 32K
+drwxr-xr-x. 7 diana root     4.0K Apr 21 05:48 .
+drwxr-xr-x. 5 diana root     4.0K Apr 15 18:01 ..
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 21 03:29 16451180-3336-4f78-a04f-aa97c43139c6
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 21 05:48 _base
+-rw-rw-r--. 1 diana libvirtd   43 Apr 21 05:16 compute_nodes
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 21 05:48 f8761e9b-515b-4415-b6da-7300056e4194
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 21 05:48 locks
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 15 19:01 snapshots
+
+$ cat /opt/stack/data/nova/instances/f8761e9b-515b-4415-b6da-7300056e4194/disk.info | python -m json.tool 
+{
+    "/opt/stack/data/nova/instances/f8761e9b-515b-4415-b6da-7300056e4194/disk": "qcow2",
+    "/opt/stack/data/nova/instances/f8761e9b-515b-4415-b6da-7300056e4194/disk.config": "raw",
+    "/opt/stack/data/nova/instances/f8761e9b-515b-4415-b6da-7300056e4194/disk.eph0": "qcow2",
+    "/opt/stack/data/nova/instances/f8761e9b-515b-4415-b6da-7300056e4194/disk.swap": "qcow2",
+    "/opt/stack/data/nova/instances/f8761e9b-515b-4415-b6da-7300056e4194/kernel": "raw",
+    "/opt/stack/data/nova/instances/f8761e9b-515b-4415-b6da-7300056e4194/ramdisk": "raw"
+}
 ```

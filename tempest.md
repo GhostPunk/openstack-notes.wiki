@@ -661,3 +661,25 @@ $ cat /opt/stack/data/nova/instances/16451180-3336-4f78-a04f-aa97c43139c6/libvir
 </domain>
 
 ```
+
+* Now play with swap and ephemeral disks
+
+```
+$ nova flavor-show m1.micro
++----------------------------+--------------------------------------+
+| Property                   | Value                                |
++----------------------------+--------------------------------------+
+| OS-FLV-DISABLED:disabled   | False                                |
+| OS-FLV-EXT-DATA:ephemeral  | 3                                    |
+| disk                       | 2                                    |
+| extra_specs                | {}                                   |
+| id                         | a08ce472-c6bf-41bb-8a06-f0c7d54a3d36 |
+| name                       | m1.micro                             |
+| os-flavor-access:is_public | True                                 |
+| ram                        | 128                                  |
+| rxtx_factor                | 1.0                                  |
+| swap                       | 4                                    |
+| vcpus                      | 1                                    |
++----------------------------+--------------------------------------+
+
+```

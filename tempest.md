@@ -480,6 +480,8 @@ Filesystem                Size      Used Available Use% Mounted on
 tmpfs                   245.8M         0    245.8M   0% /dev/shm
 tmpfs                   200.0K    104.0K     96.0K  52% /run
 
+<==========
+
 $ ls -lah /opt/stack/data/nova/instances/_base/
 total 33M
 drwxrwxr-x. 2 diana libvirtd 4.0K Apr 20 01:11 .

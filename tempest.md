@@ -522,4 +522,47 @@ $ nova list
 | 4f234773-11fe-4f88-95c9-39e90b0cff7d | instance-3 | ACTIVE        | -          | Running     | private=10.0.0.113 |
 +--------------------------------------+------------+---------------+------------+-------------+--------------------+
 
+$ nova resize-confirm instance-1               
+
+$ nova list
++--------------------------------------+------------+--------+------------+-------------+--------------------+
+| ID                                   | Name       | Status | Task State | Power State | Networks           |
++--------------------------------------+------------+--------+------------+-------------+--------------------+
+| 16451180-3336-4f78-a04f-aa97c43139c6 | instance-1 | ACTIVE | -          | Running     | private=10.0.0.111 |
+| 75dc9c0b-b78e-475b-a039-f9b950fe83ed | instance-2 | ACTIVE | -          | Running     | private=10.0.0.112 |
+| 4f234773-11fe-4f88-95c9-39e90b0cff7d | instance-3 | ACTIVE | -          | Running     | private=10.0.0.113 |
++--------------------------------------+------------+--------+------------+-------------+--------------------+
+
+$ ls -lah /opt/stack/data/nova/instances
+total 36K
+drwxr-xr-x. 8 diana root     4.0K Apr 21 03:59 .
+drwxr-xr-x. 5 diana root     4.0K Apr 15 18:01 ..
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 21 03:29 16451180-3336-4f78-a04f-aa97c43139c6
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 20 04:49 4f234773-11fe-4f88-95c9-39e90b0cff7d
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 20 04:47 75dc9c0b-b78e-475b-a039-f9b950fe83ed
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 20 01:11 _base
+-rw-rw-r--. 1 diana libvirtd   44 Apr 21 03:55 compute_nodes
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 20 01:11 locks
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 15 19:01 snapshots
+
+$ ls -lah /opt/stack/data/nova/instances/16451180-3336-4f78-a04f-aa97c43139c6/
+total 20M
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 21 03:29 .
+drwxr-xr-x. 8 diana root     4.0K Apr 21 03:59 ..
+-rw-rw----. 1 qemu  qemu      19K Apr 21 03:29 console.log
+-rw-r--r--. 1 qemu  qemu      11M Apr 21 03:32 disk
+-rw-rw-r--. 1 qemu  qemu     422K Apr 21 03:29 disk.config
+-rw-r--r--. 1 diana libvirtd  347 Apr 21 03:29 disk.info
+-rw-rw-r--. 1 qemu  qemu     4.8M Apr 21 03:29 kernel
+-rw-rw-r--. 1 diana libvirtd 3.0K Apr 21 03:29 libvirt.xml
+-rw-rw-r--. 1 qemu  qemu     3.6M Apr 21 03:29 ramdisk
+
+$ ls -lah /opt/stack/data/nova/instances/_base/       
+total 33M
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 20 01:11 .
+drwxr-xr-x. 8 diana root     4.0K Apr 21 03:59 ..
+-rw-rw-r--. 1 qemu  qemu      24M Apr 21 03:55 04faffa97ef02f0459451a02b56cbac0090cef27
+-rw-rw-r--. 1 diana libvirtd 4.8M Apr 21 03:55 2a8b2549de39c18ef6f7c895272708afb26a8918
+-rw-rw-r--. 1 diana libvirtd 3.6M Apr 21 03:55 eba9647fc092586c584b809eb350f030751d9460
+
 ```

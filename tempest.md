@@ -779,4 +779,14 @@ $ cat /opt/stack/data/nova/instances/f8761e9b-515b-4415-b6da-7300056e4194/disk.i
     "/opt/stack/data/nova/instances/f8761e9b-515b-4415-b6da-7300056e4194/kernel": "raw",
     "/opt/stack/data/nova/instances/f8761e9b-515b-4415-b6da-7300056e4194/ramdisk": "raw"
 }
+
+$ ssh cirros@10.0.0.114
+
+$ df -h
+Filesystem                Size      Used Available Use% Mounted on
+/dev                     53.2M         0     53.2M   0% /dev
+/dev/vda                 23.2M      9.6M     12.4M  44% /
+tmpfs                    56.8M         0     56.8M   0% /dev/shm
+tmpfs                   200.0K    108.0K     92.0K  54% /run
+/dev/vdb                  3.0G     68.5M      2.7G   2% /mnt
 ```

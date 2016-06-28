@@ -394,4 +394,13 @@ $ nova flavor-show m1.nano
 | swap                       |         |
 | vcpus                      | 1       |
 +----------------------------+---------+
+
+==========> cirros guest
+
+$ df -h
+Filesystem                Size      Used Available Use% Mounted on
+/dev                     21.2M         0     21.2M   0% /dev
+/dev/vda                 23.2M      9.6M     12.4M  44% /
+tmpfs                    24.8M         0     24.8M   0% /dev/shm
+tmpfs                   200.0K    108.0K     92.0K  54% /run
 ```

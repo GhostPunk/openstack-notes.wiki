@@ -1,4 +1,14 @@
 * Create two new flavors
+  - Flavor 1:
+    - RAM disk: 111MB
+    - Root disk: 2GB
+    - Ephemeral disk: 3GB
+    - Swap disk: 444MB 	
+  - Flavor 2:
+    - RAM disk: 222MB
+    - Root disk: 3GB
+    - Ephemeral disk: 4GB
+    - Swap disk: 555MB 	
 
 ```
 $ nova flavor-show flavor-1

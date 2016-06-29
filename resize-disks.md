@@ -271,6 +271,14 @@ brw-------    1 root     root      253,   0 Apr 22 08:46 /dev/vda    <--- root
 brw-------    1 root     root      253,  16 Apr 22 08:46 /dev/vdb    <--- eph
 brw-------    1 root     root      253,  32 Apr 22 08:46 /dev/vdc    <--- swap
 
+$ cat /proc/partitions
+major minor  #blocks  name
+
+ 253        0    2097152 vda
+ 253       16    3145728 vdb
+ 253       32     454656 vdc
+  11        0        422 sr0
+
 ```
 
 * Interesting database bits

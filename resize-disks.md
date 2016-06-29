@@ -292,6 +292,35 @@ $ cat /sys/class/block/vdb/size
 6291456
 $ cat /sys/class/block/vdc/size 
 909312
+
+$ sudo fdisk -l
+
+Disk /dev/vda: 2147 MB, 2147483648 bytes
+16 heads, 63 sectors/track, 4161 cylinders, total 4194304 sectors
+Units = sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disk identifier: 0x00000000
+
+Disk /dev/vda doesn't contain a valid partition table
+
+Disk /dev/vdb: 3221 MB, 3221225472 bytes
+16 heads, 63 sectors/track, 6241 cylinders, total 6291456 sectors
+Units = sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disk identifier: 0x00000000
+
+Disk /dev/vdb doesn't contain a valid partition table
+
+Disk /dev/vdc: 465 MB, 465567744 bytes
+16 heads, 63 sectors/track, 902 cylinders, total 909312 sectors
+Units = sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disk identifier: 0x00000000
+
+Disk /dev/vdc doesn't contain a valid partition table
 ```
 
 * Interesting database bits

@@ -3,18 +3,21 @@
     - RAM disk: 111MB
       - guest: `???`
       - host: `-rw-rw-r--. 1 qemu  qemu     3.6M Apr 22 02:46 ramdisk`
+      - format: `"../instances/../ramdisk": "raw"`
     - Root disk: 2GB
       - guest: `???`
       - host: `-rw-r--r--. 1 qemu  qemu      11M Apr 22 02:47 disk`
+      - format: `"../instances/../disk": "qcow2"`
     - Ephemeral disk: 3GB
       - guest: `/dev/vdb                  3.0G     68.5M      2.7G   2% /mnt`
       - host: `-rw-r--r--. 1 qemu  qemu     384K Apr 22 02:47 disk.eph0`
       - cache: `-rw-r--r--. 1 qemu  qemu     3.0G Apr 22 02:46 ephemeral_3_40d1d2c`
+      - format: `"../instances/../disk.eph0": "qcow2"`
     - Swap disk: 444MB
       - guest: `???`
       - host: `-rw-r--r--. 1 qemu  qemu     193K Apr 22 02:46 disk.swap`
       - cache: `-rw-r--r--. 1 qemu  qemu     444M Apr 22 02:46 swap_444`
-      - format: `disk.swap": "qcow2"`
+      - format: `"../instances/../disk.swap": "qcow2"`
   - Flavor 2:
     - RAM disk: 222MB
     - Root disk: 3GB

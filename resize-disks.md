@@ -265,7 +265,15 @@ Filesystem                Size      Used Available Use% Mounted on
 tmpfs                    48.3M         0     48.3M   0% /dev/shm
 tmpfs                   200.0K    108.0K     92.0K  54% /run
 /dev/vdb                  3.0G     68.5M      2.7G   2% /mnt
+
+$ ls -lah /dev/vd*
+brw-------    1 root     root      253,   0 Apr 22 08:46 /dev/vda    <--- root
+brw-------    1 root     root      253,  16 Apr 22 08:46 /dev/vdb    <--- eph
+brw-------    1 root     root      253,  32 Apr 22 08:46 /dev/vdc    <--- swap
+
 ```
+
+
 
 # Old Notes
 

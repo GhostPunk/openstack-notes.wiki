@@ -286,6 +286,12 @@ $ sudo blockdev --getsize64 /dev/vdb
 $ sudo blockdev --getsize64 /dev/vdc
 465567744
 
+$ cat /sys/class/block/vda/size 
+4194304
+$ cat /sys/class/block/vdb/size 
+6291456
+$ cat /sys/class/block/vdc/size 
+909312
 ```
 
 * Interesting database bits

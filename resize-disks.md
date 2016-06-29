@@ -279,6 +279,13 @@ major minor  #blocks  name
  253       32     454656 vdc
   11        0        422 sr0
 
+$ sudo blockdev --getsize64 /dev/vda
+2147483648
+$ sudo blockdev --getsize64 /dev/vdb
+3221225472
+$ sudo blockdev --getsize64 /dev/vdc
+465567744
+
 ```
 
 * Interesting database bits

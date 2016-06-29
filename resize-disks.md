@@ -1,4 +1,39 @@
+* Create two new flavors
 
+```
+$ nova flavor-show flavor-1
++----------------------------+--------------------------------------+
+| Property                   | Value                                |
++----------------------------+--------------------------------------+
+| OS-FLV-DISABLED:disabled   | False                                |
+| OS-FLV-EXT-DATA:ephemeral  | 3                                    |
+| disk                       | 2                                    |
+| extra_specs                | {}                                   |
+| id                         | 121c5011-fc2a-4abf-a21e-894c46298ffb |
+| name                       | flavor-1                             |
+| os-flavor-access:is_public | True                                 |
+| ram                        | 111                                  |
+| rxtx_factor                | 1.0                                  |
+| swap                       | 444                                  |
+| vcpus                      | 1                                    |
++----------------------------+--------------------------------------+
+[diana@reserved devstack]$ nova flavor-show flavor-2
++----------------------------+--------------------------------------+
+| Property                   | Value                                |
++----------------------------+--------------------------------------+
+| OS-FLV-DISABLED:disabled   | False                                |
+| OS-FLV-EXT-DATA:ephemeral  | 4                                    |
+| disk                       | 3                                    |
+| extra_specs                | {}                                   |
+| id                         | d1f08454-279d-40ea-97eb-342d2bf997d5 |
+| name                       | flavor-2                             |
+| os-flavor-access:is_public | True                                 |
+| ram                        | 222                                  |
+| rxtx_factor                | 1.0                                  |
+| swap                       | 555                                  |
+| vcpus                      | 1                                    |
++----------------------------+--------------------------------------+
+```
 
 
 # Old Notes

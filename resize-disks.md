@@ -36,6 +36,18 @@ $ nova flavor-show flavor-2
 +----------------------------+--------------------------------------+
 ```
 
+* The image cache is currently missing (b/c I deleted it)
+
+```
+$ ls -1 /opt/stack/data/nova/instances/  
+_bak_base
+compute_nodes
+locks
+snapshots
+```
+
+* Create new instances for each flavor:
+
 
 # Old Notes
 

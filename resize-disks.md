@@ -9,18 +9,21 @@
       - host: `-rw-r--r--. 1 qemu  qemu      11M Apr 22 02:47 disk`
       - info: `"../instances/UUID/disk": "qcow2"`
       - xml: `<target bus="virtio" dev="vda"/>`
+      - fdisk: `Disk /dev/vda: 2147 MB, 2147483648 bytes`
     - Ephemeral disk: 3GB
       - guest: `/dev/vdb                  3.0G     68.5M      2.7G   2% /mnt`
       - host: `-rw-r--r--. 1 qemu  qemu     384K Apr 22 02:47 disk.eph0`
       - cache: `-rw-r--r--. 1 qemu  qemu     3.0G Apr 22 02:46 ephemeral_3_40d1d2c`
       - info: `"../instances/UUID/disk.eph0": "qcow2"`
       - xml: `<target bus="virtio" dev="vdb"/>`
+      - fdisk: `Disk /dev/vdb: 3221 MB, 3221225472 bytes`
     - Swap disk: 444MB
       - guest: `???`
       - host: `-rw-r--r--. 1 qemu  qemu     193K Apr 22 02:46 disk.swap`
       - cache: `-rw-r--r--. 1 qemu  qemu     444M Apr 22 02:46 swap_444`
       - info: `"../instances/UUID/disk.swap": "qcow2"`
       - xml: `<target bus="virtio" dev="vdc"/>`
+      - fdisk: `Disk /dev/vdc: 465 MB, 465567744 bytes`
   - Flavor 2:
     - RAM disk: 222MB
     - Root disk: 3GB

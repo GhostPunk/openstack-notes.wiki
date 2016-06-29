@@ -273,6 +273,166 @@ brw-------    1 root     root      253,  32 Apr 22 08:46 /dev/vdc    <--- swap
 
 ```
 
+* Interesting database bits
+
+```
+MariaDB [nova]> select * from block_device_mapping where deleted = 0\G
+*************************** 1. row ***************************
+           created_at: 2016-04-15 23:08:53
+           updated_at: NULL
+           deleted_at: NULL
+                   id: 27
+          device_name: NULL
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: NULL
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 3ef8fd4f-ac12-4aec-9187-611d5137a996
+              deleted: 0
+          source_type: image
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: NULL
+           boot_index: 0
+             image_id: ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a
+                  tag: NULL
+*************************** 2. row ***************************
+           created_at: 2016-04-15 23:12:39
+           updated_at: NULL
+           deleted_at: NULL
+                   id: 46
+          device_name: NULL
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: NULL
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 94c69aca-48c5-4913-8904-48af76bdf5c6
+              deleted: 0
+          source_type: image
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: NULL
+           boot_index: 0
+             image_id: ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a
+                  tag: NULL
+*************************** 3. row ***************************
+           created_at: 2016-04-15 23:40:31
+           updated_at: NULL
+           deleted_at: NULL
+                   id: 92
+          device_name: /dev/vda
+delete_on_termination: 1
+          snapshot_id: f3e80e0a-7891-4692-b0a2-4e14c0828537
+            volume_id: NULL
+          volume_size: 1
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: e7b1e882-dabc-4991-a0d5-4bf5259f2818
+              deleted: 0
+          source_type: snapshot
+     destination_type: volume
+         guest_format: NULL
+          device_type: disk
+             disk_bus: virtio
+           boot_index: 0
+             image_id: NULL
+                  tag: NULL
+*************************** 4. row ***************************
+           created_at: 2016-04-16 00:02:45
+           updated_at: NULL
+           deleted_at: NULL
+                   id: 119
+          device_name: /dev/vda
+delete_on_termination: 1
+          snapshot_id: 55dea145-1433-406f-915c-72dc614f02ab
+            volume_id: NULL
+          volume_size: 1
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 36bd363f-7109-40b4-ad9c-1861abe5121a
+              deleted: 0
+          source_type: snapshot
+     destination_type: volume
+         guest_format: NULL
+          device_type: disk
+             disk_bus: virtio
+           boot_index: 0
+             image_id: NULL
+                  tag: NULL
+*************************** 5. row ***************************
+           created_at: 2016-04-22 07:46:34
+           updated_at: 2016-04-22 07:46:35
+           deleted_at: NULL
+                   id: 133
+          device_name: /dev/vda
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: NULL
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 738793f8-e18a-4a1e-abba-d35a839a3ab8
+              deleted: 0
+          source_type: image
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: NULL
+           boot_index: 0
+             image_id: ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a
+                  tag: NULL
+*************************** 6. row ***************************
+           created_at: 2016-04-22 07:46:34
+           updated_at: 2016-04-22 07:46:35
+           deleted_at: NULL
+                   id: 134
+          device_name: /dev/vdb
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: 3
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 738793f8-e18a-4a1e-abba-d35a839a3ab8
+              deleted: 0
+          source_type: blank
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: virtio
+           boot_index: -1
+             image_id: NULL
+                  tag: NULL
+*************************** 7. row ***************************
+           created_at: 2016-04-22 07:46:34
+           updated_at: 2016-04-22 07:46:35
+           deleted_at: NULL
+                   id: 135
+          device_name: /dev/vdc
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: 444
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 738793f8-e18a-4a1e-abba-d35a839a3ab8
+              deleted: 0
+          source_type: blank
+     destination_type: local
+         guest_format: swap
+          device_type: disk
+             disk_bus: virtio
+           boot_index: -1
+             image_id: NULL
+                  tag: NULL
+7 rows in set (0.00 sec)
+```
 
 
 # Old Notes

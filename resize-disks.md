@@ -123,6 +123,17 @@ drwxr-xr-x. 7 diana root     4.0K Apr 22 02:46 ..
 -rw-rw-r--. 1 qemu  qemu     4.8M Apr 22 02:46 kernel
 -rw-rw-r--. 1 diana libvirtd 3.5K Apr 22 02:46 libvirt.xml
 -rw-rw-r--. 1 qemu  qemu     3.6M Apr 22 02:46 ramdisk
+
+$ cat /opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/disk.info | python -m json.tool 
+{
+    "/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/disk": "qcow2",
+    "/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/disk.config": "raw",
+    "/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/disk.eph0": "qcow2",
+    "/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/disk.swap": "qcow2",
+    "/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/kernel": "raw",
+    "/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/ramdisk": "raw"
+}
+
 ```
 
 # Old Notes

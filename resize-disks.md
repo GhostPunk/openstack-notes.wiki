@@ -158,6 +158,101 @@ $ cat /opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/disk.i
     "/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/ramdisk": "raw"
 }
 
+$ cat /opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/libvirt.xml 
+<domain type="qemu">
+  <uuid>738793f8-e18a-4a1e-abba-d35a839a3ab8</uuid>
+  <name>instance-00000079</name>
+  <memory>113664</memory>
+  <vcpu>1</vcpu>
+  <metadata>
+    <nova:instance xmlns:nova="http://openstack.org/xmlns/libvirt/nova/1.0">
+      <nova:package version="13.0.1"/>
+      <nova:name>instance-1</nova:name>
+      <nova:creationTime>2016-04-22 07:46:45</nova:creationTime>
+      <nova:flavor name="flavor-1">
+        <nova:memory>111</nova:memory>
+        <nova:disk>2</nova:disk>
+        <nova:swap>444</nova:swap>
+        <nova:ephemeral>3</nova:ephemeral>
+        <nova:vcpus>1</nova:vcpus>
+      </nova:flavor>
+      <nova:owner>
+        <nova:user uuid="d83e39dacfc549449c58987c3c99d379">admin</nova:user>
+        <nova:project uuid="162df2e9319041029c8886f07911e9c7">admin</nova:project>
+      </nova:owner>
+      <nova:root type="image" uuid="ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a"/>
+    </nova:instance>
+  </metadata>
+  <sysinfo type="smbios">
+    <system>
+      <entry name="manufacturer">OpenStack Foundation</entry>
+      <entry name="product">OpenStack Nova</entry>
+      <entry name="version">13.0.1</entry>
+      <entry name="serial">5cd17f94-687c-43ff-9ed2-733913575a4e</entry>
+      <entry name="uuid">738793f8-e18a-4a1e-abba-d35a839a3ab8</entry>
+      <entry name="family">Virtual Machine</entry>
+    </system>
+  </sysinfo>
+  <os>
+    <type>hvm</type>
+    <kernel>/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/kernel</kernel>
+    <initrd>/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/ramdisk</initrd>
+    <cmdline>root=/dev/vda console=tty0 console=ttyS0 no_timer_check</cmdline>
+    <smbios mode="sysinfo"/>
+  </os>
+  <features>
+    <acpi/>
+    <apic/>
+  </features>
+  <cputune>
+    <shares>1024</shares>
+  </cputune>
+  <clock offset="utc"/>
+  <cpu match="exact">
+    <topology sockets="1" cores="1" threads="1"/>
+  </cpu>
+  <devices>
+    <disk type="file" device="disk">
+      <driver name="qemu" type="qcow2" cache="none"/>
+      <source file="/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/disk"/>
+      <target bus="virtio" dev="vda"/>
+    </disk>
+    <disk type="file" device="disk">
+      <driver name="qemu" type="qcow2" cache="none"/>
+      <source file="/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/disk.eph0"/>
+      <target bus="virtio" dev="vdb"/>
+    </disk>
+    <disk type="file" device="disk">
+      <driver name="qemu" type="qcow2" cache="none"/>
+      <source file="/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/disk.swap"/>
+      <target bus="virtio" dev="vdc"/>
+    </disk>
+    <disk type="file" device="cdrom">
+      <driver name="qemu" type="raw" cache="none"/>
+      <source file="/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/disk.config"/>
+      <target bus="ide" dev="hdd"/>
+    </disk>
+    <interface type="bridge">
+      <mac address="fa:16:3e:f6:ce:06"/>
+      <model type="virtio"/>
+      <driver name="qemu"/>
+      <source bridge="br100"/>
+      <filterref filter="nova-instance-instance-00000079-fa163ef6ce06"/>
+    </interface>
+    <serial type="file">
+      <source path="/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/console.log"/>
+    </serial>
+    <serial type="pty"/>
+    <graphics type="vnc" autoport="yes" keymap="en-us" listen="127.0.0.1"/>
+    <video>
+      <model type="cirrus"/>
+    </video>
+    <memballoon model="virtio">
+      <stats period="10"/>
+    </memballoon>
+  </devices>
+</domain>
+
 $ ssh cirros@10.0.0.115
 
 $ df -h

@@ -45,7 +45,7 @@ locks
 snapshots
 ```
 
-* Create new instances for each flavor
+* Create a new instance with `flavor-1`
 
 ```
 $ nova show instance-1
@@ -134,6 +134,15 @@ $ cat /opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/disk.i
     "/opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/ramdisk": "raw"
 }
 
+$ ssh cirros@10.0.0.115
+
+$ df -h
+Filesystem                Size      Used Available Use% Mounted on
+/dev                     44.7M         0     44.7M   0% /dev
+/dev/vda                 23.2M      9.6M     12.4M  44% /
+tmpfs                    48.3M         0     48.3M   0% /dev/shm
+tmpfs                   200.0K    108.0K     92.0K  54% /run
+/dev/vdb                  3.0G     68.5M      2.7G   2% /mnt
 ```
 
 # Old Notes

@@ -40,14 +40,90 @@ $ nova flavor-show flavor-2
 
 ```
 $ ls -1 /opt/stack/data/nova/instances/  
-_bak_base
 compute_nodes
 locks
 snapshots
 ```
 
-* Create new instances for each flavor:
+* Create new instances for each flavor
 
+```
+$ nova show instance-1
++--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                           |
+| OS-EXT-AZ:availability_zone          | nova                                                           |
+| OS-EXT-SRV-ATTR:host                 | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:hostname             | instance-1                                                     |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000079                                              |
+| OS-EXT-SRV-ATTR:kernel_id            | 08c625c9-e0d8-4197-bf13-e8ec3cbed615                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 5e6b021a-2e7d-4193-a0c8-1c6fa298510d                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-wp6lun9q                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                       |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 1                                                              |
+| OS-EXT-STS:task_state                | -                                                              |
+| OS-EXT-STS:vm_state                  | active                                                         |
+| OS-SRV-USG:launched_at               | 2016-04-22T07:46:49.000000                                     |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| config_drive                         | True                                                           |
+| created                              | 2016-04-22T07:46:34Z                                           |
+| description                          | instance-1                                                     |
+| flavor                               | flavor-1 (121c5011-fc2a-4abf-a21e-894c46298ffb)                |
+| hostId                               | 11f262edbfd66aeac438df805e1c53edfb32d0dc451c05eb767c9dbd       |
+| host_status                          | UP                                                             |
+| id                                   | 738793f8-e18a-4a1e-abba-d35a839a3ab8                           |
+| image                                | cirros-0.3.4-x86_64-uec (ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a) |
+| key_name                             | -                                                              |
+| locked                               | False                                                          |
+| metadata                             | {}                                                             |
+| name                                 | instance-1                                                     |
+| os-extended-volumes:volumes_attached | []                                                             |
+| private network                      | 10.0.0.115                                                     |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | ACTIVE                                                         |
+| tenant_id                            | 162df2e9319041029c8886f07911e9c7                               |
+| updated                              | 2016-04-22T07:46:49Z                                           |
+| user_id                              | d83e39dacfc549449c58987c3c99d379                               |
++--------------------------------------+----------------------------------------------------------------+
+
+$ ls -1 /opt/stack/data/nova/instances/
+738793f8-e18a-4a1e-abba-d35a839a3ab8
+_base
+compute_nodes
+locks
+snapshots
+
+$ ls -lah /opt/stack/data/nova/instances/_base/
+total 98M
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 22 02:46 .
+drwxr-xr-x. 7 diana root     4.0K Apr 22 02:46 ..
+-rw-rw-r--. 1 qemu  qemu      24M Apr 22 02:46 04faffa97ef02f0459451a02b56cbac0090cef27
+-rw-rw-r--. 1 diana libvirtd 4.8M Apr 22 02:46 2a8b2549de39c18ef6f7c895272708afb26a8918
+-rw-rw-r--. 1 diana libvirtd 3.6M Apr 22 02:46 eba9647fc092586c584b809eb350f030751d9460
+-rw-r--r--. 1 qemu  qemu     3.0G Apr 22 02:46 ephemeral_3_40d1d2c
+-rw-r--r--. 1 qemu  qemu     444M Apr 22 02:46 swap_444
+
+$ ls -lah /opt/stack/data/nova/instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/
+total 20M
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 22 02:46 .
+drwxr-xr-x. 7 diana root     4.0K Apr 22 02:46 ..
+-rw-rw----. 1 qemu  qemu      20K Apr 22 02:47 console.log
+-rw-r--r--. 1 qemu  qemu      11M Apr 22 02:47 disk
+-rw-rw-r--. 1 qemu  qemu     422K Apr 22 02:46 disk.config
+-rw-r--r--. 1 qemu  qemu     384K Apr 22 02:47 disk.eph0
+-rw-r--r--. 1 diana libvirtd  527 Apr 22 02:46 disk.info
+-rw-r--r--. 1 qemu  qemu     193K Apr 22 02:46 disk.swap
+-rw-rw-r--. 1 qemu  qemu     4.8M Apr 22 02:46 kernel
+-rw-rw-r--. 1 diana libvirtd 3.5K Apr 22 02:46 libvirt.xml
+-rw-rw-r--. 1 qemu  qemu     3.6M Apr 22 02:46 ramdisk
+```
 
 # Old Notes
 

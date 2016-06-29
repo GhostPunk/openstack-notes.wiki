@@ -3,7 +3,13 @@
     - RAM disk: 111MB
     - Root disk: 2GB
     - Ephemeral disk: 3GB
-    - Swap disk: 444MB 	
+      - guest: `/dev/vdb                  3.0G     68.5M      2.7G   2% /mnt`
+      - host: ???
+      - cache: `-rw-r--r--. 1 qemu  qemu     3.0G Apr 22 02:46 ephemeral_3_40d1d2c`
+    - Swap disk: 444MB
+       - guest: ???
+       - host: ???
+       - cache: `-rw-r--r--. 1 qemu  qemu     444M Apr 22 02:46 swap_444`
   - Flavor 2:
     - RAM disk: 222MB
     - Root disk: 3GB

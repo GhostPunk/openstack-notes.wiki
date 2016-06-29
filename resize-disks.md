@@ -14,7 +14,7 @@
       - guest: `???`
       - host: `-rw-r--r--. 1 qemu  qemu     193K Apr 22 02:46 disk.swap`
       - cache: `-rw-r--r--. 1 qemu  qemu     444M Apr 22 02:46 swap_444`
-      - format: `instances/738793f8-e18a-4a1e-abba-d35a839a3ab8/disk.swap": "qcow2"`
+      - format: `disk.swap": "qcow2"`
   - Flavor 2:
     - RAM disk: 222MB
     - Root disk: 3GB

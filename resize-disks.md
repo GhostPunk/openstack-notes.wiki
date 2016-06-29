@@ -1,15 +1,19 @@
 * Create two new flavors
   - Flavor 1:
     - RAM disk: 111MB
+      - guest: `???`
+      - host: `-rw-rw-r--. 1 qemu  qemu     3.6M Apr 22 02:46 ramdisk`
     - Root disk: 2GB
+      - guest: `???`
+      - host: `-rw-r--r--. 1 qemu  qemu      11M Apr 22 02:47 disk`
     - Ephemeral disk: 3GB
       - guest: `/dev/vdb                  3.0G     68.5M      2.7G   2% /mnt`
-      - host: ???
+      - host: `-rw-r--r--. 1 qemu  qemu     384K Apr 22 02:47 disk.eph0`
       - cache: `-rw-r--r--. 1 qemu  qemu     3.0G Apr 22 02:46 ephemeral_3_40d1d2c`
     - Swap disk: 444MB
-       - guest: ???
-       - host: ???
-       - cache: `-rw-r--r--. 1 qemu  qemu     444M Apr 22 02:46 swap_444`
+      - guest: `???`
+      - host: `-rw-r--r--. 1 qemu  qemu     193K Apr 22 02:46 disk.swap`
+      - cache: `-rw-r--r--. 1 qemu  qemu     444M Apr 22 02:46 swap_444`
   - Flavor 2:
     - RAM disk: 222MB
     - Root disk: 3GB

@@ -563,7 +563,200 @@ vdc   253:32   0  232783872  0 disk
 sr0    11:0    1     432128  0 rom  
 ```
 
-# Attempt 2
+```
+$ ls -lah /opt/stack/data/nova/instances/_base/
+total 65M
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 15 16:51 .
+drwxr-xr-x. 5 diana root     4.0K Apr 15 16:53 ..
+-rw-rw-r--. 1 qemu  qemu      24M Apr 15 16:37 04faffa97ef02f0459451a02b56cbac0090cef27
+-rw-rw-r--. 1 diana libvirtd 4.8M Apr 15 16:51 2a8b2549de39c18ef6f7c895272708afb26a8918
+-rw-rw-r--. 1 diana libvirtd 3.6M Apr 15 16:51 eba9647fc092586c584b809eb350f030751d9460
+-rw-r--r--. 1 qemu  qemu     1.0G Apr 15 16:37 ephemeral_1_40d1d2c
+-rw-r--r--. 1 qemu  qemu     111M Apr 15 16:37 swap_111
+-rw-r--r--. 1 qemu  qemu     222M Apr 15 16:51 swap_222
+
+$ ls -lah /opt/stack/data/nova/instances/43b61227-03f0-4efc-b082-e93f48fd7a7b/
+total 20M
+drwxrwxr-x. 2 diana libvirtd 4.0K Apr 15 16:51 .
+drwxr-xr-x. 5 diana root     4.0K Apr 15 16:53 ..
+-rw-rw----. 1 qemu  qemu      20K Apr 15 16:51 console.log
+-rw-r--r--. 1 qemu  qemu      11M Apr 15 17:02 disk
+-rw-rw-r--. 1 qemu  qemu     422K Apr 15 16:51 disk.config
+-rw-r--r--. 1 qemu  qemu     384K Apr 15 16:51 disk.eph0
+-rw-r--r--. 1 diana libvirtd  527 Apr 15 16:51 disk.info
+-rw-r--r--. 1 qemu  qemu     193K Apr 15 16:51 disk.swap
+-rw-rw-r--. 1 qemu  qemu     4.8M Apr 15 16:51 kernel
+-rw-rw-r--. 1 diana libvirtd 3.5K Apr 15 16:51 libvirt.xml
+-rw-rw-r--. 1 qemu  qemu     3.6M Apr 15 16:51 ramdisk
+
+$ cat /opt/stack/data/nova/instances/43b61227-03f0-4efc-b082-e93f48fd7a7b/libvirt.xml 
+<domain type="qemu">
+  <uuid>43b61227-03f0-4efc-b082-e93f48fd7a7b</uuid>
+  <name>instance-00000001</name>
+  <memory>227328</memory>
+  <vcpu>1</vcpu>
+  <metadata>
+    <nova:instance xmlns:nova="http://openstack.org/xmlns/libvirt/nova/1.0">
+      <nova:package version="13.0.1"/>
+      <nova:name>instance-1</nova:name>
+      <nova:creationTime>2016-04-15 21:51:11</nova:creationTime>
+      <nova:flavor name="flavor-2">
+        <nova:memory>222</nova:memory>
+        <nova:disk>2</nova:disk>
+        <nova:swap>222</nova:swap>
+        <nova:ephemeral>2</nova:ephemeral>
+        <nova:vcpus>1</nova:vcpus>
+      </nova:flavor>
+      <nova:owner>
+        <nova:user uuid="d83e39dacfc549449c58987c3c99d379">admin</nova:user>
+        <nova:project uuid="162df2e9319041029c8886f07911e9c7">admin</nova:project>
+      </nova:owner>
+      <nova:root type="image" uuid="ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a"/>
+    </nova:instance>
+  </metadata>
+  <sysinfo type="smbios">
+    <system>
+      <entry name="manufacturer">OpenStack Foundation</entry>
+      <entry name="product">OpenStack Nova</entry>
+      <entry name="version">13.0.1</entry>
+      <entry name="serial">5cd17f94-687c-43ff-9ed2-733913575a4e</entry>
+      <entry name="uuid">43b61227-03f0-4efc-b082-e93f48fd7a7b</entry>
+      <entry name="family">Virtual Machine</entry>
+    </system>
+  </sysinfo>
+  <os>
+    <type>hvm</type>
+    <kernel>/opt/stack/data/nova/instances/43b61227-03f0-4efc-b082-e93f48fd7a7b/kernel</kernel>
+    <initrd>/opt/stack/data/nova/instances/43b61227-03f0-4efc-b082-e93f48fd7a7b/ramdisk</initrd>
+    <cmdline>root=/dev/vda console=tty0 console=ttyS0 no_timer_check</cmdline>
+    <smbios mode="sysinfo"/>
+  </os>
+  <features>
+    <acpi/>
+    <apic/>
+  </features>
+  <cputune>
+    <shares>1024</shares>
+  </cputune>
+  <clock offset="utc"/>
+  <cpu match="exact">
+    <topology sockets="1" cores="1" threads="1"/>
+  </cpu>
+  <devices>
+    <disk type="file" device="disk">
+      <driver name="qemu" type="qcow2" cache="none"/>
+      <source file="/opt/stack/data/nova/instances/43b61227-03f0-4efc-b082-e93f48fd7a7b/disk"/>
+      <target bus="virtio" dev="vda"/>
+    </disk>
+    <disk type="file" device="disk">
+      <driver name="qemu" type="qcow2" cache="none"/>
+      <source file="/opt/stack/data/nova/instances/43b61227-03f0-4efc-b082-e93f48fd7a7b/disk.eph0"/>
+      <target bus="virtio" dev="vdb"/>
+    </disk>
+    <disk type="file" device="disk">
+      <driver name="qemu" type="qcow2" cache="none"/>
+      <source file="/opt/stack/data/nova/instances/43b61227-03f0-4efc-b082-e93f48fd7a7b/disk.swap"/>
+      <target bus="virtio" dev="vdc"/>
+    </disk>
+    <disk type="file" device="cdrom">
+      <driver name="qemu" type="raw" cache="none"/>
+      <source file="/opt/stack/data/nova/instances/43b61227-03f0-4efc-b082-e93f48fd7a7b/disk.config"/>
+      <target bus="ide" dev="hdd"/>
+    </disk>
+    <interface type="bridge">
+      <mac address="fa:16:3e:b2:31:d5"/>
+      <model type="virtio"/>
+      <driver name="qemu"/>
+      <source bridge="br100"/>
+      <filterref filter="nova-instance-instance-00000001-fa163eb231d5"/>
+    </interface>
+    <serial type="file">
+      <source path="/opt/stack/data/nova/instances/43b61227-03f0-4efc-b082-e93f48fd7a7b/console.log"/>
+    </serial>
+    <serial type="pty"/>
+    <graphics type="vnc" autoport="yes" keymap="en-us" listen="127.0.0.1"/>
+    <video>
+      <model type="cirrus"/>
+    </video>
+    <memballoon model="virtio">
+      <stats period="10"/>
+    </memballoon>
+  </devices>
+</domain>
+```
+
+```
+MariaDB [nova]> select * from block_device_mapping\G
+*************************** 1. row ***************************
+           created_at: 2016-04-15 21:37:36
+           updated_at: 2016-04-15 21:37:39
+           deleted_at: NULL
+                   id: 1
+          device_name: /dev/vda
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: NULL
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 43b61227-03f0-4efc-b082-e93f48fd7a7b
+              deleted: 0
+          source_type: image
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: NULL
+           boot_index: 0
+             image_id: ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a
+                  tag: NULL
+*************************** 2. row ***************************
+           created_at: 2016-04-15 21:37:36
+           updated_at: 2016-04-15 21:37:39
+           deleted_at: NULL
+                   id: 2
+          device_name: /dev/vdb
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: 1
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 43b61227-03f0-4efc-b082-e93f48fd7a7b
+              deleted: 0
+          source_type: blank
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: virtio
+           boot_index: -1
+             image_id: NULL
+                  tag: NULL
+*************************** 3. row ***************************
+           created_at: 2016-04-15 21:37:36
+           updated_at: 2016-04-15 21:37:39
+           deleted_at: NULL
+                   id: 3
+          device_name: /dev/vdc
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: 111
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 43b61227-03f0-4efc-b082-e93f48fd7a7b
+              deleted: 0
+          source_type: blank
+     destination_type: local
+         guest_format: swap
+          device_type: disk
+             disk_bus: virtio
+           boot_index: -1
+             image_id: NULL
+                  tag: NULL
+3 rows in set (0.00 sec)
+```
+
+# Old Attempt 2
 
 * Create two new flavors
   - Flavor 1 (initial instance size):

@@ -1,7 +1,7 @@
 # Attempt 3
 
 * Create two new flavors
-  - Flavor 1 (initial instance size):
+  - Flavor 1 (**initial instance size**):
     - RAM disk: 111MB
     - Root disk: 1GB
       - fdisk: `Disk /dev/vda: 1073 MB, 1073741824 bytes`
@@ -12,7 +12,7 @@
     - Swap disk: 111MB
       - fdisk: `Disk /dev/vdc: 116 MB, 116391936 bytes`
       - lsblk: `vdc   253:32   0  116391936  0 disk`
-  - Flavor 2 (resize instance to this):
+  - Flavor 2 (**resize instance to this**):
     - RAM disk: 222MB
     - Root disk: 2GB
       - fdisk: `Disk /dev/vda: 2147 MB, 2147483648 bytes`

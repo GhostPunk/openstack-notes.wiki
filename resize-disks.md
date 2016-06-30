@@ -4,14 +4,14 @@
   - Flavor 1 (initial instance size):
     - RAM disk: 111MB
     - Root disk: 1GB
-      - fdisk: ``
-      - lsblk: ``
+      - fdisk: `Disk /dev/vda: 1073 MB, 1073741824 bytes`
+      - lsblk: `vda   253:0    0 1073741824  0 disk /`
     - Ephemeral disk: 1GB
-      - fdisk: ``
-      - lsblk: ``
+      - fdisk: `Disk /dev/vdb: 1073 MB, 1073741824 bytes`
+      - lsblk: `vdb   253:16   0 1073741824  0 disk /mnt`
     - Swap disk: 111MB
-      - fdisk: ``
-      - lsblk: ``
+      - fdisk: `Disk /dev/vdc: 116 MB, 116391936 bytes`
+      - lsblk: `vdc   253:32   0  116391936  0 disk`
   - Flavor 2 (resize instance to this):
     - RAM disk: 222MB
     - Root disk: 2GB
@@ -247,6 +247,71 @@ $ cat /opt/stack/data/nova/instances/43b61227-03f0-4efc-b082-e93f48fd7a7b/libvir
     </memballoon>
   </devices>
 </domain>
+```
+
+```
+$ ssh cirros@10.0.0.2
+
+$ sudo fdisk -l
+
+Disk /dev/vda: 1073 MB, 1073741824 bytes
+16 heads, 63 sectors/track, 2080 cylinders, total 2097152 sectors
+Units = sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disk identifier: 0x00000000
+
+Disk /dev/vda doesn't contain a valid partition table
+
+Disk /dev/vdb: 1073 MB, 1073741824 bytes
+16 heads, 63 sectors/track, 2080 cylinders, total 2097152 sectors
+Units = sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disk identifier: 0x00000000
+
+Disk /dev/vdb doesn't contain a valid partition table
+
+Disk /dev/vdc: 116 MB, 116391936 bytes
+16 heads, 63 sectors/track, 225 cylinders, total 227328 sectors
+Units = sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disk identifier: 0x00000000
+
+Disk /dev/vdc doesn't contain a valid partition table
+
+$ lsblk -lab
+NAME  MAJ:MIN RM       SIZE RO TYPE MOUNTPOINT
+ram0    1:0    0   67108864  0 disk 
+ram1    1:1    0   67108864  0 disk 
+ram2    1:2    0   67108864  0 disk 
+ram3    1:3    0   67108864  0 disk 
+ram4    1:4    0   67108864  0 disk 
+ram5    1:5    0   67108864  0 disk 
+ram6    1:6    0   67108864  0 disk 
+ram7    1:7    0   67108864  0 disk 
+ram8    1:8    0   67108864  0 disk 
+ram9    1:9    0   67108864  0 disk 
+ram10   1:10   0   67108864  0 disk 
+ram11   1:11   0   67108864  0 disk 
+ram12   1:12   0   67108864  0 disk 
+ram13   1:13   0   67108864  0 disk 
+ram14   1:14   0   67108864  0 disk 
+ram15   1:15   0   67108864  0 disk 
+loop0   7:0    0             0 loop 
+loop1   7:1    0             0 loop 
+loop2   7:2    0             0 loop 
+loop3   7:3    0             0 loop 
+loop4   7:4    0             0 loop 
+loop5   7:5    0             0 loop 
+loop6   7:6    0             0 loop 
+loop7   7:7    0             0 loop 
+vda   253:0    0 1073741824  0 disk /
+vdb   253:16   0 1073741824  0 disk /mnt
+vdc   253:32   0  116391936  0 disk 
+sr0    11:0    1     432128  0 rom  
+
 ```
 
 # Attempt 2

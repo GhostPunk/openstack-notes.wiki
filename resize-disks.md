@@ -384,6 +384,120 @@ delete_on_termination: 1
 3 rows in set (0.00 sec)
 ```
 
+```
+]$ nova resize instance-1 flavor-2 --poll
+
+Server resizing... 100% complete
+Finished
+
+$ nova list
++--------------------------------------+------------+---------------+------------+-------------+------------------+
+| ID                                   | Name       | Status        | Task State | Power State | Networks         |
++--------------------------------------+------------+---------------+------------+-------------+------------------+
+| 43b61227-03f0-4efc-b082-e93f48fd7a7b | instance-1 | VERIFY_RESIZE | -          | Running     | private=10.0.0.2 |
++--------------------------------------+------------+---------------+------------+-------------+------------------+
+
+$ nova show instance-1
++--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                           |
+| OS-EXT-AZ:availability_zone          | nova                                                           |
+| OS-EXT-SRV-ATTR:host                 | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:hostname             | instance-1                                                     |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000001                                              |
+| OS-EXT-SRV-ATTR:kernel_id            | 08c625c9-e0d8-4197-bf13-e8ec3cbed615                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 5e6b021a-2e7d-4193-a0c8-1c6fa298510d                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-0e0gnanq                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                       |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 1                                                              |
+| OS-EXT-STS:task_state                | -                                                              |
+| OS-EXT-STS:vm_state                  | resized                                                        |
+| OS-SRV-USG:launched_at               | 2016-04-15T21:51:13.000000                                     |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| config_drive                         | True                                                           |
+| created                              | 2016-04-15T21:37:36Z                                           |
+| description                          | instance-1                                                     |
+| flavor                               | flavor-2 (8f94704f-8b88-48db-9de5-51658aa10bab)                |
+| hostId                               | 11f262edbfd66aeac438df805e1c53edfb32d0dc451c05eb767c9dbd       |
+| host_status                          | UP                                                             |
+| id                                   | 43b61227-03f0-4efc-b082-e93f48fd7a7b                           |
+| image                                | cirros-0.3.4-x86_64-uec (ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a) |
+| key_name                             | -                                                              |
+| locked                               | False                                                          |
+| metadata                             | {}                                                             |
+| name                                 | instance-1                                                     |
+| os-extended-volumes:volumes_attached | []                                                             |
+| private network                      | 10.0.0.2                                                       |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | VERIFY_RESIZE                                                  |
+| tenant_id                            | 162df2e9319041029c8886f07911e9c7                               |
+| updated                              | 2016-04-15T21:51:13Z                                           |
+| user_id                              | d83e39dacfc549449c58987c3c99d379                               |
++--------------------------------------+----------------------------------------------------------------+
+
+$ nova resize-confirm instance-1
+
+$ nova list
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| ID                                   | Name       | Status | Task State | Power State | Networks         |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| 43b61227-03f0-4efc-b082-e93f48fd7a7b | instance-1 | ACTIVE | -          | Running     | private=10.0.0.2 |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+
+$ nova show instance-1
++--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                           |
+| OS-EXT-AZ:availability_zone          | nova                                                           |
+| OS-EXT-SRV-ATTR:host                 | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:hostname             | instance-1                                                     |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000001                                              |
+| OS-EXT-SRV-ATTR:kernel_id            | 08c625c9-e0d8-4197-bf13-e8ec3cbed615                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 5e6b021a-2e7d-4193-a0c8-1c6fa298510d                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-0e0gnanq                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                       |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 1                                                              |
+| OS-EXT-STS:task_state                | -                                                              |
+| OS-EXT-STS:vm_state                  | active                                                         |
+| OS-SRV-USG:launched_at               | 2016-04-15T21:51:13.000000                                     |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| config_drive                         | True                                                           |
+| created                              | 2016-04-15T21:37:36Z                                           |
+| description                          | instance-1                                                     |
+| flavor                               | flavor-2 (8f94704f-8b88-48db-9de5-51658aa10bab)                |
+| hostId                               | 11f262edbfd66aeac438df805e1c53edfb32d0dc451c05eb767c9dbd       |
+| host_status                          | UP                                                             |
+| id                                   | 43b61227-03f0-4efc-b082-e93f48fd7a7b                           |
+| image                                | cirros-0.3.4-x86_64-uec (ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a) |
+| key_name                             | -                                                              |
+| locked                               | False                                                          |
+| metadata                             | {}                                                             |
+| name                                 | instance-1                                                     |
+| os-extended-volumes:volumes_attached | []                                                             |
+| private network                      | 10.0.0.2                                                       |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | ACTIVE                                                         |
+| tenant_id                            | 162df2e9319041029c8886f07911e9c7                               |
+| updated                              | 2016-04-15T21:53:13Z                                           |
+| user_id                              | d83e39dacfc549449c58987c3c99d379                               |
++--------------------------------------+----------------------------------------------------------------+
+
+```
+
 # Attempt 2
 
 * Create two new flavors

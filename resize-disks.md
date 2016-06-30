@@ -311,7 +311,77 @@ vda   253:0    0 1073741824  0 disk /
 vdb   253:16   0 1073741824  0 disk /mnt
 vdc   253:32   0  116391936  0 disk 
 sr0    11:0    1     432128  0 rom  
+```
 
+```
+MariaDB [nova]> select * from block_device_mapping\G  
+*************************** 1. row ***************************
+           created_at: 2016-04-15 21:37:36
+           updated_at: 2016-04-15 21:37:39
+           deleted_at: NULL
+                   id: 1
+          device_name: /dev/vda
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: NULL
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 43b61227-03f0-4efc-b082-e93f48fd7a7b
+              deleted: 0
+          source_type: image
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: NULL
+           boot_index: 0
+             image_id: ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a
+                  tag: NULL
+*************************** 2. row ***************************
+           created_at: 2016-04-15 21:37:36
+           updated_at: 2016-04-15 21:37:39
+           deleted_at: NULL
+                   id: 2
+          device_name: /dev/vdb
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: 1
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 43b61227-03f0-4efc-b082-e93f48fd7a7b
+              deleted: 0
+          source_type: blank
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: virtio
+           boot_index: -1
+             image_id: NULL
+                  tag: NULL
+*************************** 3. row ***************************
+           created_at: 2016-04-15 21:37:36
+           updated_at: 2016-04-15 21:37:39
+           deleted_at: NULL
+                   id: 3
+          device_name: /dev/vdc
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: 111
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 43b61227-03f0-4efc-b082-e93f48fd7a7b
+              deleted: 0
+          source_type: blank
+     destination_type: local
+         guest_format: swap
+          device_type: disk
+             disk_bus: virtio
+           boot_index: -1
+             image_id: NULL
+                  tag: NULL
+3 rows in set (0.00 sec)
 ```
 
 # Attempt 2

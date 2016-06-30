@@ -22,6 +22,7 @@
   * Order testing machine
   * Increase tempest coverage for image backends - [[notes](tempest)]
   * Resizing disks - [[notes](resize disks)]
+  * Resize Ephemeral Disk Bug - https://notehub.org/o3mjz
 
 * Week of June 20, 2016
   * Subteam reviews, answering reviews, rebasing this patch series, etc

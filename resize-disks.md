@@ -385,7 +385,7 @@ delete_on_termination: 1
 ```
 
 ```
-]$ nova resize instance-1 flavor-2 --poll
+$ nova resize instance-1 flavor-2 --poll
 
 Server resizing... 100% complete
 Finished

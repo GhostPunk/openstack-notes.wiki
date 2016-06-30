@@ -15,14 +15,14 @@
   - Flavor 2 (resize instance to this):
     - RAM disk: 222MB
     - Root disk: 2GB
-      - fdisk: ``
-      - lsblk: ``
-    - Ephemeral disk: 2GB
-      - fdisk: ``
-      - lsblk: ``
+      - fdisk: `Disk /dev/vda: 2147 MB, 2147483648 bytes`
+      - lsblk: `vda   253:0    0 2147483648  0 disk /`
+    - Ephemeral disk: 2GB  **<------------------- DID NOT RESIZE**
+      - fdisk: `Disk /dev/vdb: 1073 MB, 1073741824 bytes`
+      - lsblk: `vdb   253:16   0 1073741824  0 disk /mnt`
     - Swap disk: 222MB
-      - fdisk: ``
-      - lsblk: ``
+      - fdisk: `Disk /dev/vdc: 232 MB, 232783872 bytes`
+      - lsblk: `vdc   253:32   0  232783872  0 disk`
 
 ```
 $ nova flavor-show flavor-1

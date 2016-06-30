@@ -1,5 +1,5 @@
 * Create two new flavors
-  - Flavor 1:
+  - Flavor 1 (initial instance size):
     - RAM disk: 111MB
       - guest: `can't see from guest`
       - host: `-rw-rw-r--. 1 qemu  qemu     3.6M Apr 22 02:46 ramdisk`
@@ -27,7 +27,7 @@
       - xml: `<target bus="virtio" dev="vdc"/>`
       - fdisk: `Disk /dev/vdc: 465 MB, 465567744 bytes`
       - lsblk: `vdc   253:32   0  465567744  0 disk `
-  - Flavor 2:
+  - Flavor 2 (resize instance to this):
     - RAM disk: 222MB
     - Root disk: 3GB
     - Ephemeral disk: 4GB

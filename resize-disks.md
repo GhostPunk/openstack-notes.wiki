@@ -1,3 +1,66 @@
+# Attempt 3
+
+* Create two new flavors
+  - Flavor 1 (initial instance size):
+    - RAM disk: 111MB
+    - Root disk: 1GB
+      - fdisk: ``
+      - lsblk: ``
+    - Ephemeral disk: 1GB
+      - fdisk: ``
+      - lsblk: ``
+    - Swap disk: 111MB
+      - fdisk: ``
+      - lsblk: ``
+  - Flavor 2 (resize instance to this):
+    - RAM disk: 222MB
+    - Root disk: 2GB
+      - fdisk: ``
+      - lsblk: ``
+    - Ephemeral disk: 2GB
+      - fdisk: ``
+      - lsblk: ``
+    - Swap disk: 222MB
+      - fdisk: ``
+      - lsblk: ``
+
+$ nova flavor-show flavor-1
++----------------------------+--------------------------------------+
+| Property                   | Value                                |
++----------------------------+--------------------------------------+
+| OS-FLV-DISABLED:disabled   | False                                |
+| OS-FLV-EXT-DATA:ephemeral  | 1                                    |
+| disk                       | 1                                    |
+| extra_specs                | {}                                   |
+| id                         | 8aa3405c-4d3e-491d-8763-7c5599819f43 |
+| name                       | flavor-1                             |
+| os-flavor-access:is_public | True                                 |
+| ram                        | 111                                  |
+| rxtx_factor                | 1.0                                  |
+| swap                       | 111                                  |
+| vcpus                      | 1                                    |
++----------------------------+--------------------------------------+
+
+$ nova flavor-show flavor-2
++----------------------------+--------------------------------------+
+| Property                   | Value                                |
++----------------------------+--------------------------------------+
+| OS-FLV-DISABLED:disabled   | False                                |
+| OS-FLV-EXT-DATA:ephemeral  | 2                                    |
+| disk                       | 2                                    |
+| extra_specs                | {}                                   |
+| id                         | 8f94704f-8b88-48db-9de5-51658aa10bab |
+| name                       | flavor-2                             |
+| os-flavor-access:is_public | True                                 |
+| ram                        | 222                                  |
+| rxtx_factor                | 1.0                                  |
+| swap                       | 222                                  |
+| vcpus                      | 1                                    |
++----------------------------+--------------------------------------+
+```
+
+# Attempt 2
+
 * Create two new flavors
   - Flavor 1 (initial instance size):
     - RAM disk: 111MB

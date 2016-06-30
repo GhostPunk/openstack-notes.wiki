@@ -1,7 +1,6 @@
 # Attempt 3
 
 * Create two new flavors
-```
   - Flavor 1 (initial instance size):
     - RAM disk: 111MB
     - Root disk: 1GB
@@ -25,6 +24,7 @@
       - fdisk: ``
       - lsblk: ``
 
+```
 $ nova flavor-show flavor-1
 +----------------------------+--------------------------------------+
 | Property                   | Value                                |

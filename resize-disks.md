@@ -1,7 +1,7 @@
 * Create two new flavors
   - Flavor 1:
     - RAM disk: 111MB
-      - guest: 'N/A to guest'
+      - guest: `N/A to guest`
       - host: `-rw-rw-r--. 1 qemu  qemu     3.6M Apr 22 02:46 ramdisk`
       - info: `"../instances/UUID/ramdisk": "raw"`
     - Root disk: 2GB

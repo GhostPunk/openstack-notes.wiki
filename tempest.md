@@ -384,6 +384,12 @@ $ nova flavor-show 84
 ```
  - `verify_partition`: https://github.com/openstack/tempest/blob/dcc559792320d6cd087f658a3c49a88104493dc5/tempest/scenario/test_baremetal_basic_ops.py#L43
 ```
-
+$ ssh cirros@10.0.0.2 
+cirros@10.0.0.2's password: 
+$ blkid
+/dev/vda: LABEL="cirros-rootfs" UUID="d42bb4a4-04bb-49b0-8821-5b813116b17b" SEC_TYPE="ext2" TYPE="ext3" 
+/dev/vdb: LABEL="ephemeral0" UUID="0bdcb911-a286-4bf4-af16-83c3b34a440a" TYPE="ext4" 
+/dev/sr0: LABEL="config-2" TYPE="iso9660" 
+/dev/vdc: UUID="b21cb6c1-13d9-4f71-b3d0-31ecf573fa5b" TYPE="swap" 
 ```
 

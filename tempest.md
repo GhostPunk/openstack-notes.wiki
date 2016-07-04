@@ -290,8 +290,7 @@ sys	0m0.283s
 ```
 
 * Tips from IRC:
-
-* Matt said to check out the `test_volume_boot_pattern` test for examples of sshing to the guest to verify something. FYI - That test takes about 7 minutes to run.
+  * mriedem said to check out the `test_volume_boot_pattern` test for examples of sshing to the guest to verify something. FYI - That test takes about 7 minutes to run.
 ```
 $ time testr run tempest.scenario.test_volume_boot_pattern
 running=OS_STDOUT_CAPTURE=${OS_STDOUT_CAPTURE:-1} \
@@ -308,4 +307,22 @@ PASSED (id=6)
 real	7m19.963s
 user	0m5.034s
 sys	0m0.596s
+```
+  * He also said to check out the `test_resize_volume_backed_server_confirm` test scenerio in `test_server_advanced_ops`:
+```
+$ time testr run tempest.scenario.test_server_advanced_ops                                         
+running=OS_STDOUT_CAPTURE=${OS_STDOUT_CAPTURE:-1} \
+OS_STDERR_CAPTURE=${OS_STDERR_CAPTURE:-1} \
+OS_TEST_TIMEOUT=${OS_TEST_TIMEOUT:-500} \
+${PYTHON:-python} -m subunit.run discover -t /home/diana/envs/tempest/lib/python2.7/site-packages/tempest /home/diana/envs/tempest/lib/python2.7/site-packages/tempest/test_discover --list 
+running=OS_STDOUT_CAPTURE=${OS_STDOUT_CAPTURE:-1} \
+OS_STDERR_CAPTURE=${OS_STDERR_CAPTURE:-1} \
+OS_TEST_TIMEOUT=${OS_TEST_TIMEOUT:-500} \
+${PYTHON:-python} -m subunit.run discover -t /home/diana/envs/tempest/lib/python2.7/site-packages/tempest /home/diana/envs/tempest/lib/python2.7/site-packages/tempest/test_discover  --load-list /tmp/tmpcLn88K
+Ran 2 (+2) tests in 92.156s
+PASSED (id=8)
+
+real	1m35.014s
+user	0m2.870s
+sys	0m0.365s
 ```

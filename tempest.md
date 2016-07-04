@@ -291,6 +291,8 @@ sys	0m0.283s
 
 * Tips from IRC:
   * mriedem said to check out the `test_volume_boot_pattern` test for examples of sshing to the guest to verify something. FYI - That test takes about 7 minutes to run.
+  * He also said to check out the `test_resize_volume_backed_server_confirm` test scenerio in `test_server_advanced_ops`:
+
 ```
 $ time testr run tempest.scenario.test_volume_boot_pattern
 running=OS_STDOUT_CAPTURE=${OS_STDOUT_CAPTURE:-1} \
@@ -309,7 +311,6 @@ user	0m5.034s
 sys	0m0.596s
 ```
 
-  * He also said to check out the `test_resize_volume_backed_server_confirm` test scenerio in `test_server_advanced_ops`:
 ```
 $ time testr run tempest.scenario.test_server_advanced_ops                                         
 running=OS_STDOUT_CAPTURE=${OS_STDOUT_CAPTURE:-1} \

@@ -382,4 +382,8 @@ $ nova flavor-show 84
         if eph_size:
             self.verify_partition(vm_client, 'ephemeral0', '/mnt', eph_size)
 ```
+ - `verify_partition`: https://github.com/openstack/tempest/blob/dcc559792320d6cd087f658a3c49a88104493dc5/tempest/scenario/test_baremetal_basic_ops.py#L43
+```
+
+```
 

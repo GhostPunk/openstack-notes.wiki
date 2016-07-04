@@ -370,7 +370,7 @@ $ nova flavor-show 84
 ```
 * Neither of these flavors use swap or ephemeral disks. Can I create new flavors in tempest tests?
 
-* What about this tests? Anything useful here?
+* What about this test? Anything useful here?
   - https://github.com/openstack/tempest/blob/dcc559792320d6cd087f658a3c49a88104493dc5/tempest/scenario/test_baremetal_basic_ops.py#L98
 ```
     def test_baremetal_server_ops(self):

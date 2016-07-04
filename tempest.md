@@ -328,3 +328,45 @@ real	1m35.014s
 user	0m2.870s
 sys	0m0.365s
 ```
+
+- The tempest config defines two flavors you can use during a test. Those flavors against devstack are:
+```
+flavor_ref_alt = 84
+flavor_ref = 42
+
+$ nova flavor-show 42
++----------------------------+---------+
+| Property                   | Value   |
++----------------------------+---------+
+| OS-FLV-DISABLED:disabled   | False   |
+| OS-FLV-EXT-DATA:ephemeral  | 0       |
+| disk                       | 0       |
+| extra_specs                | {}      |
+| id                         | 42      |
+| name                       | m1.nano |
+| os-flavor-access:is_public | True    |
+| ram                        | 64      |
+| rxtx_factor                | 1.0     |
+| swap                       |         |
+| vcpus                      | 1       |
++----------------------------+---------+
+
+$ nova flavor-show 84
++----------------------------+----------+
+| Property                   | Value    |
++----------------------------+----------+
+| OS-FLV-DISABLED:disabled   | False    |
+| OS-FLV-EXT-DATA:ephemeral  | 0        |
+| disk                       | 0        |
+| extra_specs                | {}       |
+| id                         | 84       |
+| name                       | m1.micro |
+| os-flavor-access:is_public | True     |
+| ram                        | 128      |
+| rxtx_factor                | 1.0      |
+| swap                       |          |
+| vcpus                      | 1        |
++----------------------------+----------+
+
+```
+

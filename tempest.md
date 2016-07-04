@@ -367,6 +367,6 @@ $ nova flavor-show 84
 | swap                       |          |
 | vcpus                      | 1        |
 +----------------------------+----------+
-
 ```
+* Neither of these flavors use swap or ephemeral disks. Can I create new flavors in tempest tests?
 

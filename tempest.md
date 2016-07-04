@@ -381,8 +381,5 @@ $ nova flavor-show 84
         eph_size = self.get_flavor_ephemeral_size()
         if eph_size:
             self.verify_partition(vm_client, 'ephemeral0', '/mnt', eph_size)
-            # Create the test file
-            self.create_timestamp(
-                ip_address, private_key=self.keypair['private_key'])
 ```
 

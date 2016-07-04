@@ -308,7 +308,8 @@ real	7m19.963s
 user	0m5.034s
 sys	0m0.596s
 ```
-    * He also said to check out the `test_resize_volume_backed_server_confirm` test scenerio in `test_server_advanced_ops`:
+
+  * He also said to check out the `test_resize_volume_backed_server_confirm` test scenerio in `test_server_advanced_ops`:
 ```
 $ time testr run tempest.scenario.test_server_advanced_ops                                         
 running=OS_STDOUT_CAPTURE=${OS_STDOUT_CAPTURE:-1} \

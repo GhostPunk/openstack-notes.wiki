@@ -17,12 +17,17 @@
   - Add more documentation around:
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
   - Next 4 database poison warnings: http://paste.openstack.org/show/520843/
+  - Finish watching the GSS training videos
+
+* Week of July 4, 2016
+  * Increase tempest coverage for image backends - [[notes](tempest)]
 
 * Week of June 27, 2016
   * Order testing machine
   * Increase tempest coverage for image backends - [[notes](tempest)]
   * Resizing disks - [[notes](resize disks)]
   * Resize Ephemeral Disk Bug - https://notehub.org/o3mjz
+  * Started watching the GSS training videos
 
 * Week of June 20, 2016
   * Subteam reviews, answering reviews, rebasing this patch series, etc

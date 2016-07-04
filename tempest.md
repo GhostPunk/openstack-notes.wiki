@@ -370,3 +370,19 @@ $ nova flavor-show 84
 ```
 * Neither of these flavors use swap or ephemeral disks. Can I create new flavors in tempest tests?
 
+* What about this tests? Anything useful here?
+  - https://github.com/openstack/tempest/blob/dcc559792320d6cd087f658a3c49a88104493dc5/tempest/scenario/test_baremetal_basic_ops.py#L98
+```
+    def test_baremetal_server_ops(self):
+        ...
+
+        # We expect the ephemeral partition to be mounted on /mnt and to have
+        # the same size as our flavor definition.
+        eph_size = self.get_flavor_ephemeral_size()
+        if eph_size:
+            self.verify_partition(vm_client, 'ephemeral0', '/mnt', eph_size)
+            # Create the test file
+            self.create_timestamp(
+                ip_address, private_key=self.keypair['private_key'])
+```
+

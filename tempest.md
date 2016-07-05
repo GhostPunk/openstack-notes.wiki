@@ -77,6 +77,8 @@ Sum of execute time for each test: 0.0000 sec.
 * Oh! Something like this might be the easiest way:
  - http://www.rushiagr.com/blog/2013/03/20/openstack-tempest-quick-start-with-devstack/
  - http://blog.coolsvap.net/2014/04/28/writing-my-first-openstack-tempest-test-case/
+ - http://www.tech-thoughts-blog.com/2013/08/licstart-following-is-entire-license.html?m=1
+ - https://dague.net//presentations/tempest-101/#/
 
 * Links
   - OpenStack QA - Walkthrough of Processes, Tools, and Code:

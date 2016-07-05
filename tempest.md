@@ -178,7 +178,7 @@ tempest.api.compute.certificates.test_certificates.CertificatesV2TestJSON.test_g
 ```
 
 * Tips from IRC:
-  * mriedem said to check out the `test_volume_boot_pattern` test for examples of sshing to the guest to verify something. FYI - That test takes about 7 minutes to run.
+  * mriedem said to check out the `test_volume_boot_pattern` test for examples of sshing to the guest to verify something. FYI - That test takes about 6/7 minutes to run.
   * He also said to check out the `test_resize_volume_backed_server_confirm` test scenerio in `test_server_advanced_ops`:
   * https://github.com/openstack/tempest/blob/534a8dc60dfef116156b8f9ee60071a9bf4e4f90/tempest/scenario/test_volume_boot_pattern.py#L112
   * https://github.com/openstack/tempest/blob/4982cde29f2ea5c8a87f2c958a3d800c63ef89bc/tempest/scenario/test_server_advanced_ops.py#L54
@@ -189,17 +189,17 @@ $ time testr run tempest.scenario.test_volume_boot_pattern
 running=OS_STDOUT_CAPTURE=${OS_STDOUT_CAPTURE:-1} \
 OS_STDERR_CAPTURE=${OS_STDERR_CAPTURE:-1} \
 OS_TEST_TIMEOUT=${OS_TEST_TIMEOUT:-500} \
-${PYTHON:-python} -m subunit.run discover -t /home/diana/envs/tempest/lib/python2.7/site-packages/tempest /home/diana/envs/tempest/lib/python2.7/site-packages/tempest/test_discover --list 
+${PYTHON:-python} -m subunit.run discover -t /usr/lib/python2.7/site-packages/tempest /usr/lib/python2.7/site-packages/tempest/test_discover --list 
 running=OS_STDOUT_CAPTURE=${OS_STDOUT_CAPTURE:-1} \
 OS_STDERR_CAPTURE=${OS_STDERR_CAPTURE:-1} \
 OS_TEST_TIMEOUT=${OS_TEST_TIMEOUT:-500} \
-${PYTHON:-python} -m subunit.run discover -t /home/diana/envs/tempest/lib/python2.7/site-packages/tempest /home/diana/envs/tempest/lib/python2.7/site-packages/tempest/test_discover  --load-list /tmp/tmputRcIx
-Ran 4 (+4) tests in 436.963s
-PASSED (id=6)
+${PYTHON:-python} -m subunit.run discover -t /usr/lib/python2.7/site-packages/tempest /usr/lib/python2.7/site-packages/tempest/test_discover  --load-list /tmp/tmpgyEfyS
+Ran 4 (+3) tests in 389.996s (+356.820s)
+PASSED (id=5)
 
-real	7m19.963s
-user	0m5.034s
-sys	0m0.596s
+real	6m33.995s
+user	0m5.679s
+sys	0m0.645s
 ```
 
 ```

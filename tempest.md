@@ -7,10 +7,6 @@
  - https://dague.net//presentations/tempest-101/#/
  - https://docs.google.com/presentation/d/1M3XhAco_0u7NZQn3Gz53z9VOHHrkQBzEs5gt43ZvhOc/edit?usp=sharing
 
-* Example tests to model image backend tests after:
-  - https://github.com/openstack/tempest/blob/534a8dc60dfef116156b8f9ee60071a9bf4e4f90/tempest/scenario/test_volume_boot_pattern.py#L112
- - https://github.com/openstack/tempest/blob/4982cde29f2ea5c8a87f2c958a3d800c63ef89bc/tempest/scenario/test_server_advanced_ops.py#L54
-
 * On a VM with DevStack:
 
 ```
@@ -40,6 +36,7 @@ lock_path = /home/diana/cloud-01/tempest_lock
 ```
 $ cp etc/tempest.conf etc/tempest.conf.bak
 $ cp /opt/stack/tempest/etc/tempest.conf etc/tempest.conf
+$ cat etc/tempest.conf
 $ cat etc/tempest.conf
 
 [DEFAULT]
@@ -180,55 +177,12 @@ tempest.api.compute.certificates.test_certificates.CertificatesV2TestJSON.test_c
 tempest.api.compute.certificates.test_certificates.CertificatesV2TestJSON.test_get_root_certificate[id-3ac273d0-92d2-4632-bdfc-afbc21d4606c]
 ```
 
-* Running a single test:
-
-```
-(tempest) [diana@localhost cloud-01]$ time testr run tempest.api.compute.admin.test_servers.ServersAdminTestJSON.test_rebuild_server_in_error_state
-running=OS_STDOUT_CAPTURE=${OS_STDOUT_CAPTURE:-1} \
-OS_STDERR_CAPTURE=${OS_STDERR_CAPTURE:-1} \
-OS_TEST_TIMEOUT=${OS_TEST_TIMEOUT:-500} \
-${PYTHON:-python} -m subunit.run discover -t /home/diana/envs/tempest/lib/python2.7/site-packages/tempest /home/diana/envs/tempest/lib/python2.7/site-packages/tempest/test_discover --list 
-running=OS_STDOUT_CAPTURE=${OS_STDOUT_CAPTURE:-1} \
-OS_STDERR_CAPTURE=${OS_STDERR_CAPTURE:-1} \
-OS_TEST_TIMEOUT=${OS_TEST_TIMEOUT:-500} \
-${PYTHON:-python} -m subunit.run discover -t /home/diana/envs/tempest/lib/python2.7/site-packages/tempest /home/diana/envs/tempest/lib/python2.7/site-packages/tempest/test_discover  --load-list /tmp/tmpw4kxBt
-Ran 1 tests in 54.509s (+24.539s)
-PASSED (id=7)
-
-real	1m3.279s
-user	0m2.422s
-sys	0m0.283s
-```
-
-* Hmmm.... actually, tempest appears to be installed with devstack.
-  - Now on a fresh VM with devstack: [full logs](http://paste.openstack.org/show/525999/)
-```
-$ cd /opt/stack/tempest/
-
-$ ls
-data         README.rst        run_tests.sh      tempest.log
-doc          releasenotes      setup.cfg         test-requirements.txt
-etc          requirements.txt  setup.py          tools
-HACKING.rst  REVIEWING.rst     tempest           tox.ini
-LICENSE      run_tempest.sh    tempest.egg-info
-
-$ tox -e smoke
-
-...
-
-Ran: 80 tests in 512.0000 sec.
- - Passed: 44
- - Skipped: 36
- - Expected Fail: 0
- - Unexpected Success: 0
- - Failed: 0
-Sum of execute time for each test: 683.3501 sec.
-```
-
-
 * Tips from IRC:
   * mriedem said to check out the `test_volume_boot_pattern` test for examples of sshing to the guest to verify something. FYI - That test takes about 7 minutes to run.
   * He also said to check out the `test_resize_volume_backed_server_confirm` test scenerio in `test_server_advanced_ops`:
+- https://github.com/openstack/tempest/blob/534a8dc60dfef116156b8f9ee60071a9bf4e4f90/tempest/scenario/test_volume_boot_pattern.py#L112
+ - https://github.com/openstack/tempest/blob/4982cde29f2ea5c8a87f2c958a3d800c63ef89bc/tempest/scenario/test_server_advanced_ops.py#L54
+
 
 ```
 $ time testr run tempest.scenario.test_volume_boot_pattern

@@ -37,7 +37,6 @@ lock_path = /home/diana/cloud-01/tempest_lock
 $ cp etc/tempest.conf etc/tempest.conf.bak
 $ cp /opt/stack/tempest/etc/tempest.conf etc/tempest.conf
 $ cat etc/tempest.conf
-$ cat etc/tempest.conf
 
 [DEFAULT]
 debug = True

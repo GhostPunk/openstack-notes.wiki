@@ -74,15 +74,12 @@ Sum of execute time for each test: 0.0000 sec.
 * `#openstack-qa` suggested I try here next:
  - http://docs.openstack.org/developer/tempest/configuration.html#tempest-configuration
 
-* Oh! Something like this might be the easiest way:
+* Links
  - http://www.rushiagr.com/blog/2013/03/20/openstack-tempest-quick-start-with-devstack/
  - http://blog.coolsvap.net/2014/04/28/writing-my-first-openstack-tempest-test-case/
  - http://www.tech-thoughts-blog.com/2013/08/licstart-following-is-entire-license.html?m=1
  - https://dague.net//presentations/tempest-101/#/
-
-* Links
-  - OpenStack QA - Walkthrough of Processes, Tools, and Code:
-    - https://docs.google.com/presentation/d/1M3XhAco_0u7NZQn3Gz53z9VOHHrkQBzEs5gt43ZvhOc/edit?usp=sharing
+ - https://docs.google.com/presentation/d/1M3XhAco_0u7NZQn3Gz53z9VOHHrkQBzEs5gt43ZvhOc/edit?usp=sharing
 
 * Example tests to model image backend tests after:
   - https://github.com/openstack/tempest/blob/534a8dc60dfef116156b8f9ee60071a9bf4e4f90/tempest/scenario/test_volume_boot_pattern.py#L112

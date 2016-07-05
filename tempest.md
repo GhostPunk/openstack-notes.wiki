@@ -1,4 +1,4 @@
-* Running tempest locally for the first time
+* Running tempest locally for the first time (via https://github.com/openstack/tempest#quickstart)
 ```
 $ cd envs/
 $ virtualenv tempest
@@ -84,16 +84,6 @@ Sum of execute time for each test: 0.0000 sec.
 * Example tests to model image backend tests after:
   - https://github.com/openstack/tempest/blob/534a8dc60dfef116156b8f9ee60071a9bf4e4f90/tempest/scenario/test_volume_boot_pattern.py#L112
  - https://github.com/openstack/tempest/blob/4982cde29f2ea5c8a87f2c958a3d800c63ef89bc/tempest/scenario/test_server_advanced_ops.py#L54
-
-
-* TODO:
-The `tempest-configuration` link is broken (points to https://github.com/openstack/tempest#id3) on https://github.com/openstack/tempest
-```
-Detailed configuration of Tempest is beyond the scope of this
-document see :ref:`tempest-configuration` for more details on configuring
-Tempest. The etc/tempest.conf.sample attempts to be a self-documenting version
-of the configuration.
-```
 
 * On a VM with DevStack:
 

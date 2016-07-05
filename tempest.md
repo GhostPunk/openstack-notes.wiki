@@ -289,6 +289,30 @@ sys	0m0.283s
 ```
 
 * Hmmm.... actually, tempest appears to be installed with devstack.
+  - Now on a fresh VM with devstack: [full logs](http://paste.openstack.org/show/525999/)
+```
+$ cd /opt/stack/tempest/
+
+$ ls
+data         README.rst        run_tests.sh      tempest.log
+doc          releasenotes      setup.cfg         test-requirements.txt
+etc          requirements.txt  setup.py          tools
+HACKING.rst  REVIEWING.rst     tempest           tox.ini
+LICENSE      run_tempest.sh    tempest.egg-info
+
+$ tox -e smoke
+
+...
+
+Ran: 80 tests in 512.0000 sec.
+ - Passed: 44
+ - Skipped: 36
+ - Expected Fail: 0
+ - Unexpected Success: 0
+ - Failed: 0
+Sum of execute time for each test: 683.3501 sec.
+```
+
 
 * Tips from IRC:
   * mriedem said to check out the `test_volume_boot_pattern` test for examples of sshing to the guest to verify something. FYI - That test takes about 7 minutes to run.
@@ -393,4 +417,3 @@ $ blkid
 /dev/sr0: LABEL="config-2" TYPE="iso9660" 
 /dev/vdc: UUID="b21cb6c1-13d9-4f71-b3d0-31ecf573fa5b" TYPE="swap" 
 ```
-

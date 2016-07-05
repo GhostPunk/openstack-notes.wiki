@@ -23,6 +23,7 @@
   * Increase tempest coverage for image backends - [[notes](tempest)]
 
 * Week of June 27, 2016
+  * Subteam reviews
   * Order testing machine
   * Increase tempest coverage for image backends - [[notes](tempest)]
   * Resizing disks - [[notes](resize disks)]

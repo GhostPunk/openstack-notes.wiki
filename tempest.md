@@ -283,3 +283,13 @@ $ blkid
 /dev/sr0: LABEL="config-2" TYPE="iso9660" 
 /dev/vdc: UUID="b21cb6c1-13d9-4f71-b3d0-31ecf573fa5b" TYPE="swap" 
 ```
+
+* Might need something like this later:
+```
+    def _flavor_clean_up(self, flavor_id):
+        try:
+            self.flavors_admin_client.delete_flavor(flavor_id)
+            self.flavors_admin_client.wait_for_resource_deletion(flavor_id)
+        except exceptions.NotFound:
+            pass
+```

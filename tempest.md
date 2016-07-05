@@ -289,6 +289,8 @@ user	0m2.422s
 sys	0m0.283s
 ```
 
+* Hmmm.... actually, tempest appears to be installed with devstack.
+
 * Tips from IRC:
   * mriedem said to check out the `test_volume_boot_pattern` test for examples of sshing to the guest to verify something. FYI - That test takes about 7 minutes to run.
   * He also said to check out the `test_resize_volume_backed_server_confirm` test scenerio in `test_server_advanced_ops`:

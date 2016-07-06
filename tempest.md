@@ -295,3 +295,6 @@ $ blkid
         )['flavor']
         self.addCleanup(self._flavor_clean_up, flavor['id'])
 ```
+
+* Change the flavors in devstack?
+  - https://github.com/openstack-dev/devstack/blob/ca3a857d356b1fa14c2d1e72d85ec478bcffd40d/lib/tempest#L191-L237

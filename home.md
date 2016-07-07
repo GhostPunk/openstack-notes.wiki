@@ -19,7 +19,7 @@
   - Next 4 database poison warnings: http://paste.openstack.org/show/520843/
   - Finish watching the GSS training videos
   - Tempest ssh timeouts:
-    - local example: http://paste.openstack.org/show/527031/
+    - Local example: http://paste.openstack.org/show/527031/
     - CI example: http://dd6b71949550285df7dc-dda4e480e005aaa13ec303551d2d8155.r49.cf1.rackcdn.com/11/338411/2/23760/run_tests.log
     - [SSH Client hangs on execute command](https://bugs.launchpad.net/tempest/+bug/1577632)
     - [SSHTimeout in tempest trying to verify that computes are actually functioning](https://bugs.launchpad.net/tempest/+bug/1298472)

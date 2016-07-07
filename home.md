@@ -18,16 +18,16 @@
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
   - Next 4 database poison warnings: http://paste.openstack.org/show/520843/
   - Finish watching the GSS training videos
-  - Tempest ssh timeouts:
-    - Local example: http://paste.openstack.org/show/527031/
-    - CI example: [citrix-xenserver](http://pastebin.com/wDPyDiVB) [[full log](http://dd6b71949550285df7dc-dda4e480e005aaa13ec303551d2d8155.r49.cf1.rackcdn.com/11/338411/2/23760/run_tests.log)]
-    - [SSH Client hangs on execute command](https://bugs.launchpad.net/tempest/+bug/1577632)
-    - [SSHTimeout in tempest trying to verify that computes are actually functioning](https://bugs.launchpad.net/tempest/+bug/1298472)
 
 * Week of July 4, 2016
   * Order testing machine
   * First tempest attempt - [verify root/swap/ephemeral disk sizes](https://review.openstack.org/#/c/338411/)
   * Increase tempest coverage for image backends - [[notes](tempest)]
+  - Tempest ssh timeouts:
+    - Local example: http://paste.openstack.org/show/527031/
+    - CI example: [citrix-xenserver](http://pastebin.com/wDPyDiVB) [[full log](http://dd6b71949550285df7dc-dda4e480e005aaa13ec303551d2d8155.r49.cf1.rackcdn.com/11/338411/2/23760/run_tests.log)]
+    - [SSH Client hangs on execute command](https://bugs.launchpad.net/tempest/+bug/1577632)
+    - [SSHTimeout in tempest trying to verify that computes are actually functioning](https://bugs.launchpad.net/tempest/+bug/1298472)
 
 * Week of June 27, 2016
   * Subteam reviews

@@ -18,6 +18,9 @@
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
   - Next 4 database poison warnings: http://paste.openstack.org/show/520843/
   - Finish watching the GSS training videos
+  - Tempest ssh timeouts:
+    - [SSH Client hangs on execute command](https://bugs.launchpad.net/tempest/+bug/1577632)
+    - [SSHTimeout in tempest trying to verify that computes are actually functioning](https://bugs.launchpad.net/tempest/+bug/1298472)
 
 * Week of July 4, 2016
   * Order testing machine

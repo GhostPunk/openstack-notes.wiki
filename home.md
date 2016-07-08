@@ -20,6 +20,7 @@
   - Finish watching the GSS training videos
 
 * Week of July 4, 2016
+  * Subteam reviews
   * Order testing machine
   * First tempest attempt - [verify root/swap/ephemeral disk sizes](https://review.openstack.org/#/c/338411/)
   * Increase tempest coverage for image backends - [[notes](tempest)]

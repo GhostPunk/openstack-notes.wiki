@@ -28,6 +28,7 @@
     - CI example: [citrix-xenserver](http://pastebin.com/wDPyDiVB) [[full log](http://dd6b71949550285df7dc-dda4e480e005aaa13ec303551d2d8155.r49.cf1.rackcdn.com/11/338411/2/23760/run_tests.log)]
     - [SSH Client hangs on execute command](https://bugs.launchpad.net/tempest/+bug/1577632)
     - [SSHTimeout in tempest trying to verify that computes are actually functioning](https://bugs.launchpad.net/tempest/+bug/1298472)
+   * Trying to help with the `gate-tempest-dsvm-postgres-full` errors
 
 * Week of June 27, 2016
   * Subteam reviews

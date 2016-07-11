@@ -30,6 +30,8 @@
     - [SSH Client hangs on execute command](https://bugs.launchpad.net/tempest/+bug/1577632)
     - [SSHTimeout in tempest trying to verify that computes are actually functioning](https://bugs.launchpad.net/tempest/+bug/1298472)
    * Trying to help with the `gate-tempest-dsvm-postgres-full` errors
+     - example pass: http://logs.openstack.org/89/339289/2/check/gate-tempest-dsvm-postgres-full/cec9383/console.html.gz
+     - example fail: http://logs.openstack.org/89/339289/1/check/gate-tempest-dsvm-postgres-full/5c9aa4a/console.html.gz
 
 * Week of June 27, 2016
   * Subteam reviews

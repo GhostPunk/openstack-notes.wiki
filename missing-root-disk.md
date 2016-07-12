@@ -297,3 +297,5 @@ But why isn't it set here?
             virt_block_device.convert_all_volumes(*block_device_mapping)
     }
 ```
+
+Because they are `_NotTransformable`. Why?

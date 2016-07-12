@@ -75,3 +75,103 @@ $ nova show 8a74d1ae-0e51-43c3-88c4-648842f498ac
 | user_id                              | d83e39dacfc549449c58987c3c99d379                               |
 +--------------------------------------+----------------------------------------------------------------+
 ```
+
+```
+MariaDB [nova]> describe block_device_mapping;
++-----------------------+--------------+------+-----+---------+----------------+
+| Field                 | Type         | Null | Key | Default | Extra          |
++-----------------------+--------------+------+-----+---------+----------------+
+| created_at            | datetime     | YES  |     | NULL    |                |
+| updated_at            | datetime     | YES  |     | NULL    |                |
+| deleted_at            | datetime     | YES  |     | NULL    |                |
+| id                    | int(11)      | NO   | PRI | NULL    | auto_increment |
+| device_name           | varchar(255) | YES  |     | NULL    |                |
+| delete_on_termination | tinyint(1)   | YES  |     | NULL    |                |
+| snapshot_id           | varchar(36)  | YES  | MUL | NULL    |                |
+| volume_id             | varchar(36)  | YES  | MUL | NULL    |                |
+| volume_size           | int(11)      | YES  |     | NULL    |                |
+| no_device             | tinyint(1)   | YES  |     | NULL    |                |
+| connection_info       | mediumtext   | YES  |     | NULL    |                |
+| instance_uuid         | varchar(36)  | YES  | MUL | NULL    |                |
+| deleted               | int(11)      | YES  |     | NULL    |                |
+| source_type           | varchar(255) | YES  |     | NULL    |                |
+| destination_type      | varchar(255) | YES  |     | NULL    |                |
+| guest_format          | varchar(255) | YES  |     | NULL    |                |
+| device_type           | varchar(255) | YES  |     | NULL    |                |
+| disk_bus              | varchar(255) | YES  |     | NULL    |                |
+| boot_index            | int(11)      | YES  |     | NULL    |                |
+| image_id              | varchar(36)  | YES  |     | NULL    |                |
+| tag                   | varchar(255) | YES  |     | NULL    |                |
++-----------------------+--------------+------+-----+---------+----------------+
+21 rows in set (0.01 sec)
+
+
+MariaDB [nova]> select * from block_device_mapping where instance_uuid = '8a74d1ae-0e51-43c3-88c4-648842f498ac'\G
+*************************** 1. row ***************************
+           created_at: 2016-04-22 15:29:16
+           updated_at: 2016-04-22 15:29:18
+           deleted_at: NULL
+                   id: 64
+          device_name: /dev/vda
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: NULL
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 8a74d1ae-0e51-43c3-88c4-648842f498ac
+              deleted: 0
+          source_type: image
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: NULL
+           boot_index: 0
+             image_id: ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a
+                  tag: NULL
+*************************** 2. row ***************************
+           created_at: 2016-04-22 15:29:16
+           updated_at: 2016-04-22 15:29:18
+           deleted_at: NULL
+                   id: 65
+          device_name: /dev/vdb
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: 1
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 8a74d1ae-0e51-43c3-88c4-648842f498ac
+              deleted: 0
+          source_type: blank
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: virtio
+           boot_index: -1
+             image_id: NULL
+                  tag: NULL
+*************************** 3. row ***************************
+           created_at: 2016-04-22 15:29:16
+           updated_at: 2016-04-22 15:29:18
+           deleted_at: NULL
+                   id: 66
+          device_name: /dev/vdc
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: 111
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 8a74d1ae-0e51-43c3-88c4-648842f498ac
+              deleted: 0
+          source_type: blank
+     destination_type: local
+         guest_format: swap
+          device_type: disk
+             disk_bus: virtio
+           boot_index: -1
+             image_id: NULL
+                  tag: NULL
+3 rows in set (0.00 sec)
+```

@@ -4,3 +4,73 @@ representation of an image-backed local disk, i.e. the root disk of a
 typical instance which isn't boot-from-volume. Other representations used
 by the libvirt driver explicitly reconstruct this missing disk. I assume
 other drivers must do the same. --http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html
+
+```
+$ nova list
++--------------------------------------+--------------+--------+------------+-------------+-------------------+
+| ID                                   | Name         | Status | Task State | Power State | Networks          |
++--------------------------------------+--------------+--------+------------+-------------+-------------------+
+| 8a74d1ae-0e51-43c3-88c4-648842f498ac | instance-foo | ACTIVE | -          | Running     | private=10.0.0.23 |
++--------------------------------------+--------------+--------+------------+-------------+-------------------+
+
+$ nova flavor-show flavor-foo
++----------------------------+--------------------------------------+
+| Property                   | Value                                |
++----------------------------+--------------------------------------+
+| OS-FLV-DISABLED:disabled   | False                                |
+| OS-FLV-EXT-DATA:ephemeral  | 1                                    |
+| disk                       | 1                                    |
+| extra_specs                | {}                                   |
+| id                         | 8810067f-5199-457d-9b29-b6a2e49f40c6 |
+| name                       | flavor-foo                           |
+| os-flavor-access:is_public | True                                 |
+| ram                        | 111                                  |
+| rxtx_factor                | 1.0                                  |
+| swap                       | 111                                  |
+| vcpus                      | 1                                    |
++----------------------------+--------------------------------------+
+
+$ nova show 8a74d1ae-0e51-43c3-88c4-648842f498ac+--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                           |
+| OS-EXT-AZ:availability_zone          | nova                                                           |
+| OS-EXT-SRV-ATTR:host                 | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:hostname             | instance-foo                                                   |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000016                                              |
+| OS-EXT-SRV-ATTR:kernel_id            | 08c625c9-e0d8-4197-bf13-e8ec3cbed615                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 5e6b021a-2e7d-4193-a0c8-1c6fa298510d                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-7vh17jxv                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                       |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 1                                                              |
+| OS-EXT-STS:task_state                | -                                                              |
+| OS-EXT-STS:vm_state                  | active                                                         |
+| OS-SRV-USG:launched_at               | 2016-04-22T15:29:26.000000                                     |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| config_drive                         | True                                                           |
+| created                              | 2016-04-22T15:29:16Z                                           |
+| description                          | instance-foo                                                   |
+| flavor                               | flavor-foo (8810067f-5199-457d-9b29-b6a2e49f40c6)              |
+| hostId                               | 11f262edbfd66aeac438df805e1c53edfb32d0dc451c05eb767c9dbd       |
+| host_status                          | UP                                                             |
+| id                                   | 8a74d1ae-0e51-43c3-88c4-648842f498ac                           |
+| image                                | cirros-0.3.4-x86_64-uec (ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a) |
+| key_name                             | -                                                              |
+| locked                               | False                                                          |
+| metadata                             | {}                                                             |
+| name                                 | instance-foo                                                   |
+| os-extended-volumes:volumes_attached | []                                                             |
+| private network                      | 10.0.0.23                                                      |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | ACTIVE                                                         |
+| tenant_id                            | 162df2e9319041029c8886f07911e9c7                               |
+| updated                              | 2016-04-22T15:29:27Z                                           |
+| user_id                              | d83e39dacfc549449c58987c3c99d379                               |
++--------------------------------------+----------------------------------------------------------------+
+```

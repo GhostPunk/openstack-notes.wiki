@@ -247,9 +247,9 @@ delete_on_termination: 1
             'block_device_mapping': [],
             'ephemerals': [{
                 'device_name': '/dev/vdb',
-                 'num': 0,
-                 'size': 1,
-                 'virtual_name': 'ephemeral0'
+                'num': 0,
+                'size': 1,
+                'virtual_name': 'ephemeral0'
             }],
             'swap': {
                 'device_name': '/dev/vdc',

@@ -23,7 +23,7 @@
   * Subteam reviews
   * Shadowing gate failure debugging
   * First tempest attempt - [verify root/swap/ephemeral disk sizes](https://review.openstack.org/#/c/338411/)
-  * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html)
+  * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]
 
 * Week of July 4, 2016
   * Subteam reviews

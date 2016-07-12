@@ -240,7 +240,7 @@ delete_on_termination: 1
             }),
         ])
 
-        # Hmmm.... the root disk is indeed missing....
+        # hmmm... the root disk is indeed missing...
 
         block_device_info = {
             'root_device_name': None,
@@ -256,4 +256,19 @@ delete_on_termination: 1
                 'swap_size': 111
             }
         }
+
+        # compared to the existing unit test that looks like so:
+
+        block_device_info = {
+            'swap': None,
+            'ephemerals': [],
+            'root_device_name': None,
+            'block_device_mapping': [{
+                'connection_info': {'driver_volume_type': 'rbd'},
+                'mount_device': '/dev/vda',
+                'delete_on_termination': False,
+             }],
+        }
+
+        (nova.tests.unit.compute.test_compute.ComputeTestCase.test_get_instance_block_device_info)
 ```

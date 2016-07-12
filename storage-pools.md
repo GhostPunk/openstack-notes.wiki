@@ -82,3 +82,10 @@ raw disks. --[Fix format conversion in libvirt snapshot](https://github.com/open
 * Root (and ephemeral) disks
 > Each instance needs at least one root disk (that contains the bootloader and core operating system files), and may have optional ephemeral disk (per the definition of the flavor selected at instance creation time). The content for the root disk either comes from an image stored within the Glance repository (and copied to storage attached to the destination hypervisor) or from a persistent block storage volume (via Cinder). For more information on the root disk strategies available during instance creation, refer to the section called “Root Disk Choices When Booting Nova Instances”. -- http://netapp.github.io/openstack-deploy-ops-guide/icehouse/content/section_nova-key-concepts.html
 
+* Missing local root disk
+> "Reader beware: unlike BDMs, block_device_info does not represent all disks
+that an instance might have. Significantly, it will not contain any
+representation of an image-backed local disk, i.e. the root disk of a
+typical instance which isn't boot-from-volume. Other representations used
+by the libvirt driver explicitly reconstruct this missing disk. I assume
+other drivers must do the same." -- http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html

@@ -285,3 +285,15 @@ The `block_device_mapping` info is missing because the root disk lacks connectio
                             block_device_info)
         if bdm.get('connection_info')]
 ```
+
+But why isn't it set here?
+
+```
+    block_device_info = {
+        'root_device_name': instance.root_device_name,
+        'ephemerals': virt_block_device.convert_ephemerals(
+            block_device_mapping),
+        'block_device_mapping':
+            virt_block_device.convert_all_volumes(*block_device_mapping)
+    }
+```

@@ -240,4 +240,20 @@ delete_on_termination: 1
             }),
         ])
 
+        # Hmmm.... the root disk is indeed missing....
+
+        block_device_info = {
+            'root_device_name': None,
+            'block_device_mapping': [],
+            'ephemerals': [{
+                'device_name': '/dev/vdb',
+                 'num': 0,
+                 'size': 1,
+                 'virtual_name': 'ephemeral0'
+            }],
+            'swap': {
+                'device_name': '/dev/vdc',
+                'swap_size': 111
+            }
+        }
 ```

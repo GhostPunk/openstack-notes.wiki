@@ -278,10 +278,10 @@ delete_on_termination: 1
 The `block_device_mapping` info is missing because the root disk lacks connection info.
 
 ```
-            # if the block_device_mapping has no value in connection_info
-            # (returned as None), don't include in the mapping
-            block_device_info['block_device_mapping'] = [
-                bdm for bdm in driver.block_device_info_get_mapping(
-                                    block_device_info)
-                if bdm.get('connection_info')]
+    # if the block_device_mapping has no value in connection_info
+    # (returned as None), don't include in the mapping
+    block_device_info['block_device_mapping'] = [
+        bdm for bdm in driver.block_device_info_get_mapping(
+                            block_device_info)
+        if bdm.get('connection_info')]
 ```

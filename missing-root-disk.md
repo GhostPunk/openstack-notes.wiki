@@ -308,9 +308,34 @@ Because they are `_NotTransformable`. Why? Because `_InvalidType` extends `_NotT
 
 ```
 
-And this is `False`: `self._bdm_obj.destination_type == self._valid_destination`.
+And this is False:
+  - `self._bdm_obj.destination_type == self._valid_destination`.
+     - `self._bdm_obj.destination_type`: `'local'`
+     - `self._valid_destination`: `'volume'`
 
- - `self._bdm_obj.destination_type`: `'local'`
- - `self._valid_destination`: `'volume'`
+```
+class DriverImageBlockDevice(DriverVolumeBlockDevice):
 
+    _valid_source = 'image'
+    _proxy_as_attr = set(['volume_size', 'volume_id', 'image_id'])
+
+    def __init__(self, bdm):
+        super(DriverImageBlockDevice, self).__init__(bdm)
+
+    def attach(self, context, instance, volume_api,
+               virt_driver, wait_func=None, do_check_attach=True):
+        if not self.volume_id:
+            av_zone = _get_volume_create_az_value(instance)
+            vol = volume_api.create(context, self.volume_size,
+                                    '', '', image_id=self.image_id,
+                                    availability_zone=av_zone)
+            if wait_func:
+                self._call_wait_func(context, wait_func, volume_api, vol['id'])
+
+            self.volume_id = vol['id']
+
+        super(DriverImageBlockDevice, self).attach(
+            context, instance, volume_api, virt_driver,
+            do_check_attach=do_check_attach)
+```
 

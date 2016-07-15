@@ -299,3 +299,16 @@ But why isn't it set here?
 ```
 
 Because they are `_NotTransformable`. Why?
+
+```
+    def __init__(self, bdm):
+        self.__dict__['_bdm_obj'] = bdm
+
+        if self._bdm_obj.no_device:
+            raise _NotTransformable()
+
+        self.update({field: None for field in self._fields})
+        self._transform()
+```
+
+What's the deal with `no_device`?

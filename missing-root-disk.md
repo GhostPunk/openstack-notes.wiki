@@ -298,4 +298,19 @@ But why isn't it set here?
     }
 ```
 
-Because they are `_NotTransformable`. Why?
+Because they are `_NotTransformable`. Why? Because `_InvalidType` extends `_NotTransformable`.
+
+```
+        if (not self._bdm_obj.source_type == self._valid_source
+                or not self._bdm_obj.destination_type ==
+                self._valid_destination):
+            raise _InvalidType
+
+```
+
+And this is `False`: `self._bdm_obj.destination_type == self._valid_destination`.
+
+ - `self._bdm_obj.destination_type`: `'local'`
+ - `self._valid_destination`: `'volume'`
+
+

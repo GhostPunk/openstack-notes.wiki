@@ -20,6 +20,7 @@
   - Finish watching the GSS training videos
 
 * Week of July 11, 2016
+  * Sick x 2 days
   * Subteam reviews
   * Shadowing gate failure debugging
   * First tempest attempt - [verify root/swap/ephemeral disk sizes](https://review.openstack.org/#/c/338411/)

@@ -339,3 +339,9 @@ class DriverImageBlockDevice(DriverVolumeBlockDevice):
             do_check_attach=do_check_attach)
 ```
 
+These classes are always hardcoded to `volume`, so perhaps they were never meant for `local` disks.
+
+```
+class DriverVolumeBlockDevice(DriverBlockDevice):
+    _valid_destination = 'volume'
+```

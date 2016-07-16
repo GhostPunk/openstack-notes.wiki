@@ -20,11 +20,13 @@
   - Finish watching the GSS training videos
 
 * Week of July 11, 2016
-  * Sick x 2 days
+  * Sick x 3 days
   * Subteam reviews
   * Shadowing gate failure debugging
+  * Watched first retro video
   * First tempest attempt - [verify root/swap/ephemeral disk sizes](https://review.openstack.org/#/c/338411/)
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]
+  * Question - [Why is the local root disk missing ('/dev/vda')?](https://review.openstack.org/#/c/343059/)
 
 * Week of July 4, 2016
   * Subteam reviews

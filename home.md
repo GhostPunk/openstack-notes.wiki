@@ -27,6 +27,10 @@
   * First tempest attempt - [verify root/swap/ephemeral disk sizes](https://review.openstack.org/#/c/338411/)
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]
   * Question - [Why is the local root disk missing ('/dev/vda')?](https://review.openstack.org/#/c/343059/)
+  * Question - How many patches are abandoned for each OpenStack project? Start here:
+    - http://russellbryant.net/openstack-stats/
+    - http://git.openstack.org/cgit/openstack-infra/reviewstats/
+    - https://github.com/openstack-infra/reviewstats
 
 * Week of July 4, 2016
   * Subteam reviews

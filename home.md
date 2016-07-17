@@ -23,7 +23,7 @@
   * Sick x 3 days
   * Subteam reviews
   * Shadowing gate failure debugging
-  * Watched first retro video
+  * Watched the video from the first team retro
   * First tempest attempt - [verify root/swap/ephemeral disk sizes](https://review.openstack.org/#/c/338411/)
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]
   * Question - [Why is the local root disk missing ('/dev/vda')?](https://review.openstack.org/#/c/343059/)

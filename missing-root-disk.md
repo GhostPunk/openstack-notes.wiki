@@ -345,3 +345,15 @@ These classes are always hardcoded to `volume`, so perhaps they were never meant
 class DriverVolumeBlockDevice(DriverBlockDevice):
     _valid_destination = 'volume'
 ```
+
+It looks like Image block devices were a TODO that just didn't happen.
+
+> Another advantage that this refactoring brings is that adding additional
+block device types, like Image block devices (coming soon in a subsequent
+patch) that can have destination type of either a hypervisor image or a
+volume will be just a matter of extending the base class and redefining
+attach to do the work of creating the volume if needed.
+
+blueprint: improve-block-device-handling
+
+Change-Id: I5b9c3e2d959c602fa22f49db681da918ae0adcea

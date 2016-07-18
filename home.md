@@ -21,7 +21,7 @@
 
 * Week of July 18, 2016
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]
-  * https://review.openstack.org/Documentation/user-search.html
+  * Verify the coverage job is working for nova
 
 * Week of July 11, 2016
   * Slow week, sick
@@ -35,6 +35,10 @@
     - http://russellbryant.net/openstack-stats/
     - http://git.openstack.org/cgit/openstack-infra/reviewstats/
     - https://github.com/openstack-infra/reviewstats
+      - `$ export GERRIT_USER=diana-clarke`
+      - `$ ./genresults-openreviews.sh`
+      - `$ cd results/`
+    - https://review.openstack.org/Documentation/user-search.html
 
 * Week of July 4, 2016
   * Subteam reviews

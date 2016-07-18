@@ -19,8 +19,11 @@
   - Next 4 database poison warnings: http://paste.openstack.org/show/520843/
   - Finish watching the GSS training videos
 
+* Week of July 18, 2016
+  * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]
+
 * Week of July 11, 2016
-  * Sick x 3 days
+  * Slow week, sick
   * Subteam reviews
   * Shadowing gate failure debugging
   * Watched the video from the first team retro

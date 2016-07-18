@@ -21,6 +21,7 @@
 
 * Week of July 18, 2016
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]
+  * https://review.openstack.org/Documentation/user-search.html
 
 * Week of July 11, 2016
   * Slow week, sick

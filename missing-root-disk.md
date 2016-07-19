@@ -357,3 +357,13 @@ attach to do the work of creating the volume if needed.
 blueprint: improve-block-device-handling
 
 Change-Id: I5b9c3e2d959c602fa22f49db681da918ae0adcea
+
+* So in code like this... is this is the `new_format` what's the old format?
+```
+def new_format_is_swap(bdm):
+    if (bdm.get('source_type') == 'blank' and
+            bdm.get('destination_type') == 'local' and
+            bdm.get('guest_format') == 'swap'):
+        return True
+    return False
+```

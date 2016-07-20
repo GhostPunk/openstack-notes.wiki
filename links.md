@@ -49,8 +49,10 @@
 # Quick Paste
 
 ```
+Here are a few conventions the OpenStack community tries to follow for commit messages:
+
 Commit messages should start with a short 50 character or less summary on a single line (without a period). Subsequent lines should be wrapped at 72 characters.
 
-http://docs.openstack.org/infra/manual/developers.html#committing-a-change
-https://wiki.openstack.org/wiki/GitCommitMessages
+- http://docs.openstack.org/infra/manual/developers.html#committing-a-change
+- https://wiki.openstack.org/wiki/GitCommitMessages
 ```

@@ -25,6 +25,7 @@
   * Patch - [Move nova-coverage-db to check queue](https://review.openstack.org/#/c/343922/)
   * Following along from home: https://etherpad.openstack.org/p/nova-newton-midcycle
   * Reading up on rdopkg (re: questions about OSP6)
+  * Subteam reviews
 
 * Week of July 11, 2016
   * Slow week, sick

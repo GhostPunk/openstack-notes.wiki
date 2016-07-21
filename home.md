@@ -12,8 +12,6 @@
 # OpenStack Journal
 
 * TODO:
-  - Order testing machine
-  - Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]
   - Add more documentation around:
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
   - Next 4 database poison warnings: http://paste.openstack.org/show/520843/

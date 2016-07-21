@@ -14,7 +14,6 @@
 * TODO:
   - Add more documentation around:
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
-  - Next 4 database poison warnings: http://paste.openstack.org/show/520843/
   - Finish watching the GSS training videos
 
 * Week of July 18, 2016
@@ -24,6 +23,9 @@
   * Following along from home: https://etherpad.openstack.org/p/nova-newton-midcycle
   * Reading up on rdopkg (re: questions about OSP6)
   * Subteam reviews
+  * Patch - [Fix database poison warnings, part 9](https://review.openstack.org/#/c/345640/)
+  * Patch - [Fix database poison warnings, part 10](https://review.openstack.org/#/c/345683/)
+  * Looks like these are the last of the poison warnings: http://paste.openstack.org/show/539315/
 
 * Week of July 11, 2016
   * Slow week, sick

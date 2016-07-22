@@ -30,6 +30,8 @@
     - `nova.tests.unit.virt.vmwareapi.test_driver_api`
     - `nova.tests.unit.virt.libvirt.test_imagecache`
     - `nova.tests.unit.compute.test_compute_api`
+  * Overview of the libvirt instance storage series
+    - http://lists.openstack.org/pipermail/openstack-dev/2016-July/099858.html
 
 * Week of July 11, 2016
   * Slow week, sick

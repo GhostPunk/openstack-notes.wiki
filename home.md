@@ -19,7 +19,7 @@
 * Week of July 18, 2016
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]
   * Verify the coverage job is working for nova, [mailing list thread](http://lists.openstack.org/pipermail/openstack-dev/2016-July/099501.html)
-  * Patch - [Move nova-coverage-db to check queue](https://review.openstack.org/#/c/343922/)
+  * Patch - [Add nova-coverage-db to check queue](https://review.openstack.org/#/c/343922/)
   * Following along from home: https://etherpad.openstack.org/p/nova-newton-midcycle
   * Reading up on rdopkg (re: questions about OSP6)
   * Subteam reviews

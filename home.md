@@ -25,6 +25,7 @@
   * Subteam reviews
   * Patch - [Fix database poison warnings, part 9](https://review.openstack.org/#/c/345640/)
   * Patch - [Fix database poison warnings, part 10](https://review.openstack.org/#/c/345683/)
+  * Patch - [Fix database poison warnings, part 11](https://review.openstack.org/#/c/346172/)
   * Looks like these are the last of the poison warnings: http://paste.openstack.org/show/539315/
     - `nova.tests.unit.virt.xenapi.test_xenapi`
     - `nova.tests.unit.virt.vmwareapi.test_driver_api`

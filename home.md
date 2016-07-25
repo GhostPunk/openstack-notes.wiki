@@ -18,10 +18,9 @@
 
 * Week of July 25, 2016
   * Subteam reviews
-  * Nova mid cycle updates:
-    - http://lists.openstack.org/pipermail/openstack-dev/2016-July/099922.html
   * TODO: Effective Code Review, by Dougal Matthews
     - https://ep2016.europython.eu/conference/talks/effective-code-review
+  * Patch - [Fix database poison warnings, part 13](https://review.openstack.org/#/c/347006)
 
 * Week of July 18, 2016
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]

@@ -16,6 +16,9 @@
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
   - Finish watching the GSS training videos
 
+* Week of July 125, 2016
+  * Subteam reviews
+
 * Week of July 18, 2016
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]
   * Verify the coverage job is working for nova, [mailing list thread](http://lists.openstack.org/pipermail/openstack-dev/2016-July/099501.html)

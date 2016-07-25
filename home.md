@@ -18,6 +18,8 @@
 
 * Week of July 125, 2016
   * Subteam reviews
+  * Nova mid cycle updates:
+    - http://lists.openstack.org/pipermail/openstack-dev/2016-July/099922.html
 
 * Week of July 18, 2016
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]

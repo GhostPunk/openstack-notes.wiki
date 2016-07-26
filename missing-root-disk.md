@@ -426,3 +426,63 @@ def new_format_is_swap(bdm):
         return True
     return False
 ```
+
+Unrelated dump of a instance:
+```
+> select * from instances\G
+*************************** 1. row ***************************
+              created_at: 2016-04-15 20:58:59
+              updated_at: 2016-04-15 20:59:03
+              deleted_at: NULL
+                      id: 1
+             internal_id: NULL
+                 user_id: d83e39dacfc549449c58987c3c99d379
+              project_id: 162df2e9319041029c8886f07911e9c7
+               image_ref: ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a
+               kernel_id: 08c625c9-e0d8-4197-bf13-e8ec3cbed615
+              ramdisk_id: 5e6b021a-2e7d-4193-a0c8-1c6fa298510d
+            launch_index: 0
+                key_name: NULL
+                key_data: NULL
+             power_state: 0
+                vm_state: building
+               memory_mb: 64
+                   vcpus: 1
+                hostname: instance-1
+                    host: localhost.localdomain
+               user_data: NULL
+          reservation_id: r-0e0gnanq
+            scheduled_at: NULL
+             launched_at: NULL
+           terminated_at: NULL
+            display_name: instance-1
+     display_description: instance-1
+       availability_zone: nova
+                  locked: 0
+                 os_type: NULL
+             launched_on: localhost.localdomain
+        instance_type_id: 11
+                 vm_mode: NULL
+                    uuid: abb05684-9783-4b1d-b001-868e42a0c310
+            architecture: NULL
+        root_device_name: /dev/vda
+            access_ip_v4: NULL
+            access_ip_v6: NULL
+            config_drive: 
+              task_state: spawning
+default_ephemeral_device: NULL
+     default_swap_device: NULL
+                progress: 0
+        auto_disk_config: 1
+      shutdown_terminate: 0
+       disable_terminate: 0
+                 root_gb: 0
+            ephemeral_gb: 0
+               cell_name: NULL
+                    node: localhost.localdomain
+                 deleted: 0
+               locked_by: NULL
+                 cleaned: 0
+      ephemeral_key_uuid: NULL
+1 row in set (0.00 sec)
+```

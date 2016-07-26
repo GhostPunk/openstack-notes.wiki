@@ -23,6 +23,8 @@
   * Patch - [Fix database poison warnings, part 13](https://review.openstack.org/#/c/347006)
   * Patch - [Fix database poison warnings, part 14](https://review.openstack.org/#/c/347531)
   * What are valid `config_drive ` values?
+  * Patch babysitting while Matt is on vacation:
+    - https://review.openstack.org/#/q/status:open+project:openstack/nova+branch:master+topic:libvirt-imagebackend
 
 * Week of July 18, 2016
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]

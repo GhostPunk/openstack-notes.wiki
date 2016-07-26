@@ -21,6 +21,7 @@
   * TODO: Effective Code Review, by Dougal Matthews
     - https://ep2016.europython.eu/conference/talks/effective-code-review
   * Patch - [Fix database poison warnings, part 13](https://review.openstack.org/#/c/347006)
+  * Patch - [Fix database poison warnings, part 14](https://review.openstack.org/#/c/347531)
   * What are valid `config_drive ` values?
 
 * Week of July 18, 2016

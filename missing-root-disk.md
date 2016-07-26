@@ -74,6 +74,65 @@ $ nova show 8a74d1ae-0e51-43c3-88c4-648842f498ac
 | updated                              | 2016-04-22T15:29:27Z                                           |
 | user_id                              | d83e39dacfc549449c58987c3c99d379                               |
 +--------------------------------------+----------------------------------------------------------------+
+
+MariaDB [nova]> describe instances;
++--------------------------+-----------------------+------+-----+---------+----------------+
+| Field                    | Type                  | Null | Key | Default | Extra          |
++--------------------------+-----------------------+------+-----+---------+----------------+
+| created_at               | datetime              | YES  |     | NULL    |                |
+| updated_at               | datetime              | YES  |     | NULL    |                |
+| deleted_at               | datetime              | YES  |     | NULL    |                |
+| id                       | int(11)               | NO   | PRI | NULL    | auto_increment |
+| internal_id              | int(11)               | YES  |     | NULL    |                |
+| user_id                  | varchar(255)          | YES  |     | NULL    |                |
+| project_id               | varchar(255)          | YES  | MUL | NULL    |                |
+| image_ref                | varchar(255)          | YES  |     | NULL    |                |
+| kernel_id                | varchar(255)          | YES  |     | NULL    |                |
+| ramdisk_id               | varchar(255)          | YES  |     | NULL    |                |
+| launch_index             | int(11)               | YES  |     | NULL    |                |
+| key_name                 | varchar(255)          | YES  |     | NULL    |                |
+| key_data                 | mediumtext            | YES  |     | NULL    |                |
+| power_state              | int(11)               | YES  |     | NULL    |                |
+| vm_state                 | varchar(255)          | YES  |     | NULL    |                |
+| memory_mb                | int(11)               | YES  |     | NULL    |                |
+| vcpus                    | int(11)               | YES  |     | NULL    |                |
+| hostname                 | varchar(255)          | YES  |     | NULL    |                |
+| host                     | varchar(255)          | YES  | MUL | NULL    |                |
+| user_data                | mediumtext            | YES  |     | NULL    |                |
+| reservation_id           | varchar(255)          | YES  | MUL | NULL    |                |
+| scheduled_at             | datetime              | YES  |     | NULL    |                |
+| launched_at              | datetime              | YES  |     | NULL    |                |
+| terminated_at            | datetime              | YES  | MUL | NULL    |                |
+| display_name             | varchar(255)          | YES  |     | NULL    |                |
+| display_description      | varchar(255)          | YES  |     | NULL    |                |
+| availability_zone        | varchar(255)          | YES  |     | NULL    |                |
+| locked                   | tinyint(1)            | YES  |     | NULL    |                |
+| os_type                  | varchar(255)          | YES  |     | NULL    |                |
+| launched_on              | mediumtext            | YES  |     | NULL    |                |
+| instance_type_id         | int(11)               | YES  |     | NULL    |                |
+| vm_mode                  | varchar(255)          | YES  |     | NULL    |                |
+| uuid                     | varchar(36)           | NO   | UNI | NULL    |                |
+| architecture             | varchar(255)          | YES  |     | NULL    |                |
+| root_device_name         | varchar(255)          | YES  |     | NULL    |                |
+| access_ip_v4             | varchar(39)           | YES  |     | NULL    |                |
+| access_ip_v6             | varchar(39)           | YES  |     | NULL    |                |
+| config_drive             | varchar(255)          | YES  |     | NULL    |                |
+| task_state               | varchar(255)          | YES  | MUL | NULL    |                |
+| default_ephemeral_device | varchar(255)          | YES  |     | NULL    |                |
+| default_swap_device      | varchar(255)          | YES  |     | NULL    |                |
+| progress                 | int(11)               | YES  |     | NULL    |                |
+| auto_disk_config         | tinyint(1)            | YES  |     | NULL    |                |
+| shutdown_terminate       | tinyint(1)            | YES  |     | NULL    |                |
+| disable_terminate        | tinyint(1)            | YES  |     | NULL    |                |
+| root_gb                  | int(11)               | YES  |     | NULL    |                |
+| ephemeral_gb             | int(11)               | YES  |     | NULL    |                |
+| cell_name                | varchar(255)          | YES  |     | NULL    |                |
+| node                     | varchar(255)          | YES  |     | NULL    |                |
+| deleted                  | int(11)               | YES  | MUL | NULL    |                |
+| locked_by                | enum('owner','admin') | YES  |     | NULL    |                |
+| cleaned                  | int(11)               | YES  |     | NULL    |                |
+| ephemeral_key_uuid       | varchar(36)           | YES  |     | NULL    |                |
++--------------------------+-----------------------+------+-----+---------+----------------+
 ```
 
 ```

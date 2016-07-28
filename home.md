@@ -37,6 +37,8 @@
       - fix released, OpenStack Compute (nova) 12.0.0 "liberty", circa Oct 2015
     - Mirantis OpenStack Bug - [Block directory listing for noVNC service](https://bugs.launchpad.net/mos/+bug/1522641)
       - fixed "Mirantis OpenStack 7.0-mu-2", circa Feb 2016
+    - Relevant version bump? - [Bump websockify to 0.6.1](https://review.openstack.org/#/c/211062/)
+      - global requirements updated Aug 2015
     - Relevant version bump? - [Bumping version of websockify>=0.8.0](https://review.openstack.org/#/c/311829/)
       - global requirements updated May 2016
       - 0.8.0 release triggered by [novncproxy children progresses don't quit while stopping novncproxy](https://bugs.launchpad.net/nova/+bug/1329755)

@@ -30,7 +30,9 @@
     - That's the directory listing for: [kanaka/noVNC/include/](https://github.com/kanaka/noVNC/tree/da82b3426c27bf1a79f671c5825d68ab8c0c5d9f/include) (noVNC: HTML5 VNC Client)
     - Mirantis OpenStack Bug - [Block directory listing for noVNC service](https://bugs.launchpad.net/mos/+bug/1522641)
     - noVNC Bug - [nova-novncproxy allows directory listing](https://github.com/kanaka/noVNC/issues/226)
-    - Nova Bug - [nova-novncproxy allows directory listing](https://bugs.launchpad.net/nova/+bug/1116184)
+    - Nova Bug #1116184 - [nova-novncproxy allows directory listing](https://bugs.launchpad.net/nova/+bug/1116184)
+    - Nova Bug #1447675 - [directory listing of the service No-VNC](https://bugs.launchpad.net/nova/+bug/1447675)
+      - fix released, OpenStack Compute (nova) 12.0.0 "liberty"
     - Relevant patch bump - [Bumping version of websockify>=0.8.0](https://review.openstack.org/#/c/311829/)
       - 0.8.0 release triggered by [novncproxy children progresses don't quit while stopping novncproxy](https://bugs.launchpad.net/nova/+bug/1329755)
 

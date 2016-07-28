@@ -31,6 +31,7 @@
     - https://bugs.launchpad.net/mos/+bug/1522641)
     - Related? [Block directory listing for noVNC service](Relevant patch bump - [Bumping version of websockify>=0.8.0](https://review.openstack.org/#/c/311829/)
       - 0.8.0 release triggered by [novncproxy children progresses don't quit while stopping novncproxy](https://bugs.launchpad.net/nova/+bug/1329755)
+    - https://github.com/kanaka/noVNC/issues/226
 
 * Week of July 18, 2016
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]

@@ -29,13 +29,14 @@
     - https://review.openstack.org/#/q/status:open+project:openstack/nova+branch:master+topic:libvirt-imagebackend
   * Red Hat Bug #1358099 - [novncproxy: directory listing on :6080/include/](https://bugzilla.redhat.com/show_bug.cgi?id=1358099)
     - That's the directory listing for: [kanaka/noVNC/include/](https://github.com/kanaka/noVNC/tree/da82b3426c27bf1a79f671c5825d68ab8c0c5d9f/include) (noVNC: HTML5 VNC Client)
-    - Mirantis OpenStack Bug - [Block directory listing for noVNC service](https://bugs.launchpad.net/mos/+bug/1522641)
     - Nova Bug #1116184 - [nova-novncproxy allows directory listing](https://bugs.launchpad.net/nova/+bug/1116184)
       - closed invalid, circa 2013
     - noVNC Bug - [nova-novncproxy allows directory listing](https://github.com/kanaka/noVNC/issues/226)
       - closed fixed, circa Sept 2014
     - Nova Bug #1447675 - [directory listing of the service No-VNC](https://bugs.launchpad.net/nova/+bug/1447675)
       - fix released, OpenStack Compute (nova) 12.0.0 "liberty", circa Oct 2015
+    - Mirantis OpenStack Bug - [Block directory listing for noVNC service](https://bugs.launchpad.net/mos/+bug/1522641)
+      - fixed "Mirantis OpenStack 7.0-mu-2", circa Feb 2016
     - Relevant version bump? - [Bumping version of websockify>=0.8.0](https://review.openstack.org/#/c/311829/)
       - global requirements updated May 2016
       - 0.8.0 release triggered by [novncproxy children progresses don't quit while stopping novncproxy](https://bugs.launchpad.net/nova/+bug/1329755)

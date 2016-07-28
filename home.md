@@ -37,11 +37,11 @@
       - fix released, OpenStack Compute (nova) 12.0.0 "liberty", circa Oct 2015
     - Mirantis OpenStack Bug - [Block directory listing for noVNC service](https://bugs.launchpad.net/mos/+bug/1522641)
       - fixed "Mirantis OpenStack 7.0-mu-2", circa Feb 2016
-    - Relevant version bump? - [Bump websockify to 0.6.1](https://review.openstack.org/#/c/211062/)
+    - Relevant version bump - [Bump websockify to 0.6.1](https://review.openstack.org/#/c/211062/)
       - global requirements updated Aug 2015
-    - Relevant version bump? - [Bumping version of websockify>=0.8.0](https://review.openstack.org/#/c/311829/)
-      - global requirements updated May 2016
-      - 0.8.0 release triggered by [novncproxy children progresses don't quit while stopping novncproxy](https://bugs.launchpad.net/nova/+bug/1329755)
+    - Websockify:
+      - [Changelog](https://github.com/kanaka/websockify/blob/master/CHANGES.txt#L27): fix in version 0.6.1, circa May 2015
+      - Patch [Restore functionaltiy to file_only.](https://github.com/kanaka/websockify/commit/d94b944f93e207d7c3b1d6aba40f433f29ac4ed6)
 
 * Week of July 18, 2016
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]

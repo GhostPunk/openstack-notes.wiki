@@ -41,7 +41,8 @@
       - global requirements updated Aug 2015
     - Websockify:
       - [Changelog](https://github.com/kanaka/websockify/blob/master/CHANGES.txt#L27): fix in version 0.6.1, circa May 2015
-      - Patch [Restore functionaltiy to file_only.](https://github.com/kanaka/websockify/commit/d94b944f93e207d7c3b1d6aba40f433f29ac4ed6)
+      - https://github.com/kanaka/websockify/commits/v0.6.1
+      - Patch - [Restore functionaltiy to file_only.](https://github.com/kanaka/websockify/commit/d94b944f93e207d7c3b1d6aba40f433f29ac4ed6)
 
 * Week of July 18, 2016
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]

@@ -22,6 +22,8 @@
     - https://ep2016.europython.eu/conference/talks/effective-code-review
   * TODO: Matt's new tests don't pass on Mac OS X (and they should according to the OpenStack docs)
   * TODO: Look for legit CI errors for this series
+  * TODO: document "Upstream ramp-up experience" for team meeting in August
+  * TODO: enter estimates for Barcelona summit, book hotel if it can be cancelled
   * Patch - [Fix database poison warnings, part 13](https://review.openstack.org/#/c/347006)
   * Patch - [Fix database poison warnings, part 14](https://review.openstack.org/#/c/347531)
   * Rabbit hole: What are valid `config_drive ` values?

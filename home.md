@@ -35,7 +35,7 @@
       - closed fixed, circa Sept 2014
     - Nova Bug #1447675 - [directory listing of the service No-VNC](https://bugs.launchpad.net/nova/+bug/1447675)
       - fix released, OpenStack Compute (nova) 12.0.0 "liberty"
-    - Relevant patch bump? - [Bumping version of websockify>=0.8.0](https://review.openstack.org/#/c/311829/)
+    - Relevant version bump? - [Bumping version of websockify>=0.8.0](https://review.openstack.org/#/c/311829/)
       - global requirements updated May 2016
       - 0.8.0 release triggered by [novncproxy children progresses don't quit while stopping novncproxy](https://bugs.launchpad.net/nova/+bug/1329755)
 

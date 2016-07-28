@@ -20,12 +20,13 @@
   * Subteam reviews
   * TODO: Effective Code Review, by Dougal Matthews
     - https://ep2016.europython.eu/conference/talks/effective-code-review
+  * TODO: Matt's new tests don't pass on Mac OS X (and they should according to the OpenStack docs)
+  * TODO: Look for legit CI errors for this series
   * Patch - [Fix database poison warnings, part 13](https://review.openstack.org/#/c/347006)
   * Patch - [Fix database poison warnings, part 14](https://review.openstack.org/#/c/347531)
   * Rabbit hole: What are valid `config_drive ` values?
   * Patch babysitting while Matt is on vacation:
     - https://review.openstack.org/#/q/status:open+project:openstack/nova+branch:master+topic:libvirt-imagebackend
-  * TODO: Matt's new tests don't pass on Mac OS X (and they should according to the OpenStack docs)
   * Red Hat Bug #1358099 - [novncproxy: directory listing on :6080/include/](https://bugzilla.redhat.com/show_bug.cgi?id=1358099)
     - That's the directory listing for: [kanaka/noVNC/include/](https://github.com/kanaka/noVNC/tree/da82b3426c27bf1a79f671c5825d68ab8c0c5d9f/include) (noVNC: HTML5 VNC Client)
     - Mirantis OpenStack Bug - [Block directory listing for noVNC service](https://bugs.launchpad.net/mos/+bug/1522641)

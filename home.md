@@ -22,9 +22,10 @@
     - https://ep2016.europython.eu/conference/talks/effective-code-review
   * Patch - [Fix database poison warnings, part 13](https://review.openstack.org/#/c/347006)
   * Patch - [Fix database poison warnings, part 14](https://review.openstack.org/#/c/347531)
-  * What are valid `config_drive ` values?
+  * Rabbit hole: What are valid `config_drive ` values?
   * Patch babysitting while Matt is on vacation:
     - https://review.openstack.org/#/q/status:open+project:openstack/nova+branch:master+topic:libvirt-imagebackend
+  * Red Hat Bug 1358099 - [novncproxy: directory listing on :6080/include/](https://bugzilla.redhat.com/show_bug.cgi?id=1358099)
 
 * Week of July 18, 2016
   * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]

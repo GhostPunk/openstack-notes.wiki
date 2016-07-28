@@ -40,7 +40,7 @@
     - Relevant version bump - [Bump websockify to 0.6.1](https://review.openstack.org/#/c/211062/)
       - global requirements updated Aug 2015
     - Websockify:
-      - [Changelog](https://github.com/kanaka/websockify/blob/master/CHANGES.txt#L27): fix in version 0.6.1, circa May 2015
+      - [Changelog](https://github.com/kanaka/websockify/blob/72ce5c1ae8abbcd3f8bb5f4e93915f61a1047704/CHANGES.txt#L27): fix in version 0.6.1, circa May 2015
       - https://github.com/kanaka/websockify/commits/v0.6.1
       - Patch - [Restore functionaltiy to file_only.](https://github.com/kanaka/websockify/commit/d94b944f93e207d7c3b1d6aba40f433f29ac4ed6)
 

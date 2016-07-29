@@ -22,6 +22,15 @@
   - TODO: document "Upstream ramp-up experience" for team meeting in August
   - TODO: enter estimates for Barcelona summit, book hotel if it can be cancelled
 
+* Week of August 15, 2016
+  * Vacation
+
+* Week of August 8, 2016
+  * Vacation
+
+* Week of August 1, 2016
+  * Vacation
+
 * Week of July 25, 2016
   * Subteam reviews
   * Patch - [Fix database poison warnings, part 13](https://review.openstack.org/#/c/347006)

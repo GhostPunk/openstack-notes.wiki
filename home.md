@@ -26,6 +26,7 @@
   * Subteam reviews
   * Patch - [Fix database poison warnings, part 13](https://review.openstack.org/#/c/347006)
   * Patch - [Fix database poison warnings, part 14](https://review.openstack.org/#/c/347531)
+  * Patch - [Change database poison warning to an exception](https://review.openstack.org/349082)
   * 51 database poison warnings left in master - [tests with warnings](http://paste.openstack.org/show/544006/)
   * Rabbit hole: What are valid `config_drive ` values?
   * Patch babysitting while Matt is on vacation:

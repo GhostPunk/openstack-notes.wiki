@@ -18,9 +18,9 @@
   - TODO: Effective Code Review, by Dougal Matthews
     - https://ep2016.europython.eu/conference/talks/effective-code-review
   - TODO: Matt's new tests don't pass on Mac OS X (and they should according to the OpenStack docs)
-  - TODO: Look for legit CI errors for this series
-  - TODO: document "Upstream ramp-up experience" for team meeting in August
-  - TODO: enter estimates for Barcelona summit, book hotel if it can be cancelled
+
+* Week of August 22, 2016
+  * DFG - Toronto Meetup - [Trello](https://trello.com/b/CnnRSQ1L/compute-dfg-toronto-meetup)
 
 * Week of August 15, 2016
   * Vacation

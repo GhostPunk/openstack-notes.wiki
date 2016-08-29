@@ -1,6 +1,8 @@
 * August 29, 2016
   - [Component: **openstack-nova**](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&component=openstack-nova&product=Red%20Hat%20OpenStack&query_format=advanced)
     - 249 bugs found
+  - [Component: **openstack-nova**, Version: **4.0**](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&component=openstack-nova&product=Red%20Hat%20OpenStack&query_format=advanced&version=4.0)
+    - 7 bugs found
   - [Component: **openstack-nova**, Version: **5.0 (RHEL 6)**](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&component=openstack-nova&product=Red%20Hat%20OpenStack&query_format=advanced&version=5.0%20%28RHEL%206%29)
     - 3 bugs found
   - [Component: **openstack-nova**, Version: **5.0 (RHEL 7)**](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&component=openstack-nova&product=Red%20Hat%20OpenStack&query_format=advanced&version=5.0%20%28RHEL%207%29)

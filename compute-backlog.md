@@ -11,3 +11,5 @@
     - 7 bugs found
   - [Component: **openstack-nova**, Version: **10.0 (Newton)**](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&component=openstack-nova&product=Red%20Hat%20OpenStack&query_format=advanced&version=10.0%20%28Newton%29)
     - 15 bugs found
+  - [Component: **openstack-nova**, Version: **11.0 (Ocata)**](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&component=openstack-nova&product=Red%20Hat%20OpenStack&query_format=advanced&version=11.0%20%28Ocata%29)
+    - 12 bugs found

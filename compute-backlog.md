@@ -27,5 +27,5 @@
       - What is packstack again? https://www.rdoproject.org/install/quickstart/
         - Packstack is an installation utility that lets you spin up a proof of concept cloud on one node.
       - The docs for this command are here, BTW: http://docs.openstack.org/developer/nova/man/nova-manage.html#nova-db
-      - CONFIRM: Reassign to the RDO team (mirroring the RDO Liberty bug above)?
+      - OUTCOME: Reassigned to the RDO team (mirroring the RDO Liberty bug above)
       

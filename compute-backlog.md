@@ -22,7 +22,8 @@
   * [Red Hat Bug #1368588 - Permission denied: '/var/log/nova/nova-manage.log](https://bugzilla.redhat.com/show_bug.cgi?id=1368588) - 9.0 Mitaka
     - Duplicate? (search on `archive_deleted_rows`)
       - [Red Hat Bug #1289761 - PackStack installs Nova crontab that nova user can't run](https://bugzilla.redhat.com/show_bug.cgi?id=1289761) - RDO Liberty
-      - What are the nova releases again?
-        - https://releases.openstack.org/teams/nova.html
+      - What are the nova releases again? https://releases.openstack.org/teams/nova.html
         - So... openstack-nova-common-13.1.0-6.el7ost is Mitaka (I think)
+      - What is packstack again? https://www.rdoproject.org/install/quickstart/
+        - "Packstack is an installation utility that lets you spin up a proof of concept cloud on one node."
       - CONFIRM: Reassign to the RDO team (mirroring the RDO Liberty bug above)?

@@ -24,4 +24,5 @@
       - [Red Hat Bug #1289761 - PackStack installs Nova crontab that nova user can't run](https://bugzilla.redhat.com/show_bug.cgi?id=1289761) - RDO Liberty
       - What are the nova releases again?
         - https://releases.openstack.org/teams/nova.html
+        - So... openstack-nova-common-13.1.0-6.el7ost is Mitaka (I think)
       - CONFIRM: Reassign to the RDO team (mirroring the RDO Liberty bug above)?

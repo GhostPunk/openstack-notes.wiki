@@ -5,7 +5,7 @@
 # OpenStack Journal
 
 * Week of August 29, 2016
-  * Switch focus to the downstream bugzilla backlog [(Compute DFG)](compute backlog)
+  * Switch focus to the downstream bugzilla backlog - [(Compute DFG)](compute backlog)
 
 * Week of August 22, 2016
   * DFG - Toronto Meetup - [Trello](https://trello.com/b/CnnRSQ1L/compute-dfg-toronto-meetup)

@@ -2,7 +2,6 @@
 
 * [part 1](part1)
 * [part 2](part2)
-
 * [Diana - Patches](https://review.openstack.org/#/q/owner:%22Diana+Clarke+%253Cdiana.joan.clarke%2540gmail.com%253E%22,n,z)
 * [Diana - Stackalytics](http://stackalytics.com/?user_id=diana-clarke&release=all&metric=commits)
 * [OpenStack Links](links)

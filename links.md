@@ -7,7 +7,6 @@
 - [Nova Meeting Minutes](http://eavesdrop.openstack.org/meetings/nova/2016/)
 - [Nova Priority Tracking Etherpad - Mitaka](https://etherpad.openstack.org/p/mitaka-nova-priorities-tracking)
 - [Nova Priority Tracking Etherpad - Newton](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)
-- [Summit Ideas - Newton](https://etherpad.openstack.org/p/newton-nova-summit-ideas)
 - [Nova Priorities - Specs - Newton](https://specs.openstack.org/openstack/nova-specs/priorities/newton-priorities.html)
 
 # Red Hat Links

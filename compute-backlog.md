@@ -1,4 +1,4 @@
-* August 29, 2016
+* August 29, 2016 - Stats
   - [Component: **openstack-nova**](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&component=openstack-nova&product=Red%20Hat%20OpenStack&query_format=advanced)
     - 249 bugs found
   - [Component: **openstack-nova**, Version: **Older**](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&component=openstack-nova&product=Red%20Hat%20OpenStack&query_format=advanced&version=1.0%20%28Essex%29&version=2.0%20%28Folsom%29&version=2.1&version=3.0&version=4.0&version=5.0%20%28RHEL%206%29&version=5.0%20%28RHEL%207%29)
@@ -17,3 +17,6 @@
     - 12 bugs found
   - [Component: **openstack-nova**, Version: **unspecified**](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&component=openstack-nova&product=Red%20Hat%20OpenStack&query_format=advanced&version=unspecified)
     - 17 bugs found
+
+* Week of August 29, 2016
+  * [Red Hat Bug #1368588 - Permission denied: '/var/log/nova/nova-manage.log](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)

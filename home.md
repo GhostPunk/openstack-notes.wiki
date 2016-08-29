@@ -1,28 +1,19 @@
 # OpenStack Notes
 
-* [part 1](part1)
-* [part 2](part2)
-* [Diana - Patches](https://review.openstack.org/#/q/owner:%22Diana+Clarke+%253Cdiana.joan.clarke%2540gmail.com%253E%22,n,z)
-* [Diana - Stackalytics](http://stackalytics.com/?user_id=diana-clarke&release=all&metric=commits)
-* [OpenStack Links](links)
-
-# Workflow Goals
-- Do 90 minutes of upstream reviews daily
-- Review downstream bugs every Friday to keep the ball moving
-- Update Trello every Friday to reflect progress on high level tasks
-
 # OpenStack Journal
 
-* TODO:
-  - Add more documentation around:
-      - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
-  - Finish watching the GSS training videos
-  - TODO: Effective Code Review, by Dougal Matthews
-    - https://ep2016.europython.eu/conference/talks/effective-code-review
-  - TODO: Matt's new tests don't pass on Mac OS X (and they should according to the OpenStack docs)
+* Week of August 29, 2016
+  * Switch focus to the downstream bugzilla backlog
 
 * Week of August 22, 2016
   * DFG - Toronto Meetup - [Trello](https://trello.com/b/CnnRSQ1L/compute-dfg-toronto-meetup)
+  * OLD TODO:
+    - Add more documentation around:
+      - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
+    - Finish watching the GSS training videos
+    - TODO: Effective Code Review, by Dougal Matthews
+      - https://ep2016.europython.eu/conference/talks/effective-code-review
+    - TODO: Matt's new tests don't pass on Mac OS X (and they should according to the OpenStack docs)
 
 * Week of August 15, 2016
   * Vacation

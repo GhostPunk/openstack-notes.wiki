@@ -9,3 +9,5 @@
     - 41 bugs found
   - [Component: **openstack-nova**, Version: **9.0 (Mitaka)**](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&component=openstack-nova&product=Red%20Hat%20OpenStack&query_format=advanced&version=9.0%20%28Mitaka%29)
     - 7 bugs found
+  - [Component: **openstack-nova**, Version: **10.0 (Newton)**](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&component=openstack-nova&product=Red%20Hat%20OpenStack&query_format=advanced&version=10.0%20%28Newton%29)
+    - 15 bugs found

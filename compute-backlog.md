@@ -20,3 +20,4 @@
 
 * Week of August 29, 2016
   * [Red Hat Bug #1368588 - Permission denied: '/var/log/nova/nova-manage.log](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
+    - Duplicate? [Red Hat Bug #1289761- PackStack installs Nova crontab that nova user can't run](https://bugzilla.redhat.com/show_bug.cgi?id=1289761)

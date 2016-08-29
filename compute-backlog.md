@@ -19,7 +19,7 @@
     - 17 bugs found
 
 * Week of August 29, 2016
-  * [Red Hat Bug #1368588 - Permission denied: '/var/log/nova/nova-manage.log - 9.0 Mitaka](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
+  * [Red Hat Bug #1368588 - Permission denied: '/var/log/nova/nova-manage.log](https://bugzilla.redhat.com/show_bug.cgi?id=1368588) - 9.0 Mitaka
     - Duplicate? (search on `archive_deleted_rows`)
-      - [Red Hat Bug #1289761 - PackStack installs Nova crontab that nova user can't run - RDO Liberty](https://bugzilla.redhat.com/show_bug.cgi?id=1289761)
-      - [Red Hat Bug #1285359 - nova-manage db archive_deleted_rows doesn't work - 6.0 Juno](https://bugzilla.redhat.com/show_bug.cgi?id=1285359)
+      - [Red Hat Bug #1289761 - PackStack installs Nova crontab that nova user can't run](https://bugzilla.redhat.com/show_bug.cgi?id=1289761) - RDO Liberty
+      - [Red Hat Bug #1285359 - nova-manage db archive_deleted_rows doesn't work](https://bugzilla.redhat.com/show_bug.cgi?id=1285359) - 6.0 Juno

@@ -21,4 +21,5 @@
 * Week of August 29, 2016
   * [Red Hat Bug #1368588 - Permission denied: '/var/log/nova/nova-manage.log](https://bugzilla.redhat.com/show_bug.cgi?id=1368588) - 9.0 Mitaka, RHEL 7
     - OUTCOME: Marked as a duplicate of [Red Hat Bug #1289761 - PackStack installs Nova crontab that nova user can't run](https://bugzilla.redhat.com/show_bug.cgi?id=1289761) - RDO, Liberty
-  * [Red Hat Bug #1350424 - compute_monitors parameter is a nested list](https://bugzilla.redhat.com/show_bug.cgi?id=1350424)    
+  * [Red Hat Bug #1350424 - compute_monitors parameter is a nested list](https://bugzilla.redhat.com/show_bug.cgi?id=1350424)
+    - OUTCOME: skipped, couldn't find an example of their config in the customer portal etc to confirm Dan's hunch.

@@ -1,5 +1,7 @@
 # OpenStack Notes
 
+* [OpenStack Links](links)
+
 # OpenStack Journal
 
 * Week of August 29, 2016

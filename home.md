@@ -1,6 +1,4 @@
-# OpenStack Notes
-
-* [OpenStack Links](links)
+* [Links](links)
 
 # OpenStack Journal
 

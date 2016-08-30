@@ -26,3 +26,4 @@
   * [Red Hat Bug #1340151 - InstanceInfoCacheNotFound: Info cache for instance not found error in nova-compute logs](https://bugzilla.redhat.com/show_bug.cgi?id=1340151)
     - OUTCOME: NOTABUG, Closing since the original reporter was unable to reproduce the issue and volunteered to reopen the bug in the future if the issue arises again.
   * [Red Hat Bug #1371624 - Nova flavor 'Is_Public' remains 'True' in 'nova flavor-list' output after tenant access applied](https://bugzilla.redhat.com/show_bug.cgi?id=1371624)
+    - OUTCOME: NOTABUG, Closed since it looks like the workflow was just incorrect.

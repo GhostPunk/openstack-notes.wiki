@@ -6,6 +6,14 @@
 
 * Week of August 29, 2016
   * Switch focus to the downstream [compute bugzilla backlog](compute backlog)
+  * [Red Hat Bug #1368588 - Permission denied: '/var/log/nova/nova-manage.log](https://bugzilla.redhat.com/show_bug.cgi?id=1368588) - 9.0 Mitaka, RHEL 7
+    - OUTCOME: DUPLICATE, Marked as a duplicate of [Red Hat Bug #1289761 - PackStack installs Nova crontab that nova user can't run](https://bugzilla.redhat.com/show_bug.cgi?id=1289761) - RDO, Liberty
+  * [Red Hat Bug #1350424 - compute_monitors parameter is a nested list](https://bugzilla.redhat.com/show_bug.cgi?id=1350424)
+    - OUTCOME: NOTABUG, Closed since the need info flag was 2 months old, and all interested parties seem to have moved on.
+  * [Red Hat Bug #1340151 - InstanceInfoCacheNotFound: Info cache for instance not found error in nova-compute logs](https://bugzilla.redhat.com/show_bug.cgi?id=1340151)
+    - OUTCOME: NOTABUG, Closing since the original reporter was unable to reproduce the issue and volunteered to reopen the bug in the future if the issue arises again.
+  * [Red Hat Bug #1371624 - Nova flavor 'Is_Public' remains 'True' in 'nova flavor-list' output after tenant access applied](https://bugzilla.redhat.com/show_bug.cgi?id=1371624)
+    - OUTCOME: NOTABUG, Closed since it looks like the workflow was just incorrect.
 
 * Week of August 22, 2016
   * DFG - Toronto Meetup - [Trello](https://trello.com/b/CnnRSQ1L/compute-dfg-toronto-meetup)

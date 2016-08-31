@@ -15,6 +15,7 @@
     - OUTCOME: NOTABUG, Closing since the original reporter was unable to reproduce the issue and volunteered to reopen the bug in the future if the issue arises again.
   * Red Hat Bug #1371624 - [Nova flavor 'Is_Public' remains 'True' in 'nova flavor-list' output after tenant access applied](https://bugzilla.redhat.com/show_bug.cgi?id=1371624)
     - OUTCOME: NOTABUG, Closed since it looks like the workflow was just incorrect.
+  * [PyMySQL 0.7.7 is injecting strange codes into exception messages](https://github.com/PyMySQL/PyMySQL/issues/507)
 
 * Week of August 22, 2016
   * DFG - Toronto Meetup - [Trello](https://trello.com/b/CnnRSQ1L/compute-dfg-toronto-meetup)

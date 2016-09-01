@@ -18,6 +18,7 @@
   * [PyMySQL 0.7.7 is injecting strange codes into exception messages](https://github.com/PyMySQL/PyMySQL/issues/507)
   * TODO: https://www.rdoproject.org/testday/newton/milestone3/
     - RDO test days: September 8th and 9th, 2016
+  * Red Hat Bug #1372290 - [starting nova-api timesout and creates zombie processes](https://bugzilla.redhat.com/show_bug.cgi?id=1372290)
   * Sanity check these `/etc/sudoers` settings:
     - `Defaults use_pty,umask=0027`
     - `Defaults ignore_dot,passwd_timeout=1`

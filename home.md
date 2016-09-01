@@ -21,6 +21,7 @@
   * Sanity check these `/etc/sudoers` settings:
     - `Defaults use_pty,umask=0027`
     - `Defaults ignore_dot,passwd_timeout=1`
+    - **use_pty**: If set, sudo will run the command in a pseudo-pty even if no I/O logging is being gone. A malicious program run under sudo could conceivably fork a background process that retains to the user's terminal device after the main program has finished executing. Use of this option will make that impossible. This flag is off by default.
  
 * Week of August 22, 2016
   * DFG - Toronto Meetup - [Trello](https://trello.com/b/CnnRSQ1L/compute-dfg-toronto-meetup)

@@ -18,7 +18,7 @@
   * [PyMySQL 0.7.7 is injecting strange codes into exception messages](https://github.com/PyMySQL/PyMySQL/issues/507)
   * TODO: https://www.rdoproject.org/testday/newton/milestone3/
     - RDO test days: September 8th and 9th, 2016
-  * Red Hat Bug #1372290 - [starting nova-api timesout and creates zombie processes](https://bugzilla.redhat.com/show_bug.cgi?id=1372290)
+  * Red Hat Bug #1372290 - [starting nova-api timesout using certain sudoers configuration](https://bugzilla.redhat.com/show_bug.cgi?id=1372290)
  
 * Week of August 22, 2016
   * DFG - Toronto Meetup - [Trello](https://trello.com/b/CnnRSQ1L/compute-dfg-toronto-meetup)

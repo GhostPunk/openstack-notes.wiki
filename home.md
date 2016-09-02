@@ -19,14 +19,6 @@
   * TODO: https://www.rdoproject.org/testday/newton/milestone3/
     - RDO test days: September 8th and 9th, 2016
   * Red Hat Bug #1372290 - [starting nova-api timesout and creates zombie processes](https://bugzilla.redhat.com/show_bug.cgi?id=1372290)
-  * Sanity check these `/etc/sudoers` settings:
-    - `Defaults use_pty,umask=0027`
-    - `Defaults ignore_dot,passwd_timeout=1`
-    - *use_pty*: If set, sudo will run the command in a pseudo-pty even if no I/O logging is being gone. A malicious program run under sudo could conceivably fork a background process that retains to the user's terminal device after the main program has finished executing. Use of this option will make that impossible. This flag is off by default.
-    - *umask*: Umask to use when running the command. Negate this option or set it to 0777 to preserve the user's umask. The actual umask that is used will be the union of the user's umask and the value of the umask option, which defaults to 0022. This guarantees that sudo never lowers the umask when running a command. Note: on systems that use PAM, the default PAM configuration may specify its own umask which will override the value set in sudoers.
-    - *ignore_dot*: If set, sudo will ignore "." or "" (both denoting current directory) in the PATH environment variable; the PATH itself is not modified. This flag is off by default.
-    - *passwd_timeout*: Number of minutes before the sudo password prompt times out, or 0 for no timeout. The timeout may include a fractional component if minute granularity is insufficient, for example 2.5. The default is 5.
-
  
 * Week of August 22, 2016
   * DFG - Toronto Meetup - [Trello](https://trello.com/b/CnnRSQ1L/compute-dfg-toronto-meetup)

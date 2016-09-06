@@ -341,6 +341,24 @@ $ json_diff -u before after
 
 ### The not so happy path
 
+* raise an exception in `_swap_volume` after the `connection_info` was updated in `swap_volume`
+
+```
+$ git diff
+diff --git a/nova/virt/libvirt/driver.py b/nova/virt/libvirt/driver.py
+index 69afba4..67fe60e 100644
+--- a/nova/virt/libvirt/driver.py
++++ b/nova/virt/libvirt/driver.py
+@@ -1352,6 +1352,7 @@ class LibvirtDriver(driver.ComputeDriver):
+ 
+     def _swap_volume(self, guest, disk_path, new_path, resize_to):
+         """Swap existing disk with a new block device."""
++        raise Exception("Boom!")
+         dev = guest.get_block_device(disk_path)
+ 
+         # Save a copy of the domain's persistent XML file
+```
+
 ```
 [diana@localhost devstack]$ nova list
 +--------------------------------------+------------+--------+------------+-------------+------------------+
@@ -758,4 +776,14 @@ Request to start server instance-x has been accepted.
 | updated                              | 2016-04-23T13:01:08Z                                                             |
 | user_id                              | d83e39dacfc549449c58987c3c99d379                                                 |
 +--------------------------------------+----------------------------------------------------------------------------------+
+```
+
+```
+[diana@localhost devstack]$ cinder list
++--------------------------------------+-----------+---------+------+-------------+----------+--------------------------------------+
+|                  ID                  |   Status  |   Name  | Size | Volume Type | Bootable |             Attached to              |
++--------------------------------------+-----------+---------+------+-------------+----------+--------------------------------------+
+| 0c86761b-384b-4ad6-9c88-190868380eb8 |   in-use  | vol_x_1 |  1   | lvmdriver-1 |  false   | b962eb45-cc3e-4a39-8bdb-ee1033f8ba8f |
+| 687c5be8-e982-46c8-8b6b-c5f0322d7cf6 | available | vol_x_2 |  1   | lvmdriver-1 |  false   |                                      |
++--------------------------------------+-----------+---------+------+-------------+----------+--------------------------------------+
 ```

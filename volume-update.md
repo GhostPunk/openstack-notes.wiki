@@ -1,3 +1,5 @@
+### The happy path
+
 ```
 [diana@localhost devstack]$ nova list
 +--------------------------------------+-------------+--------+------------+-------------+------------------+
@@ -281,4 +283,16 @@ delete_on_termination: 0
              image_id: NULL
                   tag: NULL
 2 rows in set (0.00 sec)
+```
+
+* How does the connection info differ before & after?
+  - Before:
+
+```
+      connection_info: {"driver_volume_type": "iscsi", "connector": {"initiator": "iqn.1994-05.com.redhat:4f13b781ebc", "ip": "192.168.122.82", "platform": "x86_64", "host": "localhost.localdomain", "os_type": "linux2", "multipath": false}, "serial": "b18c2866-792b-428b-b918-4edb8cbaa306", "data": {"access_mode": "rw", "target_discovered": false, "encrypted": false, "qos_specs": null, "target_iqn": "iqn.2010-10.org.openstack:volume-b18c2866-792b-428b-b918-4edb8cbaa306", "target_portal": "192.168.122.82:3260", "volume_id": "b18c2866-792b-428b-b918-4edb8cbaa306", "target_lun": 1, "device_path": "/dev/disk/by-path/ip-192.168.122.82:3260-iscsi-iqn.2010-10.org.openstack:volume-b18c2866-792b-428b-b918-4edb8cbaa306-lun-1", "auth_password": "gB2QLv7E8aoPikac", "auth_username": "7ZcW5hgxHDWJh438toJy", "auth_method": "CHAP"}}
+```
+
+  - After:
+```
+      connection_info: {"driver_volume_type": "iscsi", "connector": {"initiator": "iqn.1994-05.com.redhat:4f13b781ebc", "ip": "192.168.122.82", "platform": "x86_64", "host": "localhost.localdomain", "os_type": "linux2", "multipath": false}, "serial": "b18c2866-792b-428b-b918-4edb8cbaa306", "data": {"access_mode": "rw", "target_discovered": false, "encrypted": false, "qos_specs": null, "target_iqn": "iqn.2010-10.org.openstack:volume-d511c8be-a654-456d-bf52-4ec7a8be7ddd", "target_portal": "192.168.122.82:3260", "volume_id": "d511c8be-a654-456d-bf52-4ec7a8be7ddd", "target_lun": 1, "device_path": "/dev/disk/by-path/ip-192.168.122.82:3260-iscsi-iqn.2010-10.org.openstack:volume-d511c8be-a654-456d-bf52-4ec7a8be7ddd-lun-1", "auth_password": "y8y997qMiwH7kYQa", "auth_username": "4iwgpPuY8VP2zuScpfDB", "auth_method": "CHAP"}}
 ```

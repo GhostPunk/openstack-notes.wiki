@@ -16,6 +16,7 @@
 
 # Nova Release Dates
 
+- https://releases.openstack.org/
 - Newton: October 2016
 - Mitaka: April 2016
 - [Liberty: October 2015](https://wiki.openstack.org/wiki/Liberty_Release_Schedule)

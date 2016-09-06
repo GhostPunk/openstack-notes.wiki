@@ -1,0 +1,284 @@
+```
+[diana@localhost devstack]$ nova list
++--------------------------------------+-------------+--------+------------+-------------+------------------+
+| ID                                   | Name        | Status | Task State | Power State | Networks         |
++--------------------------------------+-------------+--------+------------+-------------+------------------+
+| 6579e16f-006c-4602-a4f6-a8a4ecdbac51 | instance-ok | ACTIVE | -          | Running     | private=10.0.0.3 |
++--------------------------------------+-------------+--------+------------+-------------+------------------+
+
+[diana@localhost devstack]$ nova show instance-ok
++--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                           |
+| OS-EXT-AZ:availability_zone          | nova                                                           |
+| OS-EXT-SRV-ATTR:host                 | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:hostname             | instance-ok                                                    |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000002                                              |
+| OS-EXT-SRV-ATTR:kernel_id            | 08c625c9-e0d8-4197-bf13-e8ec3cbed615                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 5e6b021a-2e7d-4193-a0c8-1c6fa298510d                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-wgbbe0h0                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                       |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 1                                                              |
+| OS-EXT-STS:task_state                | -                                                              |
+| OS-EXT-STS:vm_state                  | active                                                         |
+| OS-SRV-USG:launched_at               | 2016-04-23T09:31:45.000000                                     |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| config_drive                         | True                                                           |
+| created                              | 2016-04-23T09:31:37Z                                           |
+| description                          | instance-ok                                                    |
+| flavor                               | m1.nano (42)                                                   |
+| hostId                               | 11f262edbfd66aeac438df805e1c53edfb32d0dc451c05eb767c9dbd       |
+| host_status                          | UP                                                             |
+| id                                   | 6579e16f-006c-4602-a4f6-a8a4ecdbac51                           |
+| image                                | cirros-0.3.4-x86_64-uec (ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a) |
+| key_name                             | -                                                              |
+| locked                               | False                                                          |
+| metadata                             | {}                                                             |
+| name                                 | instance-ok                                                    |
+| os-extended-volumes:volumes_attached | []                                                             |
+| private network                      | 10.0.0.3                                                       |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | ACTIVE                                                         |
+| tenant_id                            | 162df2e9319041029c8886f07911e9c7                               |
+| updated                              | 2016-04-23T09:31:45Z                                           |
+| user_id                              | d83e39dacfc549449c58987c3c99d379                               |
++--------------------------------------+----------------------------------------------------------------+
+```
+
+```
+[diana@localhost devstack]$ cinder create --name vol_ok_1 1
++--------------------------------+--------------------------------------+
+|            Property            |                Value                 |
++--------------------------------+--------------------------------------+
+|          attachments           |                  []                  |
+|       availability_zone        |                 nova                 |
+|            bootable            |                false                 |
+|      consistencygroup_id       |                 None                 |
+|           created_at           |      2016-04-23T09:34:57.000000      |
+|          description           |                 None                 |
+|           encrypted            |                False                 |
+|               id               | d511c8be-a654-456d-bf52-4ec7a8be7ddd |
+|            metadata            |                  {}                  |
+|        migration_status        |                 None                 |
+|          multiattach           |                False                 |
+|              name              |               vol_ok_1               |
+|     os-vol-host-attr:host      |                 None                 |
+| os-vol-mig-status-attr:migstat |                 None                 |
+| os-vol-mig-status-attr:name_id |                 None                 |
+|  os-vol-tenant-attr:tenant_id  |   162df2e9319041029c8886f07911e9c7   |
+|       replication_status       |               disabled               |
+|              size              |                  1                   |
+|          snapshot_id           |                 None                 |
+|          source_volid          |                 None                 |
+|             status             |               creating               |
+|           updated_at           |                 None                 |
+|            user_id             |   d83e39dacfc549449c58987c3c99d379   |
+|          volume_type           |             lvmdriver-1              |
++--------------------------------+--------------------------------------+
+
+[diana@localhost devstack]$ cinder create --name vol_ok_2 1
++--------------------------------+--------------------------------------+
+|            Property            |                Value                 |
++--------------------------------+--------------------------------------+
+|          attachments           |                  []                  |
+|       availability_zone        |                 nova                 |
+|            bootable            |                false                 |
+|      consistencygroup_id       |                 None                 |
+|           created_at           |      2016-04-23T09:35:03.000000      |
+|          description           |                 None                 |
+|           encrypted            |                False                 |
+|               id               | b18c2866-792b-428b-b918-4edb8cbaa306 |
+|            metadata            |                  {}                  |
+|        migration_status        |                 None                 |
+|          multiattach           |                False                 |
+|              name              |               vol_ok_2               |
+|     os-vol-host-attr:host      |                 None                 |
+| os-vol-mig-status-attr:migstat |                 None                 |
+| os-vol-mig-status-attr:name_id |                 None                 |
+|  os-vol-tenant-attr:tenant_id  |   162df2e9319041029c8886f07911e9c7   |
+|       replication_status       |               disabled               |
+|              size              |                  1                   |
+|          snapshot_id           |                 None                 |
+|          source_volid          |                 None                 |
+|             status             |               creating               |
+|           updated_at           |                 None                 |
+|            user_id             |   d83e39dacfc549449c58987c3c99d379   |
+|          volume_type           |             lvmdriver-1              |
++--------------------------------+--------------------------------------+
+
+[diana@localhost devstack]$ cinder list
++--------------------------------------+-----------+----------+------+-------------+----------+-------------+
+|                  ID                  |   Status  |   Name   | Size | Volume Type | Bootable | Attached to |
++--------------------------------------+-----------+----------+------+-------------+----------+-------------+
+| b18c2866-792b-428b-b918-4edb8cbaa306 | available | vol_ok_2 |  1   | lvmdriver-1 |  false   |             |
+| d511c8be-a654-456d-bf52-4ec7a8be7ddd | available | vol_ok_1 |  1   | lvmdriver-1 |  false   |             |
++--------------------------------------+-----------+----------+------+-------------+----------+-------------+
+```
+
+```
+[diana@localhost devstack]$ nova volume-attach instance-ok b18c2866-792b-428b-b918-4edb8cbaa306
++----------+--------------------------------------+
+| Property | Value                                |
++----------+--------------------------------------+
+| device   | /dev/vdb                             |
+| id       | b18c2866-792b-428b-b918-4edb8cbaa306 |
+| serverId | 6579e16f-006c-4602-a4f6-a8a4ecdbac51 |
+| volumeId | b18c2866-792b-428b-b918-4edb8cbaa306 |
++----------+--------------------------------------+
+```
+
+```
+[diana@localhost devstack]$ nova show instance-ok
++--------------------------------------+----------------------------------------------------------------------------------+
+| Property                             | Value                                                                            |
++--------------------------------------+----------------------------------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                                             |
+| OS-EXT-AZ:availability_zone          | nova                                                                             |
+| OS-EXT-SRV-ATTR:host                 | localhost.localdomain                                                            |
+| OS-EXT-SRV-ATTR:hostname             | instance-ok                                                                      |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | localhost.localdomain                                                            |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000002                                                                |
+| OS-EXT-SRV-ATTR:kernel_id            | 08c625c9-e0d8-4197-bf13-e8ec3cbed615                                             |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                                                |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 5e6b021a-2e7d-4193-a0c8-1c6fa298510d                                             |
+| OS-EXT-SRV-ATTR:reservation_id       | r-wgbbe0h0                                                                       |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                                         |
+| OS-EXT-SRV-ATTR:user_data            | -                                                                                |
+| OS-EXT-STS:power_state               | 1                                                                                |
+| OS-EXT-STS:task_state                | -                                                                                |
+| OS-EXT-STS:vm_state                  | active                                                                           |
+| OS-SRV-USG:launched_at               | 2016-04-23T09:31:45.000000                                                       |
+| OS-SRV-USG:terminated_at             | -                                                                                |
+| accessIPv4                           |                                                                                  |
+| accessIPv6                           |                                                                                  |
+| config_drive                         | True                                                                             |
+| created                              | 2016-04-23T09:31:37Z                                                             |
+| description                          | instance-ok                                                                      |
+| flavor                               | m1.nano (42)                                                                     |
+| hostId                               | 11f262edbfd66aeac438df805e1c53edfb32d0dc451c05eb767c9dbd                         |
+| host_status                          | UP                                                                               |
+| id                                   | 6579e16f-006c-4602-a4f6-a8a4ecdbac51                                             |
+| image                                | cirros-0.3.4-x86_64-uec (ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a)                   |
+| key_name                             | -                                                                                |
+| locked                               | False                                                                            |
+| metadata                             | {}                                                                               |
+| name                                 | instance-ok                                                                      |
+| os-extended-volumes:volumes_attached | [{"id": "b18c2866-792b-428b-b918-4edb8cbaa306", "delete_on_termination": false}] |
+| private network                      | 10.0.0.3                                                                         |
+| progress                             | 0                                                                                |
+| security_groups                      | default                                                                          |
+| status                               | ACTIVE                                                                           |
+| tenant_id                            | 162df2e9319041029c8886f07911e9c7                                                 |
+| updated                              | 2016-04-23T09:31:45Z                                                             |
+| user_id                              | d83e39dacfc549449c58987c3c99d379                                                 |
++--------------------------------------+----------------------------------------------------------------------------------+
+```
+
+```
+MariaDB [nova]> select * from block_device_mapping where instance_uuid = '6579e16f-006c-4602-a4f6-a8a4ecdbac51'\G
+*************************** 1. row ***************************
+           created_at: 2016-04-23 09:31:37
+           updated_at: 2016-04-23 09:31:38
+           deleted_at: NULL
+                   id: 3
+          device_name: /dev/vda
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: NULL
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 6579e16f-006c-4602-a4f6-a8a4ecdbac51
+              deleted: 0
+          source_type: image
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: NULL
+           boot_index: 0
+             image_id: ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a
+                  tag: NULL
+*************************** 2. row ***************************
+           created_at: 2016-04-23 09:40:59
+           updated_at: 2016-04-23 09:41:04
+           deleted_at: NULL
+                   id: 4
+          device_name: /dev/vdb
+delete_on_termination: 0
+          snapshot_id: NULL
+            volume_id: b18c2866-792b-428b-b918-4edb8cbaa306
+          volume_size: 1
+            no_device: NULL
+      connection_info: {"driver_volume_type": "iscsi", "connector": {"initiator": "iqn.1994-05.com.redhat:4f13b781ebc", "ip": "192.168.122.82", "platform": "x86_64", "host": "localhost.localdomain", "os_type": "linux2", "multipath": false}, "serial": "b18c2866-792b-428b-b918-4edb8cbaa306", "data": {"access_mode": "rw", "target_discovered": false, "encrypted": false, "qos_specs": null, "target_iqn": "iqn.2010-10.org.openstack:volume-b18c2866-792b-428b-b918-4edb8cbaa306", "target_portal": "192.168.122.82:3260", "volume_id": "b18c2866-792b-428b-b918-4edb8cbaa306", "target_lun": 1, "device_path": "/dev/disk/by-path/ip-192.168.122.82:3260-iscsi-iqn.2010-10.org.openstack:volume-b18c2866-792b-428b-b918-4edb8cbaa306-lun-1", "auth_password": "gB2QLv7E8aoPikac", "auth_username": "7ZcW5hgxHDWJh438toJy", "auth_method": "CHAP"}}
+        instance_uuid: 6579e16f-006c-4602-a4f6-a8a4ecdbac51
+              deleted: 0
+          source_type: volume
+     destination_type: volume
+         guest_format: NULL
+          device_type: NULL
+             disk_bus: NULL
+           boot_index: NULL
+             image_id: NULL
+                  tag: NULL
+2 rows in set (0.00 sec)
+```
+
+```
+[diana@localhost devstack]$ nova volume-update instance-ok b18c2866-792b-428b-b918-4edb8cbaa306 d511c8be-a654-456d-bf52-4ec7a8be7ddd
+```
+
+```
+MariaDB [nova]> select * from block_device_mapping where instance_uuid = '6579e16f-006c-4602-a4f6-a8a4ecdbac51'\G
+*************************** 1. row ***************************
+           created_at: 2016-04-23 09:31:37
+           updated_at: 2016-04-23 09:31:38
+           deleted_at: NULL
+                   id: 3
+          device_name: /dev/vda
+delete_on_termination: 1
+          snapshot_id: NULL
+            volume_id: NULL
+          volume_size: NULL
+            no_device: 0
+      connection_info: NULL
+        instance_uuid: 6579e16f-006c-4602-a4f6-a8a4ecdbac51
+              deleted: 0
+          source_type: image
+     destination_type: local
+         guest_format: NULL
+          device_type: disk
+             disk_bus: NULL
+           boot_index: 0
+             image_id: ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a
+                  tag: NULL
+*************************** 2. row ***************************
+           created_at: 2016-04-23 09:40:59
+           updated_at: 2016-04-23 09:45:02
+           deleted_at: NULL
+                   id: 4
+          device_name: /dev/vdb
+delete_on_termination: 0
+          snapshot_id: NULL
+            volume_id: d511c8be-a654-456d-bf52-4ec7a8be7ddd
+          volume_size: 1
+            no_device: 0
+      connection_info: {"driver_volume_type": "iscsi", "connector": {"initiator": "iqn.1994-05.com.redhat:4f13b781ebc", "ip": "192.168.122.82", "platform": "x86_64", "host": "localhost.localdomain", "os_type": "linux2", "multipath": false}, "serial": "b18c2866-792b-428b-b918-4edb8cbaa306", "data": {"access_mode": "rw", "target_discovered": false, "encrypted": false, "qos_specs": null, "target_iqn": "iqn.2010-10.org.openstack:volume-d511c8be-a654-456d-bf52-4ec7a8be7ddd", "target_portal": "192.168.122.82:3260", "volume_id": "d511c8be-a654-456d-bf52-4ec7a8be7ddd", "target_lun": 1, "device_path": "/dev/disk/by-path/ip-192.168.122.82:3260-iscsi-iqn.2010-10.org.openstack:volume-d511c8be-a654-456d-bf52-4ec7a8be7ddd-lun-1", "auth_password": "y8y997qMiwH7kYQa", "auth_username": "4iwgpPuY8VP2zuScpfDB", "auth_method": "CHAP"}}
+        instance_uuid: 6579e16f-006c-4602-a4f6-a8a4ecdbac51
+              deleted: 0
+          source_type: volume
+     destination_type: volume
+         guest_format: NULL
+          device_type: NULL
+             disk_bus: NULL
+           boot_index: NULL
+             image_id: NULL
+                  tag: NULL
+2 rows in set (0.00 sec)
+```

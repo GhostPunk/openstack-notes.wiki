@@ -6,6 +6,8 @@
 # OpenStack Journal
 
 * Week of September 6, 2016
+  * Installed Fedora 24 on new work machine
+  * Downstream bug triage - [compute backlog](compute backlog)
   * TODO: https://www.rdoproject.org/testday/newton/milestone3/
     - RDO test days: September 8th and 9th, 2016
 

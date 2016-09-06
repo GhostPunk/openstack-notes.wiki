@@ -11,6 +11,7 @@
   * TODO: https://www.rdoproject.org/testday/newton/milestone3/
     - RDO test days: September 8th and 9th, 2016
   * Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
+    - [notes](volume-update)
     - OUTCOME:
 
 * Week of August 29, 2016

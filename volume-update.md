@@ -299,6 +299,7 @@ After:
 
 ```
 Diff:
+
 $ json_diff -u before after
 --- before	2016-09-06 12:09:20 EDT
 +++ after	2016-09-06 12:09:11 EDT
@@ -334,3 +335,5 @@ $ json_diff -u before after
    }
  }
 ```
+
+### The not-so happy path

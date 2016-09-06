@@ -8,6 +8,7 @@
 - [Nova Priority Tracking Etherpad - Mitaka](https://etherpad.openstack.org/p/mitaka-nova-priorities-tracking)
 - [Nova Priority Tracking Etherpad - Newton](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)
 - [Nova Priorities - Specs - Newton](https://specs.openstack.org/openstack/nova-specs/priorities/newton-priorities.html)
+- [Ocata - Summit Ideas](https://etherpad.openstack.org/p/ocata-nova-summit-ideas)
 
 # Red Hat Links
 

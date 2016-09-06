@@ -787,3 +787,39 @@ Request to start server instance-x has been accepted.
 | 687c5be8-e982-46c8-8b6b-c5f0322d7cf6 | available | vol_x_2 |  1   | lvmdriver-1 |  false   |                                      |
 +--------------------------------------+-----------+---------+------+-------------+----------+--------------------------------------+
 ```
+
+* Hmmm... the `connection_info` is indeed incorrect, but the instance still starts fine (contradicts the bug report)
+
+```
+ json_diff -u before-x after-x
+--- before-x	2016-09-06 14:09:51 EDT
++++ after-x	2016-09-06 14:09:59 EDT
+ {
+ "driver_volume_type": "iscsi",
+ ...,
+ "data":
+   {
+   "target_discovered": false,
+   ...,
+   "device_path":
+-    "/dev/disk/by-path/ip-192.168.122.82:3260-iscsi-iqn.2010-10.org.openstack:volume-0c86761b-384b-4ad6-9c88-190868380eb8-lun-1",
++    "/dev/disk/by-path/ip-192.168.122.82:3260-iscsi-iqn.2010-10.org.openstack:volume-687c5be8-e982-46c8-8b6b-c5f0322d7cf6-lun-1",
+   
+   "target_iqn":
+-    "iqn.2010-10.org.openstack:volume-0c86761b-384b-4ad6-9c88-190868380eb8",
++    "iqn.2010-10.org.openstack:volume-687c5be8-e982-46c8-8b6b-c5f0322d7cf6",
+   
+   "volume_id":
+-    "0c86761b-384b-4ad6-9c88-190868380eb8",
++    "687c5be8-e982-46c8-8b6b-c5f0322d7cf6",
+   
+   "auth_password":
+-    "gMcST7UdjGR83hUU",
++    "xWeL82o9Ymt7us4e",
+   
+   "auth_username":
+-    "TBKJobadA789yZupN9WB"
++    "AhHWDcVPpv2Mi5DaeiBF"
+   }
+ }
+```

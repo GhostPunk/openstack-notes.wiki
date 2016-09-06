@@ -23,7 +23,7 @@
     - OUTCOME: NOTABUG, Closed since it looks like the workflow was just incorrect.
   * [PyMySQL 0.7.7 is injecting strange codes into exception messages](https://github.com/PyMySQL/PyMySQL/issues/507)
   * Red Hat Bug #1372290 - [starting nova-api timesout using certain sudoers configuration](https://bugzilla.redhat.com/show_bug.cgi?id=1372290)
-    - OUTCOME: NOTABUG,
+    - OUTCOME: NOTABUG, Closed since it appears to be more of a troubleshooting notepad.
   * Unboxed new work machine, started setting it up.
  
 * Week of August 22, 2016

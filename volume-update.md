@@ -336,4 +336,8 @@ $ json_diff -u before after
  }
 ```
 
-### The not-so happy path
+* Note that the following field still points to the old volume uuid:
+
+- `"serial": "b18c2866-792b-428b-b918-4edb8cbaa306"`
+
+### The not so happy path

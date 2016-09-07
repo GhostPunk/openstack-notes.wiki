@@ -30,8 +30,10 @@
   * Unboxed new work machine, started setting it up.
  
 * Week of August 22, 2016
-  * DFG - Toronto Meetup - [Trello](https://trello.com/b/CnnRSQ1L/compute-dfg-toronto-meetup)
-  * OLD TODO:
+  * LinuxCon & KVM Forum
+  * Compute DFG - [Trello](https://trello.com/b/CnnRSQ1L/compute-dfg-toronto-meetup)
+  * (╯°□°）╯︵ ┻━┻
+  * OLD TODOs:
     - Add more documentation around:
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
     - Finish watching the GSS training videos

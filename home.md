@@ -14,6 +14,7 @@
     - [volume update notes](volume-update)
     - OUTCOME: I was only able to partially reproduce this one, so I left the status as-is for another SME.
  * Red Hat Bug #1373554 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/1373554)
+    - Bug #1483132 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugs.launchpad.net/nova/+bug/1483132)
 
 * Week of August 29, 2016
   * Switch focus to the downstream [compute bugzilla backlog](compute backlog)

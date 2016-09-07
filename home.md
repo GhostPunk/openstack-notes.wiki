@@ -12,7 +12,7 @@
     - RDO test days: September 8th and 9th, 2016
   * Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
     - [volume update notes](volume-update)
-    - OUTCOME: I was only able to partially reproduce this one, so I left the status as-is for another SME. I could circle back and try this on an earlier version though, since it was reported Mitaka and I tested Newton.
+    - OUTCOME: I was only able to partially reproduce this one, so I left the status as-is for another SME.
 
 * Week of August 29, 2016
   * Switch focus to the downstream [compute bugzilla backlog](compute backlog)

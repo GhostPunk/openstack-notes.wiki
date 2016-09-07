@@ -16,6 +16,8 @@
  * Red Hat Bug #1373554 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/1373554)
     - Bug #1483132 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugs.launchpad.net/nova/+bug/1483132)
     - [Bump paramiko to version 2.0](https://review.openstack.org/#/c/314595/)
+    - python-paramiko: https://brewweb.engineering.redhat.com/brew/packageinfo?packageID=4579
+    - python-pyasn1: https://brewweb.engineering.redhat.com/brew/packageinfo?packageID=4347
 
 * Week of August 29, 2016
   * Switch focus to the downstream [compute bugzilla backlog](compute backlog)

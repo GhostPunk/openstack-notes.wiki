@@ -33,13 +33,10 @@
   * LinuxCon & KVM Forum
   * Compute DFG - [Trello](https://trello.com/b/CnnRSQ1L/compute-dfg-toronto-meetup)
   * (╯°□°）╯︵ ┻━┻
-  * OLD TODOs:
-    - Add more documentation around:
+  - TODO: Add more documentation around:
       - [Inconsistency quota size nova, neutron, openstack command](https://bugzilla.redhat.com/show_bug.cgi?id=1329502)
-    - Finish watching the GSS training videos
-    - TODO: Effective Code Review, by Dougal Matthews
-      - https://ep2016.europython.eu/conference/talks/effective-code-review
-    - TODO: Matt's new tests don't pass on Mac OS X (and they should according to the OpenStack docs)
+  - Finish watching the GSS training videos
+  - TODO: Matt's new tests don't pass on Mac OS X (and they should according to the OpenStack docs)
 
 * Week of August 15, 2016
   * Vacation

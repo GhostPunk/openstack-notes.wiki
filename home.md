@@ -18,6 +18,7 @@
     - [Bump paramiko to version 2.0](https://review.openstack.org/#/c/314595/)
     - python-paramiko: https://brewweb.engineering.redhat.com/brew/packageinfo?packageID=4579
     - python-pyasn1: https://brewweb.engineering.redhat.com/brew/packageinfo?packageID=4347
+  * Patch: [Remove paramiko dependency](https://review.openstack.org/#/c/367395/)
 
 * Week of August 29, 2016
   * Switch focus to the downstream [compute bugzilla backlog](compute backlog)

@@ -26,6 +26,7 @@
     - [libvirt: use native AIO mode for cinder volumes](https://review.openstack.org/#/c/251829/)
   * TODO: Add a nova unit test that asserts that SSH key ASN.1 encoding is DER (not BER)
   * TODO: Red Hat Bug #1373473 - [Migration for instance <uuid> refers to another host's instance!](https://bugzilla.redhat.com/1373473)
+  * TODO: Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
 
 * Week of August 29, 2016
   * Switch focus to the downstream [compute bugzilla backlog](compute backlog)

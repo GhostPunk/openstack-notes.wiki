@@ -16,6 +16,7 @@
  * Red Hat Bug #1373554 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/1373554)
     - Bug #1483132 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugs.launchpad.net/nova/+bug/1483132)
     - [Bump paramiko to version 2.0](https://review.openstack.org/#/c/314595/)
+    - OUTCOME: Downstream backport patches up for review.
   * Patch: [Remove paramiko dependency](https://review.openstack.org/#/c/367395/)
   * Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83814) - OSP9
   * Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83813) - OSP8

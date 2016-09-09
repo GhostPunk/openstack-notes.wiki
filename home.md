@@ -25,6 +25,7 @@
     - [libvirt: use native AIO mode for image backends](https://review.openstack.org/#/c/247396/)
     - [libvirt: use native AIO mode for cinder volumes](https://review.openstack.org/#/c/251829/)
   * TODO: Add a nova unit test that asserts that SSH key ASN.1 encoding is DER (not BER)
+  * TODO: Red Hat Bug #1373473 - [Migration for instance <uuid> refers to another host's instance!](https://bugzilla.redhat.com/1373473)
 
 * Week of August 29, 2016
   * Switch focus to the downstream [compute bugzilla backlog](compute backlog)

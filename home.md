@@ -27,7 +27,7 @@
   * Patch: [Remove paramiko dependency](https://review.openstack.org/#/c/367395/)
   * Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83814) - OSP9
   * Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83813) - OSP8
-  * Red Hat Bug #1373613 - [Backport Nova "AIO mode for disk devices" patches to Liberty (RHOS-8) from Mitaka (RHOS-9) ](https://bugzilla.redhat.com/show_bug.cgi?id=1373613)
+  * Triage: Red Hat Bug #1373613 - [Backport Nova "AIO mode for disk devices" patches to Liberty (RHOS-8) from Mitaka (RHOS-9) ](https://bugzilla.redhat.com/show_bug.cgi?id=1373613)
     - [libvirt: use native AIO mode for image backends](https://review.openstack.org/#/c/247396/)
     - [libvirt: use native AIO mode for cinder volumes](https://review.openstack.org/#/c/251829/)
 

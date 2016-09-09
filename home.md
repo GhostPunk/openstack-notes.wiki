@@ -10,6 +10,7 @@
   * Downstream bug triage - [compute backlog](compute backlog)
   * TODO: https://www.rdoproject.org/testday/newton/milestone3/
     - RDO test days: September 8th and 9th, 2016
+    - Skipped: Ended up working on Red Hat Bug #1373554 instead.
   * Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
     - [volume update notes](volume-update)
     - OUTCOME: I was only able to partially reproduce this one, so I left the status as-is for another SME.

@@ -1,0 +1,101 @@
+Steps to reproduce, based on: 
+  - https://github.com/golang/go/issues/14145
+
+```
+$ cat fail.go 
+package main
+
+import (
+        "golang.org/x/crypto/ssh"
+        "io/ioutil"
+        "log"
+)
+
+func main() {
+
+        key, err := ioutil.ReadFile("./key.der")
+        if err != nil {
+                log.Fatal(err)
+        }
+        _, err = ssh.ParsePrivateKey(key)
+        if err != nil {
+                log.Fatal(err)
+        }
+}
+```
+
+```
+$ cat key.ber 
+-----BEGIN RSA PRIVATE KEY-----
+MIIEpwIBAAKCAQEA0YimCnlkfzE6q348way+D1RcsQ/6xOT2lgw6BWERuQt+cp1q
+cyEKLHx1AkDD48uPZLj4YeQWxufHG++tk5B8wCbe7ZAnH7pcA2zgtHhOhIATfiPd
+au/fL0zFaG8FmWGSBS40YBdl21eeO1r+0SyYk2lHycRY0roIPdfb2/xNkU68HEcT
+r6ZYiHeh8Xy+Q2d/wiz4tbXMgSBEX7AFdqwHdg9HiCZRTCMQk8aGeb+XK88hifww
+3ifqoZL7a98t1Eh9pg6lX1QyVUDr5GkWIVtHxaA8mFM60K/RLcA83oCXTZGVInIJ
+BIZsdi1N4eAeBxKSnJ4H0yersw3oVhGwjSf+QQIDAQABAoIBAEgEPHVrJbRlujGJ
+MN6sPaLNLxKYWGtl+q61wxdoNowwPCSuoBCz8Wg62oiMtAdORpmqzYvvtjhlH1Ul
+urX2Ojpc4dAq9Jd+GPQAbvb4RpxZ3NlFAGwpx77dFxh+2CDQnTx0lgHU6OhLpBHo
+g55nQoWf8NGTT6gV0pFW6LUicZKYKu/yf+Bj12bqHYamc6rGQHisQqUUykzu8izv
+fCKsCk2xj9l3GQ/fJ6y4GoQIRyoS+3JGy8hR29vie3I7POqDj9BJkFdVZHAilii1
+MDQfIK2+gG5W/Dokyda5vRpdRU8BbdE2woM7yAeMU8PmrIvDvAbYz/oaYo4QShbY
+Xs6KDvECggCBAOaJPZOJvinrSLoKtH6bp0iTzTdj4oRrIspiyibTogloN6y8Aohx
+g3Pe8rwVADwyno0om6eNGE+KCudH9BDaPN/nn+PlRkWLjaONjrTkhuBBHVyuVQv+
+J6xR/ybBwNV/tKvOSmyW3wa9pxJ0QaY/ek3zYN7kv6dOqea7WdNeiWr9AoIAgQDo
+rYkiGkuED1oFLkfXchXlBflXFe/5aHnA0RyjNOuLof0L8tPNUiMOJLJuZB/vJfGt
+0Alr/kUZfJYq7kF5rHkJP6Cbh5rMb8pT59h+hadgvtXK9WBE4XQ+aaz41aIQSeqh
+lagqVWuIu6seruJS+W2Dz4TAP3J0Sc8wczJFRsttlQKCAIBWv6vpGbryITRDtYWH
+4uCG4f8l6bMyKvJzf8sb4yUlLw9MM48scrKJZoqmlax5+n5JFc/Es8ZDH+nMb/n6
+YXTouEslQYA46TOKKNlbXmcWecontv4PvjqFkHFXzy7V5/E/eSfuRrNz4Oe+fPq7
+KUXHkV6RYThxJ5utVDCP5hIFrQKCAIBBuxRsb+U5b2TM5eAhuvb4dhGUSnw6hwsu
+L2TZrk+EaMSlpXm0HSoOCsvlZ5+l3aBCq+ydd31pz8pUYm5YwyKGPFVQ2qQecM5F
+mc+NHpDEQeT/qwYBL3e5Uf0tZpyb4WXJNBAHtY3lWK7kwh7ptdD8VZl4/fOFanx/
+gWuIKpG5aQKCAIAHvtFoE3CITh1iGdYGC8tF9Ys0FWq94dlVzgj03wFkWR7Vci0v
+wu7Hw5DPzj0bXTdUY5cmrbinwJDUQyImQ6P7ahTimGXu7Adn4kRMEV6EL+eFn3BD
+ukamSYDVk6kssetrI9tMW2KcDJWlm2sNORjO4nfyKQswI3pdsk305qzgKg==
+-----END RSA PRIVATE KEY-----
+```
+
+```
+$ cat key.der 
+-----BEGIN RSA PRIVATE KEY-----
+MIIEpQIBAAKCAQEAsLHMckQIxKLv6iDf5xT5UXoBU990g560/tF0otw+h3j2Xr6+
+xQTIruWGQlG0xhulaTMx13J/RePNfFmd8+R+ncP4/IX4LImaFIlJd8CUok3VGwWu
+AxbMXUEyPSGWLr3dLog/n7LfMLaOXgQ6Eye89BRSbpTWJ+Xx75i2uVI7cjVL1i7R
+CglW6QDV2kNsJg1c1sDeez62m6rohB8wouYoantx1mvKjQiV55Wh/2PA8q3WEPeL
+jez4t7BTQz97fqEFB3lVOruJ2KwWohHKMBUPbvm5zZcuDFu+e8BaedryuRyQB11P
+YdSlJEaQnoqBhnQD4h8YoYU5ckGIMi6w79HFnQIDAQABAoIBAQCi3nC+TtnqLuqI
+XF8miN27bYN1xT6H6C2byIQDbpIwm540/QupXVyCYk0cKmZASdFxo9/oYMDSMkYB
+vjVrT44qbC7AzdhRbVDaZyWSPbCD3sx1SQn6DPS5bNQbJy9gzF/peWt0EBPMuimG
+nczORU3Vijnldknkov8cRB8BubvT66YqaVaaXVKJYtD33VMgflB5kSswIoN7KQUQ
+y7JJ13klZuxW9R7UGY8hmf62WZVcGkX7NW3MRbgwpT6kQeY8fU8h9UqPhR098sfa
+i7QBDCyeM78YK1pHTrFUTCYNI+d2kVYitShd2HGWOB5cFZI2irclpCXhxqV5372O
+PgBBta1dAoGBANziRNCh26WkOFHKddAR9Yyet51yfvt583H2BlUUHCH6LhgKgfeI
+W8SnTAM6qCivjjI2Gr/I5/1ls6YerEM7nlwOdQ5HajaeEguZn3WZC+qIPZoW7Wlh
+bRo2oVuryceoaLxKGCcT9rsuRSR4DcEoLkdeyGVcyLciEv30E8KaOCT/AoGBAMzJ
+En1A0GcD+10M0qCTVsUajAUtsfbND4cGG5c1ZgFQ0+9sry222ub6P9AJEv73UvE3
+wLu+XBZZ/HEp2DaEtNSiKEq1za8KRiT2a8SczGA1GkGkPEMacOVF+Z7x9hPpiamX
+Fzt4vK3uFQhOshY85nOECngIfFF95eX+rQ5UsYljAoGAMrULAS43I1aIy1YEJ8kH
+qsmA83cmaYq8dWv6ViuwragmTsSSw4WdM48IZzFfC0AKD8LV7zMq9sQTMs6V0zVr
+jEyRWL7SRkmRcPJKZg/FaYjvQ2GCDRAdoMfr0QSl5Nzndlo4Izh1CtF7c/zPg4k6
+3o2GyaY8ObZrz7rpkmIfA3cCgYEAn3lGKLw8jryPFxtROzMCM2RE/hNjr2ppWSDs
+g4hV81hacu0UTmlDdvQSlZM7c8pukOJ1+L55P/67k/SeJ3aYy62r6uJBVrqNfWNY
+8TeaAKHZ3JxlQWxp1mHzzk9m7oLDbYn30ZxocpohTuLZ1G+AlxyQeoFBLsT4L29w
+nORfjTkCgYEAwps4xwFRdAoEZccDYAogluRsjzM9WFqCVdypN7uf3nHOwCfPkwA3
+YQVOJEReisN9Br4TC/o/apdbl1hisfta/fWE9XTbqRUAKTmJjblqFW1BkkF7OALA
+v1Y1aDnu0JPcQ+tP7V/WK6a8/3EDtDsoi4ocSMxB1pmyQMcrFp324Vc=
+-----END RSA PRIVATE KEY-----
+```
+
+- `key.ber` was created using `paramiko` within nova (and then renamed to `key.ber` for this example): 
+
+```
+nova keypair-add foo > foo.pem
+```
+
+- `key.der` was created using `ssh-keygen` within nova (and then renamed to `key.der` for this example): 
+
+```
+nova keypair-add foo-no-paramiko > foo-no-paramiko.pem
+```
+
+

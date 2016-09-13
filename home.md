@@ -13,6 +13,7 @@
 
 * Week of September 12, 2016
  * Red Hat Bug #1373554 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/1373554)
+   - [ASN.1 DER vs BER](asn1)
 
 * Week of September 6, 2016
   * Installed Fedora 24 on new work machine

@@ -1,4 +1,9 @@
+Context:
+  - ssh-keygen-to-Paramiko change breaks third-party tools 
+  - https://bugs.launchpad.net/nova/+bug/1483132
+
 Steps to reproduce, based on: 
+  - x/crypto/ssh: ParsePrivateKey fails to parse BER encoded key
   - https://github.com/golang/go/issues/14145
 
 ```

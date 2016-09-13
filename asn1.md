@@ -174,3 +174,12 @@ $ nova show instance-foo
 +--------------------------------------+----------------------------------------------------------------+
 ```
 
+```
+$ ssh -i foo.pem cirros@10.0.0.2 
+The authenticity of host '10.0.0.2 (10.0.0.2)' can't be established.
+RSA key fingerprint is SHA256:8UKG8DkRsH8ZuagxBNgYfDExNAYfAFDE+1KCE2ez924.
+Are you sure you want to continue connecting (yes/no)? yes
+Warning: Permanently added '10.0.0.2' (RSA) to the list of known hosts.
+cirros@10.0.0.2's password: 
+$ 
+```

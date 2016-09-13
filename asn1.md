@@ -91,7 +91,7 @@ v1Y1aDnu0JPcQ+tP7V/WK6a8/3EDtDsoi4ocSMxB1pmyQMcrFp324Vc=
 -----END RSA PRIVATE KEY-----
 ```
 
-- `key.ber` was created using `paramiko` within nova (and then renamed to `key.ber` for this example): 
+- `key.ber` was created using `paramiko<2.0` within nova (and then renamed to `key.ber` for this example): 
 
 ```
 nova keypair-add foo > foo.pem

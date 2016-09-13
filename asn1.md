@@ -174,7 +174,7 @@ $ nova show instance-foo
 +--------------------------------------+----------------------------------------------------------------+
 ```
 
-- Can I ssh using the `BER` key? **YES**
+- Can I `ssh` using the `BER` key? **YES**
 ```
 $ ssh -i foo.pem cirros@10.0.0.2 
 The authenticity of host '10.0.0.2 (10.0.0.2)' can't be established.

@@ -127,6 +127,7 @@ $ nova keypair-list
 +-----------------+------+-------------------------------------------------+
 ```
 
+- Create an instance with the `BER` key (built using an old `paramiko` version)
 ```
 $ nova show instance-foo
 +--------------------------------------+----------------------------------------------------------------+
@@ -187,6 +188,8 @@ $
 $ exit
 Connection to 10.0.0.2 closed.
 ```
+
+- Create an instance with the `DER` key (built using `ssh-keygen`)
 ```
 $ nova show instance-foo-no-paramiko
 +--------------------------------------+----------------------------------------------------------------+
@@ -245,8 +248,5 @@ Warning: Permanently added '10.0.0.3' (RSA) to the list of known hosts.
 $ exit
 Connection to 10.0.0.3 closed.
 ```
-
-
-
 
 

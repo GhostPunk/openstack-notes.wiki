@@ -176,6 +176,7 @@ $ nova show instance-foo
 
 - Can I `ssh` using the `BER` key? **YES**
 ```
+$ chmod 600 foo.pem
 $ ssh -i foo.pem cirros@10.0.0.2 
 The authenticity of host '10.0.0.2 (10.0.0.2)' can't be established.
 RSA key fingerprint is SHA256:8UKG8DkRsH8ZuagxBNgYfDExNAYfAFDE+1KCE2ez924.
@@ -186,5 +187,66 @@ $
 $ exit
 Connection to 10.0.0.2 closed.
 ```
+```
+$ nova show instance-foo-no-paramiko
++--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                           |
+| OS-EXT-AZ:availability_zone          | nova                                                           |
+| OS-EXT-SRV-ATTR:host                 | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:hostname             | instance-foo-no-paramiko                                       |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | localhost.localdomain                                          |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000002                                              |
+| OS-EXT-SRV-ATTR:kernel_id            | 08c625c9-e0d8-4197-bf13-e8ec3cbed615                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 5e6b021a-2e7d-4193-a0c8-1c6fa298510d                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-tgi1eagr                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                       |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 1                                                              |
+| OS-EXT-STS:task_state                | -                                                              |
+| OS-EXT-STS:vm_state                  | active                                                         |
+| OS-SRV-USG:launched_at               | 2016-04-16T05:39:30.000000                                     |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| config_drive                         | True                                                           |
+| created                              | 2016-04-16T05:39:19Z                                           |
+| description                          | instance-foo-no-paramiko                                       |
+| flavor                               | m1.nano (42)                                                   |
+| hostId                               | 11f262edbfd66aeac438df805e1c53edfb32d0dc451c05eb767c9dbd       |
+| host_status                          | UP                                                             |
+| id                                   | eb829460-0267-40be-9cbf-f3318deee215                           |
+| image                                | cirros-0.3.4-x86_64-uec (ec3cbb5e-0ce8-4faa-96bd-cfa385122d9a) |
+| key_name                             | foo-no-paramiko                                                |
+| locked                               | False                                                          |
+| metadata                             | {}                                                             |
+| name                                 | instance-foo-no-paramiko                                       |
+| os-extended-volumes:volumes_attached | []                                                             |
+| private network                      | 10.0.0.3                                                       |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | ACTIVE                                                         |
+| tenant_id                            | 162df2e9319041029c8886f07911e9c7                               |
+| updated                              | 2016-04-16T05:39:31Z                                           |
+| user_id                              | d83e39dacfc549449c58987c3c99d379                               |
++--------------------------------------+----------------------------------------------------------------+
+```
+
+- Can I `ssh` using the `DER` key? **YES**
+```
+$ chmod 600 foo-no-paramiko.pem 
+$ ssh -i foo-no-paramiko.pem cirros@10.0.0.3 
+The authenticity of host '10.0.0.3 (10.0.0.3)' can't be established.
+RSA key fingerprint is SHA256:x+glVwieys3NaCsExzvHJK38KeKLgc/laCKZnCW9IBY.
+Are you sure you want to continue connecting (yes/no)? yes
+Warning: Permanently added '10.0.0.3' (RSA) to the list of known hosts.
+$ exit
+Connection to 10.0.0.3 closed.
+```
+
+
+
 
 

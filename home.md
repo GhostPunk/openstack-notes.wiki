@@ -16,7 +16,7 @@
    - [ASN.1 DER vs BER notes](asn1)
    - Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83814) - OSP9
    - Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83813) - OSP8
-- Bug #1613199 - [nova should accept pre-pended comments in public keys](https://bugs.launchpad.net/nova/+bug/1613199)
+ - Bug #1613199 - [nova should accept pre-pended comments in public keys](https://bugs.launchpad.net/nova/+bug/1613199)
 
 * Week of September 6, 2016
   * Installed Fedora 24 on new work machine

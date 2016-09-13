@@ -91,13 +91,13 @@ v1Y1aDnu0JPcQ+tP7V/WK6a8/3EDtDsoi4ocSMxB1pmyQMcrFp324Vc=
 -----END RSA PRIVATE KEY-----
 ```
 
-- `key.ber` was created using `paramiko<2.0` within nova (and then renamed to `key.ber` for this example): 
+- `key.ber` was created using `paramiko<2.0` within nova (and then renamed from `foo.pem` to `key.ber` for this example): 
 
 ```
 nova keypair-add foo > foo.pem
 ```
 
-- `key.der` was created using `ssh-keygen` within nova (and then renamed to `key.der` for this example): 
+- `key.der` was created using `ssh-keygen` within nova (and then renamed from `foo-no-paramiko.pem` to `key.der` for this example): 
 
 ```
 nova keypair-add foo-no-paramiko > foo-no-paramiko.pem

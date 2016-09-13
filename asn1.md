@@ -98,4 +98,18 @@ nova keypair-add foo > foo.pem
 nova keypair-add foo-no-paramiko > foo-no-paramiko.pem
 ```
 
+- When `fail.go` points to `key.der`, I don't get any errors:
+
+```
+$ go run fail.go
+```
+
+- When `fail.go` points to `key.ber`, I get the following error:
+
+```
+$ go run fail.go 
+2016/09/12 22:02:08 asn1: structure error: superfluous leading zeros in length
+exit status 1
+```
+
 

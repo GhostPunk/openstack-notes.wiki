@@ -14,9 +14,10 @@
 * Week of September 12, 2016
  * Red Hat Bug #1373554 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/1373554)
    - [ASN.1 DER vs BER notes](asn1)
-   - Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83814) - OSP9
    - Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83813) - OSP8
- - Bug #1613199 - [nova should accept pre-pended comments in public keys](https://bugs.launchpad.net/nova/+bug/1613199)
+ * Red Hat Bug #1376493 - [Remove paramiko dependency](https://bugzilla.redhat.com/show_bug.cgi?id=1376493)
+   - Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83814) - OSP9 
+ *  Bug #1613199 - [nova should accept pre-pended comments in public keys](https://bugs.launchpad.net/nova/+bug/1613199)
 
 * Week of September 6, 2016
   * Installed Fedora 24 on new work machine

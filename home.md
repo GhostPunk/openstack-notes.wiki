@@ -12,6 +12,7 @@
   * Red Hat Bug #1373613 - [Backport Nova "AIO mode for disk devices" patches to Liberty (RHOS-8) from Mitaka (RHOS-9) ](https://bugzilla.redhat.com/show_bug.cgi?id=1373613)
 
 * Week of September 12, 2016
+ * Shadowing upstream release candidate issues 
  * Red Hat Bug #1373554 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/1373554)
     - [ASN.1 DER vs BER notes](asn1)
     - Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83813) - OSP8

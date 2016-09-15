@@ -21,6 +21,7 @@
  *  Bug #1613199 - [nova should accept pre-pended comments in public keys](https://bugs.launchpad.net/nova/+bug/1613199)
    - Note that the prepended comment doesn't change the fingerprint - [ssh public key comments notes](key comments) 
   * Red Hat Bug # 1375048 - [Volume's info gets inconsistent between nova and cinder, when two instances are booted from the same volume simultaneously](https://bugzilla.redhat.com/show_bug.cgi?id=1375048)
+    - [Detach and terminate conn if Cinder attach fails](https://review.openstack.org/#/c/186742/)
 
 * Week of September 6, 2016
   * Installed Fedora 24 on new work machine

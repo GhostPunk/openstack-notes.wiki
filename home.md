@@ -27,8 +27,10 @@
   * Red Hat Bug #1373613 - [Backport Nova "AIO mode for disk devices" patches to Liberty (RHOS-8) from Mitaka (RHOS-9) ](https://bugzilla.redhat.com/show_bug.cgi?id=1373613)
     - [libvirt: use native AIO mode for image backends](https://review.openstack.org/#/c/247396/)
       - landed upstream master circa January 2016 (Mitaka)
+      - Downstream Patch: [libvirt: use native AIO mode for image backends](https://code.engineering.redhat.com/gerrit/84856)
     - [libvirt: use native AIO mode for cinder volumes](https://review.openstack.org/#/c/251829/)
       - landed upstream master circa January 2016 (Mitaka)
+      - Downstream Patch: [libvirt: use native AIO mode for cinder volumes](https://code.engineering.redhat.com/gerrit/84857)
 
 * Week of September 6, 2016
   * Installed Fedora 24 on new work machine
@@ -44,8 +46,8 @@
     - [Bump paramiko to version 2.0](https://review.openstack.org/#/c/314595/)
     - OUTCOME: Downstream backport patches up for review.
   * Patch: [Remove paramiko dependency](https://review.openstack.org/#/c/367395/)
-  * Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83814) - OSP9
-  * Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83813) - OSP8
+  * Downstream Patch: [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83814) - OSP9
+  * Downstream Patch: [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83813) - OSP8
   * Triage: Red Hat Bug #1373613 - [Backport Nova "AIO mode for disk devices" patches to Liberty (RHOS-8) from Mitaka (RHOS-9) ](https://bugzilla.redhat.com/show_bug.cgi?id=1373613)
     - [libvirt: use native AIO mode for image backends](https://review.openstack.org/#/c/247396/)
     - [libvirt: use native AIO mode for cinder volumes](https://review.openstack.org/#/c/251829/)

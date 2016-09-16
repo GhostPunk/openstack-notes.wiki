@@ -24,6 +24,8 @@
     - [Detach and terminate conn if Cinder attach fails](https://review.openstack.org/#/c/186742/)
     - [Add checks for preventing unexpected detaching volume](https://review.openstack.org/#/c/354617/)
   * Red Hat Bug #1373613 - [Backport Nova "AIO mode for disk devices" patches to Liberty (RHOS-8) from Mitaka (RHOS-9) ](https://bugzilla.redhat.com/show_bug.cgi?id=1373613)
+    - [libvirt: use native AIO mode for image backends](https://review.openstack.org/#/c/247396/)
+    - [libvirt: use native AIO mode for cinder volumes](https://review.openstack.org/#/c/251829/)
 
 * Week of September 6, 2016
   * Installed Fedora 24 on new work machine

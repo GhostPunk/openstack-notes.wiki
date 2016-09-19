@@ -15,6 +15,7 @@
 
 * Week of September 19, 2016
   * Red Hat Bug #1373613 - [Backport Nova "AIO mode for disk devices" patches to Liberty (RHOS-8) from Mitaka (RHOS-9) ](https://bugzilla.redhat.com/show_bug.cgi?id=1373613)
+  * Have the mac os x in the unit tests gone away? Checking...
 
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 

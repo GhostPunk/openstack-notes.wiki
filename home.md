@@ -16,7 +16,7 @@
   * Red Hat Bug #1373613 - [Backport Nova "AIO mode for disk devices" patches to Liberty (RHOS-8) from Mitaka (RHOS-9) ](https://bugzilla.redhat.com/show_bug.cgi?id=1373613)
   * Have the mac os x [failures in the unit tests](http://paste.openstack.org/show/581181/) gone away? Checking... [nope](http://paste.openstack.org/show/581190/)
   * Watched: [Retrospective in 5 Minutes by Elise Gafford](https://mojo.redhat.com/docs/DOC-1089655)
-  * Review: [stub out instances_path in unit tests](https://review.openstack.org/#/c/372623/)
+  * Reviewed: [stub out instances_path in unit tests](https://review.openstack.org/#/c/372623/)
 
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 

@@ -13,6 +13,9 @@
   * Watch Elise Gafford's 'retros in 5mins' video
   * Experiment with the hours worked field in downstream bugzilla
 
+* Week of September 19, 2016
+  * Red Hat Bug #1373613 - [Backport Nova "AIO mode for disk devices" patches to Liberty (RHOS-8) from Mitaka (RHOS-9) ](https://bugzilla.redhat.com/show_bug.cgi?id=1373613)
+
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 
  * Red Hat Bug #1373554 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/1373554)

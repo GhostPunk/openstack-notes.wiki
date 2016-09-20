@@ -1,6 +1,6 @@
 ### Before:
 
-- When `preallocate_images` isn't set the `[DEFAULT]` section of `nova.conf`, `io="native"` should not appear in `libvirt.xml`
+- When `preallocate_images` isn't set in the `[DEFAULT]` section of `nova.conf`, `io="native"` should not appear in `libvirt.xml`
 
 ```
 $ grep preallocate /etc/nova/nova.conf

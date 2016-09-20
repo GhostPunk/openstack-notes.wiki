@@ -1,6 +1,6 @@
 ### Before:
 
-- When `preallocate_images` isn't set the `[DEFAULT]` section of the `nova.conf`, `io="native"` should not appear in `libvirt.xml`
+- When `preallocate_images` isn't set the `[DEFAULT]` section of `nova.conf`, `io="native"` should not appear in `libvirt.xml`
 
 ```
 $ grep preallocate /etc/nova/nova.conf
@@ -25,6 +25,8 @@ $ grep native /opt/stack/data/nova/instances/2e87588d-a1eb-4659-b15b-84484f9ff15
 
 ### After:
 
+- When `preallocate_images` is set to 'space' the `[DEFAULT]` section of `nova.conf`, `io="native"` should appear in `libvirt.xml` for certain image backends
+
 ```
 $ grep preallocate /etc/nova/nova.conf 
 preallocate_images = space
@@ -47,7 +49,7 @@ $ grep native /opt/stack/data/nova/instances/1a3c4a79-7094-49c1-b30f-e3e57b55b8b
     </disk>
 ```
 
-### Verbose
+### File dumps:
 
 - Full `libvirt.xml` (before)
 ```

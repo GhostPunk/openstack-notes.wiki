@@ -9,7 +9,47 @@ $ grep preallocate /etc/nova/nova.conf
 $ grep native /opt/stack/data/nova/instances/2e87588d-a1eb-4659-b15b-84484f9ff15e/libvirt.xml 
 (no matches)
 ```
-- Full `libvirt.xml`
+
+```
+    <disk type="file" device="disk">
+      <driver name="qemu" type="qcow2" cache="none"/>
+      <source file="/opt/stack/data/nova/instances/2e87588d-a1eb-4659-b15b-84484f9ff15e/disk"/>
+      <target bus="virtio" dev="vda"/>
+    </disk>
+    <disk type="file" device="cdrom">
+      <driver name="qemu" type="raw" cache="none"/>
+      <source file="/opt/stack/data/nova/instances/2e87588d-a1eb-4659-b15b-84484f9ff15e/disk.config"/>
+      <target bus="ide" dev="hdd"/>
+    </disk>
+```
+
+### After:
+
+```
+$ grep preallocate /etc/nova/nova.conf 
+preallocate_images = space
+
+$ grep native /opt/stack/data/nova/instances/1a3c4a79-7094-49c1-b30f-e3e57b55b8b6/libvirt.xml
+      <driver name="qemu" type="qcow2" cache="none" io="native"/>
+      <driver name="qemu" type="raw" cache="none" io="native"/>
+```
+
+```
+    <disk type="file" device="disk">
+      <driver name="qemu" type="qcow2" cache="none" io="native"/>
+      <source file="/opt/stack/data/nova/instances/1a3c4a79-7094-49c1-b30f-e3e57b55b8b6/disk"/>
+      <target bus="virtio" dev="vda"/>
+    </disk>
+    <disk type="file" device="cdrom">
+      <driver name="qemu" type="raw" cache="none" io="native"/>
+      <source file="/opt/stack/data/nova/instances/1a3c4a79-7094-49c1-b30f-e3e57b55b8b6/disk.config"/>
+      <target bus="ide" dev="hdd"/>
+    </disk>
+```
+
+### Verbose
+
+- Full `libvirt.xml` (before)
 ```
 $ cat /opt/stack/data/nova/instances/2e87588d-a1eb-4659-b15b-84484f9ff15e/libvirt.xml
 <domain type="qemu">
@@ -97,7 +137,7 @@ $ cat /opt/stack/data/nova/instances/2e87588d-a1eb-4659-b15b-84484f9ff15e/libvir
 </domain>
 ```
 
-- Full `nova.conf`
+- Full `nova.conf` (before)
 
 ```
 $ cat /etc/nova/nova.conf 
@@ -204,31 +244,7 @@ virt_type = qemu
 fixed_key = bddef4338a9d7f604c71431fe38dbc6c4d994c71beb359294224c64532281e30
 ```
 
-### After:
-
-```
-$ grep preallocate /etc/nova/nova.conf 
-preallocate_images = space
-
-$ grep native /opt/stack/data/nova/instances/1a3c4a79-7094-49c1-b30f-e3e57b55b8b6/libvirt.xml
-      <driver name="qemu" type="qcow2" cache="none" io="native"/>
-      <driver name="qemu" type="raw" cache="none" io="native"/>
-```
-
-```
-    <disk type="file" device="disk">
-      <driver name="qemu" type="qcow2" cache="none" io="native"/>
-      <source file="/opt/stack/data/nova/instances/1a3c4a79-7094-49c1-b30f-e3e57b55b8b6/disk"/>
-      <target bus="virtio" dev="vda"/>
-    </disk>
-    <disk type="file" device="cdrom">
-      <driver name="qemu" type="raw" cache="none" io="native"/>
-      <source file="/opt/stack/data/nova/instances/1a3c4a79-7094-49c1-b30f-e3e57b55b8b6/disk.config"/>
-      <target bus="ide" dev="hdd"/>
-    </disk>
-```
-
-- Full `libvirt.xml`
+- Full `libvirt.xml` (after)
 
 ```
 $ cat /opt/stack/data/nova/instances/1a3c4a79-7094-49c1-b30f-e3e57b55b8b6/libvirt.xml 
@@ -317,7 +333,7 @@ $ cat /opt/stack/data/nova/instances/1a3c4a79-7094-49c1-b30f-e3e57b55b8b6/libvir
 </domain>
 ```
 
-- Full `nova.conf`
+- Full `nova.conf` (after)
 
 ```
 $ cat /etc/nova/nova.conf 

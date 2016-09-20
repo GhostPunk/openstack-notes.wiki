@@ -11,7 +11,7 @@ preallocate_images = space
       <driver name="qemu" type="raw" cache="none" io="native"/>
 ```
 
-- Full libvirt.xml
+- Full `libvirt.xml`
 
 ```
 $ cat /opt/stack/data/nova/instances/1a3c4a79-7094-49c1-b30f-e3e57b55b8b6/libvirt.xml 
@@ -98,4 +98,112 @@ $ cat /opt/stack/data/nova/instances/1a3c4a79-7094-49c1-b30f-e3e57b55b8b6/libvir
     </memballoon>
   </devices>
 </domain>
+```
+
+- Full `nova.conf`
+
+```
+$ cat /etc/nova/nova.conf 
+
+[DEFAULT]
+flat_interface = ens3
+flat_network_bridge = br100
+vlan_interface = ens3
+public_interface = br100
+network_manager = nova.network.manager.FlatDHCPManager
+firewall_driver = nova.virt.libvirt.firewall.IptablesFirewallDriver
+compute_driver = libvirt.LibvirtDriver
+default_ephemeral_format = ext4
+dhcpbridge_flagfile = /etc/nova/nova-dhcpbridge.conf
+graceful_shutdown_timeout = 5
+metadata_workers = 2
+osapi_compute_workers = 2
+rpc_backend = rabbit
+logging_exception_prefix = %(color)s%(asctime)s.%(msecs)03d TRACE %(name)s %(instance)s
+logging_debug_format_suffix = from (pid=%(process)d) %(funcName)s %(pathname)s:%(lineno)d
+logging_default_format_string = %(asctime)s.%(msecs)03d %(color)s%(levelname)s %(name)s [-%(color)s] %(instance)s%(color)s%(message)s
+logging_context_format_string = %(asctime)s.%(msecs)03d %(color)s%(levelname)s %(name)s [%(request_id)s %(user_name)s %(project_name)s%(color)s] %(instance)s%(color)s%(message)s
+force_config_drive = True
+instances_path = /opt/stack/data/nova/instances
+state_path = /opt/stack/data/nova
+enabled_apis = osapi_compute,metadata
+bindir = /usr/bin
+s3_listen = 0.0.0.0
+metadata_listen = 0.0.0.0
+osapi_compute_listen = 0.0.0.0
+instance_name_template = instance-%08x
+my_ip = 192.168.122.82
+s3_port = 3333
+s3_host = 192.168.122.82
+default_floating_pool = public
+force_dhcp_release = True
+scheduler_default_filters = RetryFilter,AvailabilityZoneFilter,RamFilter,DiskFilter,ComputeFilter,ComputeCapabilitiesFilter,ImagePropertiesFilter,ServerGroupAntiAffinityFilter,ServerGroupAffinityFilter,SameHostFilter,DifferentHostFilter
+scheduler_driver = filter_scheduler
+rootwrap_config = /etc/nova/rootwrap.conf
+api_paste_config = /etc/nova/api-paste.ini
+allow_resize_to_same_host = True
+debug = True
+preallocate_images = space
+
+[database]
+connection = mysql+pymysql://root:123456@127.0.0.1/nova?charset=utf8
+
+[api_database]
+connection = mysql+pymysql://root:123456@127.0.0.1/nova_api?charset=utf8
+
+[privsep_osbrick]
+helper_command = sudo nova-rootwrap $rootwrap_config privsep-helper --config-file /etc/nova/nova.conf
+
+[keystone_authtoken]
+memcached_servers = 192.168.122.82:11211
+signing_dir = /var/cache/nova
+cafile = /opt/stack/data/ca-bundle.pem
+auth_uri = http://192.168.122.82:5000
+project_domain_id = default
+project_name = service
+user_domain_id = default
+password = 123456
+username = nova
+auth_url = http://192.168.122.82:35357
+auth_type = password
+
+[oslo_concurrency]
+lock_path = /opt/stack/data/nova
+
+[vnc]
+xvpvncproxy_host = 0.0.0.0
+novncproxy_host = 0.0.0.0
+vncserver_proxyclient_address = 127.0.0.1
+vncserver_listen = 127.0.0.1
+enabled = true
+xvpvncproxy_base_url = http://192.168.122.82:6081/console
+novncproxy_base_url = http://192.168.122.82:6080/vnc_auto.html
+
+[spice]
+enabled = false
+html5proxy_base_url = http://192.168.122.82:6082/spice_auto.html
+
+[oslo_messaging_rabbit]
+rabbit_userid = stackrabbit
+rabbit_password = 123456
+rabbit_hosts = 192.168.122.82
+
+[glance]
+api_servers = http://192.168.122.82:9292
+
+[conductor]
+workers = 2
+
+[cinder]
+os_region_name = RegionOne
+
+[libvirt]
+inject_partition = -2
+live_migration_uri = qemu+ssh://diana@%s/system
+use_usb_tablet = False
+cpu_mode = none
+virt_type = qemu
+
+[keymgr]
+fixed_key = bddef4338a9d7f604c71431fe38dbc6c4d994c71beb359294224c64532281e30
 ```

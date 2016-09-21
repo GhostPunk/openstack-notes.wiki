@@ -24,8 +24,8 @@
   * Setting up devstack snapshots for testing on my new machine:
     - Newton & Fedora 24 
     - Mitaka & Fedora 23 
-    - Liberty & Fedora 22 
-    - Kilo & Fedora 21
+    - Liberty & [Fedora 22](https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/22/Workstation/x86_64/iso/)
+    - Kilo & [Fedora 21](https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/21/Workstation/x86_64/iso/)
 
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 

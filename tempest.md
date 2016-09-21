@@ -7,7 +7,7 @@
  - https://dague.net//presentations/tempest-101/#/
  - https://docs.google.com/presentation/d/1M3XhAco_0u7NZQn3Gz53z9VOHHrkQBzEs5gt43ZvhOc/edit?usp=sharing
 
-* On a VM with DevStack:
+* On a VM with DevStack (already stacked):
 
 ```
 This is your host IP address: 192.168.122.82
@@ -16,12 +16,18 @@ Horizon is now available at http://192.168.122.82/dashboard
 Keystone is serving at http://192.168.122.82:5000/
 The default users are: admin and demo
 The password: 123456
+```
 
+* Grab the tempest repo & initialize it:
+
+```
 $ git clone http://git.openstack.org/openstack/tempest
 $ sudo pip install --upgrade tempest/
 $ tempest init cloud-01
 $ cd cloud-01/
 ```
+
+* Here's what the conf looks like initially:
 
 ```
 $ cat etc/tempest.conf
@@ -32,6 +38,8 @@ log_file = tempest.log
 [oslo_concurrency]
 lock_path = /home/diana/cloud-01/tempest_lock
 ```
+
+* Overwrite that config with the tempest config DevStack kindly creates for you:
 
 ```
 $ cp etc/tempest.conf etc/tempest.conf.bak
@@ -150,6 +158,8 @@ key = True
 [object-storage-feature-enabled]
 discoverable_apis = all
 ```
+
+* Now make sure you can run the tempest tests before adding your own. I had 3 failing tests locally, not sure why, but at least I can pretty safely ignore them (since they pre-date any changes I'm about to make).
 
 ```
 $ ostestr --regex '(?!.*\[.*\bslow\b.*\])(^tempest\.(api|scenario))'

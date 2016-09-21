@@ -19,6 +19,11 @@
   * Have the mac os x [failures in the unit tests](http://paste.openstack.org/show/581181/) gone away? Checking... [nope](http://paste.openstack.org/show/581190/)
   * Watched: [Retrospective in 5 Minutes by Elise Gafford](https://mojo.redhat.com/docs/DOC-1089655)
   * Reviewed: [stub out instances_path in unit tests](https://review.openstack.org/#/c/372623/)
+  * Setting up devstack snapshots for testing on my new machine:
+    - Newton & Fedora 24 
+    - Mitaka & Fedora 23 
+    - Liberty & Fedora 22 
+    - Kilo & Fedora 21
 
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 

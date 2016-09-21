@@ -442,3 +442,24 @@ virt_type = qemu
 [keymgr]
 fixed_key = bddef4338a9d7f604c71431fe38dbc6c4d994c71beb359294224c64532281e30
 ```
+
+### Notes from Kashyap
+
+```
+If you'd like to test manually, you'd need to have an NFS as a Cinder backend environment. 
+To do that, FWIW, I normally use this DevStack configuration that automatically creates an NFS server, and points the Cinder volumes to be on that NFS server:
+https://kashyapc.fedorapeople.org/virt/openstack/NFS-as-Cinder-backend-local.conf
+Then, you can simply create a Cinder volume, attach it to a Nova instance, then you could check the guest XML for it should have io="native" attribute as part of the 'driver' element.
+Not sure if there's some automated setup for RHEL that creates you NFS as a Cinder backend.
+```
+
+```
+If you like to test this:
+(1) Setup 'preallocate_images = space' in nova.conf (this means: " storage is fully allocated at instance start")
+(2) Boot a Nova instance, with either 'raw' or 'qcow2' disk image formats
+(3) Verify that the instance guest XML (`sudo virsh dumpxml $Instance-UUID`) has io="native".  It would be something like the below for a pre-allocated raw image:
+[...]
+<disk type='file' device='disk'>
+   <driver name='qemu' type='raw' io='native'/>
+[...]
+```

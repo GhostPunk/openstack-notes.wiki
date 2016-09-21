@@ -7,7 +7,7 @@
  - https://dague.net//presentations/tempest-101/#/
  - https://docs.google.com/presentation/d/1M3XhAco_0u7NZQn3Gz53z9VOHHrkQBzEs5gt43ZvhOc/edit?usp=sharing
 
-* On a VM with DevStack (already stacked):
+* On a VM with devstack (already stacked):
 
 ```
 This is your host IP address: 192.168.122.82
@@ -39,7 +39,7 @@ log_file = tempest.log
 lock_path = /home/diana/cloud-01/tempest_lock
 ```
 
-* Overwrite that config with the tempest config DevStack kindly creates for you:
+* Overwrite that config with the tempest config devstack kindly creates for you:
 
 ```
 $ cp etc/tempest.conf etc/tempest.conf.bak

@@ -192,6 +192,7 @@ tempest.api.compute.certificates.test_certificates.CertificatesV2TestJSON.test_g
   * https://github.com/openstack/tempest/blob/534a8dc60dfef116156b8f9ee60071a9bf4e4f90/tempest/scenario/test_volume_boot_pattern.py#L112
   * https://github.com/openstack/tempest/blob/4982cde29f2ea5c8a87f2c958a3d800c63ef89bc/tempest/scenario/test_server_advanced_ops.py#L54
 
+* You can also run one tempest test at a time:
 
 ```
 $ time testr run tempest.scenario.test_volume_boot_pattern

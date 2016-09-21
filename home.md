@@ -13,6 +13,7 @@
   * Experiment with the hours worked field in downstream bugzilla
 
 * Week of September 19, 2016
+  * Sick, slow week.
   * Red Hat Bug #1373613 - [Backport Nova "AIO mode for disk devices" patches to Liberty (RHOS-8) from Mitaka (RHOS-9) ](https://bugzilla.redhat.com/show_bug.cgi?id=1373613)
     - [aio notes](aio)
   * Have the mac os x [failures in the unit tests](http://paste.openstack.org/show/581181/) gone away? Checking... [nope](http://paste.openstack.org/show/581190/)

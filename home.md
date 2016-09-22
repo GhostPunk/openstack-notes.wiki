@@ -7,7 +7,6 @@
 
 * TODO:
   * Add a nova unit test that asserts that SSH key ASN.1 encoding is DER (not BER)
-  * Red Hat Bug #1373473 - [Migration for instance <uuid> refers to another host's instance!](https://bugzilla.redhat.com/1373473)
   * Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
   * Experiment with the hours worked field in downstream bugzilla
 
@@ -27,6 +26,7 @@
     - Liberty & [Fedora 22](https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/22/Workstation/x86_64/iso/)
     - Kilo & [Fedora 21](https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/21/Workstation/x86_64/iso/)
   * Patch - [Fix database poison warnings, part 14](https://review.openstack.org/#/c/347531)
+  * Red Hat Bug #1373473 - [Migration for instance <uuid> refers to another host's instance!](https://bugzilla.redhat.com/1373473)
 
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 

@@ -10,7 +10,7 @@
   * Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
   * Red Hat Bug #1373473 - [Migration for instance <uuid> refers to another host's instance!](https://bugzilla.redhat.com/1373473)
   * Experiment with the hours worked field in downstream bugzilla
-
+  
 * Week of September 19, 2016
   * Sick, slow week.
   * Red Hat Bug #1373613 - [Backport Nova "AIO mode for disk devices" patches to Liberty (RHOS-8) from Mitaka (RHOS-9) ](https://bugzilla.redhat.com/show_bug.cgi?id=1373613)
@@ -32,6 +32,8 @@
   * What should I start reviewing upstream? Perhaps:
     - https://review.openstack.org/#/q/status:open+project:openstack/nova+branch:master+topic:bp/remove-mox-ocata
     - https://review.openstack.org/#/q/status:open+project:openstack/nova+branch:master+topic:bp/goal-python35
+  * http://blog.heisenbug.com/2015/06/configure-simple-galera-cluster-on.html
+    - VIP failover
 
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 

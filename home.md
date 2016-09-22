@@ -36,6 +36,7 @@
     - http://blog.heisenbug.com/2015/06/configure-simple-galera-cluster-on.html
     - http://docs.openstack.org/ha-guide/controller-ha-haproxy.html
     - https://www.sebastien-han.fr/blog/2012/04/15/active-passive-failover-cluster-on-a-mysql-galera-cluster-with-haproxy-lsb-agent/
+    - [Stale connections when VIP is moved](https://bugzilla.redhat.com/show_bug.cgi?id=1149607)
 
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 

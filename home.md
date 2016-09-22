@@ -22,6 +22,7 @@
   * Reviewed: [Use cursive for signature verification](https://review.openstack.org/#/c/351232/)
   * Setting up devstack snapshots for testing on my new machine:
     - Newton & [Fedora 24](https://dl.fedoraproject.org/pub/fedora/linux/releases/24/Workstation/x86_64/iso/)
+      - master really since there is no stable/newton for devstack yet
     - Mitaka & [Fedora 23](https://dl.fedoraproject.org/pub/fedora/linux/releases/23/Workstation/x86_64/iso/)
     - Liberty & [Fedora 22](https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/22/Workstation/x86_64/iso/)
     - Kilo & [Fedora 21](https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/21/Workstation/x86_64/iso/)

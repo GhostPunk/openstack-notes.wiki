@@ -35,6 +35,7 @@
   * Red Hat Bug #1378008 - [Moving haproxy galera proxy VIP result in nova controller service to be down until sql timeout reached](https://bugzilla.redhat.com/show_bug.cgi?id=1378008)
     - http://blog.heisenbug.com/2015/06/configure-simple-galera-cluster-on.html
     - http://qiita.com/MahoTakara/items/fd48618c9e2905591755
+    - https://www.sebastien-han.fr/blog/2012/04/15/active-passive-failover-cluster-on-a-mysql-galera-cluster-with-haproxy-lsb-agent/
     - VIP failover? Firewall error?
 
 * Week of September 12, 2016

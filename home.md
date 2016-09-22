@@ -26,6 +26,7 @@
     - Mitaka & [Fedora 23](https://dl.fedoraproject.org/pub/fedora/linux/releases/23/Workstation/x86_64/iso/)
     - Liberty & [Fedora 22](https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/22/Workstation/x86_64/iso/)
     - Kilo & [Fedora 21](https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/21/Workstation/x86_64/iso/)
+  * Patch - [Fix database poison warnings, part 14](https://review.openstack.org/#/c/347531)
 
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 

@@ -33,7 +33,8 @@
     - https://review.openstack.org/#/q/status:open+project:openstack/nova+branch:master+topic:bp/remove-mox-ocata
     - https://review.openstack.org/#/q/status:open+project:openstack/nova+branch:master+topic:bp/goal-python35
   * http://blog.heisenbug.com/2015/06/configure-simple-galera-cluster-on.html
-    - VIP failover
+  * [Moving haproxy galera proxy VIP result in nova controller service to be down until sql timeout reached](https://bugzilla.redhat.com/show_bug.cgi?id=1378008)
+    - VIP failover? Firewall error?
 
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 

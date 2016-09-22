@@ -27,7 +27,7 @@
     - Kilo & [Fedora 21](https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/21/Workstation/x86_64/iso/)
   * Patch - [Fix database poison warnings, part 14](https://review.openstack.org/#/c/347531)
   * Red Hat Bug #1373473 - [Migration for instance <uuid> refers to another host's instance!](https://bugzilla.redhat.com/1373473)
-   - tips: "should distinguish between case of the instance being deleted and being from the wrong host",, "suppress log message if instance known to be deleted or mark the migration record as deleted"
+    - tips: "should distinguish between case of the instance being deleted and being from the wrong host",, "suppress log message if instance known to be deleted or mark the migration record as deleted"
 
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 

@@ -13,7 +13,7 @@
 * Snapshot `clean-os` after each install
 
 * Snapshot `devstack-<stable>` after each stack
-  - Hit this on Fedora 23 & stable/mitaka [pip install fails when using constraints on keystone](https://bugs.launchpad.net/devstack/+bug/1542545)
+  - Hit this on Fedora 23 & stable/mitaka: [pip install fails when using constraints on keystone](https://bugs.launchpad.net/devstack/+bug/1542545)
 
 ```
 $ git clone https://git.openstack.org/openstack-dev/devstack

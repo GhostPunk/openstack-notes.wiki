@@ -24,3 +24,4 @@ drwx--x---+ 20 diana diana 4.0K Sep 22 21:13 ..
 ```
 
 * Where are the snapshots stored?
+  - Oh! those qcow2 images are getting bigger with each snapshot ;)

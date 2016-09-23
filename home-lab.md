@@ -5,6 +5,11 @@
   - Liberty & [Fedora 22](https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/22/Workstation/x86_64/iso/)
   - Kilo & [Fedora 21](https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/21/Workstation/x86_64/iso/)
 
+* Each VM:
+   - CPUs: 4
+   - Memory: 8GB
+   - Storage: 80GB
+
 ```
 [diana@localhost images]$ pwd
 /home/diana/images
@@ -17,3 +22,5 @@ drwx--x---+ 20 diana diana 4.0K Sep 22 21:13 ..
 -rw-------.  1 qemu  qemu   81G Sep 22 21:35 fedora23.qcow2
 -rw-------.  1 qemu  qemu   81G Sep 22 21:35 fedora24.qcow2
 ```
+
+* Where are the snapshots stored?

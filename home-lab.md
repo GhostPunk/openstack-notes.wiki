@@ -10,6 +10,16 @@
    - Memory: 8GB
    - Storage: 80GB
 
+* Snapshot `clean-os` after each install
+
+* Snapshot `devstack-<stable>` after each stack
+
+```
+$ git clone https://git.openstack.org/openstack-dev/devstack
+$ cd devstack
+$ git checkout stable/kilo
+```
+
 ```
 [diana@localhost images]$ pwd
 /home/diana/images
@@ -22,6 +32,3 @@ drwx--x---+ 20 diana diana 4.0K Sep 22 21:13 ..
 -rw-------.  1 qemu  qemu   81G Sep 22 21:35 fedora23.qcow2
 -rw-------.  1 qemu  qemu   81G Sep 22 21:35 fedora24.qcow2
 ```
-
-* Where are the snapshots stored?
-  - Oh! those qcow2 images are getting bigger with each snapshot ;)

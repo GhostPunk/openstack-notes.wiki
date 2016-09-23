@@ -36,6 +36,7 @@
   * [zzzeek explains database settings & openstack](https://gist.github.com/zzzeek/c69138fd0d0b3e553a1f)
     - See also on openstack-dev "Excessively high greenlet default + excessively low connection pool defaults leads to connection pool latency, timeout errors, idle database connections / workers"
   * TODO - Read: https://bitbucket.org/zzzeek/haalchemy/src/6623f93c122f5e4ac9de208c09512699e30a76f8/docs/build/index.rst?at=master&fileviewer=file-view-default
+  * Reviewed: [Remove mox from api/openstack/compute/test_availability_zone.py](https://review.openstack.org/#/c/321385/)
 
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 

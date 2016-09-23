@@ -10,6 +10,7 @@
   * Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
   * Red Hat Bug #1373473 - [Migration for instance <uuid> refers to another host's instance!](https://bugzilla.redhat.com/1373473)
   * Experiment with the hours worked field in downstream bugzilla
+  * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
   
 * Week of September 19, 2016
   * Sick, slow week.

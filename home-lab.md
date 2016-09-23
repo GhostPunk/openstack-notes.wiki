@@ -1,0 +1,19 @@
+* Setting up devstack snapshots (pre-stack, post-stack, etc) for testing on my new machine
+  - Newton & [Fedora 24](https://dl.fedoraproject.org/pub/fedora/linux/releases/24/Workstation/x86_64/iso/)
+    - master really since there is no stable/newton for devstack yet
+  - Mitaka & [Fedora 23](https://dl.fedoraproject.org/pub/fedora/linux/releases/23/Workstation/x86_64/iso/)
+  - Liberty & [Fedora 22](https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/22/Workstation/x86_64/iso/)
+  - Kilo & [Fedora 21](https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/21/Workstation/x86_64/iso/)
+
+```
+[diana@localhost images]$ pwd
+/home/diana/images
+[diana@localhost images]$ ls -lah
+total 24G
+drwxrwxr-x.  2 diana diana 4.0K Sep 22 21:26 .
+drwx--x---+ 20 diana diana 4.0K Sep 22 21:13 ..
+-rw-------.  1 qemu  qemu   82G Sep 22 21:34 fedora21.qcow2
+-rw-------.  1 qemu  qemu   82G Sep 22 21:34 fedora22.qcow2
+-rw-------.  1 qemu  qemu   81G Sep 22 21:35 fedora23.qcow2
+-rw-------.  1 qemu  qemu   81G Sep 22 21:35 fedora24.qcow2
+```

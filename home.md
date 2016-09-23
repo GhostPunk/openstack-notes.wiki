@@ -32,6 +32,8 @@
     - http://docs.openstack.org/ha-guide/controller-ha-haproxy.html
     - https://www.sebastien-han.fr/blog/2012/04/15/active-passive-failover-cluster-on-a-mysql-galera-cluster-with-haproxy-lsb-agent/
     - KCS #1598733 - [How can I verify my OpenStack environment is deployed with Red Hat recommended configurations?](https://access.redhat.com/solutions/1598733)
+  * [zzzeek explains database settings & openstack](https://gist.github.com/zzzeek/c69138fd0d0b3e553a1f)
+    - See also on openstack-dev "Excessively high greenlet default + excessively low connection pool defaults leads to connection pool latency, timeout errors, idle database connections / workers"
 
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 

@@ -39,6 +39,7 @@
   * Reviewed: [Remove mox from api/openstack/compute/test_availability_zone.py](https://review.openstack.org/#/c/321385/)
   * Reviewed: [Stop using mox from compute/test_user_data.py](https://review.openstack.org/#/c/323248/)
   * Reviewed: [Stop using mox from unit/api/openstack/test_wsgi.py](https://review.openstack.org/#/c/323276)
+  * Reviewed: [Remove mox from compute/test_server_metadata.py](https://review.openstack.org/#/c/323112)
 
 * Week of September 12, 2016
  * Shadowing upstream release candidate issues 

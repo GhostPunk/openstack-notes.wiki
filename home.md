@@ -13,6 +13,12 @@
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
   * GOAL: Review 100 mox patches!
   
+* Week of September 26, 2016
+  * Patch - [Fix database poison warnings, part 15](https://review.openstack.org/#/c/375891/)
+  * Patch - [Fix database poison warnings, part 16](https://review.openstack.org/#/c/375894/)
+  * Patch - [Fix database poison warnings, part 17](https://review.openstack.org/#/c/375895/)
+  * Patch - [Fix database poison warnings, part 18](https://review.openstack.org/#/c/375899/)
+
 * Week of September 19, 2016
   * Sick, slow week.
   * Red Hat Bug #1373613 - [Backport Nova "AIO mode for disk devices" patches to Liberty (RHOS-8) from Mitaka (RHOS-9) ](https://bugzilla.redhat.com/show_bug.cgi?id=1373613)

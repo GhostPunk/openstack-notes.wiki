@@ -12,6 +12,9 @@
   * Experiment with the hours worked field in downstream bugzilla
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
   * GOAL: Review 100 mox patches!
+
+* Goals:
+  * 100 mox reviews. Progress: 4%
   
 * Week of September 26, 2016
   * Patch - [Fix database poison warnings, part 15](https://review.openstack.org/#/c/375891/)

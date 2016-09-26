@@ -21,6 +21,7 @@
   * Patch - [Fix database poison warnings, part 17](https://review.openstack.org/#/c/375895/)
   * Patch - [Fix database poison warnings, part 18](https://review.openstack.org/#/c/375899/)
   * Patch - [Fix database poison warnings, part 19](https://review.openstack.org/#/c/376607/)
+  * Patch - [Fix database poison warnings, part 20](https://review.openstack.org/#/c/377001/)
   * Reviewed: [Don't load deleted instances](https://code.engineering.redhat.com/gerrit/#/c/85570/)
 
 * Week of September 19, 2016

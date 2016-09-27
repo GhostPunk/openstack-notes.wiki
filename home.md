@@ -13,7 +13,7 @@
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
 
 * Goals:
-  * 100 mox reviews. Progress: 4%
+  * 100 mox reviews. Progress: 5%
   
 * Week of September 26, 2016
   * Patch - [Fix database poison warnings, part 15](https://review.openstack.org/#/c/375891/)

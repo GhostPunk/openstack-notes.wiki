@@ -12,6 +12,8 @@
 
 * Snapshot `clean-os` after each install
 
+* Snapshot `post-update` after `sudo dnf update`
+
 * Snapshot `devstack-<stable>` after each stack
   - Hit this on Fedora 23 & stable/mitaka: [pip install fails when using constraints on keystone](https://bugs.launchpad.net/devstack/+bug/1542545)
 

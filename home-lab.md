@@ -44,6 +44,22 @@ $ time ./stack.sh
 
 ```
 
+* Liberty & Fedora 22 devstack
+```
+This is your host IP address: 192.168.122.209
+This is your host IPv6 address: ::1
+Horizon is now available at http://192.168.122.209/dashboard
+Keystone is serving at http://192.168.122.209:5000/
+The default users are: admin and demo
+The password: 123456
+
+real	32m46.121s
+user	21m30.183s
+sys	2m14.384s
+```
+
+
+
 ```
 [diana@localhost images]$ pwd
 /home/diana/images

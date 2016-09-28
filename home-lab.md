@@ -14,7 +14,6 @@
 * Snapshot `post-update` after `sudo dnf update`
 
 * Snapshot `devstack-<stable>` after each stack
-  - Hit this on Fedora 23 & stable/mitaka: [pip install fails when using constraints on keystone](https://bugs.launchpad.net/devstack/+bug/1542545)
 
 ```
 $ git clone https://git.openstack.org/openstack-dev/devstack
@@ -45,9 +44,12 @@ $ time ./stack.sh
 
 * Newton & Fedora 24
 ```
+
 ```
 
 * Mitaka & Fedora 23
+  - Hit this on Fedora 23 & stable/mitaka: [pip install fails when using constraints on keystone](https://bugs.launchpad.net/devstack/+bug/1542545)
+
 ```
 2016-09-28 20:16:44.921 | Obtaining file:///opt/stack/keystone
 2016-09-28 20:16:46.515 | Could not satisfy constraints for 'keystone': installation from path or url cannot be constrained to a version

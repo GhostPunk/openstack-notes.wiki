@@ -49,6 +49,26 @@ $ time ./stack.sh
 
 * Mitaka & Fedora 23
 ```
+2016-09-28 20:16:44.921 | Obtaining file:///opt/stack/keystone
+2016-09-28 20:16:46.515 | Could not satisfy constraints for 'keystone': installation from path or url cannot be constrained to a version
+2016-09-28 20:16:46.619 | +inc/python:pip_install:1                  exit_trap
+2016-09-28 20:16:46.634 | +./stack.sh:exit_trap:474                  local r=1
+2016-09-28 20:16:46.643 | ++./stack.sh:exit_trap:475                  jobs -p
+2016-09-28 20:16:46.662 | +./stack.sh:exit_trap:475                  jobs=
+2016-09-28 20:16:46.670 | +./stack.sh:exit_trap:478                  [[ -n '' ]]
+2016-09-28 20:16:46.680 | +./stack.sh:exit_trap:484                  kill_spinner
+2016-09-28 20:16:46.690 | +./stack.sh:kill_spinner:370               '[' '!' -z '' ']'
+2016-09-28 20:16:46.699 | +./stack.sh:exit_trap:486                  [[ 1 -ne 0 ]]
+2016-09-28 20:16:46.712 | +./stack.sh:exit_trap:487                  echo 'Error on exit'
+2016-09-28 20:16:46.712 | Error on exit
+2016-09-28 20:16:46.722 | +./stack.sh:exit_trap:488                  generate-subunit 1475093303 503 fail
+2016-09-28 20:16:47.073 | +./stack.sh:exit_trap:489                  [[ -z /opt/stack//logs ]]
+2016-09-28 20:16:47.115 | +./stack.sh:exit_trap:492                  /home/diana/devstack/tools/worlddump.py -d /opt/stack//logs
+2016-09-28 20:16:47.735 | +./stack.sh:exit_trap:498                  exit 1
+
+real	8m24.367s
+user	2m31.687s
+sys	0m39.396s
 ```
 
 * Liberty & Fedora 22 devstack

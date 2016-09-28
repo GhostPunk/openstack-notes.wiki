@@ -43,6 +43,14 @@ $ time ./stack.sh
 
 ```
 
+* Newton & Fedora 24
+```
+```
+
+* Mitaka & Fedora 23
+```
+```
+
 * Liberty & Fedora 22 devstack
 ```
 This is your host IP address: 192.168.122.209

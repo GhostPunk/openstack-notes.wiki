@@ -57,6 +57,62 @@ user	21m30.183s
 sys	2m14.384s
 ```
 
+* Kilo & Fedora 21 (devstack failed)
+```
+2016-09-28 19:55:50.370 | + stack_install_service keystone
+2016-09-28 19:55:50.370 | + local service=keystone
+2016-09-28 19:55:50.370 | + type install_keystone
+2016-09-28 19:55:50.370 | + [[ False = True ]]
+2016-09-28 19:55:50.370 | + install_keystone
+2016-09-28 19:55:50.370 | + is_service_enabled ldap
+2016-09-28 19:55:50.374 | + return 1
+2016-09-28 19:55:50.374 | + [[ sql = \m\e\m\c\a\c\h\e ]]
+2016-09-28 19:55:50.374 | + git_clone git://git.openstack.org/openstack/keystone.git /opt/stack//keystone stable/kilo
+2016-09-28 19:55:50.374 | + local git_remote=git://git.openstack.org/openstack/keystone.git
+2016-09-28 19:55:50.374 | + local git_dest=/opt/stack//keystone
+2016-09-28 19:55:50.374 | + local git_ref=stable/kilo
+2016-09-28 19:55:50.375 | ++ pwd
+2016-09-28 19:55:50.375 | + local orig_dir=/home/diana/devstack
+2016-09-28 19:55:50.375 | + local git_clone_flags=
+2016-09-28 19:55:50.376 | ++ trueorfalse False RECLONE
+2016-09-28 19:55:50.381 | + RECLONE=False
+2016-09-28 19:55:50.381 | + [[ 0 -gt 0 ]]
+2016-09-28 19:55:50.381 | + [[ False = \T\r\u\e ]]
+2016-09-28 19:55:50.382 | + echo stable/kilo
+2016-09-28 19:55:50.382 | + egrep -q '^refs'
+2016-09-28 19:55:50.386 | + [[ ! -d /opt/stack//keystone ]]
+2016-09-28 19:55:50.386 | + [[ False = \T\r\u\e ]]
+2016-09-28 19:55:50.386 | + git_timed clone git://git.openstack.org/openstack/keystone.git /opt/stack//keystone
+2016-09-28 19:55:50.386 | + local count=0
+2016-09-28 19:55:50.386 | + local timeout=0
+2016-09-28 19:55:50.386 | + [[ -n 0 ]]
+2016-09-28 19:55:50.386 | + timeout=0
+2016-09-28 19:55:50.386 | + timeout -s SIGINT 0 git clone git://git.openstack.org/openstack/keystone.git /opt/stack//keystone
+2016-09-28 19:55:50.389 | Cloning into '/opt/stack//keystone'...
+2016-09-28 19:56:02.761 | + cd /opt/stack//keystone
+2016-09-28 19:56:02.761 | + git checkout stable/kilo
+2016-09-28 19:56:02.765 | error: pathspec 'stable/kilo' did not match any file(s) known to git.
+2016-09-28 19:56:02.766 | + exit_trap
+2016-09-28 19:56:02.766 | + local r=1
+2016-09-28 19:56:02.766 | ++ jobs -p
+2016-09-28 19:56:02.767 | + jobs=
+2016-09-28 19:56:02.768 | + [[ -n '' ]]
+2016-09-28 19:56:02.768 | + kill_spinner
+2016-09-28 19:56:02.768 | + '[' '!' -z '' ']'
+2016-09-28 19:56:02.768 | + [[ 1 -ne 0 ]]
+2016-09-28 19:56:02.768 | + echo 'Error on exit'
+2016-09-28 19:56:02.768 | Error on exit
+2016-09-28 19:56:02.768 | + generate-subunit 1475092097 465 fail
+2016-09-28 19:56:03.138 | + [[ -z /opt/stack//logs ]]
+2016-09-28 19:56:03.139 | + /home/diana/devstack/tools/worlddump.py -d /opt/stack//logs
+2016-09-28 19:56:03.248 | + exit 1
+
+real	7m45.479s
+user	3m26.121s
+sys	0m29.450s
+```
+
+
 * Host
 
 ```

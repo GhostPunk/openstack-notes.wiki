@@ -186,14 +186,13 @@ sys	0m29.450s
 * Host
 
 ```
-[diana@localhost images]$ pwd
-/home/diana/images
+[diana@localhost ~]$ cd /home/diana/images
 [diana@localhost images]$ ls -lah
-total 24G
+total 127G
 drwxrwxr-x.  2 diana diana 4.0K Sep 22 21:26 .
 drwx--x---+ 20 diana diana 4.0K Sep 22 21:13 ..
--rw-------.  1 qemu  qemu   82G Sep 22 21:34 fedora21.qcow2
--rw-------.  1 qemu  qemu   82G Sep 22 21:34 fedora22.qcow2
--rw-------.  1 qemu  qemu   81G Sep 22 21:35 fedora23.qcow2
--rw-------.  1 qemu  qemu   81G Sep 22 21:35 fedora24.qcow2
+-rw-------.  1 qemu  qemu   95G Sep 28 17:59 fedora21.qcow2
+-rw-------.  1 qemu  qemu  123G Sep 28 17:59 fedora22.qcow2
+-rw-------.  1 qemu  qemu  106G Sep 28 17:59 fedora23.qcow2
+-rw-------.  1 qemu  qemu  104G Sep 28 17:59 fedora24.qcow2
 ```

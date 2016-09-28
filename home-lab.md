@@ -44,7 +44,16 @@ $ time ./stack.sh
 
 * Newton & Fedora 24
 ```
+This is your host IP address: 192.168.122.172
+This is your host IPv6 address: ::1
+Horizon is now available at http://192.168.122.172/dashboard
+Keystone is serving at http://192.168.122.172/identity/
+The default users are: admin and demo
+The password: 123456
 
+real	42m31.783s
+user	22m31.882s
+sys	3m50.860s
 ```
 
 * Mitaka & Fedora 23

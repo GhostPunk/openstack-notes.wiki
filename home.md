@@ -26,6 +26,8 @@
   * Patch - [Fix database poison warnings, part 22](https://review.openstack.org/#/c/377991/)
   * Reviewed: [Don't load deleted instances](https://code.engineering.redhat.com/gerrit/#/c/85570/)
   * Reviewed: [Remove mox from unit/api/openstack/compute/test_migrations.py](https://review.openstack.org/#/c/320392)
+  * TODO: EventReporter fixture
+  * TODO: RDO Test Day
 
 * Week of September 19, 2016
   * Sick, slow week.

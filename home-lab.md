@@ -113,9 +113,9 @@ Keystone is serving at http://192.168.122.209:5000/
 The default users are: admin and demo
 The password: 123456
 
-real	32m46.121s
-user	21m30.183s
-sys	2m14.384s
+real	34m48.446s
+user	21m58.466s
+sys	2m0.391s
 ```
 
 * Kilo & Fedora 21 (devstack failed)

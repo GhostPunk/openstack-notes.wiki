@@ -71,6 +71,37 @@ user	2m31.687s
 sys	0m39.396s
 ```
 
+```
+This is your host IP address: 192.168.122.32
+This is your host IPv6 address: ::1
+Horizon is now available at http://192.168.122.32/dashboard
+Keystone is serving at http://192.168.122.32:5000/
+The default users are: admin and demo
+The password: 123456
+
+real	36m26.273s
+user	23m21.804s
+sys	3m18.433s
+[diana@localhost devstack]$ git status
+On branch stable/mitaka
+Your branch is up-to-date with 'origin/stable/mitaka'.
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+	modified:   tools/cap-pip.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[diana@localhost devstack]$ git diff
+diff --git a/tools/cap-pip.txt b/tools/cap-pip.txt
+index c280267..1a6f80c 100644
+--- a/tools/cap-pip.txt
++++ b/tools/cap-pip.txt
+@@ -1 +1 @@
+-pip!=8
++pip<8
+```
+
 * Liberty & Fedora 22 devstack
 ```
 This is your host IP address: 192.168.122.209

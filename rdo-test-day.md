@@ -506,3 +506,19 @@ Installed:
 
 Complete!
 ```
+
+```
+$ time packstack --allinone
+Welcome to the Packstack setup utility
+
+The installation log file is available at: /var/tmp/packstack/20160928-162715-8xgqqW/openstack-setup.log
+Packstack changed given value  to required value /home/diana/.ssh/id_rsa.pub
+Parameter CONFIG_CONTROLLER_HOST failed validation: Given host does not listen on port 22: 192.168.122.172
+
+ERROR : Failed handling answer file: Given host does not listen on port 22: 192.168.122.172
+Please check log file /var/tmp/packstack/20160928-162715-8xgqqW/openstack-setup.log for more information
+
+real	0m1.835s
+user	0m1.504s
+sys	0m0.197s
+```

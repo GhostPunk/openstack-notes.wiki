@@ -526,3 +526,97 @@ sys	0m0.197s
 ```
 $ sudo systemctl start sshd.service
 ```
+
+```
+$ time packstack --allinone
+Welcome to the Packstack setup utility
+
+The installation log file is available at: /var/tmp/packstack/20160928-162855-VRZ42i/openstack-setup.log
+
+Installing:
+Clean Up                                             [ DONE ]
+Discovering ip protocol version                      [ DONE ]
+root@192.168.122.172's password: 
+Setting up ssh keys                                  [ DONE ]
+Preparing servers                                    [ DONE ]
+Pre installing Puppet and discovering hosts' details [ DONE ]
+Adding pre install manifest entries                  [ DONE ]
+Setting up CACERT                                    [ DONE ]
+Adding AMQP manifest entries                         [ DONE ]
+Adding MariaDB manifest entries                      [ DONE ]
+Adding Apache manifest entries                       [ DONE ]
+Fixing Keystone LDAP config parameters to be undef if empty[ DONE ]
+Adding Keystone manifest entries                     [ DONE ]
+Adding Glance Keystone manifest entries              [ DONE ]
+Adding Glance manifest entries                       [ DONE ]
+Adding Cinder Keystone manifest entries              [ DONE ]
+Checking if the Cinder server has a cinder-volumes vg[ DONE ]
+Adding Cinder manifest entries                       [ DONE ]
+Adding Nova API manifest entries                     [ DONE ]
+Adding Nova Keystone manifest entries                [ DONE ]
+Adding Nova Cert manifest entries                    [ DONE ]
+Adding Nova Conductor manifest entries               [ DONE ]
+Creating ssh keys for Nova migration                 [ DONE ]
+Gathering ssh host keys for Nova migration           [ DONE ]
+Adding Nova Compute manifest entries                 [ DONE ]
+Adding Nova Scheduler manifest entries               [ DONE ]
+Adding Nova VNC Proxy manifest entries               [ DONE ]
+Adding OpenStack Network-related Nova manifest entries[ DONE ]
+Adding Nova Common manifest entries                  [ DONE ]
+Adding Neutron VPNaaS Agent manifest entries         [ DONE ]
+Adding Neutron FWaaS Agent manifest entries          [ DONE ]
+Adding Neutron LBaaS Agent manifest entries          [ DONE ]
+Adding Neutron API manifest entries                  [ DONE ]
+Adding Neutron Keystone manifest entries             [ DONE ]
+Adding Neutron L3 manifest entries                   [ DONE ]
+Adding Neutron L2 Agent manifest entries             [ DONE ]
+Adding Neutron DHCP Agent manifest entries           [ DONE ]
+Adding Neutron Metering Agent manifest entries       [ DONE ]
+Adding Neutron Metadata Agent manifest entries       [ DONE ]
+Adding Neutron SR-IOV Switch Agent manifest entries  [ DONE ]
+Checking if NetworkManager is enabled and running    [ DONE ]
+Adding OpenStack Client manifest entries             [ DONE ]
+Adding Horizon manifest entries                      [ DONE ]
+Adding Swift Keystone manifest entries               [ DONE ]
+Adding Swift builder manifest entries                [ DONE ]
+Adding Swift proxy manifest entries                  [ DONE ]
+Adding Swift storage manifest entries                [ DONE ]
+Adding Swift common manifest entries                 [ DONE ]
+Adding Provisioning manifest entries                 [ DONE ]
+Adding Provisioning Glance manifest entries          [ DONE ]
+Adding Provisioning Demo bridge manifest entries     [ DONE ]
+Adding Gnocchi manifest entries                      [ DONE ]
+Adding Gnocchi Keystone manifest entries             [ DONE ]
+Adding MongoDB manifest entries                      [ DONE ]
+Adding Redis manifest entries                        [ DONE ]
+Adding Ceilometer manifest entries                   [ DONE ]
+Adding Ceilometer Keystone manifest entries          [ DONE ]
+Adding Aodh manifest entries                         [ DONE ]
+Adding Aodh Keystone manifest entries                [ DONE ]
+Adding Nagios server manifest entries                [ DONE ]
+Adding Nagios host manifest entries                  [ DONE ]
+Copying Puppet modules and manifests                 [ DONE ]
+Applying 192.168.122.172_prescript.pp
+192.168.122.172_prescript.pp:                        [ DONE ]           
+Applying 192.168.122.172_amqp.pp
+Applying 192.168.122.172_mariadb.pp
+192.168.122.172_amqp.pp:                          [ ERROR ]           
+Applying Puppet manifests                         [ ERROR ]
+
+ERROR : Error appeared during Puppet run: 192.168.122.172_amqp.pp
+Error: Parameter mode failed on File[rabbitmq.config]: The file mode specification must be a string, not 'Fixnum' at /var/tmp/packstack/c3b1ffb3bd3948a79bf95688087ee86c/modules/rabbitmq/manifests/config.pp:84
+You will find full trace in log /var/tmp/packstack/20160928-162855-VRZ42i/manifests/192.168.122.172_amqp.pp.log
+Please check log file /var/tmp/packstack/20160928-162855-VRZ42i/openstack-setup.log for more information
+Additional information:
+ * A new answerfile was created in: /home/diana/packstack-answers-20160928-162856.txt
+ * Time synchronization installation was skipped. Please note that unsynchronized time on server instances might be problem for some OpenStack components.
+ * File /root/keystonerc_admin has been created on OpenStack client host 192.168.122.172. To use the command line tools you need to source the file.
+ * Copy of keystonerc_admin file has been created for non-root user in /home/diana.
+ * To access the OpenStack Dashboard browse to http://192.168.122.172/dashboard .
+Please, find your login credentials stored in the keystonerc_admin in your home directory.
+ * To use Nagios, browse to http://192.168.122.172/nagios username: nagiosadmin, password: b178638294c04524
+
+real	5m21.462s
+user	0m4.085s
+sys	0m0.833s
+```

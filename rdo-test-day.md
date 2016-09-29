@@ -7,6 +7,58 @@
 ```
 $ sudo dnf -y install https://rdoproject.org/repos/openstack-newton/rdo-release-newton.rpm
 
+$ cat /etc/environment 
+LANG=en_US.utf-8
+LC_ALL=en_US.utf-8
+
+$ sudo systemctl disable firewalld
+Removed symlink /etc/systemd/system/basic.target.wants/firewalld.service.
+Removed symlink /etc/systemd/system/dbus-org.fedoraproject.FirewallD1.service.
+
+$ sudo systemctl stop firewalld
+
+$ sudo systemctl disable NetworkManager
+Removed symlink /etc/systemd/system/multi-user.target.wants/NetworkManager.service.
+Removed symlink /etc/systemd/system/dbus-org.freedesktop.nm-dispatcher.service.
+Removed symlink /etc/systemd/system/dbus-org.freedesktop.NetworkManager.service.
+
+$ sudo systemctl stop NetworkManager
+
+$ sudo systemctl enable network
+network.service is not a native service, redirecting to systemd-sysv-install
+Executing /usr/lib/systemd/systemd-sysv-install enable network
+
+$ sudo systemctl start network
+Job for network.service failed because the control process exited with error code. See "systemctl status network.service" and "journalctl -xe" for details.
+
+$ systemctl status network.service
+● network.service - LSB: Bring up/down networking
+   Loaded: loaded (/etc/rc.d/init.d/network; bad; vendor preset: disabled)
+   Active: failed (Result: exit-code) since Wed 2016-09-28 16:08:46 EDT; 2min 27s ago
+     Docs: man:systemd-sysv-generator(8)
+  Process: 11511 ExecStart=/etc/rc.d/init.d/network start (code=exited, status=1/FAILURE)
+
+Sep 28 16:08:46 localhost.localdomain network[11511]: it work better with this distribution.
+Sep 28 16:08:46 localhost.localdomain network[11511]: Please report for this software via the Red Hat Bugzill
+Sep 28 16:08:46 localhost.localdomain network[11511]:     http://bugzilla.redhat.com
+Sep 28 16:08:46 localhost.localdomain network[11511]: exiting.
+Sep 28 16:08:46 localhost.localdomain network[11511]:  failed.
+Sep 28 16:08:46 localhost.localdomain network[11511]: [FAILED]
+Sep 28 16:08:46 localhost.localdomain systemd[1]: network.service: Control process exited, code=exited status
+Sep 28 16:08:46 localhost.localdomain systemd[1]: Failed to start LSB: Bring up/down networking.
+Sep 28 16:08:46 localhost.localdomain systemd[1]: network.service: Unit entered failed state.
+Sep 28 16:08:46 localhost.localdomain systemd[1]: network.service: Failed with result 'exit-code'.
+```
+
+
+
+### First attempt failed
+
+* Fedora 24
+
+```
+$ sudo dnf -y install https://rdoproject.org/repos/openstack-newton/rdo-release-newton.rpm
+
 Fedora 24 - x86_64 - Updates                     15 MB/s |  16 MB     00:01    
 Last metadata expiration check: 0:00:09 ago on Wed Sep 28 16:04:29 2016.
 Dependencies resolved.
@@ -50,7 +102,7 @@ $ sudo systemctl disable firewalld
 Removed symlink /etc/systemd/system/basic.target.wants/firewalld.service.
 Removed symlink /etc/systemd/system/dbus-org.fedoraproject.FirewallD1.service.
 
-$ sudo systemctl disable firewalld
+$ sudo systemctl stop firewalld
 
 $ sudo systemctl disable NetworkManager
 Removed symlink /etc/systemd/system/multi-user.target.wants/NetworkManager.service.

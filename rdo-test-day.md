@@ -751,3 +751,9 @@ Error Summary
 -------------
 
 ```
+
+* Welp, now no matter what I do, I get the following error...
+
+```
+Failed to synchronize cache for repo 'updates'
+```

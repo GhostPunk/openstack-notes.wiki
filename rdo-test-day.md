@@ -314,4 +314,195 @@ Complete!
 
 ```
 $ sudo dnf install -y openstack-packstack
+Last metadata expiration check: 0:02:50 ago on Wed Sep 28 16:18:35 2016.
+Dependencies resolved.
+================================================================================
+ Package                    Arch   Version               Repository        Size
+================================================================================
+Installing:
+ PyYAML                     x86_64 3.11-12.fc24          fedora           169 k
+ libyaml                    x86_64 0.1.6-8.fc24          fedora            58 k
+ openstack-packstack        noarch 8.0.0-1.el7           openstack-mitaka 242 k
+ openstack-packstack-puppet noarch 8.0.0-1.el7           openstack-mitaka  17 k
+ openstack-puppet-modules   noarch 1:8.0.4-1.el7         openstack-mitaka 3.1 M
+ pyOpenSSL                  noarch 16.0.0-1.fc24         fedora            86 k
+ python                     x86_64 2.7.12-5.fc24         updates           97 k
+ python-docutils            noarch 0.12-0.6.20140510svn7747.fc24
+                                                         fedora           1.5 M
+ python-enum34              noarch 1.0.4-5.fc24          fedora            57 k
+ python-idna                noarch 2.0-3.fc24            fedora            97 k
+ python-ipaddress           noarch 1.0.16-2.fc24         fedora            39 k
+ python-libs                x86_64 2.7.12-5.fc24         updates          5.8 M
+ python-netaddr             noarch 0.7.18-6.fc24         fedora           1.5 M
+ python-pillow              x86_64 3.2.0-1.fc24          fedora           575 k
+ python-pip                 noarch 8.1.2-1.el7           openstack-mitaka 1.7 M
+ python-pycparser           noarch 2.14-6.fc24           updates          109 k
+ python-six                 noarch 1.10.0-2.fc24         fedora            34 k
+ python2-cffi               x86_64 1.5.2-1.fc24          fedora           219 k
+ python2-cryptography       x86_64 1.3.1-1.fc24          fedora           471 k
+ python2-ply                noarch 3.8-1.fc24            fedora           106 k
+ python2-pyasn1             noarch 0.1.9-6.fc24.1        fedora           105 k
+ python2-setuptools         noarch 22.0.5-1.el7          openstack-mitaka 485 k
+ ruby                       x86_64 2.3.1-56.fc24         fedora            76 k
+ ruby-irb                   noarch 2.3.1-56.fc24         fedora            95 k
+ ruby-libs                  x86_64 2.3.1-56.fc24         fedora           2.9 M
+ rubygem-bigdecimal         x86_64 1.2.8-56.fc24         fedora            87 k
+ rubygem-did_you_mean       x86_64 1.0.0-56.fc24         fedora           219 k
+ rubygem-io-console         x86_64 0.4.5-56.fc24         fedora            58 k
+ rubygem-json               x86_64 1.8.3-103.fc24        updates           65 k
+ rubygem-psych              x86_64 2.0.17-56.fc24        fedora            87 k
+ rubygem-rdoc               noarch 4.2.2-2.fc24          updates          449 k
+ rubygems                   noarch 2.5.1-56.fc24         fedora           281 k
+ rubypick                   noarch 1.1.1-5.fc24          fedora            11 k
+
+Transaction Summary
+================================================================================
+Install  33 Packages
+
+Total download size: 21 M
+Installed size: 83 M
+Downloading Packages:
+(1/33): PyYAML-3.11-12.fc24.x86_64.rpm          230 kB/s | 169 kB     00:00    
+(2/33): openstack-packstack-puppet-8.0.0-1.el7.  52 kB/s |  17 kB     00:00    
+(3/33): libyaml-0.1.6-8.fc24.x86_64.rpm         934 kB/s |  58 kB     00:00    
+(4/33): python-docutils-0.12-0.6.20140510svn774 1.3 MB/s | 1.5 MB     00:01    
+(5/33): openstack-packstack-8.0.0-1.el7.noarch. 205 kB/s | 242 kB     00:01    
+(6/33): pyOpenSSL-16.0.0-1.fc24.noarch.rpm      1.7 MB/s |  86 kB     00:00    
+(7/33): python2-cryptography-1.3.1-1.fc24.x86_6 1.9 MB/s | 471 kB     00:00    
+(8/33): python-netaddr-0.7.18-6.fc24.noarch.rpm 583 kB/s | 1.5 MB     00:02    
+(9/33): python2-setuptools-22.0.5-1.el7.noarch. 209 kB/s | 485 kB     00:02    
+(10/33): openstack-puppet-modules-8.0.4-1.el7.n 829 kB/s | 3.1 MB     00:03    
+(11/33): python-pip-8.1.2-1.el7.noarch.rpm      558 kB/s | 1.7 MB     00:03    
+(12/33): python-enum34-1.0.4-5.fc24.noarch.rpm   34 kB/s |  57 kB     00:01    
+(13/33): python-idna-2.0-3.fc24.noarch.rpm       84 kB/s |  97 kB     00:01    
+(14/33): python-ipaddress-1.0.16-2.fc24.noarch.  36 kB/s |  39 kB     00:01    
+(15/33): python-six-1.10.0-2.fc24.noarch.rpm     32 kB/s |  34 kB     00:01    
+(16/33): python2-cffi-1.5.2-1.fc24.x86_64.rpm   912 kB/s | 219 kB     00:00    
+(17/33): python2-pyasn1-0.1.9-6.fc24.1.noarch.r 2.3 MB/s | 105 kB     00:00    
+(18/33): python-2.7.12-5.fc24.x86_64.rpm        5.5 kB/s |  97 kB     00:17    
+(19/33): python2-ply-3.8-1.fc24.noarch.rpm      122 kB/s | 106 kB     00:00    
+(20/33): python-pillow-3.2.0-1.fc24.x86_64.rpm  477 kB/s | 575 kB     00:01    
+(21/33): rubygem-json-1.8.3-103.fc24.x86_64.rpm  57 kB/s |  65 kB     00:01    
+(22/33): ruby-libs-2.3.1-56.fc24.x86_64.rpm     4.3 MB/s | 2.9 MB     00:00    
+(23/33): rubygems-2.5.1-56.fc24.noarch.rpm      4.7 MB/s | 281 kB     00:00    
+(24/33): rubygem-psych-2.0.17-56.fc24.x86_64.rp 1.1 MB/s |  87 kB     00:00    
+(25/33): rubypick-1.1.1-5.fc24.noarch.rpm       165 kB/s |  11 kB     00:00    
+(26/33): ruby-2.3.1-56.fc24.x86_64.rpm          1.0 MB/s |  76 kB     00:00    
+(27/33): python-libs-2.7.12-5.fc24.x86_64.rpm   272 kB/s | 5.8 MB     00:21    
+(28/33): rubygem-rdoc-4.2.2-2.fc24.noarch.rpm   1.1 MB/s | 449 kB     00:00    
+(29/33): ruby-irb-2.3.1-56.fc24.noarch.rpm      1.6 MB/s |  95 kB     00:00    
+(30/33): rubygem-bigdecimal-1.2.8-56.fc24.x86_6 1.6 MB/s |  87 kB     00:00    
+(31/33): rubygem-did_you_mean-1.0.0-56.fc24.x86 1.4 MB/s | 219 kB     00:00    
+(32/33): rubygem-io-console-0.4.5-56.fc24.x86_6 9.4 kB/s |  58 kB     00:06    
+(33/33): python-pycparser-2.14-6.fc24.noarch.rp 4.7 kB/s | 109 kB     00:23    
+--------------------------------------------------------------------------------
+Total                                           492 kB/s |  21 MB     00:43     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Installing  : ruby-libs-2.3.1-56.fc24.x86_64                             1/33 
+  Installing  : python-libs-2.7.12-5.fc24.x86_64                           2/33 
+  Installing  : python2-setuptools-22.0.5-1.el7.noarch                     3/33 
+  Installing  : python-pip-8.1.2-1.el7.noarch                              4/33 
+  Installing  : python-2.7.12-5.fc24.x86_64                                5/33 
+  Installing  : libyaml-0.1.6-8.fc24.x86_64                                6/33 
+  Installing  : PyYAML-3.11-12.fc24.x86_64                                 7/33 
+  Installing  : python-netaddr-0.7.18-6.fc24.noarch                        8/33 
+  Installing  : python-enum34-1.0.4-5.fc24.noarch                          9/33 
+  Installing  : python-idna-2.0-3.fc24.noarch                             10/33 
+  Installing  : python-ipaddress-1.0.16-2.fc24.noarch                     11/33 
+  Installing  : python-six-1.10.0-2.fc24.noarch                           12/33 
+  Installing  : python2-pyasn1-0.1.9-6.fc24.1.noarch                      13/33 
+  Installing  : python2-ply-3.8-1.fc24.noarch                             14/33 
+  Installing  : python-pycparser-2.14-6.fc24.noarch                       15/33 
+  Installing  : python2-cffi-1.5.2-1.fc24.x86_64                          16/33 
+  Installing  : python2-cryptography-1.3.1-1.fc24.x86_64                  17/33 
+  Installing  : pyOpenSSL-16.0.0-1.fc24.noarch                            18/33 
+  Installing  : python-pillow-3.2.0-1.fc24.x86_64                         19/33 
+  Installing  : python-docutils-0.12-0.6.20140510svn7747.fc24.noarch      20/33 
+  Installing  : ruby-2.3.1-56.fc24.x86_64                                 21/33 
+  Installing  : rubypick-1.1.1-5.fc24.noarch                              22/33 
+  Installing  : rubygems-2.5.1-56.fc24.noarch                             23/33 
+  Installing  : rubygem-psych-2.0.17-56.fc24.x86_64                       24/33 
+  Installing  : rubygem-json-1.8.3-103.fc24.x86_64                        25/33 
+  Installing  : openstack-puppet-modules-1:8.0.4-1.el7.noarch             26/33 
+  Installing  : ruby-irb-2.3.1-56.fc24.noarch                             27/33 
+  Installing  : openstack-packstack-puppet-8.0.0-1.el7.noarch             28/33 
+  Installing  : openstack-packstack-8.0.0-1.el7.noarch                    29/33 
+  Installing  : rubygem-rdoc-4.2.2-2.fc24.noarch                          30/33 
+  Installing  : rubygem-io-console-0.4.5-56.fc24.x86_64                   31/33 
+  Installing  : rubygem-bigdecimal-1.2.8-56.fc24.x86_64                   32/33 
+  Installing  : rubygem-did_you_mean-1.0.0-56.fc24.x86_64                 33/33 
+  Verifying   : openstack-packstack-8.0.0-1.el7.noarch                     1/33 
+  Verifying   : PyYAML-3.11-12.fc24.x86_64                                 2/33 
+  Verifying   : python-docutils-0.12-0.6.20140510svn7747.fc24.noarch       3/33 
+  Verifying   : openstack-packstack-puppet-8.0.0-1.el7.noarch              4/33 
+  Verifying   : libyaml-0.1.6-8.fc24.x86_64                                5/33 
+  Verifying   : pyOpenSSL-16.0.0-1.fc24.noarch                             6/33 
+  Verifying   : python2-cryptography-1.3.1-1.fc24.x86_64                   7/33 
+  Verifying   : python-2.7.12-5.fc24.x86_64                                8/33 
+  Verifying   : python-libs-2.7.12-5.fc24.x86_64                           9/33 
+  Verifying   : python-netaddr-0.7.18-6.fc24.noarch                       10/33 
+  Verifying   : python2-setuptools-22.0.5-1.el7.noarch                    11/33 
+  Verifying   : openstack-puppet-modules-1:8.0.4-1.el7.noarch             12/33 
+  Verifying   : python-pip-8.1.2-1.el7.noarch                             13/33 
+  Verifying   : python-enum34-1.0.4-5.fc24.noarch                         14/33 
+  Verifying   : python-idna-2.0-3.fc24.noarch                             15/33 
+  Verifying   : python-ipaddress-1.0.16-2.fc24.noarch                     16/33 
+  Verifying   : python-six-1.10.0-2.fc24.noarch                           17/33 
+  Verifying   : python2-cffi-1.5.2-1.fc24.x86_64                          18/33 
+  Verifying   : python2-pyasn1-0.1.9-6.fc24.1.noarch                      19/33 
+  Verifying   : python-pycparser-2.14-6.fc24.noarch                       20/33 
+  Verifying   : python2-ply-3.8-1.fc24.noarch                             21/33 
+  Verifying   : python-pillow-3.2.0-1.fc24.x86_64                         22/33 
+  Verifying   : rubygem-json-1.8.3-103.fc24.x86_64                        23/33 
+  Verifying   : ruby-libs-2.3.1-56.fc24.x86_64                            24/33 
+  Verifying   : rubygems-2.5.1-56.fc24.noarch                             25/33 
+  Verifying   : rubygem-psych-2.0.17-56.fc24.x86_64                       26/33 
+  Verifying   : rubypick-1.1.1-5.fc24.noarch                              27/33 
+  Verifying   : ruby-2.3.1-56.fc24.x86_64                                 28/33 
+  Verifying   : rubygem-rdoc-4.2.2-2.fc24.noarch                          29/33 
+  Verifying   : ruby-irb-2.3.1-56.fc24.noarch                             30/33 
+  Verifying   : rubygem-io-console-0.4.5-56.fc24.x86_64                   31/33 
+  Verifying   : rubygem-bigdecimal-1.2.8-56.fc24.x86_64                   32/33 
+  Verifying   : rubygem-did_you_mean-1.0.0-56.fc24.x86_64                 33/33 
+
+Installed:
+  PyYAML.x86_64 3.11-12.fc24                                                    
+  libyaml.x86_64 0.1.6-8.fc24                                                   
+  openstack-packstack.noarch 8.0.0-1.el7                                        
+  openstack-packstack-puppet.noarch 8.0.0-1.el7                                 
+  openstack-puppet-modules.noarch 1:8.0.4-1.el7                                 
+  pyOpenSSL.noarch 16.0.0-1.fc24                                                
+  python.x86_64 2.7.12-5.fc24                                                   
+  python-docutils.noarch 0.12-0.6.20140510svn7747.fc24                          
+  python-enum34.noarch 1.0.4-5.fc24                                             
+  python-idna.noarch 2.0-3.fc24                                                 
+  python-ipaddress.noarch 1.0.16-2.fc24                                         
+  python-libs.x86_64 2.7.12-5.fc24                                              
+  python-netaddr.noarch 0.7.18-6.fc24                                           
+  python-pillow.x86_64 3.2.0-1.fc24                                             
+  python-pip.noarch 8.1.2-1.el7                                                 
+  python-pycparser.noarch 2.14-6.fc24                                           
+  python-six.noarch 1.10.0-2.fc24                                               
+  python2-cffi.x86_64 1.5.2-1.fc24                                              
+  python2-cryptography.x86_64 1.3.1-1.fc24                                      
+  python2-ply.noarch 3.8-1.fc24                                                 
+  python2-pyasn1.noarch 0.1.9-6.fc24.1                                          
+  python2-setuptools.noarch 22.0.5-1.el7                                        
+  ruby.x86_64 2.3.1-56.fc24                                                     
+  ruby-irb.noarch 2.3.1-56.fc24                                                 
+  ruby-libs.x86_64 2.3.1-56.fc24                                                
+  rubygem-bigdecimal.x86_64 1.2.8-56.fc24                                       
+  rubygem-did_you_mean.x86_64 1.0.0-56.fc24                                     
+  rubygem-io-console.x86_64 0.4.5-56.fc24                                       
+  rubygem-json.x86_64 1.8.3-103.fc24                                            
+  rubygem-psych.x86_64 2.0.17-56.fc24                                           
+  rubygem-rdoc.noarch 4.2.2-2.fc24                                              
+  rubygems.noarch 2.5.1-56.fc24                                                 
+  rubypick.noarch 1.1.1-5.fc24                                                  
+
+Complete!
 ```

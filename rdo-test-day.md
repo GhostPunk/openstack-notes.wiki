@@ -622,3 +622,25 @@ sys	0m0.833s
 ```
 
 - Red Hat Bug #1349695 - [Incorrect Format for 'mode' in Puppet Manifest amqp.pp](https://bugzilla.redhat.com/show_bug.cgi?id=1349695)
+
+- Before (`/usr/lib/python2.7/site-packages/packstack/puppet/templates/amqp.pp`):
+
+```
+  File <| path == '/etc/rabbitmq/rabbitmq.config' |> {
+    ensure  => present,
+    owner   => 'rabbitmq',
+    group   => 'rabbitmq',
+    mode    => 0640,          <------ the bug!
+  }
+```
+
+- After:
+
+```
+  File <| path == '/etc/rabbitmq/rabbitmq.config' |> {
+    ensure  => present,
+    owner   => 'rabbitmq',
+    group   => 'rabbitmq',
+    mode    => '0640',
+  }
+```

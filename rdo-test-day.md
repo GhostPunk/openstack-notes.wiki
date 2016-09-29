@@ -38,3 +38,31 @@ Complete!
 ```
 
 - https://www.rdoproject.org/install/quickstart/#Step_2:_Install_Packstack_Installer
+
+```
+$ cat /etc/environment 
+LANG=en_US.utf-8
+LC_ALL=en_US.utf-8
+```
+
+```
+$ sudo systemctl disable firewalld
+Removed symlink /etc/systemd/system/basic.target.wants/firewalld.service.
+Removed symlink /etc/systemd/system/dbus-org.fedoraproject.FirewallD1.service.
+
+$ sudo systemctl disable firewalld
+
+$ sudo systemctl disable NetworkManager
+Removed symlink /etc/systemd/system/multi-user.target.wants/NetworkManager.service.
+Removed symlink /etc/systemd/system/dbus-org.freedesktop.nm-dispatcher.service.
+Removed symlink /etc/systemd/system/dbus-org.freedesktop.NetworkManager.service.
+
+$ sudo systemctl stop NetworkManager
+
+$ sudo systemctl enable network
+network.service is not a native service, redirecting to systemd-sysv-install
+Executing /usr/lib/systemd/systemd-sysv-install enable network
+
+$ sudo systemctl start network
+Job for network.service failed because the control process exited with error code. See "systemctl status network.service" and "journalctl -xe" for details.
+```

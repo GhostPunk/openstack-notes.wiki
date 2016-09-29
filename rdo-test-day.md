@@ -667,3 +667,27 @@ real	3m40.311s
 user	0m4.076s
 sys	0m1.138s
 ```
+
+```
+$ cat /var/tmp/packstack/20160928-165443-Y4ivoG/manifests/192.168.122.172_mariadb.pp.log
+Notice: Compiled catalog for localhost in environment production in 2.42 seconds
+Error: Execution of '/usr/bin/yum -d 0 -e 0 -y install mariadb-galera-server' returned 1: Redirecting to '/usr/bin/dnf -d 0 -e 0 -y install mariadb-galera-server' (see 'man yum2dnf')
+Error: /Stage[main]/Mysql::Server::Install/Package[mysql-server]/ensure: change from purged to present failed: Execution of '/usr/bin/yum -d 0 -e 0 -y install mariadb-galera-server' returned 1: Redirecting to '/usr/bin/dnf -d 0 -e 0 -y install mariadb-galera-server' (see 'man yum2dnf')
+Notice: /Stage[main]/Mysql::Server::Config/File[mysql-config-file]: Dependency Package[mysql-server] has failures: true
+Warning: /Stage[main]/Mysql::Server::Config/File[mysql-config-file]: Skipping because of failed dependencies
+Notice: /Stage[main]/Mysql::Client::Install/Package[mysql_client]/ensure: created
+Notice: /Stage[main]/Main/Packstack::Firewall[mariadb_192.168.122.172]/Firewall[001 mariadb incoming mariadb_192.168.122.172]/ensure: created
+Notice: /Stage[main]/Mysql::Server::Service/File[/var/log/mariadb/mariadb.log]: Dependency Package[mysql-server] has failures: true
+Notice: /Stage[main]/Mysql::Server::Service/File[/var/log/mariadb/mariadb.log]: Dependency Mysql_datadir[/var/lib/mysql] has failures: true
+Warning: /Stage[main]/Mysql::Server::Service/File[/var/log/mariadb/mariadb.log]: Skipping because of failed dependencies
+Notice: /Stage[main]/Mysql::Server::Service/Service[mysqld]: Dependency Package[mysql-server] has failures: true
+Notice: /Stage[main]/Mysql::Server::Service/Service[mysqld]: Dependency Mysql_datadir[/var/lib/mysql] has failures: true
+Warning: /Stage[main]/Mysql::Server::Service/Service[mysqld]: Skipping because of failed dependencies
+Notice: /Stage[main]/Mysql::Server::Service/Exec[wait_for_mysql_socket_to_open]: Dependency Package[mysql-server] has failures: true
+Notice: /Stage[main]/Mysql::Server::Service/Exec[wait_for_mysql_socket_to_open]: Dependency Mysql_datadir[/var/lib/mysql] has failures: true
+Warning: /Stage[main]/Mysql::Server::Service/Exec[wait_for_mysql_socket_to_open]: Skipping because of failed dependencies
+Notice: /Stage[main]/Mysql::Server::Root_password/Exec[remove install pass]: Dependency Package[mysql-server] has failures: true
+Notice: /Stage[main]/Mysql::Server::Root_password/Exec[remove install pass]: Dependency Mysql_datadir[/var/lib/mysql] has failures: true
+Warning: /Stage[main]/Mysql::Server::Root_password/Exec[remove install pass]: Skipping because of failed dependencies
+Error: Failed to apply catalog: Execution of '/usr/bin/mysql -NBe SELECT CONCAT(User, '@',Host) AS User FROM mysql.user' returned 1: ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2 "No such file or directory")
+```

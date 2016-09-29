@@ -61,6 +61,25 @@ fix mode in: /usr/lib/python2.7/site-packages/packstack/puppet/templates/amqp.pp
 
 $ time packstack --allinone
 
+192.168.122.172_mariadb.pp:                       [ ERROR ]           
+Applying Puppet manifests                         [ ERROR ]
+
+ERROR : Error appeared during Puppet run: 192.168.122.172_mariadb.pp
+Error: Execution of '/usr/bin/yum -d 0 -e 0 -y install mariadb-galera-server' returned 1: Redirecting to '/usr/bin/dnf -d 0 -e 0 -y install mariadb-galera-server' (see 'man yum2dnf')
+You will find full trace in log /var/tmp/packstack/20160928-161956-i7lCZH/manifests/192.168.122.172_mariadb.pp.log
+Please check log file /var/tmp/packstack/20160928-161956-i7lCZH/openstack-setup.log for more information
+Additional information:
+ * A new answerfile was created in: /home/diana/packstack-answers-20160928-161957.txt
+ * Time synchronization installation was skipped. Please note that unsynchronized time on server instances might be problem for some OpenStack components.
+ * File /root/keystonerc_admin has been created on OpenStack client host 192.168.122.172. To use the command line tools you need to source the file.
+ * Copy of keystonerc_admin file has been created for non-root user in /home/diana.
+ * To access the OpenStack Dashboard browse to http://192.168.122.172/dashboard .
+Please, find your login credentials stored in the keystonerc_admin in your home directory.
+ * To use Nagios, browse to http://192.168.122.172/nagios username: nagiosadmin, password: f854be9652574982
+
+real	4m26.250s
+user	0m4.466s
+sys	0m1.085s
 ```
 
 ### First attempt failed

@@ -621,4 +621,4 @@ user	0m4.085s
 sys	0m0.833s
 ```
 
-- Red Hat Bug #1349695 - [Incorrect Format for 'mode' in Puppet Manifest amqp.pp](https://bugzilla.redhat.com)/show_bug.cgi?id=1349695
+- Red Hat Bug #1349695 - [Incorrect Format for 'mode' in Puppet Manifest amqp.pp](https://bugzilla.redhat.com/show_bug.cgi?id=1349695)

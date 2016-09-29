@@ -29,7 +29,7 @@
   * Reviewed: [Remove mox from unit/api/openstack/compute/test_migrations.py](https://review.openstack.org/#/c/320392)
   * More setting up new machine... VPN etc
   * Creating devstack snapshots - [notes](home lab)
-  * TODO: RDO Test Day [notes](rdo test day)
+  * RDO Test Day [notes](rdo test day)
 
 * Week of September 19, 2016
   * Sick, slow week.

@@ -311,3 +311,7 @@ Upgraded:
 
 Complete!
 ```
+
+```
+$ sudo dnf install -y openstack-packstack
+```

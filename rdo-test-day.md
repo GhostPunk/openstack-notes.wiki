@@ -48,9 +48,20 @@ Sep 28 16:08:46 localhost.localdomain systemd[1]: network.service: Control proce
 Sep 28 16:08:46 localhost.localdomain systemd[1]: Failed to start LSB: Bring up/down networking.
 Sep 28 16:08:46 localhost.localdomain systemd[1]: network.service: Unit entered failed state.
 Sep 28 16:08:46 localhost.localdomain systemd[1]: network.service: Failed with result 'exit-code'.
+
+$ sudo dnf install -y https://www.rdoproject.org/repos/rdo-release.rpm
+
+$ sudo dnf update -y
+
+$ sudo dnf install -y openstack-packstack
+
+$ sudo systemctl start sshd.service
+
+fix mode in: /usr/lib/python2.7/site-packages/packstack/puppet/templates/amqp.pp
+
+$ time packstack --allinone
+
 ```
-
-
 
 ### First attempt failed
 
@@ -120,7 +131,7 @@ Job for network.service failed because the control process exited with error cod
 ```
 
 ```
-$ sudo dnf install -y https://www.rdoproject.org/repos/rdo-release.rpm' (see 'man yum2dnf')
+$ sudo dnf install -y https://www.rdoproject.org/repos/rdo-release.rpm
 
 Last metadata expiration check: 0:04:48 ago on Wed Sep 28 16:12:13 2016.
 Dependencies resolved.

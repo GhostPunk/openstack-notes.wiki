@@ -2,6 +2,93 @@
 
 - https://www.rdoproject.org/testday/newton/rc/
 
+* Fedora 23
+```
+$ sudo dnf -y install https://rdoproject.org/repos/openstack-newton/rdo-release-newton.rpm
+
+$ cat /etc/environment 
+LANG=en_US.utf-8
+LC_ALL=en_US.utf-8
+
+$ sudo systemctl disable firewalld
+Removed symlink /etc/systemd/system/dbus-org.fedoraproject.FirewallD1.service.
+Removed symlink /etc/systemd/system/basic.target.wants/firewalld.service.
+
+$ sudo systemctl stop firewalld
+
+$ sudo systemctl disable NetworkManager
+Removed symlink /etc/systemd/system/dbus-org.freedesktop.nm-dispatcher.service.
+Removed symlink /etc/systemd/system/dbus-org.freedesktop.NetworkManager.service.
+Removed symlink /etc/systemd/system/multi-user.target.wants/NetworkManager.service.
+
+$ sudo systemctl stop NetworkManager
+
+$ sudo systemctl enable network
+network.service is not a native service, redirecting to systemd-sysv-install
+Executing /usr/lib/systemd/systemd-sysv-install enable network
+
+$ sudo systemctl start network
+Job for network.service failed because the control process exited with error code. See "systemctl status network.service" and "journalctl -xe" for details.
+
+$ systemctl -l status network.service
+● network.service - LSB: Bring up/down networking
+   Loaded: loaded (/etc/rc.d/init.d/network)
+   Active: failed (Result: exit-code) since Wed 2016-09-28 16:04:56 EDT; 30s ago
+     Docs: man:systemd-sysv-generator(8)
+  Process: 18915 ExecStart=/etc/rc.d/init.d/network start (code=exited, status=1/FAILURE)
+
+Sep 28 16:04:56 localhost.localdomain network[18915]: it work better with this distribution.
+Sep 28 16:04:56 localhost.localdomain network[18915]: Please report for this software via the Red Hat Bugzilla site:
+Sep 28 16:04:56 localhost.localdomain network[18915]: http://bugzilla.redhat.com
+Sep 28 16:04:56 localhost.localdomain network[18915]: exiting.
+Sep 28 16:04:56 localhost.localdomain network[18915]: failed.
+Sep 28 16:04:56 localhost.localdomain network[18915]: [FAILED]
+Sep 28 16:04:56 localhost.localdomain systemd[1]: network.service: Control process exited, code=exited status=1
+Sep 28 16:04:56 localhost.localdomain systemd[1]: Failed to start LSB: Bring up/down networking.
+Sep 28 16:04:56 localhost.localdomain systemd[1]: network.service: Unit entered failed state.
+Sep 28 16:04:56 localhost.localdomain systemd[1]: network.service: Failed with result 'exit-code'.
+
+$ sudo systemctl start sshd.service
+
+$ sudo dnf install -y https://www.rdoproject.org/repos/rdo-release.rpm
+
+$ sudo dnf update -y
+
+$ sudo dnf install -y openstack-packstack
+
+$ time packstack --allinone
+ERROR:root:Failed to load plugin from file prescript_000.py
+ERROR:root:Traceback (most recent call last):
+  File "/usr/lib/python2.7/site-packages/packstack/installer/run_setup.py", line 885, in loadPlugins
+    moduleobj = __import__(moduleToLoad)
+  File "/usr/lib/python2.7/site-packages/packstack/plugins/prescript_000.py", line 36, in <module>
+    from packstack.modules.ospluginutils import appendManifestFile
+  File "/usr/lib/python2.7/site-packages/packstack/modules/ospluginutils.py", line 17, in <module>
+    from OpenSSL import crypto
+ImportError: No module named OpenSSL
+
+ERROR:root:Traceback (most recent call last):
+  File "/usr/lib/python2.7/site-packages/packstack/installer/run_setup.py", line 950, in main
+    loadPlugins()
+  File "/usr/lib/python2.7/site-packages/packstack/installer/run_setup.py", line 893, in loadPlugins
+    raise Exception("Failed to load plugin from file %s" % item)
+Exception: Failed to load plugin from file prescript_000.py
+
+
+ERROR : Failed to load plugin from file prescript_000.py
+Traceback (most recent call last):
+  File "/usr/bin/packstack", line 15, in <module>
+    run_setup.main()
+  File "/usr/lib/python2.7/site-packages/packstack/installer/run_setup.py", line 1020, in main
+    print(output_messages.ERR_CHECK_LOG_FILE_FOR_MORE_INFO % (logFile))
+UnboundLocalError: local variable 'logFile' referenced before assignment
+
+real	0m0.282s
+user	0m0.219s
+sys	0m0.062s
+```
+
+
 * Fedora 24
 
 ```

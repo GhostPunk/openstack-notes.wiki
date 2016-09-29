@@ -2,7 +2,7 @@
 
 - https://www.rdoproject.org/testday/newton/rc/
 
-* Fedors 24
+* Fedora 24
 
 ```
 $ sudo dnf -y install https://rdoproject.org/repos/openstack-newton/rdo-release-newton.rpm
@@ -36,3 +36,5 @@ Installed:
 
 Complete!
 ```
+
+- https://www.rdoproject.org/install/quickstart/#Step_2:_Install_Packstack_Installer

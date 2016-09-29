@@ -691,3 +691,63 @@ Notice: /Stage[main]/Mysql::Server::Root_password/Exec[remove install pass]: Dep
 Warning: /Stage[main]/Mysql::Server::Root_password/Exec[remove install pass]: Skipping because of failed dependencies
 Error: Failed to apply catalog: Execution of '/usr/bin/mysql -NBe SELECT CONCAT(User, '@',Host) AS User FROM mysql.user' returned 1: ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2 "No such file or directory")
 ```
+
+```
+$ sudo dnf install mariadb-galera-server
+[sudo] password for diana: 
+Last metadata expiration check: 0:05:54 ago on Wed Sep 28 16:55:16 2016.
+Dependencies resolved.
+================================================================================
+ Package                 Arch     Version              Repository          Size
+================================================================================
+Installing:
+ boost-program-options   x86_64   1.60.0-7.fc24        updates            166 k
+ galera                  x86_64   25.3.16-1.fc24       updates            1.4 M
+ mariadb-galera-common   x86_64   1:5.5.40-3.el7       openstack-mitaka   212 k
+ mariadb-galera-server   x86_64   1:5.5.40-3.el7       openstack-mitaka    11 M
+ mariadb-libs            x86_64   3:10.1.17-1.fc24     updates            654 k
+ perl-DBD-MySQL          x86_64   4.036-1.fc24         updates            146 k
+ perl-DBI                x86_64   1.634-3.fc24         fedora             729 k
+ perl-Math-BigInt        noarch   1.9997.15-2.fc24     fedora             178 k
+ perl-Math-Complex       noarch   1.59-362.fc24        updates             95 k
+ perl-Storable           x86_64   1:2.53-348.fc24      updates             84 k
+
+Transaction Summary
+================================================================================
+Install  10 Packages
+
+Total download size: 14 M
+Installed size: 69 M
+Is this ok [y/N]: y
+Downloading Packages:
+(1/10): perl-DBI-1.634-3.fc24.x86_64.rpm        2.4 MB/s | 729 kB     00:00    
+(2/10): perl-Math-BigInt-1.9997.15-2.fc24.noarc 1.5 MB/s | 178 kB     00:00    
+(3/10): galera-25.3.16-1.fc24.x86_64.rpm        2.4 MB/s | 1.4 MB     00:00    
+(4/10): perl-DBD-MySQL-4.036-1.fc24.x86_64.rpm  1.7 MB/s | 146 kB     00:00    
+(5/10): mariadb-galera-common-5.5.40-3.el7.x86_ 178 kB/s | 212 kB     00:01    
+(6/10): perl-Math-Complex-1.59-362.fc24.noarch. 289 kB/s |  95 kB     00:00    
+(7/10): mariadb-libs-10.1.17-1.fc24.x86_64.rpm  1.3 MB/s | 654 kB     00:00    
+(8/10): perl-Storable-2.53-348.fc24.x86_64.rpm  1.5 MB/s |  84 kB     00:00    
+(9/10): boost-program-options-1.60.0-7.fc24.x86 254 kB/s | 166 kB     00:00    
+(10/10): mariadb-galera-server-5.5.40-3.el7.x86 2.1 MB/s |  11 MB     00:05    
+--------------------------------------------------------------------------------
+Total                                           2.0 MB/s |  14 MB     00:07     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+The downloaded packages were saved in cache until the next successful transaction.
+You can remove cached packages by executing 'dnf clean packages'.
+Error: Transaction check error:
+  file /usr/lib64/mysql/plugin/dialog.so from install of mariadb-galera-server-1:5.5.40-3.el7.x86_64 conflicts with file from package mariadb-common-3:10.1.17-1.fc24.x86_64
+  file /usr/lib64/mysql/plugin/mysql_clear_password.so from install of mariadb-galera-server-1:5.5.40-3.el7.x86_64 conflicts with file from package mariadb-common-3:10.1.17-1.fc24.x86_64
+  file /usr/bin/mysql_plugin from install of mariadb-galera-server-1:5.5.40-3.el7.x86_64 conflicts with file from package mariadb-3:10.1.17-1.fc24.x86_64
+  file /usr/share/man/man1/msql2mysql.1.gz from install of mariadb-galera-server-1:5.5.40-3.el7.x86_64 conflicts with file from package mariadb-3:10.1.17-1.fc24.x86_64
+  file /usr/share/man/man1/mysql_plugin.1.gz from install of mariadb-galera-server-1:5.5.40-3.el7.x86_64 conflicts with file from package mariadb-3:10.1.17-1.fc24.x86_64
+  file /usr/share/man/man1/mysqlbinlog.1.gz from install of mariadb-galera-server-1:5.5.40-3.el7.x86_64 conflicts with file from package mariadb-3:10.1.17-1.fc24.x86_64
+  file /usr/share/man/man1/mysqlcheck.1.gz from install of mariadb-galera-server-1:5.5.40-3.el7.x86_64 conflicts with file from package mariadb-3:10.1.17-1.fc24.x86_64
+  file /usr/share/man/man1/mysqlimport.1.gz from install of mariadb-galera-server-1:5.5.40-3.el7.x86_64 conflicts with file from package mariadb-3:10.1.17-1.fc24.x86_64
+
+Error Summary
+-------------
+
+```

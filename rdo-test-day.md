@@ -66,3 +66,36 @@ Executing /usr/lib/systemd/systemd-sysv-install enable network
 $ sudo systemctl start network
 Job for network.service failed because the control process exited with error code. See "systemctl status network.service" and "journalctl -xe" for details.
 ```
+
+```
+$ sudo dnf install -y https://www.rdoproject.org/repos/rdo-release.rpm' (see 'man yum2dnf')
+
+Last metadata expiration check: 0:04:48 ago on Wed Sep 28 16:12:13 2016.
+Dependencies resolved.
+================================================================================
+ Package             Arch           Version          Repository            Size
+================================================================================
+Downgrading:
+ rdo-release         noarch         mitaka-5         @commandline         3.7 k
+
+Transaction Summary
+================================================================================
+Downgrade  1 Package
+
+Total size: 3.7 k
+Downloading Packages:
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Downgrading : rdo-release-mitaka-5.noarch                                 1/2 
+  Erasing     : rdo-release-newton-2.noarch                                 2/2 
+  Verifying   : rdo-release-mitaka-5.noarch                                 1/2 
+  Verifying   : rdo-release-newton-2.noarch                                 2/2 
+
+Downgraded:
+  rdo-release.noarch mitaka-5                                                   
+
+Complete!
+```

@@ -30,6 +30,7 @@
   * More setting up new machine... VPN etc
   * Creating devstack snapshots - [notes](home lab)
   * RDO Test Day - [notes](newton rdo test day)
+  * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
 
 * Week of September 19, 2016
   * Sick, slow week.

@@ -33,7 +33,7 @@
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
   * Current test failures: http://paste.openstack.org/show/583629/
   * 100 slowest tests: http://paste.openstack.org/show/583636/
-    - main culprit: [db: retry on deadlocks while adding an instance](https://review.openstack.org/#/c/292800/)
+    - main culprit: [api: use sane default in wrap_db_retry()](https://review.openstack.org/#/c/318135/)
 
 * Week of September 19, 2016
   * Sick, slow week.

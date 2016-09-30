@@ -32,6 +32,7 @@
   * RDO Test Day - [notes](newton rdo test day)
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
   * Current test failures: http://paste.openstack.org/show/583629/
+  * 100 slowest tests: http://paste.openstack.org/show/583636/
 
 * Week of September 19, 2016
   * Sick, slow week.

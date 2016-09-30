@@ -34,6 +34,8 @@
   * Current test failures: http://paste.openstack.org/show/583629/
   * 100 slowest tests: http://paste.openstack.org/show/583636/
     - main culprit: [api: use sane default in wrap_db_retry()](https://review.openstack.org/#/c/318135/)
+  * Patch: [oslo_db wrap_db_retry defaults changed](https://review.openstack.org/#/c/380494/)
+  * Reviewed: [Prevent us from sleeping during DB retry tests](https://review.openstack.org/#/c/380481)
 
 * Week of September 19, 2016
   * Sick, slow week.

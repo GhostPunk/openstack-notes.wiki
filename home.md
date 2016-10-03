@@ -17,6 +17,7 @@
   
 * Week of October 3, 2016
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
+  * [simple tenant usage notes](simple tenant usage)
 
 * Week of September 26, 2016
   * Patch - [Fix database poison warnings, part 15](https://review.openstack.org/#/c/375891/)

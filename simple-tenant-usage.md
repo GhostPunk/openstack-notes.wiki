@@ -249,3 +249,50 @@ LEFT OUTER JOIN instance_extra AS instance_extra_1 ON instance_extra_1.instance_
 WHERE (instances.terminated_at IS NULL OR instances.terminated_at > '2016-09-28 21:02:51') AND instances.launched_at < '2016-09-28 21:02:51';
 
 ```
+
+```
+[diana@localhost devstack]$ curl -s -H "X-Auth-Token:0654c6b8c8c346eea4afa0afa961bd69" http://192.168.122.32:8774/v2.1/050ad8214ccb4c5e88185c9cdb415bbe/os-simple-tenant-usage | python -m json.tool
+{
+    "tenant_usages": [
+        {
+            "start": "2016-09-28T22:07:20.506006",
+            "stop": "2016-09-28T22:07:20.506031",
+            "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+            "total_hours": 2.0833333333333335e-08,
+            "total_local_gb_usage": 0.0,
+            "total_memory_mb_usage": 1.3333333333333334e-06,
+            "total_vcpus_usage": 2.0833333333333335e-08
+        },
+        {
+            "start": "2016-09-28T22:07:20.506006",
+            "stop": "2016-09-28T22:07:20.506031",
+            "tenant_id": "68dae576d7d54baeb27f13b4eb3f0ae8",
+            "total_hours": 6.944444444444445e-09,
+            "total_local_gb_usage": 0.0,
+            "total_memory_mb_usage": 4.444444444444445e-07,
+            "total_vcpus_usage": 6.944444444444445e-09
+        }
+    ]
+}
+
+[diana@localhost devstack]$ openstack project list
++----------------------------------+--------------------+
+| ID                               | Name               |
++----------------------------------+--------------------+
+| 050ad8214ccb4c5e88185c9cdb415bbe | alt_demo           |
+| 68dae576d7d54baeb27f13b4eb3f0ae8 | invisible_to_admin |
+| 99d66d3f8ffe44cf9a6ad9c6c6851d27 | demo               |
+| fcc4d1f31d7f40b48c8b16969b6e4d72 | admin              |
+| fcc80c4596b54f67a7f23dd04d6cf457 | service            |
++----------------------------------+--------------------+
+
+[diana@localhost devstack]$ nova list
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| ID                                   | Name       | Status | Task State | Power State | Networks         |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+| 13cf9333-0345-479d-a700-e9f7a467e3b0 | instance-1 | ACTIVE | -          | Running     | private=10.0.0.2 |
+| 024bca58-b7c2-4da1-91a3-41916546e63a | instance-2 | ACTIVE | -          | Running     | private=10.0.0.3 |
+| 38a569dc-50c3-4b9a-b696-431c58df6faa | instance-3 | ACTIVE | -          | Running     | private=10.0.0.4 |
++--------------------------------------+------------+--------+------------+-------------+------------------+
+
+```

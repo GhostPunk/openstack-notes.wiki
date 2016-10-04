@@ -1,3 +1,5 @@
+* Using the simple tenant usage API for the first time (first get a token, test that it works, request the usage)
+
 ```
 $ curl -s -X POST http://192.168.122.32:5000/v2.0/tokens \
 >     -H "Content-Type: application/json" \
@@ -250,6 +252,8 @@ WHERE (instances.terminated_at IS NULL OR instances.terminated_at > '2016-09-28 
 
 ```
 
+* With more than 1 tenant:
+
 ```
 [diana@localhost devstack]$ curl -s -H "X-Auth-Token:0654c6b8c8c346eea4afa0afa961bd69" http://192.168.122.32:8774/v2.1/050ad8214ccb4c5e88185c9cdb415bbe/os-simple-tenant-usage | python -m json.tool
 {
@@ -396,3 +400,6 @@ $ curl -s -H "X-Auth-Token:641f32d5c7594e0da16e7190c760d990" http://192.168.122.
 }
 
 ```
+
+* Is horizon using the detailed flag? It appears so:
+  - https://github.com/openstack/horizon/blob/dc015f556ce41ff6b88ef4280ab5ad389720f7b5/openstack_dashboard/test/test_data/nova_data.py#L120

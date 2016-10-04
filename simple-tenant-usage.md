@@ -307,3 +307,92 @@ $ openstack project show alt_demo
 +-------------+----------------------------------+
 
 ```
+
+* With the detailed flag:
+
+```
+$ curl -s -H "X-Auth-Token:641f32d5c7594e0da16e7190c760d990" http://192.168.122.32:8774/v2.1/050ad8214ccb4c5e88185c9cdb415bbe/os-simple-tenant-usage?detailed=1 | python -m json.tool
+{
+    "tenant_usages": [
+        {
+            "server_usages": [
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.944444444444445e-09,
+                    "instance_id": "13cf9333-0345-479d-a700-e9f7a467e3b0",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "instance-1",
+                    "started_at": "2016-09-28T20:54:43.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 9154,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.944444444444445e-09,
+                    "instance_id": "024bca58-b7c2-4da1-91a3-41916546e63a",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "instance-2",
+                    "started_at": "2016-09-28T21:51:17.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 5760,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.944444444444445e-09,
+                    "instance_id": "38a569dc-50c3-4b9a-b696-431c58df6faa",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "instance-3",
+                    "started_at": "2016-09-28T21:52:15.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 5702,
+                    "vcpus": 1
+                }
+            ],
+            "start": "2016-09-28T23:27:17.120058",
+            "stop": "2016-09-28T23:27:17.120083",
+            "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+            "total_hours": 2.0833333333333335e-08,
+            "total_local_gb_usage": 0.0,
+            "total_memory_mb_usage": 1.3333333333333334e-06,
+            "total_vcpus_usage": 2.0833333333333335e-08
+        },
+        {
+            "server_usages": [
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.944444444444445e-09,
+                    "instance_id": "b710b787-e71b-4b77-b253-ab78a9185464",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "instance-4",
+                    "started_at": "2016-09-28T22:05:08.000000",
+                    "state": "active",
+                    "tenant_id": "68dae576d7d54baeb27f13b4eb3f0ae8",
+                    "uptime": 4929,
+                    "vcpus": 1
+                }
+            ],
+            "start": "2016-09-28T23:27:17.120058",
+            "stop": "2016-09-28T23:27:17.120083",
+            "tenant_id": "68dae576d7d54baeb27f13b4eb3f0ae8",
+            "total_hours": 6.944444444444445e-09,
+            "total_local_gb_usage": 0.0,
+            "total_memory_mb_usage": 4.444444444444445e-07,
+            "total_vcpus_usage": 6.944444444444445e-09
+        }
+    ]
+}
+
+```

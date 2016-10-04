@@ -221,3 +221,17 @@ $ curl -s -H "X-Auth-Token:e9483ae42262438bba4c4fc34e443210" http://192.168.122.
     ]
 }
 ```
+
+Examples to work off of:
+  - See: rest_api_version_history.rst
+  - Microversion: 2.33
+    - https://github.com/openstack/nova/commit/ec53c6c0ec283a4c179bd2845cf0356c27fa5301
+    - https://review.openstack.org/#/c/326940/
+    - "Support pagination for hypervisor by accepting limit and marker from the GET API request"
+    - `GET /v2.1/{tenant_id}/os-hypervisors?marker={hypervisor_id}&limit={limit}`
+   - Microversion 2.35
+     - https://github.com/openstack/nova/commit/47358449d359a287d21426b4e1f18479a4d1fd36
+     - https://review.openstack.org/#/c/284868/
+     - `GET /os-keypairs?limit={limit}&marker={kp_name}`
+
+

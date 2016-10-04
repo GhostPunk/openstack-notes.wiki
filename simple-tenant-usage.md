@@ -229,9 +229,7 @@ Examples to work off of:
     - https://review.openstack.org/#/c/326940/
     - "Support pagination for hypervisor by accepting limit and marker from the GET API request"
     - `GET /v2.1/{tenant_id}/os-hypervisors?marker={hypervisor_id}&limit={limit}`
-   - Microversion 2.35
-     - https://github.com/openstack/nova/commit/47358449d359a287d21426b4e1f18479a4d1fd36
-     - https://review.openstack.org/#/c/284868/
-     - `GET /os-keypairs?limit={limit}&marker={kp_name}`
-
-
+  - Microversion 2.35
+    - https://github.com/openstack/nova/commit/47358449d359a287d21426b4e1f18479a4d1fd36
+    - https://review.openstack.org/#/c/284868/
+    - `GET /os-keypairs?limit={limit}&marker={kp_name}`

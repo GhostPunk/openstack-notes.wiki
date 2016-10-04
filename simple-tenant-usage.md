@@ -233,3 +233,4 @@ Examples to work off of:
     - https://github.com/openstack/nova/commit/47358449d359a287d21426b4e1f18479a4d1fd36
     - https://review.openstack.org/#/c/284868/
     - `GET /os-keypairs?limit={limit}&marker={kp_name}`
+  - See: ["Do we require the 'next' link for paging, always?"](http://lists.openstack.org/pipermail/openstack-dev/2016-June/098263.html)

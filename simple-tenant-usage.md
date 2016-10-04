@@ -234,3 +234,4 @@ Examples to work off of:
     - https://review.openstack.org/#/c/284868/
     - `GET /os-keypairs?limit={limit}&marker={kp_name}`
   - See: ["Do we require the 'next' link for paging, always?"](http://lists.openstack.org/pipermail/openstack-dev/2016-June/098263.html)
+  - See: https://github.com/openstack/nova/search?utf8=%E2%9C%93&q=get_limit_and_marker

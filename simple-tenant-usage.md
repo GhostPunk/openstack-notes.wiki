@@ -295,4 +295,15 @@ WHERE (instances.terminated_at IS NULL OR instances.terminated_at > '2016-09-28 
 | 38a569dc-50c3-4b9a-b696-431c58df6faa | instance-3 | ACTIVE | -          | Running     | private=10.0.0.4 |
 +--------------------------------------+------------+--------+------------+-------------+------------------+
 
+$ openstack project show alt_demo
++-------------+----------------------------------+
+| Field       | Value                            |
++-------------+----------------------------------+
+| description |                                  |
+| enabled     | True                             |
+| id          | 050ad8214ccb4c5e88185c9cdb415bbe |
+| name        | alt_demo                         |
+| properties  |                                  |
++-------------+----------------------------------+
+
 ```

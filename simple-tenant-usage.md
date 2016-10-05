@@ -944,3 +944,16 @@ real	0m0.060s
 user	0m0.048s
 sys	0m0.012s
 ```
+
+- Execute query, and iterate over the results, but don't otherwise do anything:
+
+```
+[diana@localhost devstack]$ time curl -s -H "X-Auth-Token:da85897100984b4e8693c8f7f22d3633" http://192.168.122.32:8774/v2.1/050ad8214ccb4c5e88185c9cdb415bbe/os-simple-tenant-usage?detailed=0 | python -m json.tool
+{
+    "tenant_usages": []
+}
+
+real	0m1.180s
+user	0m0.048s
+sys	0m0.009s
+```

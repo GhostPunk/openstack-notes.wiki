@@ -882,3 +882,45 @@ possible_keys: instance_extra_idx
 ```
 $ nova boot --image=0edff2d0-3a47-4c0b-b0c2-2423c622f086 --flavor=m1.nano --min-count 500 foo 
 ```
+
+- Without detail, 500+ instance and only 2 tenants takes:
+
+```
+$ time curl -s -H "X-Auth-Token:da85897100984b4e8693c8f7f22d3633" http://192.168.122.32:8774/v2.1/050ad8214ccb4c5e88185c9cdb415bbe/os-simple-tenant-usage?detailed=0 | python -m json.tool
+{
+    "tenant_usages": [
+        {
+            "start": "2016-09-30T01:26:24.602050",
+            "stop": "2016-09-30T01:26:24.602075",
+            "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+            "total_hours": 3.6111111111110822e-06,
+            "total_local_gb_usage": 0.0,
+            "total_memory_mb_usage": 0.00023111111111110926,
+            "total_vcpus_usage": 3.6111111111110822e-06
+        },
+        {
+            "start": "2016-09-30T01:26:24.602050",
+            "stop": "2016-09-30T01:26:24.602075",
+            "tenant_id": "68dae576d7d54baeb27f13b4eb3f0ae8",
+            "total_hours": 6.944444444444445e-09,
+            "total_local_gb_usage": 0.0,
+            "total_memory_mb_usage": 4.444444444444445e-07,
+            "total_vcpus_usage": 6.944444444444445e-09
+        }
+    ]
+}
+
+real	0m1.218s
+user	0m0.050s
+sys	0m0.009s
+```
+
+- With detail, 500+ instance and only 2 tenants takes:
+
+```
+[diana@localhost devstack]$ time curl -s -H "X-Auth-Token:da85897100984b4e8693c8f7f22d3633" http://192.168.122.32:8774/v2.1/050ad8214ccb4c5e88185c9cdb415bbe/os-simple-tenant-usage?detailed=1 | python -m json.tool
+
+real	0m1.588s
+user	0m0.084s
+sys	0m0.052s
+```

@@ -850,18 +850,18 @@ MariaDB [nova]> SELECT
 instance_extra_1_flavor: {"new": null, "old": null, "cur": {"nova_object.version": "1.1", "nova_object.name": "Flavor", "nova_object.data": {"disabled": false, "root_gb": 0, "name": "m1.nano", "flavorid": "42", "deleted": false, "created_at": "2016-09-28T20:39:36Z", "ephemeral_gb": 0, "updated_at": null, "memory_mb": 64, "vcpus": 1, "extra_specs": {}, "swap": 0, "rxtx_factor": 1.0, "is_public": true, "deleted_at": null, "vcpu_weight": 0, "id": 6}, "nova_object.namespace": "nova"}}
 1 row in set (0.00 sec)
 
-MariaDB [nova]> EXPLAIN SELECT instances.created_at AS instances_created_at,  instances.id AS instances_id, instances.display_name AS instances_display_name, instances.uuid AS instances_uuid, instance_extra_1.flavor AS instance_extra_1_flavor FROM instances LEFT OUTER JOIN instance_extra AS instance_extra_1 ON instance_extra_1.instance_uuid = instances.uuid WHERE (instances.terminated_at IS NULL OR instances.terminated_at > '2016-09-28 21:02:51') AND instances.launched_at < '2016-09-28 21:02:51'\G
+MariaDB [nova]> EXPLAIN SELECT instances.created_at AS instances_created_at,  instances.id AS instances_id, instances.display_name AS instances_display_name, instances.uuid AS instances_uuid, instance_extra_1.flavor AS instance_extra_1_flavor FROM instances LEFT OUTER JOIN instance_extra AS instance_extra_1 ON instance_extra_1.instance_uuid = instances.uuid WHERE (instances.terminated_at IS NULL OR instances.terminated_at > '2016-09-28 21:02:51') AND instances.launched_at < '2016-09-30 21:02:51'\G
 *************************** 1. row ***************************
            id: 1
   select_type: SIMPLE
         table: instances
-         type: range
+         type: ALL
 possible_keys: instances_terminated_at_launched_at_idx
-          key: instances_terminated_at_launched_at_idx
-      key_len: 18
+          key: NULL
+      key_len: NULL
           ref: NULL
-         rows: 2
-        Extra: Using index condition; Using where
+         rows: 521
+        Extra: Using where
 *************************** 2. row ***************************
            id: 1
   select_type: SIMPLE
@@ -873,7 +873,8 @@ possible_keys: instance_extra_idx
           ref: nova.instances.uuid
          rows: 1
         Extra: 
-2 rows in set (0.13 sec)
+2 rows in set (0.00 sec)
+
 
 ```
 

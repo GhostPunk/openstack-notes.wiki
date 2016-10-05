@@ -403,3 +403,5 @@ $ curl -s -H "X-Auth-Token:641f32d5c7594e0da16e7190c760d990" http://192.168.122.
 
 * Is horizon using the detailed flag? It appears so:
   - https://github.com/openstack/horizon/blob/dc015f556ce41ff6b88ef4280ab5ad389720f7b5/openstack_dashboard/test/test_data/nova_data.py#L120
+
+* Hmm... review this approach: https://review.openstack.org/#/c/343734/

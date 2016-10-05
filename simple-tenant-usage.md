@@ -957,3 +957,16 @@ real	0m1.180s
 user	0m0.048s
 sys	0m0.009s
 ```
+
+- Without the extra info join, iterate over the results, but don't otherwise do anything:
+
+```
+$ time curl -s -H "X-Auth-Token:3e35b0a64d204c7d9c24d39cb742e722" http://192.168.122.32:8774/v2.1/050ad8214ccb4c5e88185c9cdb415bbe/os-simple-tenant-usage?detailed=0 | python -m json.tool
+{
+    "tenant_usages": []
+}
+
+real	0m0.711s
+user	0m0.046s
+sys	0m0.015s
+```

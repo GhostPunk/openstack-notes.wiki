@@ -18,6 +18,9 @@
 * Week of October 3, 2016
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
   * [simple tenant usage notes](simple tenant usage)
+  * Bug? nah... looks like it's fixed already
+    - stable/mitaka devstack: `WHERE migrations.deleted = 0 AND migrations.status IN ('e', 'r', 'r', 'o', 'r')`
+    - stable/newton devstack: `WHERE migrations.deleted = 0 AND migrations.status IN ('error')`
 
 * Week of September 26, 2016
   * Patch - [Fix database poison warnings, part 15](https://review.openstack.org/#/c/375891/)

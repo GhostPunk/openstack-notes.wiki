@@ -807,6 +807,74 @@ Create Table: CREATE TABLE `instances` (
   KEY `instances_deleted_created_at_idx` (`deleted`,`created_at`)
 ) ENGINE=InnoDB AUTO_INCREMENT=522 DEFAULT CHARSET=utf8
 
+MariaDB [nova]> show create table instance_extra\G
+*************************** 1. row ***************************
+       Table: instance_extra
+Create Table: CREATE TABLE `instance_extra` (
+  `created_at` datetime DEFAULT NULL,
+  `updated_at` datetime DEFAULT NULL,
+  `deleted_at` datetime DEFAULT NULL,
+  `deleted` int(11) DEFAULT NULL,
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `instance_uuid` varchar(36) NOT NULL,
+  `numa_topology` text,
+  `pci_requests` text,
+  `flavor` text,
+  `vcpu_model` text,
+  `migration_context` text,
+  PRIMARY KEY (`id`),
+  KEY `instance_extra_idx` (`instance_uuid`),
+  CONSTRAINT `instance_extra_instance_uuid_fkey` FOREIGN KEY (`instance_uuid`) REFERENCES `instances` (`uuid`)
+) ENGINE=InnoDB AUTO_INCREMENT=522 DEFAULT CHARSET=utf8
+
+SELECT
+instances.created_at AS instances_created_at, 
+instances.id AS instances_id,
+instances.display_name AS instances_display_name,
+instances.uuid AS instances_uuid,
+instance_extra_1.flavor AS instance_extra_1_flavor
+FROM instances LEFT OUTER JOIN instance_extra AS instance_extra_1 ON instance_extra_1.instance_uuid = instances.uuid WHERE (instances.terminated_at IS NULL OR instances.terminated_at > '2016-09-28 21:02:51') AND instances.launched_at < '2016-09-28 21:02:51'\G
+
+MariaDB [nova]> SELECT
+    -> instances.created_at AS instances_created_at, 
+    -> instances.id AS instances_id,
+    -> instances.display_name AS instances_display_name,
+    -> instances.uuid AS instances_uuid,
+    -> instance_extra_1.flavor AS instance_extra_1_flavor
+    -> FROM instances LEFT OUTER JOIN instance_extra AS instance_extra_1 ON instance_extra_1.instance_uuid = instances.uuid WHERE (instances.terminated_at IS NULL OR instances.terminated_at > '2016-09-28 21:02:51') AND instances.launched_at < '2016-09-28 21:02:51'\G
+*************************** 1. row ***************************
+   instances_created_at: 2016-09-28 20:54:10
+           instances_id: 1
+ instances_display_name: instance-1
+         instances_uuid: 13cf9333-0345-479d-a700-e9f7a467e3b0
+instance_extra_1_flavor: {"new": null, "old": null, "cur": {"nova_object.version": "1.1", "nova_object.name": "Flavor", "nova_object.data": {"disabled": false, "root_gb": 0, "name": "m1.nano", "flavorid": "42", "deleted": false, "created_at": "2016-09-28T20:39:36Z", "ephemeral_gb": 0, "updated_at": null, "memory_mb": 64, "vcpus": 1, "extra_specs": {}, "swap": 0, "rxtx_factor": 1.0, "is_public": true, "deleted_at": null, "vcpu_weight": 0, "id": 6}, "nova_object.namespace": "nova"}}
+1 row in set (0.00 sec)
+
+MariaDB [nova]> EXPLAIN SELECT instances.created_at AS instances_created_at,  instances.id AS instances_id, instances.display_name AS instances_display_name, instances.uuid AS instances_uuid, instance_extra_1.flavor AS instance_extra_1_flavor FROM instances LEFT OUTER JOIN instance_extra AS instance_extra_1 ON instance_extra_1.instance_uuid = instances.uuid WHERE (instances.terminated_at IS NULL OR instances.terminated_at > '2016-09-28 21:02:51') AND instances.launched_at < '2016-09-28 21:02:51'\G
+*************************** 1. row ***************************
+           id: 1
+  select_type: SIMPLE
+        table: instances
+         type: range
+possible_keys: instances_terminated_at_launched_at_idx
+          key: instances_terminated_at_launched_at_idx
+      key_len: 18
+          ref: NULL
+         rows: 2
+        Extra: Using index condition; Using where
+*************************** 2. row ***************************
+           id: 1
+  select_type: SIMPLE
+        table: instance_extra_1
+         type: ref
+possible_keys: instance_extra_idx
+          key: instance_extra_idx
+      key_len: 110
+          ref: nova.instances.uuid
+         rows: 1
+        Extra: 
+2 rows in set (0.13 sec)
+
 ```
 
 * Now create 500 more instances

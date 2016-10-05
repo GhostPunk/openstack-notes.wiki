@@ -931,3 +931,16 @@ sys	0m0.052s
 ```
 # Query_time: 0.011292  Lock_time: 0.000275  Rows_sent: 521  Rows_examined: 1042
 ```
+
+- And a no-op (stubbed query out):
+
+```
+$ time curl -s -H "X-Auth-Token:da85897100984b4e8693c8f7f22d3633" http://192.168.122.32:8774/v2.1/050ad8214ccb4c5e88185c9cdb415bbe/os-simple-tenant-usage?detailed=0 | python -m json.tool
+{
+    "tenant_usages": []
+}
+
+real	0m0.060s
+user	0m0.048s
+sys	0m0.012s
+```

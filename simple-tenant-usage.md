@@ -405,3 +405,339 @@ $ curl -s -H "X-Auth-Token:641f32d5c7594e0da16e7190c760d990" http://192.168.122.
   - https://github.com/openstack/horizon/blob/dc015f556ce41ff6b88ef4280ab5ad389720f7b5/openstack_dashboard/test/test_data/nova_data.py#L120
 
 * Hmm... review this approach: https://review.openstack.org/#/c/343734/
+
+* 2 tenants, 20 instances, with details took:
+
+```
+[diana@localhost devstack]$ time curl -s -H "X-Auth-Token:15b41f14c1ee4487a91cbd55d582166b" http://192.168.122.32:8774/v2.1/050ad8214ccb4c5e88185c9cdb415bbe/os-simple-tenant-usage?detailed=1 | python -m json.tool
+{
+    "tenant_usages": [
+        {
+            "server_usages": [
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "13cf9333-0345-479d-a700-e9f7a467e3b0",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "instance-1",
+                    "started_at": "2016-09-28T20:54:43.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 93852,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "024bca58-b7c2-4da1-91a3-41916546e63a",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "instance-2",
+                    "started_at": "2016-09-28T21:51:17.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 90458,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "38a569dc-50c3-4b9a-b696-431c58df6faa",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "instance-3",
+                    "started_at": "2016-09-28T21:52:15.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 90400,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "07bbb4e1-a91c-470e-a6ca-a9baf401b110",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test",
+                    "started_at": "2016-09-29T22:43:12.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 943,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "48b6ce19-f636-48c2-8e5d-82f8a80493a1",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-1",
+                    "started_at": "2016-09-29T22:44:09.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 886,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "cd187e98-cab5-4895-aeed-e39cda5a7794",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-2",
+                    "started_at": "2016-09-29T22:44:14.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 881,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "65e7e622-f61e-494d-b5e2-69d08c851290",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-3",
+                    "started_at": "2016-09-29T22:44:17.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 878,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "fa463037-8f8e-456b-908b-badab846d0cb",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-4",
+                    "started_at": "2016-09-29T22:44:19.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 876,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "b7d43a0a-10d2-4eaf-b066-ccff8ccb0b75",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-5",
+                    "started_at": "2016-09-29T22:44:23.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 872,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "c81bd9ae-6683-4493-b93d-4f7e98bb109b",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-6",
+                    "started_at": "2016-09-29T22:44:19.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 876,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "5c46cf72-8798-4949-a52c-9a861e26b7ce",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-1",
+                    "started_at": "2016-09-29T22:49:34.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 561,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "01d404ec-648c-4c62-9f70-e4380c90cd5d",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-2",
+                    "started_at": "2016-09-29T22:49:41.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 554,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "52db7a4d-c579-4171-a50f-9ad20a72d668",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-3",
+                    "started_at": "2016-09-29T22:49:44.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 551,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "9e7a7b86-8bd7-43c1-a02c-24926305ffdb",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-4",
+                    "started_at": "2016-09-29T22:49:49.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 546,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "a9cb4d99-3ad8-42e4-92b7-2e5fdc3eaf64",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-5",
+                    "started_at": "2016-09-29T22:49:52.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 543,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "bfbfe518-3c1e-4665-8c03-8e1b80426029",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-6",
+                    "started_at": "2016-09-29T22:49:57.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 538,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "ab9b497f-5987-4761-bfd4-36172fe25d4c",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-7",
+                    "started_at": "2016-09-29T22:49:53.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 542,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "346201f8-d7b9-4aaf-8886-39c418be7100",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-8",
+                    "started_at": "2016-09-29T22:49:57.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 538,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "d9ad8b20-6e60-42fd-a28c-6e713882486e",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-9",
+                    "started_at": "2016-09-29T22:50:06.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 529,
+                    "vcpus": 1
+                },
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "17974a35-dbfd-45fe-bf9c-48f3609d0f2a",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "test-10",
+                    "started_at": "2016-09-29T22:50:04.000000",
+                    "state": "active",
+                    "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+                    "uptime": 531,
+                    "vcpus": 1
+                }
+            ],
+            "start": "2016-09-29T22:58:55.877547",
+            "stop": "2016-09-29T22:58:55.877570",
+            "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+            "total_hours": 1.277777777777778e-07,
+            "total_local_gb_usage": 0.0,
+            "total_memory_mb_usage": 8.177777777777779e-06,
+            "total_vcpus_usage": 1.277777777777778e-07
+        },
+        {
+            "server_usages": [
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "b710b787-e71b-4b77-b253-ab78a9185464",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "instance-4",
+                    "started_at": "2016-09-28T22:05:08.000000",
+                    "state": "active",
+                    "tenant_id": "68dae576d7d54baeb27f13b4eb3f0ae8",
+                    "uptime": 89627,
+                    "vcpus": 1
+                }
+            ],
+            "start": "2016-09-29T22:58:55.877547",
+            "stop": "2016-09-29T22:58:55.877570",
+            "tenant_id": "68dae576d7d54baeb27f13b4eb3f0ae8",
+            "total_hours": 6.388888888888889e-09,
+            "total_local_gb_usage": 0.0,
+            "total_memory_mb_usage": 4.088888888888889e-07,
+            "total_vcpus_usage": 6.388888888888889e-09
+        }
+    ]
+}
+
+real	0m0.129s
+user	0m0.048s
+sys	0m0.016s
+```
+
+* Now create 500 more instances
+
+```
+$ nova boot --image=0edff2d0-3a47-4c0b-b0c2-2423c622f086 --flavor=m1.nano --min-count 500 foo 
+```

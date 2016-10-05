@@ -32,20 +32,20 @@
 
 # Nova Cores
 
-- (Intel) Alex Xu
-- (Mirantis) Andrew Laski
-- (Red Hat) Dan Smith
-- (Red Hat) Daniel Berrange
-- (Mirantis) Jay Pipes
-- (Rackspace) John Garbutt
-- (NEC) Ken'ichi Ohmichi
-- (Rackspace) Kevin L. Mitchell
-- (IBM) Matt Riedemann
-- (Rackspace) Michael Still
-- (Red Hat) Nikola Dipanov
-- (HP) Sean Dague
-- (Red Hat) Sylvain Bauza
-- (Red Hat) melanie witt
+- (Intel) Alex Xu []
+- (Mirantis) Andrew Laski [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]
+- (Red Hat) Dan Smith [1,1,1,1,1,1,1,1,]
+- (Red Hat) Daniel Berrange [1,1,1,1,1,1,1,1,1,1,]
+- (Mirantis) Jay Pipes [1,1,]
+- (Rackspace) John Garbutt [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]
+- (NEC) Ken'ichi Ohmichi [1,1,1,1,1,1,]
+- (Rackspace) Kevin L. Mitchell [1,1,1,1,1
+- (IBM) Matt Riedemann [1,1,1,1,1,1,1,1,1,1,1,1,1,]
+- (Rackspace) Michael Still [1,1,1,1,1,1,1,1,1,1,1,]
+- (Red Hat) Nikola Dipanov [1,1,1,1,1,]
+- (HP) Sean Dague [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]
+- (Red Hat) Sylvain Bauza [1,1,1,1,]
+- (Red Hat) melanie witt [1,1,]
 
 # Quick Paste
 

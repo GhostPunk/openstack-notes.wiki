@@ -736,6 +736,79 @@ user	0m0.048s
 sys	0m0.016s
 ```
 
+```
+MariaDB [nova]> show create table instances\G
+*************************** 1. row ***************************
+       Table: instances
+Create Table: CREATE TABLE `instances` (
+  `created_at` datetime DEFAULT NULL,
+  `updated_at` datetime DEFAULT NULL,
+  `deleted_at` datetime DEFAULT NULL,
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `internal_id` int(11) DEFAULT NULL,
+  `user_id` varchar(255) DEFAULT NULL,
+  `project_id` varchar(255) DEFAULT NULL,
+  `image_ref` varchar(255) DEFAULT NULL,
+  `kernel_id` varchar(255) DEFAULT NULL,
+  `ramdisk_id` varchar(255) DEFAULT NULL,
+  `launch_index` int(11) DEFAULT NULL,
+  `key_name` varchar(255) DEFAULT NULL,
+  `key_data` mediumtext,
+  `power_state` int(11) DEFAULT NULL,
+  `vm_state` varchar(255) DEFAULT NULL,
+  `memory_mb` int(11) DEFAULT NULL,
+  `vcpus` int(11) DEFAULT NULL,
+  `hostname` varchar(255) DEFAULT NULL,
+  `host` varchar(255) DEFAULT NULL,
+  `user_data` mediumtext,
+  `reservation_id` varchar(255) DEFAULT NULL,
+  `scheduled_at` datetime DEFAULT NULL,
+  `launched_at` datetime DEFAULT NULL,
+  `terminated_at` datetime DEFAULT NULL,
+  `display_name` varchar(255) DEFAULT NULL,
+  `display_description` varchar(255) DEFAULT NULL,
+  `availability_zone` varchar(255) DEFAULT NULL,
+  `locked` tinyint(1) DEFAULT NULL,
+  `os_type` varchar(255) DEFAULT NULL,
+  `launched_on` mediumtext,
+  `instance_type_id` int(11) DEFAULT NULL,
+  `vm_mode` varchar(255) DEFAULT NULL,
+  `uuid` varchar(36) NOT NULL,
+  `architecture` varchar(255) DEFAULT NULL,
+  `root_device_name` varchar(255) DEFAULT NULL,
+  `access_ip_v4` varchar(39) DEFAULT NULL,
+  `access_ip_v6` varchar(39) DEFAULT NULL,
+  `config_drive` varchar(255) DEFAULT NULL,
+  `task_state` varchar(255) DEFAULT NULL,
+  `default_ephemeral_device` varchar(255) DEFAULT NULL,
+  `default_swap_device` varchar(255) DEFAULT NULL,
+  `progress` int(11) DEFAULT NULL,
+  `auto_disk_config` tinyint(1) DEFAULT NULL,
+  `shutdown_terminate` tinyint(1) DEFAULT NULL,
+  `disable_terminate` tinyint(1) DEFAULT NULL,
+  `root_gb` int(11) DEFAULT NULL,
+  `ephemeral_gb` int(11) DEFAULT NULL,
+  `cell_name` varchar(255) DEFAULT NULL,
+  `node` varchar(255) DEFAULT NULL,
+  `deleted` int(11) DEFAULT NULL,
+  `locked_by` enum('owner','admin') DEFAULT NULL,
+  `cleaned` int(11) DEFAULT NULL,
+  `ephemeral_key_uuid` varchar(36) DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `uuid` (`uuid`),
+  UNIQUE KEY `uniq_instances0uuid` (`uuid`),
+  KEY `instances_reservation_id_idx` (`reservation_id`),
+  KEY `instances_terminated_at_launched_at_idx` (`terminated_at`,`launched_at`),
+  KEY `instances_task_state_updated_at_idx` (`task_state`,`updated_at`),
+  KEY `instances_uuid_deleted_idx` (`uuid`,`deleted`),
+  KEY `instances_host_node_deleted_idx` (`host`,`node`,`deleted`),
+  KEY `instances_host_deleted_cleaned_idx` (`host`,`deleted`,`cleaned`),
+  KEY `instances_project_id_deleted_idx` (`project_id`,`deleted`),
+  KEY `instances_deleted_created_at_idx` (`deleted`,`created_at`)
+) ENGINE=InnoDB AUTO_INCREMENT=522 DEFAULT CHARSET=utf8
+
+```
+
 * Now create 500 more instances
 
 ```

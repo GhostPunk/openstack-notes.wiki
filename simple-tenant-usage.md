@@ -925,3 +925,9 @@ real	0m1.588s
 user	0m0.084s
 sys	0m0.052s
 ```
+
+- From the slow log:
+
+```
+# Query_time: 0.011292  Lock_time: 0.000275  Rows_sent: 521  Rows_examined: 1042
+```

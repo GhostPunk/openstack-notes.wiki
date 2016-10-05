@@ -970,3 +970,16 @@ real	0m0.711s
 user	0m0.046s
 sys	0m0.015s
 ```
+
+- And if you omit the the `expected_attrs` kward entirely, it's almost a full minute.
+
+```
+[diana@localhost devstack]$ time curl -s -H "X-Auth-Token:3e35b0a64d204c7d9c24d39cb742e722" http://192.168.122.32:8774/v2.1/050ad8214ccb4c5e88185c9cdb415bbe/os-simple-tenant-usage?detailed=0 | python -m json.tool
+
+
+real	0m53.298s
+user	0m0.050s
+sys	0m0.008s
+```
+
+- Perhaps that's what it used to do... checking stable/liberty

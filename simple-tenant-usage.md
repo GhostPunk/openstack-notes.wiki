@@ -983,3 +983,17 @@ sys	0m0.008s
 ```
 
 - Perhaps that's what it used to do... checking stable/liberty
+
+```
+$ nova boot --image=ae263f70-d1a8-445d-b026-ba36a695dfaa --flavor=m1.nano --min-count=100 test
+
+$ nova boot --image=ae263f70-d1a8-445d-b026-ba36a695dfaa --flavor=m1.nano --min-count=100 foo
+
+$ nova boot --image=ae263f70-d1a8-445d-b026-ba36a695dfaa --flavor=m1.nano --min-count=100 bar
+
+$ nova boot --image=ae263f70-d1a8-445d-b026-ba36a695dfaa --flavor=m1.nano --min-count=100 baz
+
+$ nova boot --image=ae263f70-d1a8-445d-b026-ba36a695dfaa --flavor=m1.nano --min-count=100 red
+```
+
+- Now wait for a very long time ;)

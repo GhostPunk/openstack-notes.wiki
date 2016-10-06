@@ -11,6 +11,7 @@
   * Red Hat Bug #1373473 - [Migration for instance <uuid> refers to another host's instance!](https://bugzilla.redhat.com/1373473)
   * Experiment with the hours worked field in downstream bugzilla
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
+  * IRC bouncer
 
 * Goals:
   * 100 mox reviews. Progress: 5%

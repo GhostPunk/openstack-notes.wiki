@@ -1002,3 +1002,14 @@ $ nova boot --image=ae263f70-d1a8-445d-b026-ba36a695dfaa --flavor=m1.nano --min-
 update instances set launched_at = '2016-09-27 23:24:03' where launched_at is null;
 ```
 
+- Hmmm.... that's still not all that slow:
+
+```
+[diana@reserved devstack]$ time curl -s -H "X-Auth-Token:cd6f683f398e4a8d88d304520f43f02a" http://192.168.122.209:8774/v2/8125115d5da34b698e6645e434050749/os-simple-tenant-usage?detailed=1 | python -m json.tool | grep name | wc -l
+501
+
+real	0m1.459s
+user	0m0.106s
+sys	0m0.052s
+```
+

@@ -996,4 +996,9 @@ $ nova boot --image=ae263f70-d1a8-445d-b026-ba36a695dfaa --flavor=m1.nano --min-
 $ nova boot --image=ae263f70-d1a8-445d-b026-ba36a695dfaa --flavor=m1.nano --min-count=100 red
 ```
 
-- Now wait for a very long time ;)
+- Fake the launched_at date (since they all didn't actually launch).
+
+```
+update instances set launched_at = '2016-09-27 23:24:03' where launched_at is null;
+```
+

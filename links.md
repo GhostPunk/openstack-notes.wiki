@@ -49,7 +49,7 @@
 - (Rackspace) Kevin L. Mitchell
   - [1,1,1,1,1]
 - (IBM) Matt Riedemann
-  - [1,1,1,1,1,1,1,1,1,1,1,1,1,]
+  - [1,1,1,1,1,1,1,1,1,1,1,1,1,1,]
 - (Rackspace) Michael Still
   - [1,1,1,1,1,1,1,1,1,1,1,]
 - (Red Hat) Nikola Dipanov
@@ -59,7 +59,7 @@
 - (Red Hat) Sylvain Bauza
   - [1,1,1,1,]
 - (Red Hat) melanie witt
-  - [1,1,]
+  - [1,1,1,]
 
 # Quick Paste
 

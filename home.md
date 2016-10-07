@@ -24,6 +24,7 @@
     - stable/newton devstack: `WHERE migrations.deleted = 0 AND migrations.status IN ('error')`
   * Make these tests pass on a mac osx again: [traceback 1](http://paste.openstack.org/show/581190/) & [traceback 2](http://paste.openstack.org/show/584755/)
     - Patch - [Patch mkisofs calls](https://review.openstack.org/#/c/383524/)
+    - Patch - [ENOENT error on '/dev/log'](https://review.openstack.org/#/c/383770/)
   * http://codesearch.openstack.org/
 
 * Week of September 26, 2016

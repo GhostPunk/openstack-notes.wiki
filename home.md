@@ -23,7 +23,7 @@
     - stable/mitaka devstack: `WHERE migrations.deleted = 0 AND migrations.status IN ('e', 'r', 'r', 'o', 'r')`
     - stable/newton devstack: `WHERE migrations.deleted = 0 AND migrations.status IN ('error')`
   * Make these tests pass on a mac again: http://paste.openstack.org/show/581190/ 
-    - Patch: [Patch mkisofs calls](https://review.openstack.org/#/c/383524/)
+    - Patch - [Patch mkisofs calls](https://review.openstack.org/#/c/383524/)
 
 * Week of September 26, 2016
   * Patch - [Fix database poison warnings, part 15](https://review.openstack.org/#/c/375891/)

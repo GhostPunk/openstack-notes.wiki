@@ -16,6 +16,10 @@
 * Goals:
   * 100 mox reviews. Progress: 5%
   
+* Week of October 11, 2016
+  * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
+  * [simple tenant usage notes](simple tenant usage)
+
 * Week of October 3, 2016
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
   * [simple tenant usage notes](simple tenant usage)

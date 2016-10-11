@@ -21,6 +21,7 @@
   * [simple tenant usage notes](simple tenant usage)
   * See: "API changes on limit / marker / sort in Newton" thread on openstack-dev
   * TODO: python-novaclient needs to be updated too (for simple tenant usage paging)
+  * Patch - [EventReporterStub](https://review.openstack.org/378679)
 
 * Week of October 3, 2016
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage

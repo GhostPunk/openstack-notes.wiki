@@ -39,7 +39,7 @@
 - (Red Hat) Dan Smith
   - [1,1,1,1,1,1,1,1,]
 - (Red Hat) Daniel Berrange
-  - [1,1,1,1,1,1,1,1,1,1,]
+  - [1,1,1,1,1,1,1,1,1,1,1,]
 - (Mirantis) Jay Pipes
   - [1,1,]
 - (Rackspace) John Garbutt
@@ -49,7 +49,7 @@
 - (Rackspace) Kevin L. Mitchell
   - [1,1,1,1,1]
 - (IBM) Matt Riedemann
-  - [1,1,1,1,1,1,1,1,1,1,1,1,1,1,]
+  - [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]
 - (Rackspace) Michael Still
   - [1,1,1,1,1,1,1,1,1,1,1,]
 - (Red Hat) Nikola Dipanov

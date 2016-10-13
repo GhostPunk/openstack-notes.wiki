@@ -23,6 +23,7 @@
   * TODO: python-novaclient needs to be updated too (for simple tenant usage paging)
   * Patch - [EventReporterStub](https://review.openstack.org/378679)
   * Bug #1632538 - [Using generate_service_certificate and undercloud_public_vip in undercloud.conf breaks nova](https://bugs.launchpad.net/tripleo/+bug/1632538)
+  * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
 
 * Week of October 3, 2016
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage

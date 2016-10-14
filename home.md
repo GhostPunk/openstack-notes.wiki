@@ -25,6 +25,7 @@
   * Bug #1632538 - [Using generate_service_certificate and undercloud_public_vip in undercloud.conf breaks nova](https://bugs.launchpad.net/tripleo/+bug/1632538)
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
   * Red Hat Bug #1324778 - [404 in nova-api Unexpected exception in API method](https://bugzilla.redhat.com/show_bug.cgi?id=1324778)
+  * Example spec: https://review.openstack.org/#/c/239663/6/specs/newton/approved/keypairs-pagination.rst
 
 * Week of October 3, 2016
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage

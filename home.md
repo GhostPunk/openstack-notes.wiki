@@ -18,7 +18,7 @@
   
 * Week of October 17, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)
-  * Review these: https://review.openstack.org/#/q/owner:%22Hieu+LE%22+status:open
+  * Review these [mox patches](https://review.openstack.org/#/q/owner:%22Hieu+LE%22+status:open)
 
 * Week of October 11, 2016
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage

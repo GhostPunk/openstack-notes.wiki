@@ -14,7 +14,7 @@
   * IRC bouncer
 
 * Goals:
-  * 100 mox reviews. Progress: 5%
+  * 100 mox reviews. Progress: 6%
   
 * Week of October 17, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

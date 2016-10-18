@@ -20,7 +20,7 @@
   * Review some mox patches
   * Patch: [Remove paramiko dependency](https://review.openstack.org/#/c/367395/)
   * Red Hat Bug #1373473 - [Migration for instance <uuid> refers to another host's instance!](https://bugzilla.redhat.com/1373473)
-    - Downstream Patch : [Change log level to debug for migrations pairing](https://code.engineering.redhat.com/gerrit/87556) - OSP9
+    - Downstream Patch: [Change log level to debug for migrations pairing](https://code.engineering.redhat.com/gerrit/87556) - OSP9
 
 * Week of October 11, 2016
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
@@ -99,9 +99,9 @@
  * Shadowing upstream release candidate issues 
  * Red Hat Bug #1373554 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/1373554)
     - [ASN.1 DER vs BER notes](asn1)
-    - Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83813) - OSP8
+    - Downstream Patch: [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83813) - OSP8
  * Red Hat Bug #1376493 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/show_bug.cgi?id=1376493)
-   - Downstream Patch : [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83814) - OSP9 
+   - Downstream Patch: [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83814) - OSP9 
  *  Bug #1613199 - [nova should accept pre-pended comments in public keys](https://bugs.launchpad.net/nova/+bug/1613199)
    - Note that the prepended comment doesn't change the fingerprint - [ssh public key comments notes](key comments) 
   * Red Hat Bug # 1375048 - [Volume's info gets inconsistent between nova and cinder, when two instances are booted from the same volume simultaneously](https://bugzilla.redhat.com/show_bug.cgi?id=1375048)

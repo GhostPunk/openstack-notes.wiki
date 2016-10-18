@@ -20,6 +20,7 @@
   * Review some mox patches
   * Patch: [Remove paramiko dependency](https://review.openstack.org/#/c/367395/)
   * Red Hat Bug #1373473 - [Migration for instance <uuid> refers to another host's instance!](https://bugzilla.redhat.com/1373473)
+    - Downstream Patch : [Change log level to debug for migrations pairing](https://code.engineering.redhat.com/gerrit/87556) - OSP9
 
 * Week of October 11, 2016
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage

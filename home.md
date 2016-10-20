@@ -21,6 +21,7 @@
   * Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
     - Start here: [Save bdm in swap_volume](https://review.openstack.org/#/c/125208/)
     - stable/newton: http://paste.openstack.org/show/586579/
+    - stable/mitaka: http://paste.openstack.org/show/586586/
 
 * Week of October 11, 2016
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage

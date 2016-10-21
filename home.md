@@ -7,6 +7,7 @@
 
 * TODO:
   * IRC bouncer
+  * Devstack (stable/newton) - Unknown database 'nova_api': http://paste.openstack.org/show/586710/
 
 * Goals:
   * 100 mox reviews. Progress: 7%

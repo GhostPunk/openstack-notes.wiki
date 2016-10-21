@@ -24,9 +24,11 @@
     - stable/newton: http://paste.openstack.org/show/586579/ & http://paste.openstack.org/show/586592/
     - stable/mitaka: http://paste.openstack.org/show/586586/ & http://paste.openstack.org/show/586591/
     - If you check that the guest is active first: http://paste.openstack.org/show/586630/
+    - Patch - [Do not attempt volume swap when guest is stopped](https://review.openstack.org/#/c/389798/)
   * Red Hat Bug #1387138 - [nova allows user to boot an instance with specifying a inexistence availability zone](https://bugzilla.redhat.com/show_bug.cgi?id=1387138)
     - Start here: [Parse availability_zone in API](https://review.openstack.org/#/c/266573/)
   * Downstream bug triage - [compute backlog](compute backlog)
+  * Patch - [EventReporterStub](https://review.openstack.org/378679)
 
 * Week of October 11, 2016
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage

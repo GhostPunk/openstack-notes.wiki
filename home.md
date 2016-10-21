@@ -28,7 +28,6 @@
   * Red Hat Bug #1387138 - [nova allows user to boot an instance with specifying a inexistence availability zone](https://bugzilla.redhat.com/show_bug.cgi?id=1387138)
     - Start here: [Parse availability_zone in API](https://review.openstack.org/#/c/266573/)
     - Patch - [Always validate availability_zone on 'nova boot'](https://review.openstack.org/#/c/389845/)
-
   * Downstream bug triage - [compute backlog](compute backlog)
   * Patch - [EventReporterStub](https://review.openstack.org/378679)
 

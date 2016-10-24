@@ -18,6 +18,8 @@
     - Does this fix it? https://review.openstack.org/#/c/384916/ I think so.
   * Downstream bug triage - [compute backlog](compute backlog)
   * Red Hat Bug #1341401 - [nova-api memory usage incredibly high](https://bugzilla.redhat.com/show_bug.cgi?id=1341401)
+  * Looking at Bug #1635467 - [_emit_versioned_exception_notification fails with AttributeError: 'NoneType' object has no attribute '__name__'](https://bugs.launchpad.net/nova/+bug/1635467)
+    - Start here: [Transform wrap_exception notification to versioned format](https://review.openstack.org/#/c/310700/)
 
 * Week of October 17, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

@@ -21,6 +21,7 @@
   * Bug #1635467 - [_emit_versioned_exception_notification exception](https://bugs.launchpad.net/nova/+bug/1635467)
     - Start here: [Transform wrap_exception notification to versioned format](https://review.openstack.org/#/c/310700/)
     - Patch - [Fix exception raised in exception wrapper](https://review.openstack.org/390381)
+  * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
 
 * Week of October 17, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

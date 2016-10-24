@@ -7,11 +7,13 @@
 
 * TODO:
   * IRC bouncer
-  * Devstack (stable/newton) - Unknown database 'nova_api': http://paste.openstack.org/show/586710/
 
 * Goals:
   * 100 mox reviews. Progress: 7%
   
+* Week of October 24, 2016
+  * Devstack (stable/newton) - Unknown database 'nova_api': http://paste.openstack.org/show/586710/
+
 * Week of October 17, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)
   * Review some mox patches

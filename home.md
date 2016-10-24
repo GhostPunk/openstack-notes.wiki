@@ -14,6 +14,7 @@
 * Week of October 24, 2016
   * Devstack (stable/newton) - Unknown database 'nova_api': http://paste.openstack.org/show/586710/
     - Looks like this was reported already: https://bugs.launchpad.net/devstack/+bug/1620028
+    - Does this fix it? https://review.openstack.org/#/c/384916/
 
 * Week of October 17, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

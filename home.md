@@ -22,6 +22,7 @@
     - Start here: [Transform wrap_exception notification to versioned format](https://review.openstack.org/#/c/310700/)
     - Patch - [Fix exception raised in exception wrapper](https://review.openstack.org/390381)
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
+  * https://etherpad.openstack.org/p/ocata-summit-xp-scaling-review-teams
   * https://wiki.openstack.org/wiki/Design_Summit/Ocata/Etherpads#Nova
 
 * Week of October 17, 2016

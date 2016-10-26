@@ -33,7 +33,7 @@
 # Nova Cores
 
 - (Intel) Alex Xu
-  - []
+  - [1,]
 - (Mirantis) Andrew Laski
   - [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]
 - (Red Hat) Dan Smith
@@ -51,7 +51,7 @@
 - (IBM) Matt Riedemann
   - [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]
 - (Rackspace) Michael Still
-  - [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]
+  - [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]
 - (Red Hat) Nikola Dipanov
   - [1,1,1,1,1,]
 - (HP) Sean Dague

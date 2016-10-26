@@ -28,6 +28,8 @@
   * https://wiki.openstack.org/wiki/Design_Summit/Ocata/Etherpads#Nova
   * Red Hat Bug #1373473 - [Migration for instance <uuid> refers to another host's instance!](https://bugzilla.redhat.com/1373473)
   * Red Hat Bug #1388417 - [Failed to detach an encrypted volume](https://bugzilla.redhat.com/show_bug.cgi?id=1388417)
+    - no luck adding ay value here
+  * Patch - [Fix SAWarning in TestResourceProvider](https://review.openstack.org/390958)
 
 * Week of October 17, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

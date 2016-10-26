@@ -8,6 +8,8 @@
 * TODO:
   * IRC bouncer
   * Add a nova unit test that asserts that SSH key ASN.1 encoding is DER (not BER)
+  * Hands-on OpenStack experience needed. Online course?
+  * https://wiki.openstack.org/wiki/Packstack
 
 * Goals:
   * 100 mox reviews. Progress: 7%

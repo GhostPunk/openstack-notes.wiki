@@ -32,7 +32,6 @@
   * Patch - [Fix SAWarning in TestResourceProvider](https://review.openstack.org/390958)
   * Current database poison warnings: http://paste.openstack.org/show/587194/ & http://paste.openstack.org/show/587184/
   * Red Hat Bug #1389294 - [nova resize does not resize the storage for instance booted from an image](https://bugzilla.redhat.com/show_bug.cgi?id=1389294)
-    - Hmmm... risky business, tossing back ;)
   * [simple tenant usage notes](simple tenant usage)
 
 * Week of October 17, 2016

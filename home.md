@@ -31,6 +31,7 @@
     - no luck adding ay value here
   * Patch - [Fix SAWarning in TestResourceProvider](https://review.openstack.org/390958)
   * Current database poison warnings: http://paste.openstack.org/show/587194/ & http://paste.openstack.org/show/587184/
+  * Red Hat Bug #1389294 - [nova resize does not resize the storage for instance booted from an image](https://bugzilla.redhat.com/show_bug.cgi?id=1389294)
 
 * Week of October 17, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

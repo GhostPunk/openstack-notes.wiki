@@ -1047,3 +1047,46 @@ openstack_dashboard/usage/base.py:        if hasattr(usage, 'server_usages'):
 openstack_dashboard/usage/base.py:            for server_usage in usage.server_usages:
 openstack_dashboard/usage/base.py:        usage.server_usages = instances
 ```
+
+How does the data displayed via Horizon differ from the API response?
+
+```
+$ time curl -s -H "X-Auth-Token:46597075808c4995902589e99112fc4a" http://192.168.122.32:8774/v2.1/050ad8214ccb4c5e88185c9cdb415bbe/os-simple-tenant-usage?detailed=0 | python -m json.tool
+{
+    "tenant_usages": [
+        {
+            "start": "2016-09-30T07:50:37.398376",
+            "stop": "2016-09-30T07:50:37.398397",
+            "tenant_id": "050ad8214ccb4c5e88185c9cdb415bbe",
+            "total_hours": 3.033333333333361e-06,
+            "total_local_gb_usage": 0.0,
+            "total_memory_mb_usage": 0.00019413333333333512,
+            "total_vcpus_usage": 3.033333333333361e-06
+        },
+        {
+            "start": "2016-09-30T07:50:37.398376",
+            "stop": "2016-09-30T07:50:37.398397",
+            "tenant_id": "68dae576d7d54baeb27f13b4eb3f0ae8",
+            "total_hours": 5.833333333333333e-09,
+            "total_local_gb_usage": 0.0,
+            "total_memory_mb_usage": 3.733333333333333e-07,
+            "total_vcpus_usage": 5.833333333333333e-09
+        }
+    ]
+}
+
+```
+
+```
+$ cat ~/Downloads/usage.csv 
+Usage Report For Period:,2016-09-30,2016-09-30
+Active Instances:,521
+Total VCPU Usage (Hours):,4076.31
+Total Active RAM (MB):,33344
+Total Memory Usage (Hours):,260883.72
+Total Disk Size (GB):,0
+Total Disk Usage (Hours):,0.00
+Project Name,VCPUs,RAM (MB),Disk (GB),Usage (Hours)
+alt_demo,520,33280,0,4068.48
+invisible_to_admin,1,64,0,7.82
+```

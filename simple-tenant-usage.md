@@ -1090,3 +1090,27 @@ Project Name,VCPUs,RAM (MB),Disk (GB),Usage (Hours)
 alt_demo,520,33280,0,4068.48
 invisible_to_admin,1,64,0,7.82
 ```
+
+```
+Active Instances: 521
+Active RAM: 32.6GB
+This Period's VCPU-Hours: 4069.41
+This Period's GB-Hours: 0.00
+This Period's RAM-Hours: 260442.45
+
+Project Name: alt_demo
+VCPUs: 520
+Disk: 0Bytes
+RAM: 32.5GB
+VCPU Hours: 4061.60
+Disk GB Hours: 0.00
+Memory MB Hours: 259942.56
+
+Project Name: invisible_to_admin 
+VCPUs: 1
+Disk: 0Bytes
+RAM: 64MB
+VCPU Hours: 7.81
+Disk GB Hours: 0.00
+Memory MB Hours: 499.89
+```

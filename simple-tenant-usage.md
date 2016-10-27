@@ -1028,3 +1028,22 @@ sys	0m0.052s
      LIMIT :param_1
     ---------------------x
 ```
+
+* How's Horizon currently using this data?
+- https://github.com/openstack/horizon/blob/92972d4d1483dc3876416a9269ac529d43537980/openstack_dashboard/api/nova.py#L164
+- https://github.com/openstack/horizon/blob/92972d4d1483dc3876416a9269ac529d43537980/openstack_dashboard/usage/base.py#L252
+- https://github.com/openstack/horizon/blob/92972d4d1483dc3876416a9269ac529d43537980/openstack_dashboard/usage/base.py#L259
+
+```
+$ grep -r server_usages *
+openstack_dashboard/api/nova.py:    _attrs = ['start', 'server_usages', 'stop', 'tenant_id',
+openstack_dashboard/api/nova.py:        return sum(1 for s in self.server_usages if s['ended_at'] is None)
+openstack_dashboard/api/nova.py:        return sum(s['vcpus'] for s in self.server_usages
+openstack_dashboard/api/nova.py:        return sum(s['local_gb'] for s in self.server_usages
+openstack_dashboard/api/nova.py:        return sum(s['memory_mb'] for s in self.server_usages
+openstack_dashboard/test/test_data/nova_data.py:    "server_usages": [
+openstack_dashboard/usage/base.py:        [instance_list.extend(u.server_usages) for u in self.usage_list]
+openstack_dashboard/usage/base.py:        if hasattr(usage, 'server_usages'):
+openstack_dashboard/usage/base.py:            for server_usage in usage.server_usages:
+openstack_dashboard/usage/base.py:        usage.server_usages = instances
+```

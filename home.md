@@ -35,6 +35,7 @@
   * [simple tenant usage notes](simple tenant usage)
   * Patch - [Fix database poison warnings, part 23](https://review.openstack.org/#/c/391474/)
   * Patch - [Fix database poison warnings, part 24](https://review.openstack.org/391512)
+  * TODO: Review - [Reduce time and memory usage of tenant usage](https://review.openstack.org/#/c/343734/)
 
 * Week of October 17, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

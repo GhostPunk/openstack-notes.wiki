@@ -34,6 +34,7 @@
   * Red Hat Bug #1389294 - [nova resize does not resize the storage for instance booted from an image](https://bugzilla.redhat.com/show_bug.cgi?id=1389294)
   * [simple tenant usage notes](simple tenant usage)
   * Patch - [Fix database poison warnings, part 23](https://review.openstack.org/#/c/391474/)
+  * Patch - [Fix database poison warnings, part 24](https://review.openstack.org/391512)
 
 * Week of October 17, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

@@ -13,6 +13,12 @@
 
 * Goals:
   * 100 mox reviews. Progress: 7%
+
+* Week of October 31, 2016
+  * slow week, sick
+  * TODO: tests for https://review.openstack.org/#/c/382449/
+  * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)
+  * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
   
 * Week of October 24, 2016
   * Devstack (stable/newton) - Unknown database 'nova_api': http://paste.openstack.org/show/586710/

@@ -19,6 +19,7 @@
   * TODO: tests for https://review.openstack.org/#/c/382449/
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
+  * TODO: update client for usage, [example](https://github.com/openstack/python-novaclient/commit/d166968eac2f45a7b769e24ddce603047a9abfb1)
   
 * Week of October 24, 2016
   * Devstack (stable/newton) - Unknown database 'nova_api': http://paste.openstack.org/show/586710/

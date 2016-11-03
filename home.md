@@ -21,7 +21,6 @@
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
   * TODO: update client for usage, [example](https://github.com/openstack/python-novaclient/commit/d166968eac2f45a7b769e24ddce603047a9abfb1)
   * Red hat Bug #1390054 - [ nova.api.openstack.extensions Unexpected exception in API method The resource could not be found](https://bugzilla.redhat.com/show_bug.cgi?id=1390054)
-  * TODO: tests failing on max osx again?
   
 * Week of October 24, 2016
   * Devstack (stable/newton) - Unknown database 'nova_api': http://paste.openstack.org/show/586710/

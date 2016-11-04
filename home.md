@@ -16,11 +16,12 @@
 
 * Week of October 31, 2016
   * slow week, sick
-  * TODO: tests for https://review.openstack.org/#/c/382449/
+  * Patch - tests for https://review.openstack.org/#/c/382449/
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
   * TODO: update client for usage, [example](https://github.com/openstack/python-novaclient/commit/d166968eac2f45a7b769e24ddce603047a9abfb1)
   * Red hat Bug #1390054 - [nova.api.openstack.extensions Unexpected exception in API method The resource could not be found](https://bugzilla.redhat.com/show_bug.cgi?id=1390054)
+  * Patch - [EventReporterStub](https://review.openstack.org/378679)
   * Last poison warnings: http://paste.openstack.org/show/587184/
   
 * Week of October 24, 2016

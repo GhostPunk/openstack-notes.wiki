@@ -14,6 +14,10 @@
 * Goals:
   * 100 mox reviews. Progress: 7%
 
+* Week of November 7, 2016
+  * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)
+  * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
+
 * Week of October 31, 2016
   * slow week, sick
   * Patch - tests for https://review.openstack.org/#/c/382449/

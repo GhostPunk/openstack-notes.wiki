@@ -17,6 +17,7 @@
 * Week of November 7, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
+  * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
 
 * Week of October 31, 2016
   * slow week, sick

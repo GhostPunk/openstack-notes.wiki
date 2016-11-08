@@ -22,7 +22,8 @@
   * Review - [Fix 1 of 2 database poison warnings in resource providers](https://review.openstack.org/#/c/394944/)
   * TODO: Preventative action thing
   * Review - [Fix 1 of 2 database poison warnings in resource providers](https://review.openstack.org/#/c/395052/)
-  * TODO: What was microversion 2.38?
+  * TODO: What was microversion 2.38? python-novaclient impact?
+    - [Return HTTP 400 on list for invalid status](https://review.openstack.org/#/c/315964/)
 
 * Week of October 31, 2016
   * slow week, sick

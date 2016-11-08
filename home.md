@@ -21,6 +21,8 @@
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
   * Review - [Fix 1 of 2 database poison warnings in resource providers](https://review.openstack.org/#/c/394944/)
   * TODO: Preventative action thing
+  * Review - [Fix 1 of 2 database poison warnings in resource providers](https://review.openstack.org/#/c/395052/)
+  * TODO: What was microversion 2.38?
 
 * Week of October 31, 2016
   * slow week, sick

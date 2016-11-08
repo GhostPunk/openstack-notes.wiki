@@ -24,7 +24,8 @@
   * Review - [Fix 1 of 2 database poison warnings in resource providers](https://review.openstack.org/#/c/395052/)
   * TODO: What was microversion 2.38? python-novaclient impact?
     - [Return HTTP 400 on list for invalid status](https://review.openstack.org/#/c/315964/)
-  * TODO: How do you add reno notes?
+  * How do you add reno notes? Answer: [nova docs](http://docs.openstack.org/developer/nova/code-review.html#what-is-reno)
+  * Patch - [Bump client microversion to 2.38](https://review.openstack.org/395117)
 
 * Week of October 31, 2016
   * slow week, sick

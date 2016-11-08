@@ -13,11 +13,14 @@
 
 * Goals:
   * 100 mox reviews. Progress: 7%
+    - These reviews have stopped, so this goal is paused until they get core review traction again.
 
 * Week of November 7, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
+  * Review - [Fix 1 of 2 database poison warnings in resource providers](https://review.openstack.org/#/c/394944/)
+  * TODO: Preventative action thing
 
 * Week of October 31, 2016
   * slow week, sick

@@ -26,6 +26,7 @@
     - [Return HTTP 400 on list for invalid status](https://review.openstack.org/#/c/315964/)
   * How do you add reno notes? Answer: [nova docs](http://docs.openstack.org/developer/nova/code-review.html#what-is-reno)
   * Patch - [Bump client microversion to 2.38](https://review.openstack.org/395117)
+  * Patch - [Change database poison warning to an exception](https://review.openstack.org/#/c/349082/)
 
 * Week of October 31, 2016
   * slow week, sick

@@ -27,7 +27,7 @@
   * How do you add reno notes? Answer: [nova docs](http://docs.openstack.org/developer/nova/code-review.html#what-is-reno)
   * Patch - [Bump client microversion to 2.38](https://review.openstack.org/395117)
   * Patch - [Change database poison warning to an exception](https://review.openstack.org/#/c/349082/)
-  * TODO: more poison warnings - http://paste.openstack.org/show/588636/
+  * Patch - [Fix database poison warnings, part 25](https://review.openstack.org/#/c/396207/)
 
 * Week of October 31, 2016
   * slow week, sick

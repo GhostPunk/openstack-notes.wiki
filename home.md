@@ -29,7 +29,9 @@
   * Patch - [Change database poison warning to an exception](https://review.openstack.org/#/c/349082/)
   * Patch - [Fix database poison warnings, part 25](https://review.openstack.org/#/c/396207/)
   * Bug #1640646 - [Tempest runs volume snapshot tests even when volume snapshots are disabled](https://bugs.launchpad.net/tempest/+bug/1640646)
+  * Red Hat Bug #1393124 - [openstack-nova-conductor-12.0.3-1.el7ost.noarch requires python2-cryptography-1.3.1-3.el7.x86_64](https://bugzilla.redhat.com/show_bug.cgi?id=1393124)
 
+  
 * Week of October 31, 2016
   * slow week, sick
   * Patch - tests for https://review.openstack.org/#/c/382449/

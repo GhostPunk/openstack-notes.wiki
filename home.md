@@ -28,6 +28,7 @@
   * Patch - [Bump client microversion to 2.38](https://review.openstack.org/395117)
   * Patch - [Change database poison warning to an exception](https://review.openstack.org/#/c/349082/)
   * Patch - [Fix database poison warnings, part 25](https://review.openstack.org/#/c/396207/)
+  * Bug #1640646 - [Tempest runs volume snapshot tests even when volume snapshots are disabled](https://bugs.launchpad.net/tempest/+bug/1640646)
 
 * Week of October 31, 2016
   * slow week, sick

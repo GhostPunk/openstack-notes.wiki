@@ -22,6 +22,7 @@
   * TODO: Red Hat Bug #1393124 - [openstack-nova-conductor-12.0.3-1.el7ost.noarch requires python2-cryptography-1.3.1-3.el7.x86_64](https://bugzilla.redhat.com/show_bug.cgi?id=1393124)
   * TODO: Audit my Red Hat bugs
   * TODO: Do we need a new database index for simple tenant pagination?
+  * TODO: Manually test the nova & python-novaclient changes against devstack
 
 * Week of November 7, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

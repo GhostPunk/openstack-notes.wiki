@@ -10,16 +10,14 @@
   * Add a nova unit test that asserts that SSH key ASN.1 encoding is DER (not BER)
   * Hands-on OpenStack experience needed. Online course?
   * https://wiki.openstack.org/wiki/Packstack
-
-* Goals:
-  * 100 mox reviews. Progress: 7%
-    - These reviews have stopped, so this goal is paused until they get core review traction again.
+  * More upstream reviews
 
 * Week of November 14, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)
   * TODO: Preventative action thing
   * TODO: Red Hat Bug #1393124 - [openstack-nova-conductor-12.0.3-1.el7ost.noarch requires python2-cryptography-1.3.1-3.el7.x86_64](https://bugzilla.redhat.com/show_bug.cgi?id=1393124)
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
+  * TODO: Audit my Red Hat bugs
 
 * Week of November 7, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

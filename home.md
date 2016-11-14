@@ -15,6 +15,12 @@
   * 100 mox reviews. Progress: 7%
     - These reviews have stopped, so this goal is paused until they get core review traction again.
 
+* Week of November 14, 2016
+  * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)
+  * TODO: Preventative action thing
+  * TODO: Red Hat Bug #1393124 - [openstack-nova-conductor-12.0.3-1.el7ost.noarch requires python2-cryptography-1.3.1-3.el7.x86_64](https://bugzilla.redhat.com/show_bug.cgi?id=1393124)
+  * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
+
 * Week of November 7, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)

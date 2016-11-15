@@ -19,13 +19,16 @@
   * TODO: Functional tests for STU in python-novaclient
   * TODO: Update api-ref & add reno notes
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
-  * TODO: Red Hat Bug #1393124 - [openstack-nova-conductor-12.0.3-1.el7ost.noarch requires python2-cryptography-1.3.1-3.el7.x86_64](https://bugzilla.redhat.com/show_bug.cgi?id=1393124)
+  * Red Hat Bug #1393124 - [openstack-nova-conductor-12.0.3-1.el7ost.noarch requires python2-cryptography-1.3.1-3.el7.x86_64](https://bugzilla.redhat.com/show_bug.cgi?id=1393124)
+    - Waiting on needinfo
   * TODO: Audit my Red Hat bugs
   * TODO: Do we need a new database index for simple tenant pagination?
   * TODO: Manually test the nova & python-novaclient changes against devstack
   * TODO: Hmmm... should I be doing something for python-openstackclient too (for simple tenant usage paging)?
     - I think so: https://github.com/openstack/python-openstackclient/blob/master/openstackclient/compute/v2/usage.py
   * Red Hat Bug #1385084 - [404 in nova-api Unexpected exception in API method](https://bugzilla.redhat.com/show_bug.cgi?id=1385084)
+    - waiting on networking DFG
+  * Red Hat Bug #1387138 - [nova allows user to boot an instance while specifying a non-existing availability zone](https://bugzilla.redhat.com/show_bug.cgi?id=1387138)
 
 * Week of November 7, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

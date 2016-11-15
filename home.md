@@ -17,7 +17,7 @@
   * Update "Preventative Action" for the paramiko bug
   * TODO: Simple tenant usage sorting
   * TODO: Functional tests for STU in python-novaclient
-  * TODO: Update api-ref & add reno notes
+  * TODO: Update api-ref & add reno notes (done for python-novaclient)
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
   * Red Hat Bug #1393124 - [openstack-nova-conductor-12.0.3-1.el7ost.noarch requires python2-cryptography-1.3.1-3.el7.x86_64](https://bugzilla.redhat.com/show_bug.cgi?id=1393124)
     - Waiting on needinfo

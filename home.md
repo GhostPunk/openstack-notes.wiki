@@ -27,8 +27,9 @@
   * TODO: Hmmm... should I be doing something for python-openstackclient too (for simple tenant usage paging)?
     - I think so: https://github.com/openstack/python-openstackclient/blob/master/openstackclient/compute/v2/usage.py
   * Red Hat Bug #1385084 - [404 in nova-api Unexpected exception in API method](https://bugzilla.redhat.com/show_bug.cgi?id=1385084)
-    - waiting on networking DFG
+    - waiting on networking DFG, pinged
   * Red Hat Bug #1387138 - [nova allows user to boot an instance while specifying a non-existing availability zone](https://bugzilla.redhat.com/show_bug.cgi?id=1387138)
+    - waiting on needinfo, pinged
 
 * Week of November 7, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

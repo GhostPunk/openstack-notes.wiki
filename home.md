@@ -25,6 +25,7 @@
   * TODO: Manually test the nova & python-novaclient changes against devstack
   * TODO: Hmmm... should I be doing something for python-openstackclient too (for simple tenant usage paging)?
     - I think so: https://github.com/openstack/python-openstackclient/blob/master/openstackclient/compute/v2/usage.py
+  * Red Hat Bug #1385084 - [404 in nova-api Unexpected exception in API method](https://bugzilla.redhat.com/show_bug.cgi?id=1385084)
 
 * Week of November 7, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

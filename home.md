@@ -23,6 +23,7 @@
   * TODO: Audit my Red Hat bugs
   * TODO: Do we need a new database index for simple tenant pagination?
   * TODO: Manually test the nova & python-novaclient changes against devstack
+  * TODO: Hmmm... should I be doing something for python-openstackclient too (for simple tenant usage paging)?
 
 * Week of November 7, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

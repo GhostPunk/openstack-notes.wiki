@@ -33,6 +33,7 @@
   * Review - [Consistent query parameters validation](https://review.openstack.org/#/c/388518/)
   * Review - [Add whitelist for filter and sort query parameters for server list API](https://review.openstack.org/#/c/393205/)
   * http://stackoverflow.com/questions/5631078/sqlalchemy-print-the-actual-query
+  * Bug #1640646 - [Tempest runs volume snapshot tests even when volume snapshots are disabled](https://bugs.launchpad.net/tempest/+bug/1640646)
 
 * Week of November 7, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

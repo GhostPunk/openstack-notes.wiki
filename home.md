@@ -30,7 +30,7 @@
   * Red Hat Bug #1387138 - [nova allows user to boot an instance while specifying a non-existing availability zone](https://bugzilla.redhat.com/show_bug.cgi?id=1387138)
     - waiting on needinfo, pinged
   * Patch - [Bump client microversion to 2.38](https://review.openstack.org/395117)
-  * Reviewed - [Consistent query parameters validation](https://review.openstack.org/#/c/388518/)
+  * Review - [Consistent query parameters validation](https://review.openstack.org/#/c/388518/)
 
 * Week of November 7, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

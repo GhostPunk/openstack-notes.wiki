@@ -31,6 +31,7 @@
     - waiting on needinfo, pinged
   * Patch - [Bump client microversion to 2.38](https://review.openstack.org/395117)
   * Review - [Consistent query parameters validation](https://review.openstack.org/#/c/388518/)
+  * Review - [Add whitelist for filter and sort query parameters for server list API](https://review.openstack.org/#/c/393205/)
 
 * Week of November 7, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

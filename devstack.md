@@ -105,6 +105,10 @@ NOVA_REPO=https://review.openstack.org/p/openstack/nova
 NOVA_BRANCH=refs/changes/93/386093/3
 NOVACLIENT_REPO=https://review.openstack.org/p/openstack/python-novaclient
 NOVACLIENT_BRANCH=refs/changes/53/394653/4
+
+[[post-config|$NOVA_CONF]]
+[database]
+connection_debug=50
     ```
 
 * How do I setup a DevStack at a specific release rather than master?

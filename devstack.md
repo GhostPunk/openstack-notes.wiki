@@ -122,6 +122,25 @@ $ nova list
  6$(L) n-api*  7$(L) n-cond  8$(L) n-net  9$(L) n-sch  10$(L) n-novnc  11$(L) n-
 ```
 
+* How do I manually test a patch set? Answer: set `LIBS_FROM_GIT`, `NOVA_REPO`, `NOVA_BRANCH`, `NOVACLIENT_BRANCH`, etc in `local.conf`.
+```
+[[local|localrc]]
+DEST=/opt/stack/
+LOGDIR=$DEST/logs
+LOGFILE=$LOGDIR/stack.sh.log
+RABBIT_PASSWORD=123456
+MYSQL_PASSWORD=123456
+SERVICE_TOKEN=123456
+SERVICE_PASSWORD=123456
+ADMIN_PASSWORD=123456
+DATABASE_QUERY_LOGGING=True
+LIBS_FROM_GIT=python-novaclient
+NOVA_REPO=https://review.openstack.org/p/openstack/nova
+NOVA_BRANCH=refs/changes/93/386093/3
+NOVACLIENT_REPO=https://review.openstack.org/p/openstack/python-novaclient
+NOVACLIENT_BRANCH=refs/changes/53/394653/4
+```
+
 * How do you use the Nova client Python API to explore a running DevStack sandbox?
     - http://docs.openstack.org/developer/python-novaclient/api.html
     ```

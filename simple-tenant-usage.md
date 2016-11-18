@@ -1114,3 +1114,29 @@ VCPU Hours: 7.81
 Disk GB Hours: 0.00
 Memory MB Hours: 499.89
 ```
+
+* Manually testing the changes against devstack:
+
+```
+$ nova help usage
+usage: nova usage [--start <start>] [--end <end>] [--tenant <tenant-id>]
+                  [--marker <marker>] [--limit <limit>]
+
+Show usage data for a single tenant. (Supported by API versions '2.0' -
+'2.latest') [hint: use '--os-compute-api-version' flag to show help message
+for proper version]
+
+Optional arguments:
+  --start <start>       Usage range start date ex 2012-01-20. (default: 4
+                        weeks ago)
+  --end <end>           Usage range end date, ex 2012-01-20. (default:
+                        tomorrow)
+  --tenant <tenant-id>  UUID of tenant to get usage for.
+  --marker <marker>     The last instance UUID of the previous page; displays
+                        usage for instances after "marker".
+  --limit <limit>       Maximum number of instances to display usage
+                        information for. If limit is bigger than
+                        'osapi_max_limit' option of Nova API, limit
+                        'osapi_max_limit' will be used instead.
+
+```

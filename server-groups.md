@@ -43,3 +43,21 @@ $ curl -s -H "X-Auth-Token:7044770618054f70be9d16f1a1922e1d" http://192.168.122.
 ```
 
 * Does paging work?
+
+```
+$ curl -s -H "X-Auth-Token:7044770618054f70be9d16f1a1922e1d" http://192.168.122.172:8774/v2.1/2cc8a61bd7ae442d9f8ec97ec767d960/os-server-groups?limit=1 | python -m json.tool
+{
+    "server_groups": [
+        {
+            "id": "71bbcd7f-b953-4cbf-ba63-9866ac1fc5e9",
+            "members": [],
+            "metadata": {},
+            "name": "RED",
+            "policies": [
+                "affinity"
+            ]
+        }
+    ]
+}
+
+```

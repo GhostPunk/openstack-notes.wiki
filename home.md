@@ -12,6 +12,10 @@
   * https://wiki.openstack.org/wiki/Packstack
   * More upstream reviews
 
+* Week of November 21, 2016
+  * Compliance and Ethics Training/Certification
+  * Red hat Bug #1299980 - [Pagination and Filtering For Listing OpenStack Server Groups Using REST API](https://bugzilla.redhat.com/show_bug.cgi?id=1299980) 
+
 * Week of November 14, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)
   * Update "Preventative Action" for the paramiko bug

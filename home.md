@@ -22,6 +22,7 @@
   * Read: https://blueprints.launchpad.net/nova/+spec/flavor-root-disk-none (and spec etc)
   * Red Hat Bug #1393124 - [openstack-nova-conductor-12.0.3-1.el7ost.noarch requires python2-cryptography-1.3.1-3.el7.x86_64](https://bugzilla.redhat.com/show_bug.cgi?id=1393124)
     - [Issues on upgrading to RHEL 7.3 with OSP8/9](https://access.redhat.com/solutions/2766901)
+  * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
 
 * Week of November 14, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

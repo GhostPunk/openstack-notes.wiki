@@ -19,6 +19,7 @@
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
   * Patch - [api-ref: add missing os-server-groups parameters](https://review.openstack.org/#/c/400851/)
   * TODO: Audit api-ref for missing limit & offset query parameter documentation
+  * Read: https://blueprints.launchpad.net/nova/+spec/flavor-root-disk-none (and spec etc)
 
 * Week of November 14, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

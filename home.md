@@ -20,6 +20,7 @@
   * Patch - [api-ref: add missing os-server-groups parameters](https://review.openstack.org/#/c/400851/)
   * TODO: Audit api-ref for missing limit & offset query parameter documentation
   * Read: https://blueprints.launchpad.net/nova/+spec/flavor-root-disk-none (and spec etc)
+  * Red Hat Bug #1393124 - [openstack-nova-conductor-12.0.3-1.el7ost.noarch requires python2-cryptography-1.3.1-3.el7.x86_64](https://bugzilla.redhat.com/show_bug.cgi?id=1393124)
 
 * Week of November 14, 2016
   * Spec - [Simple tenant usage pagination](https://review.openstack.org/#/c/386771/)

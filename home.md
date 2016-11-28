@@ -16,6 +16,7 @@
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
   * TODO: Add tests for the endpoints that use limit & offset
+  * Patch - [Correct copy/paste errors in help](https://review.openstack.org/#/c/403913/)
 
 * Week of November 21, 2016
   * Compliance and Ethics Training/Certification

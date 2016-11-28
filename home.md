@@ -12,6 +12,11 @@
   * https://wiki.openstack.org/wiki/Packstack
   * More upstream reviews
 
+* Week of November 28, 2016
+  * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
+  * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
+  * TODO: Add tests for the endpoints that use limit & offset
+
 * Week of November 21, 2016
   * Compliance and Ethics Training/Certification
   * Red hat Bug #1299980 - [Pagination and Filtering For Listing OpenStack Server Groups Using REST API](https://bugzilla.redhat.com/show_bug.cgi?id=1299980) 

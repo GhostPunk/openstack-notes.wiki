@@ -1208,5 +1208,45 @@ $ curl -s -H "X-Auth-Token:d7daf450cffb4bddaca4139cc574b657" -H "X-OpenStack-Nov
         }
     ]
 }
+```
 
+* Test the next link
+
+```
+$ curl -s -H "X-Auth-Token:d7daf450cffb4bddaca4139cc574b657" -H "X-OpenStack-Nova-API-Version: 2.39" "href": "http://192.168.122.172:8774/v2.1/os-simple-tenant-usage?detailed=1&limit=1&marker=77112df2-b913-4e55-b4af-c155dbebd347" | python -m json.tool
+{
+    "tenant_usages": [
+        {
+            "server_usages": [
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 5.2777777777777784e-09,
+                    "instance_id": "f079e394-de53-457b-b350-bb5ecc685cdd",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "instance-2",
+                    "started_at": "2016-11-18T20:51:38.000000",
+                    "state": "active",
+                    "tenant_id": "2cc8a61bd7ae442d9f8ec97ec767d960",
+                    "uptime": 942491,
+                    "vcpus": 1
+                }
+            ],
+            "start": "2016-11-29T18:39:49.234765",
+            "stop": "2016-11-29T18:39:49.234784",
+            "tenant_id": "2cc8a61bd7ae442d9f8ec97ec767d960",
+            "total_hours": 5.2777777777777784e-09,
+            "total_local_gb_usage": 0.0,
+            "total_memory_mb_usage": 3.377777777777778e-07,
+            "total_vcpus_usage": 5.2777777777777784e-09
+        }
+    ],
+    "tenant_usages_links": [
+        {
+            "href": "http://192.168.122.172:8774/v2.1/os-simple-tenant-usage?detailed=1&limit=1&marker=f079e394-de53-457b-b350-bb5ecc685cdd",
+            "rel": "next"
+        }
+    ]
+}
 ```

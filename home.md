@@ -18,6 +18,7 @@
   * TODO: Add tests for the endpoints that use limit & offset
   * Patch - [Correct copy/paste errors in help](https://review.openstack.org/#/c/403913/)
   * Backport - [Correct copy/paste errors in help](https://review.openstack.org/#/c/403928/)
+  * [simple tenant usage notes](simple tenant usage)
 
 * Week of November 21, 2016
   * Compliance and Ethics Training/Certification

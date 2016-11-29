@@ -1259,3 +1259,20 @@ $ curl -s -H "X-Auth-Token:d7daf450cffb4bddaca4139cc574b657" -H "X-OpenStack-Nov
     "tenant_usages": []
 }
 ```
+
+* Here are the `Usage` items, post response parse:
+
+```
+    ('total_hours', 49.71047423333333)
+    ('total_memory_mb_usage', 25451.762807466665)
+    ('_info', {u'total_hours': 49.71047423333333, u'total_memory_mb_usage': 25451.762807466665, u'total_vcpus_usage': 49.71047423333333, u'total_local_gb_usage': 0.0, u'start': u'2011-12-25 19:48:41.750687', u'server_usages': [{u'vcpus': 1, u'uptime': 27035, u'name': u'f15image1', u'started_at': u'2012-01-20 18:06:06.479998', u'state': u'active', u'flavor': u'm1.tiny', u'ended_at': None, u'hours': 49.71047423333333, u'local_gb': 0, u'tenant_id': u'7b0a1d73f8fb41718f3343c207597869', u'memory_mb': 512}], u'tenant_id': u'7b0a1d73f8fb41718f3343c207597869', u'stop': u'2012-01-22 19:48:41.750722'})
+    ('total_vcpus_usage', 49.71047423333333)
+    ('manager', <novaclient.v2.usage.UsageManager object at 0x1067161d0>)
+    ('total_local_gb_usage', 0.0)
+    ('x_openstack_request_ids', [])
+    ('stop', u'2012-01-22 19:48:41.750722')
+    ('server_usages', [{u'vcpus': 1, u'uptime': 27035, u'name': u'f15image1', u'started_at': u'2012-01-20 18:06:06.479998', u'state': u'active', u'flavor': u'm1.tiny', u'ended_at': None, u'hours': 49.71047423333333, u'local_gb': 0, u'tenant_id': u'7b0a1d73f8fb41718f3343c207597869', u'memory_mb': 512}])
+    ('_loaded', True)
+    ('start', u'2011-12-25 19:48:41.750687')
+    ('tenant_id', u'7b0a1d73f8fb41718f3343c207597869')
+```

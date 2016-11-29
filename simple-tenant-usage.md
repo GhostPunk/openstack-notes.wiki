@@ -1160,3 +1160,53 @@ Usage from 2016-10-21 to 2016-11-19:
 | 1       | 5.43         | 0.08      | 0.00          |
 +---------+--------------+-----------+---------------+
 ```
+
+* Test the REST API with the new microversion
+
+```
+$ nova usage --limit=1
+Usage from 2016-11-01 to 2016-11-30:
++---------+--------------+-----------+---------------+
+| Servers | RAM MB-Hours | CPU Hours | Disk GB-Hours |
++---------+--------------+-----------+---------------+
+| 1       | 16752.50     | 261.76    | 0.00          |
++---------+--------------+-----------+---------------+
+
+$ curl -s -H "X-Auth-Token:d7daf450cffb4bddaca4139cc574b657" -H "X-OpenStack-Nova-API-Version: 2.39" "http://192.168.122.172:8774/v2.1/os-simple-tenant-usage?detailed=1&limit=1" | python -m json.tool
+{
+    "tenant_usages": [
+        {
+            "server_usages": [
+                {
+                    "ended_at": null,
+                    "flavor": "m1.nano",
+                    "hours": 6.388888888888889e-09,
+                    "instance_id": "77112df2-b913-4e55-b4af-c155dbebd347",
+                    "local_gb": 0,
+                    "memory_mb": 64,
+                    "name": "instance-1",
+                    "started_at": "2016-11-18T20:51:06.000000",
+                    "state": "active",
+                    "tenant_id": "2cc8a61bd7ae442d9f8ec97ec767d960",
+                    "uptime": 942403,
+                    "vcpus": 1
+                }
+            ],
+            "start": "2016-11-29T18:37:49.117289",
+            "stop": "2016-11-29T18:37:49.117312",
+            "tenant_id": "2cc8a61bd7ae442d9f8ec97ec767d960",
+            "total_hours": 6.388888888888889e-09,
+            "total_local_gb_usage": 0.0,
+            "total_memory_mb_usage": 4.088888888888889e-07,
+            "total_vcpus_usage": 6.388888888888889e-09
+        }
+    ],
+    "tenant_usages_links": [
+        {
+            "href": "http://192.168.122.172:8774/v2.1/os-simple-tenant-usage?detailed=1&limit=1&marker=77112df2-b913-4e55-b4af-c155dbebd347",
+            "rel": "next"
+        }
+    ]
+}
+
+```

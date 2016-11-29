@@ -17,6 +17,7 @@
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
   * TODO: Add tests for the endpoints that use limit & offset
   * Patch - [Correct copy/paste errors in help](https://review.openstack.org/#/c/403913/)
+  * Backport - [Correct copy/paste errors in help](https://review.openstack.org/#/c/403928/)
 
 * Week of November 21, 2016
   * Compliance and Ethics Training/Certification

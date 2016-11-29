@@ -1250,3 +1250,12 @@ $ curl -s -H "X-Auth-Token:d7daf450cffb4bddaca4139cc574b657" -H "X-OpenStack-Nov
     ]
 }
 ```
+
+* Test what happens when you hit the end of the road
+
+```
+$ curl -s -H "X-Auth-Token:d7daf450cffb4bddaca4139cc574b657" -H "X-OpenStack-Nova-API-Version: 2.39" "href": "http://192.168.122.172:8774/v2.1/os-simple-tenant-usage?detailed=1&limit=1&marker=f079e394-de53-457b-b350-bb5ecc685cdd" | python -m json.tool
+{
+    "tenant_usages": []
+}
+```

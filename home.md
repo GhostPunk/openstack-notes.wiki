@@ -25,8 +25,8 @@
   * Patch - [Correct copy/paste errors in help](https://review.openstack.org/#/c/403913/)
   * Backport - [Correct copy/paste errors in help](https://review.openstack.org/#/c/403928/)
   * [simple tenant usage notes](simple tenant usage)
-  * Fix nova functional tests that broke with the sorting changes
-
+  * Hours fighting with devstack
+   
 * Week of November 21, 2016
   * Compliance and Ethics Training/Certification
   * Red hat Bug #1299980 - [Pagination and Filtering For Listing OpenStack Server Groups Using REST API](https://bugzilla.redhat.com/show_bug.cgi?id=1299980) 

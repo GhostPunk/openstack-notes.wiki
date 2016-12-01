@@ -26,6 +26,9 @@
   * Backport - [Correct copy/paste errors in help](https://review.openstack.org/#/c/403928/)
   * [simple tenant usage notes](simple tenant usage)
   * Hours fighting with devstack
+  * Red Hat Bug #1399096 - [after editing a flavor used by an instance, flavor is not found when doing nova show](https://bugzilla.redhat.com/show_bug.cgi?id=1399096)
+    - known issue, able to repo, seen this reported a few times now, pretty certain it's wontfix
+    - see mailing list: "Should flavors in the API DB for cells v2 be soft-deletable?"
    
 * Week of November 21, 2016
   * Compliance and Ethics Training/Certification

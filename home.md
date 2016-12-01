@@ -11,6 +11,12 @@
   * Hands-on OpenStack experience needed. Online course?
   * https://wiki.openstack.org/wiki/Packstack
   * More upstream reviews
+  * TODO: Audit api-ref for missing limit & offset query parameter documentation
+  * TODO: Add tests for the endpoints that use limit & offset
+  * TODO: Functional tests for STU in python-novaclient
+  * TODO: Do we need a new database index for simple tenant pagination?
+  * TODO: More manual testing of the STU changes against devstack
+  * TODO: python-openstackclient STU patch?
 
 * Week of November 28, 2016
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
@@ -19,6 +25,7 @@
   * Patch - [Correct copy/paste errors in help](https://review.openstack.org/#/c/403913/)
   * Backport - [Correct copy/paste errors in help](https://review.openstack.org/#/c/403928/)
   * [simple tenant usage notes](simple tenant usage)
+  * Fix nova functional tests that broke with the sorting changes
 
 * Week of November 21, 2016
   * Compliance and Ethics Training/Certification

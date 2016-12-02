@@ -28,7 +28,9 @@
   * Hours fighting with devstack
   * Red Hat Bug #1399096 - [after editing a flavor used by an instance, flavor is not found when doing nova show](https://bugzilla.redhat.com/show_bug.cgi?id=1399096)
     - known issue, able to repo, seen this reported a few times now, pretty certain it's wontfix
+    - https://review.openstack.org/#/q/topic:bp/flavor-cell-api
     - see mailing list: "Should flavors in the API DB for cells v2 be soft-deletable?"
+    - https://github.com/dianaclarke/openstack-notes/wiki/wrong-flavor
    
 * Week of November 21, 2016
   * Compliance and Ethics Training/Certification

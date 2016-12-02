@@ -31,6 +31,7 @@
     - https://review.openstack.org/#/q/topic:bp/flavor-cell-api
     - see mailing list: "Should flavors in the API DB for cells v2 be soft-deletable?"
     - https://github.com/dianaclarke/openstack-notes/wiki/wrong-flavor
+  * Trying to fix these errors: http://logs.openstack.org/79/319379/36/check/gate-nova-python27-db-ubuntu-xenial/9a17286/console.html
    
 * Week of November 21, 2016
   * Compliance and Ethics Training/Certification

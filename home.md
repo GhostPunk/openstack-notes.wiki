@@ -18,7 +18,10 @@
   * TODO: More manual testing of the STU changes against devstack
   * TODO: python-openstackclient STU patch?
 
-* Week of November 28, 2016
+* Week of December 5, 2016
+  * Revert the revert ;(
+  * TODO: Functional tests for STU in python-novaclient
+
 * Week of November 28, 2016
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)

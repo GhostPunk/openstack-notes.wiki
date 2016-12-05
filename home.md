@@ -20,7 +20,8 @@
 
 * Week of December 5, 2016
   * Revert the revert ;(
-  * TODO: Functional tests for STU in python-novaclient
+  * Functional tests for STU in python-novaclient
+  * Trying to figure out why python-novaclient gate is failing
   * TODO: Is `--debug` working properly for `nova usage`?
 
 * Week of November 28, 2016

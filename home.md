@@ -21,6 +21,7 @@
 * Week of December 5, 2016
   * Revert the revert ;(
   * TODO: Functional tests for STU in python-novaclient
+  * TODO: Is `--debug` working properly for `nova usage`?
 
 * Week of November 28, 2016
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)

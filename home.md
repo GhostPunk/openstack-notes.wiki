@@ -22,6 +22,7 @@
   * Revert the revert ;(
   * Functional tests for STU in python-novaclient
   * Trying to figure out why python-novaclient gate is failing
+    - Bug #1647464 - [test_list_all_servers broken since at least 12/2](https://bugs.launchpad.net/python-novaclient/+bug/1647464)
   * TODO: Is `--debug` working properly for `nova usage`?
 
 * Week of November 28, 2016

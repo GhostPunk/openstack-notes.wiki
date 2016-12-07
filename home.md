@@ -31,6 +31,7 @@
   * Review - [Handle MarkerNotFound from cell0 database](https://review.openstack.org/#/c/407204/)
   * Review - [Removing version error from command nova keypair-add help](https://review.openstack.org/#/c/396312)
   * Patch - [CONF.osapi_max_limit -> CONF.api.max_limit](https://review.openstack.org/408224)
+  * Patch - [Usage missing from generated docs](https://review.openstack.org/408227)
 
 * Week of November 28, 2016
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)

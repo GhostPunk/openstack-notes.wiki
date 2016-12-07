@@ -21,7 +21,7 @@
   * TODO: Why isn't `usage` in 'doc/source/conf.py'? (python-novaclient)
 
 * Week of December 5, 2016
-  * Revert the revert ;(
+  * Revert the revert ;( - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)
   * Functional tests for STU in python-novaclient
   * Trying to figure out why python-novaclient gate is failing
     - Bug #1647464 - [test_list_all_servers broken since at least 12/2](https://bugs.launchpad.net/python-novaclient/+bug/1647464)

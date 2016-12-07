@@ -33,6 +33,7 @@
   * Review - [Introduce helper for checking args deprecation](https://review.openstack.org/#/c/406295)
   * Review - [Use more specific asserts in tests](https://review.openstack.org/#/c/365667)
   * Review - [Remove redundant args of _construct_http_client](https://review.openstack.org/#/c/406296)
+  * Review - [Sort arguments for client's methods](https://review.openstack.org/#/c/406293) 
 
 * Week of November 28, 2016
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)

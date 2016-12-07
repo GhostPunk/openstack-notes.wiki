@@ -29,6 +29,7 @@
   * Review - [Fix doc generation errors](https://review.openstack.org/#/c/407968)
   * Review - [Fix can't process the resource with name 'help'](https://review.openstack.org/#/c/403382/)
   * Review - [Handle MarkerNotFound from cell0 database](https://review.openstack.org/#/c/407204/)
+  * Review - [Removing version error from command nova keypair-add help](https://review.openstack.org/#/c/396312)
 
 * Week of November 28, 2016
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)

@@ -17,6 +17,7 @@
   * TODO: Do we need a new database index for simple tenant pagination?
   * TODO: More manual testing of the STU changes against devstack
   * TODO: python-openstackclient STU patch?
+  * TODO: Audit `CONF.ospi_max_limit` in the docs
 
 * Week of December 5, 2016
   * Revert the revert ;(

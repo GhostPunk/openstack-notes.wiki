@@ -18,6 +18,7 @@
   * TODO: More manual testing of the STU changes against devstack
   * TODO: python-openstackclient STU patch?
   * TODO: Audit `CONF.ospi_max_limit` in the docs
+  * TODO: Why isn't 'usage' in 'doc/source/conf.py'? (python-novaclient)
 
 * Week of December 5, 2016
   * Revert the revert ;(

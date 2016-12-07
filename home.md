@@ -13,12 +13,10 @@
   * More upstream reviews
   * TODO: Audit api-ref for missing limit & offset query parameter documentation
   * TODO: Add tests for the endpoints that use limit & offset
-  * TODO: Functional tests for STU in python-novaclient
   * TODO: Do we need a new database index for simple tenant pagination?
   * TODO: More manual testing of the STU changes against devstack
   * TODO: python-openstackclient STU patch?
   * TODO: Audit `CONF.ospi_max_limit` in the docs
-  * TODO: Why isn't `usage` in 'doc/source/conf.py'? (python-novaclient)
 
 * Week of December 5, 2016
   * Revert the revert ;( - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

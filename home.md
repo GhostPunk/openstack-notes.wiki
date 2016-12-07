@@ -26,6 +26,9 @@
   * Trying to figure out why python-novaclient gate is failing
     - Bug #1647464 - [test_list_all_servers broken since at least 12/2](https://bugs.launchpad.net/python-novaclient/+bug/1647464)
   * TODO: Is `--debug` working properly for `nova usage`?
+  * Review - [Fix doc generation errors](https://review.openstack.org/#/c/407968)
+  * Review - [Fix can't process the resource with name 'help'](https://review.openstack.org/#/c/403382/)
+  * Review - [Handle MarkerNotFound from cell0 database](https://review.openstack.org/#/c/407204/)
 
 * Week of November 28, 2016
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)

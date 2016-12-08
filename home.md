@@ -38,6 +38,7 @@
   * Microversion 2.39 is taken ;( Bump to 2.40
   * Review  - [remove variable '_' from tests ](https://review.openstack.org/#/c/408295/)
   * Review - [Add min-disk and min-ram filters to list flavors](https://review.openstack.org/#/c/407855)
+  * Review - [Make SessionClient interface similar to HTTPClient](https://review.openstack.org/#/c/350140)
 
 * Week of November 28, 2016
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)

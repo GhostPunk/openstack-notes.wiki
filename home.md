@@ -40,6 +40,7 @@
   * Review - [Add min-disk and min-ram filters to list flavors](https://review.openstack.org/#/c/407855)
   * Review - [Make SessionClient interface similar to HTTPClient](https://review.openstack.org/#/c/350140)
   * Review - [Deprecate conection_pool variable](https://review.openstack.org/#/c/408705/)
+  * Run coverage on the usage endpoint & increase unit test coverage
 
 * Week of November 28, 2016
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)

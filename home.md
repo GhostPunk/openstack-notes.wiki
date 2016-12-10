@@ -43,6 +43,7 @@
   * Run coverage on the usage endpoint & increase unit test coverage
   * Review - [Fix crashing during guest config with pci_devices=None](https://review.openstack.org/#/c/409338/)
   * Review - [Add paging support in server groups list](https://review.openstack.org/#/c/409282/)
+  * Fix the python 3 issues with the existing tests (they are in `tests-py3.txt`)
 
 * Week of November 28, 2016
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)

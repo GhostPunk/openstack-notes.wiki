@@ -23,6 +23,7 @@
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
   * Manual testing of STU
     - try again later in the week; there are too many unrelated errors with cells & transport_url, etc
+  * Review - [microversion 2.39 deprecates image-metadata proxy API](https://review.openstack.org/#/c/408166/)
 
 * Week of December 5, 2016
   * Revert the revert ;( - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

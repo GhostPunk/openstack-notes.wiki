@@ -19,7 +19,7 @@
   * TODO: Audit `CONF.ospi_max_limit` in the docs
 
 * Week of December 12, 2016
-  * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
+  * Client Patch - [Microversion 2.40 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
   * Manual testing of STU
 

@@ -21,6 +21,7 @@
 * Week of December 12, 2016
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
   * Patch - [Simple tenant usage pagination](https://review.openstack.org/#/c/386093)
+  * Manual testing of STU
 
 * Week of December 5, 2016
   * Revert the revert ;( - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

@@ -27,6 +27,7 @@
     - [Undercloud upgrade fails with "Cell mappings are not created, but required for Ocata"](https://bugs.launchpad.net/tripleo/+bug/1649341)
   * Review - [microversion 2.39 deprecates image-metadata proxy API](https://review.openstack.org/#/c/408166/)
   * Review - [Replaces uuid.uuid4 with uuidutils.generate_uuid()](https://review.openstack.org/#/c/406835)
+  * Patch - [Do not attempt volume swap when guest is stopped](https://review.openstack.org/#/c/389798/)
 
 * Week of December 5, 2016
   * Revert the revert ;( - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

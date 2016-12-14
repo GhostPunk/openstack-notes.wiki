@@ -17,6 +17,7 @@
   * TODO: More manual testing of the STU changes against devstack
   * TODO: python-openstackclient STU patch?
   * TODO: Audit `CONF.ospi_max_limit` in the docs
+  * TODO: Add more info about the STU changes to the api-ref
 
 * Week of December 12, 2016
   * Client Patch - [Microversion 2.40 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

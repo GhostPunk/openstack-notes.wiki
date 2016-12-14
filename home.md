@@ -31,6 +31,8 @@
   * Patch - [Do not attempt volume swap when guest is stopped](https://review.openstack.org/#/c/389798/)
   * Review - [Horizon: Simple tenant usage pagination](https://review.openstack.org/#/c/410337)
   * Release notes job failures - [Use liberty-eol tag for liberty release notes](https://review.openstack.org/#/c/410851/)
+  * Add tests for the endpoints that support `offset`:
+    - cells, security groups, server groups, virtual interfaces, 3 x volumes
 
 * Week of December 5, 2016
   * Revert the revert ;( - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

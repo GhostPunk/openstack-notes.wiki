@@ -15,6 +15,8 @@
   * TODO: More manual testing of the STU changes against devstack
   * TODO: python-openstackclient STU patch?
   * TODO: Add more info about the STU changes to the api-ref
+  * TODO: Review - https://review.openstack.org/#/q/goal-python35
+  * TODO: Review - https://review.openstack.org/#/q/project:openstack/python-novaclient
 
 * Week of December 12, 2016
   * Client Patch - [Microversion 2.40 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

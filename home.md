@@ -12,11 +12,8 @@
   * https://wiki.openstack.org/wiki/Packstack
   * More upstream reviews
   * TODO: Audit api-ref for missing limit & offset query parameter documentation
-  * TODO: Add tests for the endpoints that use limit & offset
-  * TODO: Do we need a new database index for simple tenant pagination?
   * TODO: More manual testing of the STU changes against devstack
   * TODO: python-openstackclient STU patch?
-  * TODO: Audit `CONF.ospi_max_limit` in the docs
   * TODO: Add more info about the STU changes to the api-ref
 
 * Week of December 12, 2016

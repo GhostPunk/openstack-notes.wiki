@@ -33,6 +33,7 @@
   * Release notes job failures - [Use liberty-eol tag for liberty release notes](https://review.openstack.org/#/c/410851/)
   * Add tests for the endpoints that support `offset`:
     - cells, security groups, server groups, virtual interfaces, 3 x volumes
+    - Patch - [Add offset & limit docs & tests](https://review.openstack.org/#/c/411441/)
 
 * Week of December 5, 2016
   * Revert the revert ;( - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

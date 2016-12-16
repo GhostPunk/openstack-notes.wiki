@@ -36,6 +36,7 @@
   * Review - [Port security group related tests to Python 3](https://review.openstack.org/#/c/401241)
   * Review - [Add soft delete wrinkle to api-ref](https://review.openstack.org/#/c/411440/)
   * Patch - [Failing test (mac osx) - test_cache_ephemeral](https://review.openstack.org/411827)
+  * Red Hat Bug #1403728 - [Unexpected "Instance not resizing, skipping migration" caused by nova evacuation](https://bugzilla.redhat.com/show_bug.cgi?id=1403728)
 
 * Week of December 5, 2016
   * Revert the revert ;( - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

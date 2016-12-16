@@ -38,6 +38,7 @@
   * Patch - [Failing test (mac osx) - test_cache_ephemeral](https://review.openstack.org/411827)
   * Red Hat Bug #1403728 - [Unexpected "Instance not resizing, skipping migration" caused by nova evacuation](https://bugzilla.redhat.com/show_bug.cgi?id=1403728)
   * Review - [Fixed the __ne__ implementation in base.Resource](https://review.openstack.org/#/c/409549)
+  * review - [Microversion 2.40 - Enable cold migration woth target host](https://review.openstack.org/#/c/406707)
 
 * Week of December 5, 2016
   * Revert the revert ;( - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

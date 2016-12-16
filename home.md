@@ -33,6 +33,7 @@
   * Patch - [Add offset & limit docs & tests](https://review.openstack.org/#/c/411441/)
   * Patch - [osapi_max_limit -> max_limit](https://review.openstack.org/#/c/411444/)
   * Review - [Port test_simple_tenant_usage to Python 3](https://review.openstack.org/#/c/406103/)
+  * Review - [Port security group related tests to Python 3](https://review.openstack.org/#/c/401241)
 
 * Week of December 5, 2016
   * Revert the revert ;( - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

@@ -20,6 +20,7 @@
 
 * Week of December 19, 2016
   * Slow week, vacation
+  * Client Patch - [Microversion 2.40 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)
   * Patch - [osapi_max_limit -> max_limit](https://review.openstack.org/#/c/411444/)
 
 * Week of December 12, 2016

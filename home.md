@@ -25,6 +25,8 @@
   * Client Patch - [Microversion 2.40 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)
   * Patch - [osapi_max_limit -> max_limit](https://review.openstack.org/#/c/411444/)
   * Review - [Add some missing modules in API reference](https://review.openstack.org/#/c/412315)
+  * Review - [Remove v2.40 from URL string in usage API docs](https://review.openstack.org/#/c/412624)
+  * Patch - [Missing usage next links in api-ref](https://review.openstack.org/412632)
 
 * Week of December 12, 2016
   * Client Patch - [Microversion 2.40 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

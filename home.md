@@ -17,11 +17,14 @@
   * TODO: Add more info about the STU changes to the api-ref
   * TODO: Review - https://review.openstack.org/#/q/goal-python35
   * TODO: Review - https://review.openstack.org/#/q/project:openstack/python-novaclient
+  * TODO: Write a test to look for missing doc confs in python-novaclient
+  * TODO: Clean up the usage API reference docs in python-novaclient
 
 * Week of December 19, 2016
   * Slow week, vacation
   * Client Patch - [Microversion 2.40 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)
   * Patch - [osapi_max_limit -> max_limit](https://review.openstack.org/#/c/411444/)
+  * Review - [Add some missing modules in API reference](https://review.openstack.org/#/c/412315)
 
 * Week of December 12, 2016
   * Client Patch - [Microversion 2.40 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

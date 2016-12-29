@@ -22,6 +22,7 @@
   * Slow week, vacation
   * Red Hat Bug #1408707 - [Instances using SRIOV ports are not getting spawned.](https://bugzilla.redhat.com/show_bug.cgi?id=1408707)
   * Patch - [api-ref: microversion 2.40 overview](https://review.openstack.org/415744)
+  * Patch - [Blacklist rather than whitelist autodoc modules](https://review.openstack.org/415756)
 
 * Week of December 19, 2016
   * Slow week, vacation

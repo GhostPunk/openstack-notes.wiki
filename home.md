@@ -15,7 +15,6 @@
   * TODO: python-openstackclient STU patch?
   * TODO: Review - https://review.openstack.org/#/q/goal-python35
   * TODO: Review - https://review.openstack.org/#/q/project:openstack/python-novaclient
-  * TODO: Write a test to look for missing doc confs in python-novaclient
   * TODO: Clean up the usage API reference docs in python-novaclient
 
 * Week of December 26, 2016

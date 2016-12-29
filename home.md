@@ -20,6 +20,10 @@
   * TODO: Write a test to look for missing doc confs in python-novaclient
   * TODO: Clean up the usage API reference docs in python-novaclient
 
+* Week of December 26, 2016
+  * Slow week, vacation
+  * Red Hat Bug #1408707 - [Instances using SRIOV ports are not getting spawned.](https://bugzilla.redhat.com/show_bug.cgi?id=1408707)
+
 * Week of December 19, 2016
   * Slow week, vacation
   * Client Patch - [Microversion 2.40 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

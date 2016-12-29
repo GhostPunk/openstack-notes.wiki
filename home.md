@@ -16,6 +16,7 @@
   * TODO: Review - https://review.openstack.org/#/q/goal-python35
   * TODO: Review - https://review.openstack.org/#/q/project:openstack/python-novaclient
   * TODO: Clean up the usage API reference docs in python-novaclient
+  * TODO: What's up with all the sphinx warnings in the client docs? New? Anyhoo... fix them.
 
 * Week of December 26, 2016
   * Slow week, vacation

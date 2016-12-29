@@ -11,10 +11,8 @@
   * Hands-on OpenStack experience needed. Online course?
   * https://wiki.openstack.org/wiki/Packstack
   * More upstream reviews
-  * TODO: Audit api-ref for missing limit & offset query parameter documentation
   * TODO: More manual testing of the STU changes against devstack
   * TODO: python-openstackclient STU patch?
-  * TODO: Add more info about the STU changes to the api-ref
   * TODO: Review - https://review.openstack.org/#/q/goal-python35
   * TODO: Review - https://review.openstack.org/#/q/project:openstack/python-novaclient
   * TODO: Write a test to look for missing doc confs in python-novaclient

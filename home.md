@@ -16,13 +16,14 @@
   * TODO: Review - https://review.openstack.org/#/q/goal-python35
   * TODO: Review - https://review.openstack.org/#/q/project:openstack/python-novaclient
   * TODO: Clean up the usage API reference docs in python-novaclient
-  * TODO: What's up with all the sphinx warnings in the client docs? New? Anyhoo... fix them.
 
 * Week of December 26, 2016
   * Slow week, vacation
   * Red Hat Bug #1408707 - [Instances using SRIOV ports are not getting spawned.](https://bugzilla.redhat.com/show_bug.cgi?id=1408707)
   * Patch - [api-ref: microversion 2.40 overview](https://review.openstack.org/415744)
   * Patch - [Blacklist rather than whitelist autodoc modules](https://review.openstack.org/415756)
+  * What's up with all the sphinx warnings in the client docs? New? Anyhoo... fix them.
+    - Turns out this was just old/bad files from previous doc builds
 
 * Week of December 19, 2016
   * Slow week, vacation

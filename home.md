@@ -27,6 +27,7 @@
   * Bug #1533087 - [there is useless 'u' in the wrong info when execute a wrong nova command](https://bugs.launchpad.net/nova/+bug/1533087)
     - Dig into the root cause before +1'ing the `replace(" 'u", " '")` solution
     - Review - [Extra 'u' in the error message for nova commands](https://review.openstack.org/#/c/413403)
+  * Review - [Remove HTTP error code when creating flavor](https://review.openstack.org/#/c/415289/)
 
 * Week of December 19, 2016
   * Slow week, vacation

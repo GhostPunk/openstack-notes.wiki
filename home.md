@@ -28,6 +28,7 @@
     - Dig into the root cause before +1'ing the `replace(" 'u", " '")` solution
     - Review - [Extra 'u' in the error message for nova commands](https://review.openstack.org/#/c/413403)
   * Review - [Remove HTTP error code when creating flavor](https://review.openstack.org/#/c/415289/)
+  * Patch - [Remove Rules.load_json warning](https://review.openstack.org/415904)
 
 * Week of December 19, 2016
   * Slow week, vacation

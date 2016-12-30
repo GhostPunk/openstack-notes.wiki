@@ -25,7 +25,7 @@
   * What's up with all the sphinx warnings in the client docs? New? Anyhoo... fix them.
     - Turns out this was just old/bad files from previous doc builds
   * Bug #1533087 - [there is useless 'u' in the wrong info when execute a wrong nova command](https://bugs.launchpad.net/nova/+bug/1533087)
-    - dig into the root cause before +1'ing the replace(" 'u", " '") solution
+    - dig into the root cause before +1'ing the `replace(" 'u", " '")` solution
 
 * Week of December 19, 2016
   * Slow week, vacation

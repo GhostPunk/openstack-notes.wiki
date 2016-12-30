@@ -32,6 +32,8 @@
   * Review - [Add some missing modules in API reference](https://review.openstack.org/#/c/412315)
   * Review - [Remove v2.40 from URL string in usage API docs](https://review.openstack.org/#/c/412624)
   * Patch - [Missing usage next links in api-ref](https://review.openstack.org/412632)
+  * Bug #1533087 - [there is useless 'u' in the wrong info when execute a wrong nova command](https://bugs.launchpad.net/nova/+bug/1533087)
+    - dig into the root cause before +1'ing the replace(" 'u", " '") solution
 
 * Week of December 12, 2016
   * Client Patch - [Microversion 2.40 - Simple tenant usage pagination](https://review.openstack.org/#/c/407825/)

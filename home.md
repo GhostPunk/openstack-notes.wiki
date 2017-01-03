@@ -23,6 +23,7 @@
   * Patch - [api-ref: use the examples with paging links](https://review.openstack.org/#/c/416312/)
   * More manual testing of the STU changes against devstack
   * Review - [Add CLI to show instance usage audit logs](https://review.openstack.org/#/c/409413/)
+  * Review - [Add batch add/remove server tags support](https://review.openstack.org/#/c/414635/)
 
 * Week of December 26, 2016
   * Slow week, vacation

@@ -19,7 +19,7 @@
   * TODO: Update all pagination examples to use newer version
 
 * Week of January 2, 2017
-  * holiday monday
+  * Holiday Monday
   * Patch - [Missing usage next links in api-ref](https://review.openstack.org/412632)
 
 * Week of December 26, 2016

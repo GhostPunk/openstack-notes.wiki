@@ -16,6 +16,7 @@
   * TODO: Review - https://review.openstack.org/#/q/goal-python35
   * TODO: Review - https://review.openstack.org/#/q/project:openstack/python-novaclient
   * TODO: Clean up the usage API reference docs in python-novaclient
+  * TODO: Update all pagination examples to use newer version
 
 * Week of January 2, 2017
   * holiday monday

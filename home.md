@@ -22,6 +22,7 @@
   * Patch - [Missing usage next links in api-ref](https://review.openstack.org/412632)
   * Patch - [api-ref: use the examples with paging links](https://review.openstack.org/#/c/416312/)
   * More manual testing of the STU changes against devstack
+  * Review - [Add CLI to show instance usage audit logs](https://review.openstack.org/#/c/409413/)
 
 * Week of December 26, 2016
   * Slow week, vacation

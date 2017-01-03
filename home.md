@@ -16,14 +16,12 @@
   * TODO: Review - https://review.openstack.org/#/q/goal-python35
   * TODO: Review - https://review.openstack.org/#/q/project:openstack/python-novaclient
   * TODO: Clean up the usage API reference docs in python-novaclient
-  * TODO: Update all pagination examples to use newer version
-    - hypervisor_links (v2.33)
-    - keypair_links (v2.35)
 
 * Week of January 2, 2017
   * Holiday Monday
   * Patch - [Missing usage next links in api-ref](https://review.openstack.org/412632)
   * Patch - [api-ref: use the examples with paging links](https://review.openstack.org/#/c/416312/)
+  * More manual testing of the STU changes against devstack
 
 * Week of December 26, 2016
   * Slow week, vacation

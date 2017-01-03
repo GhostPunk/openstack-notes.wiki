@@ -17,6 +17,10 @@
   * TODO: Review - https://review.openstack.org/#/q/project:openstack/python-novaclient
   * TODO: Clean up the usage API reference docs in python-novaclient
 
+* Week of January 2, 2017
+  * holiday monday
+  * Patch - [Missing usage next links in api-ref](https://review.openstack.org/412632)
+
 * Week of December 26, 2016
   * Slow week, vacation
   * Red Hat Bug #1408707 - [Instances using SRIOV ports are not getting spawned.](https://bugzilla.redhat.com/show_bug.cgi?id=1408707)

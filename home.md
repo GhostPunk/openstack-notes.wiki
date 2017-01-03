@@ -23,6 +23,7 @@
 * Week of January 2, 2017
   * Holiday Monday
   * Patch - [Missing usage next links in api-ref](https://review.openstack.org/412632)
+  * Patch - [api-ref: use the examples with paging links](https://review.openstack.org/#/c/416312/)
 
 * Week of December 26, 2016
   * Slow week, vacation

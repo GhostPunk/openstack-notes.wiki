@@ -22,21 +22,8 @@
   * Patch - [Missing usage next links in api-ref](https://review.openstack.org/412632)
   * Patch - [api-ref: use the examples with paging links](https://review.openstack.org/#/c/416312/)
   * More manual testing of the STU changes against devstack
-    - 
-'''
-+ [[ '' =~ (OracleServer) ]]
-+ [[ '' =~ (Virtuozzo) ]]
-+ [[ '' =~ (XenServer) ]]
-+ [[ '' =~ (kvmibm) ]]
-+ die 413 'Unable to determine DISTRO, can not continue.'
-+ local exitcode=1
-+ set +o xtrace
-[Call Trace]
-./stack.sh:150:GetDistro
-/home/diana/devstack/functions-common:413:die
-[ERROR] /home/diana/devstack/functions-common:413 Unable to determine DISTRO, can not continue.
-
-'''
+    - http://paste.openstack.org/show/593827/
+    - Unable to determine DISTRO, can not continue. (`devstack/functions-common:413`)
   * Review - [Add CLI to show instance usage audit logs](https://review.openstack.org/#/c/409413/)
   * Review - [Add batch add/remove server tags support](https://review.openstack.org/#/c/414635/)
 

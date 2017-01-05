@@ -36,6 +36,8 @@
   * Review - [tools: Remove 'enable-pre-commit-hook'](https://review.openstack.org/#/c/416512)
   * Memorize this, stupid brain: `tox -e pep8 -- -HEAD`
   * Red Hat Bug #1406356 - [live_snapshot can be enabled when RBD snapshot/clone is performed](https://bugzilla.redhat.com/show_bug.cgi?id=1406356)
+    - stable/liberty (not merged): https://review.openstack.org/#/c/287954/
+    - master (mitaka, merged): https://review.openstack.org/#/c/205282/
 
 * Week of December 26, 2016
   * Slow week, vacation

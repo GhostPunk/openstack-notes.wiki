@@ -29,6 +29,8 @@
   * Review - [Add evacuate host method](https://review.openstack.org/#/c/349179)
   * Review - [tests: Don't reinvent __init__](https://review.openstack.org/#/c/402560)
   * Review - [tools: Remove 'colorizer'](https://review.openstack.org/#/c/416516)
+  * Review - [tools: Remove 'with_venv'](https://review.openstack.org/#/c/416515)
+  * Review - [tools: Remove 'install_venv', 'install_venv_common'](https://review.openstack.org/#/c/416514)
 
 * Week of December 26, 2016
   * Slow week, vacation

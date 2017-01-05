@@ -35,6 +35,7 @@
   * Review - [tools: Remove 'clean-vlans'](https://review.openstack.org/#/c/416513)
   * Review - [tools: Remove 'enable-pre-commit-hook'](https://review.openstack.org/#/c/416512)
   * Memorize this, stupid brain: `tox -e pep8 -- -HEAD`
+  * Red Hat Bug #1406356 - [live_snapshot can be enabled when RBD snapshot/clone is performed](https://bugzilla.redhat.com/show_bug.cgi?id=1406356)
 
 * Week of December 26, 2016
   * Slow week, vacation

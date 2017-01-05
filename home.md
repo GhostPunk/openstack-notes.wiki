@@ -31,7 +31,7 @@
   * Review - [tools: Remove 'colorizer'](https://review.openstack.org/#/c/416516)
   * Review - [tools: Remove 'with_venv'](https://review.openstack.org/#/c/416515)
   * Review - [tools: Remove 'install_venv', 'install_venv_common'](https://review.openstack.org/#/c/416514)
-  * Review - []()
+  * Review - [tools: Remove 'clean-vlans'](https://review.openstack.org/#/c/416513)
   * Review - []()
   * Review - []()
 

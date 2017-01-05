@@ -32,7 +32,7 @@
   * Review - [tools: Remove 'with_venv'](https://review.openstack.org/#/c/416515)
   * Review - [tools: Remove 'install_venv', 'install_venv_common'](https://review.openstack.org/#/c/416514)
   * Review - [tools: Remove 'clean-vlans'](https://review.openstack.org/#/c/416513)
-  * Review - []()
+  * Review - [tools: Remove 'enable-pre-commit-hook'](https://review.openstack.org/#/c/416512)
   * Review - []()
 
 * Week of December 26, 2016

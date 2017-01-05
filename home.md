@@ -26,6 +26,7 @@
     - Unable to determine DISTRO, can not continue. (`devstack/functions-common:413`)
   * Review - [Add CLI to show instance usage audit logs](https://review.openstack.org/#/c/409413/)
   * Review - [Add batch add/remove server tags support](https://review.openstack.org/#/c/414635/)
+  * Review - [Add evacuate host method](https://review.openstack.org/#/c/349179)
 
 * Week of December 26, 2016
   * Slow week, vacation

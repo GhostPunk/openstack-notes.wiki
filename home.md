@@ -33,7 +33,7 @@
   * Review - [tools: Remove 'install_venv', 'install_venv_common'](https://review.openstack.org/#/c/416514)
   * Review - [tools: Remove 'clean-vlans'](https://review.openstack.org/#/c/416513)
   * Review - [tools: Remove 'enable-pre-commit-hook'](https://review.openstack.org/#/c/416512)
-  * Review - []()
+  * Memorize this, stupid brain: `tox -e pep8 -- -HEAD`
 
 * Week of December 26, 2016
   * Slow week, vacation

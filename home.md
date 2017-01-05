@@ -23,7 +23,7 @@
   * Patch - [api-ref: use the examples with paging links](https://review.openstack.org/#/c/416312/)
   * More manual testing of the STU changes against devstack
     - http://paste.openstack.org/show/593827/
-    - Unable to determine DISTRO, can not continue. `devstack/functions-common:413`
+    - Unable to determine DISTRO, can not continue.
     - problems with: `dnf install redhat-lsb-core`
   * Review - [Add CLI to show instance usage audit logs](https://review.openstack.org/#/c/409413/)
   * Review - [Add batch add/remove server tags support](https://review.openstack.org/#/c/414635/)

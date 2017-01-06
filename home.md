@@ -40,6 +40,7 @@
     - stable/liberty (not merged): https://review.openstack.org/#/c/287954/
     - master (mitaka, merged): https://review.openstack.org/#/c/205282/
     - Downstream only - [rbd: use rbd snapshots and cloning for ephemeral disk snapshots](https://code.engineering.redhat.com/gerrit/#/q/Ie03c16fb812f6fd40ebadab65da23c777d7a986b)
+   * Patch - [Query parameter validation for usages API](https://review.openstack.org/417500)
 
 * Week of December 26, 2016
   * Slow week, vacation

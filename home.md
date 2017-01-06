@@ -39,6 +39,7 @@
   * Red Hat Bug #1406356 - [live_snapshot can be enabled when RBD snapshot/clone is performed](https://bugzilla.redhat.com/show_bug.cgi?id=1406356)
     - stable/liberty (not merged): https://review.openstack.org/#/c/287954/
     - master (mitaka, merged): https://review.openstack.org/#/c/205282/
+    - Downstream only - [rbd: use rbd snapshots and cloning for ephemeral disk snapshots](https://code.engineering.redhat.com/gerrit/#/q/Ie03c16fb812f6fd40ebadab65da23c777d7a986b)
 
 * Week of December 26, 2016
   * Slow week, vacation

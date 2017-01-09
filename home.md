@@ -22,6 +22,7 @@
   * Review - [Simple tenant usage pagination - Horizon](https://review.openstack.org/#/c/410337/)
   * Bug #1654806 - [Multiple possible networks found, use a Network ID to be more specific](https://bugs.launchpad.net/python-novaclient/+bug/1654806)
   * [OpenStack Terms](terms)
+  * Start again with first principles: http://docs.openstack.org/admin-guide/
 
 * Week of January 2, 2017
   * Holiday Monday

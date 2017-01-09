@@ -19,6 +19,7 @@
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata
+  * Review - [Simple tenant usage pagination - Horizon](https://review.openstack.org/#/c/410337/)
 
 * Week of January 2, 2017
   * Holiday Monday

@@ -16,6 +16,8 @@
   * TODO: Review - https://review.openstack.org/#/q/goal-python35
   * TODO: Review - https://review.openstack.org/#/q/project:openstack/python-novaclient
   * TODO: Clean up the usage API reference docs in python-novaclient
+
+* Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata
 
 * Week of January 2, 2017

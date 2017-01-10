@@ -24,6 +24,7 @@
   * [OpenStack Terms](terms)
   * Start again with first principles: http://docs.openstack.org/admin-guide/
   * Patch - [SQL-Alchemy -> SQLAlchemy](https://review.openstack.org/418084)
+  * Quick lookup: http://docs.openstack.org/admin-guide/common/glossary.html
 
 * Week of January 2, 2017
   * Holiday Monday

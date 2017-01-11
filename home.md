@@ -28,6 +28,7 @@
   * WIP: Make python-openstackclient handle microversion 2.40 (simple tenant usage paging)
   * Current nova code coverage: [88%](http://logs.openstack.org/b1/b1ee1db0be43f1a7dcb0add9900a251c524566a0/post/nova-coverage-db-ubuntu-xenial/c013055/cover/)
   * Red Hat Bug #1403728 - [Instance not resizing, skipping migration](https://bugzilla.redhat.com/show_bug.cgi?id=1403728)
+  * Bug #1655710 - [Query parameter validation using json schema - error messages](https://bugs.launchpad.net/nova/+bug/1655710)
 
 * Week of January 2, 2017
   * Holiday Monday

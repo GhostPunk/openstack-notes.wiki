@@ -33,6 +33,7 @@
     - http://www.danplanet.com/blog/2016/03/03/evacuate-in-nova-one-command-to-confuse-us-all/
   * Bug #1655710 - [Query parameter validation using json schema - error messages](https://bugs.launchpad.net/nova/+bug/1655710)
   * Patch - [docs - Connect to placement service & retries](https://review.openstack.org/419123)
+  * TODO: read all of these: http://www.danplanet.com/blog/tag/nova/
 
 * Week of January 2, 2017
   * Holiday Monday

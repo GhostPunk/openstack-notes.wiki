@@ -17,6 +17,7 @@
   * TODO: Review - https://review.openstack.org/#/q/project:openstack/python-novaclient
   * TODO: Clean up the usage API reference docs in python-novaclient
   * TODO: Promote STU stitching code to actual python-novaclient API?
+    - python-openstackclient: `python-novaclient!=2.33.0,>=2.29.0 # Apache-2.0`
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

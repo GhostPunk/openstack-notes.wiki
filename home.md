@@ -34,6 +34,8 @@
   * Bug #1655710 - [Query parameter validation using json schema - error messages](https://bugs.launchpad.net/nova/+bug/1655710)
   * Patch - [docs - Connect to placement service & retries](https://review.openstack.org/419123)
   * TODO: read all of these: http://www.danplanet.com/blog/tag/nova/
+  * Patch - [Query parameter validation for usages API](https://review.openstack.org/417500)
+  * Patch - [Query parameter validation for hypervisors API](https://review.openstack.org/417507)
 
 * Week of January 2, 2017
   * Holiday Monday

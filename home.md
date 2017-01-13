@@ -62,6 +62,7 @@
    * Review - [Use JSON-Schema to validate query parameters for keypairs API](https://review.openstack.org/#/c/398755)
    * Patch - [Query parameter validation for usages API](https://review.openstack.org/417500)
    * Patch - [Query parameter validation for hypervisors API](https://review.openstack.org/417507)
+   * Good trick to remember (field): `nova list --field host,status,name`
 
 * Week of December 26, 2016
   * Slow week, vacation

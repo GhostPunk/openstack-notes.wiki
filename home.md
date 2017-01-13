@@ -48,7 +48,9 @@
   * Shadow - Red Hat Bug #1405098 - [Ocata requires additional cellvs2 setup](https://bugzilla.redhat.com/show_bug.cgi?id=1405098)
   * Shadow - Red Hat Bug #1406908 - [Compute Placement API Upgrade Considerations](https://bugzilla.redhat.com/show_bug.cgi?id=1406908)
   * Patch - [copy pasta error](https://review.openstack.org/420180)
-  * new non-devstack experimental CI job: http://lists.openstack.org/pipermail/openstack-dev/2016-October/105080.html
+  * new non-devstack experimental CI job
+    - `gate-tripleo-ci-centos-7-nonha-multinode`
+    - http://lists.openstack.org/pipermail/openstack-dev/2016-October/105080.html
 
 * Week of January 2, 2017
   * Holiday Monday

@@ -23,6 +23,9 @@
   * TODO: Watch the TripleO bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
   * TODO: Revisit some of the unknowns wrt json schema query parameter validation
 
+* Week of January 16, 2017
+  * Start here: https://github.com/openstack/tripleo-quickstart
+
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata
   * Review - [Simple tenant usage pagination - Horizon](https://review.openstack.org/#/c/410337/)

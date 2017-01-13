@@ -21,6 +21,7 @@
   * TODO: Articulate deployment red flag the way we articulate backport red flags
   * TODO: Document & collect from others devstack best practises and tips
   * TODO: Watch the TripleO bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
+  * TODO: Revisit some of the unknowns wrt json schema query parameter validation
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata
@@ -39,6 +40,7 @@
   * TODO: read all of these: http://www.danplanet.com/blog/tag/nova/
   * Patch - [Query parameter validation for usages API](https://review.openstack.org/417500)
   * Patch - [Query parameter validation for hypervisors API](https://review.openstack.org/417507)
+  * Watch the TripleO bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
 
 * Week of January 2, 2017
   * Holiday Monday

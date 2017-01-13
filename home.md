@@ -19,6 +19,7 @@
   * TODO: Promote STU stitching code to actual python-novaclient API?
     - python-openstackclient: `python-novaclient!=2.33.0,>=2.29.0 # Apache-2.0`
   * TODO: Articulate deployment red flag the way we articulate backport red flags
+  * TODO: Document & collect from others devstack best practises and tips
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

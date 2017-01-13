@@ -9,6 +9,6 @@
     - ObjectStorage
 * What's difference between all these: migrate, live-migrate, evacuate, etc?
   - http://www.danplanet.com/blog/2016/03/03/evacuate-in-nova-one-command-to-confuse-us-all/
-* Undercloud: deployment * management
+* Undercloud: deployment & management
 * Overcloud: production OpenStack cloud
 

@@ -41,6 +41,8 @@
   * Patch - [Query parameter validation for usages API](https://review.openstack.org/417500)
   * Patch - [Query parameter validation for hypervisors API](https://review.openstack.org/417507)
   * Watch the TripleO bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
+  * Shadow - Red Hat Bug #1405098 - [Ocata requires additional cellvs2 setup](https://bugzilla.redhat.com/show_bug.cgi?id=1405098)
+  * Shadow - Red Hat Bug #1406908 - [Compute Placement API Upgrade Considerations](https://bugzilla.redhat.com/show_bug.cgi?id=1406908)
 
 * Week of January 2, 2017
   * Holiday Monday

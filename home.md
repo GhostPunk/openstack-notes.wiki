@@ -28,6 +28,7 @@
   * Red Hat Bug #1403728 - [Instance not resizing, skipping migration](https://bugzilla.redhat.com/show_bug.cgi?id=1403728)
   * Read: https://review.openstack.org/#/c/420198/11/doc/source/cells.rst
   * Read: https://wiki.openstack.org/wiki/Nova-Cells-v2
+  * Review - [Add nova-manage cell_v2 list_cells command](https://review.openstack.org/#/c/420440)
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

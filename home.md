@@ -29,6 +29,7 @@
   * Read: https://review.openstack.org/#/c/420198/11/doc/source/cells.rst
   * Read: https://wiki.openstack.org/wiki/Nova-Cells-v2
   * Review - [Add nova-manage cell_v2 list_cells command](https://review.openstack.org/#/c/420440)
+  * Review - [Add nova-manage cell_v2 delete_cell command](https://review.openstack.org/#/c/420451)
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

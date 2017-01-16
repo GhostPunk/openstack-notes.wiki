@@ -33,6 +33,7 @@
   * Shadow - Red Hat Bug #1405098 - [Ocata requires additional cellvs2 setup](https://bugzilla.redhat.com/show_bug.cgi?id=1405098)
   * Shadow - Red Hat Bug #1406908 - [Compute Placement API Upgrade Considerations](https://bugzilla.redhat.com/show_bug.cgi?id=1406908)
   * TODO: Audit the specs for update/upgrade/deployment red flags
+    - I suspect watching manage.py would be a good idea too
   * TODO: Audit the changes TripleO has had to make in the past (for nova), to know what to look for going forward.
 
 * Week of January 9, 2017

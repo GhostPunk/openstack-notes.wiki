@@ -32,6 +32,7 @@
   * Review - [Add nova-manage cell_v2 delete_cell command](https://review.openstack.org/#/c/420451)
   * Shadow - Red Hat Bug #1405098 - [Ocata requires additional cellvs2 setup](https://bugzilla.redhat.com/show_bug.cgi?id=1405098)
   * Shadow - Red Hat Bug #1406908 - [Compute Placement API Upgrade Considerations](https://bugzilla.redhat.com/show_bug.cgi?id=1406908)
+  * TODO: Audit the specs for update/upgrade/deployment red flags
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

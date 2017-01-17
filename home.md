@@ -51,6 +51,7 @@
   * Patch - [nova-manage docs: cell_v2 create_cell](https://review.openstack.org/421444)
   * Patch - [nova-manage docs: cell_v2 list_cells](https://review.openstack.org/421458)
   * Patch - [nova-manage docs: cell_v2 delete_cell](https://review.openstack.org/421459)
+  * TODO: What's the correct ordering of the cells commands for a fresh install vs an upgrade?
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

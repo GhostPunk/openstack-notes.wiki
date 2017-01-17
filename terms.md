@@ -11,4 +11,4 @@
   - http://www.danplanet.com/blog/2016/03/03/evacuate-in-nova-one-command-to-confuse-us-all/
 * Undercloud: deployment & management
 * Overcloud: production OpenStack cloud
-
+* At its simplest: A cell consists of a database, queue, and set of compute nodes.

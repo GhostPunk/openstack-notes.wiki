@@ -41,6 +41,16 @@
   * TODO: Audit the changes TripleO has had to make in the past (for nova), to know what to look for going forward.
   * TODO: Understand how devstack uses the cells commands
     - https://github.com/openstack-dev/devstack/blob/3c8ccecb1f0dff855e8043ba681d1749645de738/lib/nova#L950
+  * Patch - [nova-manage docs: add cells commands prep](https://review.openstack.org/421320)
+  * Patch - [nova-manage docs: cell_v2 map_instances](https://review.openstack.org/421404)
+  * Patch - [nova-manage docs: cell_v2 map_cell_and_hosts](https://review.openstack.org/421420)
+  * Patch - [nova-manage docs: cell_v2 verify_instance](https://review.openstack.org/421436)
+  * Patch - [nova-manage docs: cell_v2 simple_cell_setup](https://review.openstack.org/421333)
+  * Patch - [nova-manage docs: cell_v2 map_cell0](https://review.openstack.org/421384)
+  * Patch - [nova-manage docs: cell_v2 discover_hosts](https://review.openstack.org/421442)
+  * Patch - [nova-manage docs: cell_v2 create_cell](https://review.openstack.org/421444)
+  * Patch - [nova-manage docs: cell_v2 list_cells](https://review.openstack.org/421458)
+  * Patch - [nova-manage docs: cell_v2 delete_cell](https://review.openstack.org/421459)
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

@@ -2,7 +2,8 @@
 - [Diana - Patches](https://review.openstack.org/#/q/owner:%22Diana+Clarke+%253Cdiana.joan.clarke%2540gmail.com%253E%22,n,z)
 - [Diana - Stackalytics](http://stackalytics.com/?user_id=diana-clarke&release=all&metric=commits)
 - [Diana - Launchpad](https://launchpad.net/~diana-clarke)
-- [Nova Review - Last 60 days](http://stackalytics.com/report/contribution/nova-group/60)
+- [Nova Reviews - Last 60 days](http://stackalytics.com/report/contribution/nova-group/60)
+- [Nova Client Reviews - Last 60 days](http://stackalytics.com/report/contribution/python-novaclient/60)
 
 # OpenStack Journal
 

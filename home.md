@@ -26,9 +26,6 @@
   * TODO: Revisit some of the unknowns wrt json schema query parameter validation
   * TODO: Audit the specs for update/upgrade/deployment red flags
     - I suspect watching manage.py would be a good idea too
-  * TODO: Audit the changes TripleO has had to make in the past (for nova), to know what to look for going forward.
-    - For example: https://github.com/openstack/puppet-nova/commits/master
-    - Others?
 
 * Week of January 16, 2017
   * Start here: https://github.com/openstack/tripleo-quickstart

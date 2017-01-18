@@ -30,7 +30,7 @@
     - https://github.com/openstack/puppet-nova/commits/master
   * TODO: Understand how devstack uses the cells commands
     - https://github.com/openstack-dev/devstack/blob/3c8ccecb1f0dff855e8043ba681d1749645de738/lib/nova#L950
-  * TODO: What's gernade?
+
 * Week of January 16, 2017
   * Start here: https://github.com/openstack/tripleo-quickstart
   * Red Hat Bug #1403728 - [Instance not resizing, skipping migration](https://bugzilla.redhat.com/show_bug.cgi?id=1403728)

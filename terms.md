@@ -12,3 +12,5 @@
 * Undercloud: deployment & management
 * Overcloud: production OpenStack cloud
 * At its simplest: A cell consists of a database, queue, and set of compute nodes.
+* Grenade is a test harness to exercise the OpenStack upgrade process between releases. It uses DevStack to perform the initial OpenStack install and then walks through upgrading each enabled project.
+

@@ -31,6 +31,8 @@
     - Others?
   * TODO: Understand how devstack uses the cells commands
     - https://github.com/openstack-dev/devstack/blob/3c8ccecb1f0dff855e8043ba681d1749645de738/lib/nova#L950
+    - Right now it appears to only use the following command:
+      - `nova-manage cell_v2 simple_cell_setup --transport-url $(get_transport_url)`
 
 * Week of January 16, 2017
   * Start here: https://github.com/openstack/tripleo-quickstart

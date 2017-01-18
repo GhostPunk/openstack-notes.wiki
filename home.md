@@ -29,10 +29,6 @@
   * TODO: Audit the changes TripleO has had to make in the past (for nova), to know what to look for going forward.
     - For example: https://github.com/openstack/puppet-nova/commits/master
     - Others?
-  * TODO: Understand how devstack uses the cells commands
-    - https://github.com/openstack-dev/devstack/blob/3c8ccecb1f0dff855e8043ba681d1749645de738/lib/nova#L950
-    - Right now it appears to only use the following command:
-      - `nova-manage cell_v2 simple_cell_setup --transport-url $(get_transport_url)`
 
 * Week of January 16, 2017
   * Start here: https://github.com/openstack/tripleo-quickstart
@@ -61,6 +57,10 @@
   * Debug - [update constraint for python-novaclient to new release 7.0.0](https://review.openstack.org/#/c/414170/)
   * Patch - [Fake deprecated nova client properties](https://review.openstack.org/#/c/422039/)
   * Patch - [Fix map_cell_and_hosts help](https://review.openstack.org/422171)
+  * How does devstack uses the cells commands?
+    - https://github.com/openstack-dev/devstack/blob/eb9d42b65c8dbbe531e8124b442f13db5dff2993/lib/nova#L948
+    - Right now it's using: `map_cell0`, `simple_cell_setup`, and `map_cell_and_hosts`
+  * How does grenade uses the cells commands?
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

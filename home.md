@@ -65,6 +65,8 @@
     - https://github.com/openstack-dev/grenade/search?utf8=%E2%9C%93&q=cell_v2
     - Right now it's using: `map_cell0`, `simple_cell_setup`, and `verify_instance`
   * How does tripleo uses the cells v2 commands?
+    - http://codesearch.openstack.org/?q=%2Fusr%2Fbin%2Fnova-manage&i=nope&files=&repos=
+    - So far I just see: `simple_cell_setup`
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

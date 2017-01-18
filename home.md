@@ -38,6 +38,8 @@
   * Read: https://wiki.openstack.org/wiki/Nova-Cells-v2
   * Review - [Add nova-manage cell_v2 list_cells command](https://review.openstack.org/#/c/420440)
   * Review - [Add nova-manage cell_v2 delete_cell command](https://review.openstack.org/#/c/420451)
+  * Review - [Add --verbose option to discover_hosts command](https://review.openstack.org/#/c/421228/)
+  * Review - [Fix and add some notes to the cells v2 first time setup doc](https://review.openstack.org/#/c/421421/)
   * Review - [Create HostMappingList object](https://review.openstack.org/#/c/420449/)
   * Review - [Add InstanceMappingList.get_by_cell_id](https://review.openstack.org/#/c/420450/)
   * Shadow - Red Hat Bug #1405098 - [Ocata requires additional cellvs2 setup](https://bugzilla.redhat.com/show_bug.cgi?id=1405098)

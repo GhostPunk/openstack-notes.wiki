@@ -24,7 +24,13 @@
   * TODO: Document & collect from others devstack best practises and tips
   * TODO: Watch the TripleO bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
   * TODO: Revisit some of the unknowns wrt json schema query parameter validation
-
+  * TODO: Audit the specs for update/upgrade/deployment red flags
+    - I suspect watching manage.py would be a good idea too
+  * TODO: Audit the changes TripleO has had to make in the past (for nova), to know what to look for going forward.
+    - https://github.com/openstack/puppet-nova/commits/master
+  * TODO: Understand how devstack uses the cells commands
+    - https://github.com/openstack-dev/devstack/blob/3c8ccecb1f0dff855e8043ba681d1749645de738/lib/nova#L950
+  * TODO: What's gernade?
 * Week of January 16, 2017
   * Start here: https://github.com/openstack/tripleo-quickstart
   * Red Hat Bug #1403728 - [Instance not resizing, skipping migration](https://bugzilla.redhat.com/show_bug.cgi?id=1403728)
@@ -36,12 +42,6 @@
   * Review - [Add InstanceMappingList.get_by_cell_id](https://review.openstack.org/#/c/420450/)
   * Shadow - Red Hat Bug #1405098 - [Ocata requires additional cellvs2 setup](https://bugzilla.redhat.com/show_bug.cgi?id=1405098)
   * Shadow - Red Hat Bug #1406908 - [Compute Placement API Upgrade Considerations](https://bugzilla.redhat.com/show_bug.cgi?id=1406908)
-  * TODO: Audit the specs for update/upgrade/deployment red flags
-    - I suspect watching manage.py would be a good idea too
-  * TODO: Audit the changes TripleO has had to make in the past (for nova), to know what to look for going forward.
-    - https://github.com/openstack/puppet-nova/commits/master
-  * TODO: Understand how devstack uses the cells commands
-    - https://github.com/openstack-dev/devstack/blob/3c8ccecb1f0dff855e8043ba681d1749645de738/lib/nova#L950
   * Patch - [nova-manage docs: add cells commands prep](https://review.openstack.org/421320)
   * Patch - [nova-manage docs: cell_v2 map_instances](https://review.openstack.org/421404)
   * Patch - [nova-manage docs: cell_v2 map_cell_and_hosts](https://review.openstack.org/421420)

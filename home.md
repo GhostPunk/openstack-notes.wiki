@@ -57,6 +57,7 @@
   * TODO: What's the correct ordering of the cells commands for a fresh install vs an upgrade?
   * Debug - [update constraint for python-novaclient to new release 7.0.0](https://review.openstack.org/#/c/414170/)
   * Patch - [Fake deprecated nova client properties](https://review.openstack.org/#/c/422039/)
+  * Patch - [Fix map_cell_and_hosts help](https://review.openstack.org/422171)
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

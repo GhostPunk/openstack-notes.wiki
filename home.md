@@ -39,6 +39,7 @@
   * TODO: Audit the specs for update/upgrade/deployment red flags
     - I suspect watching manage.py would be a good idea too
   * TODO: Audit the changes TripleO has had to make in the past (for nova), to know what to look for going forward.
+    - https://github.com/openstack/puppet-nova/commits/master
   * TODO: Understand how devstack uses the cells commands
     - https://github.com/openstack-dev/devstack/blob/3c8ccecb1f0dff855e8043ba681d1749645de738/lib/nova#L950
   * Patch - [nova-manage docs: add cells commands prep](https://review.openstack.org/421320)

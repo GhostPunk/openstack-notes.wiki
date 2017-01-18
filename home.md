@@ -57,10 +57,14 @@
   * Debug - [update constraint for python-novaclient to new release 7.0.0](https://review.openstack.org/#/c/414170/)
   * Patch - [Fake deprecated nova client properties](https://review.openstack.org/#/c/422039/)
   * Patch - [Fix map_cell_and_hosts help](https://review.openstack.org/422171)
-  * How does devstack uses the cells commands?
+  * How does devstack uses the cells v2 commands?
     - https://github.com/openstack-dev/devstack/blob/eb9d42b65c8dbbe531e8124b442f13db5dff2993/lib/nova#L948
+    - https://github.com/openstack-dev/devstack/search?utf8=%E2%9C%93&q=cell_v2
     - Right now it's using: `map_cell0`, `simple_cell_setup`, and `map_cell_and_hosts`
-  * How does grenade uses the cells commands?
+  * How does grenade uses the cells v2 commands?
+    - https://github.com/openstack-dev/grenade/search?utf8=%E2%9C%93&q=cell_v2
+    - Right now it's using: `map_cell0`, `simple_cell_setup`, and `verify_instance`
+  * How does tripleo uses the cells v2 commands?
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

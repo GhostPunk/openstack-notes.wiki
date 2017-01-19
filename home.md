@@ -73,8 +73,9 @@
     - http://codesearch.openstack.org/?q=osapi_compute_workers&i=nope&files=&repos=
     - Introduced here: https://review.openstack.org/#/c/332861/13/nova/conf/service.py
     - Hmmm... maybe `NovaWorkers` should default to one, not zero: http://codesearch.openstack.org/?q=NovaWorkers&i=nope&files=&repos=
-    - [Only set NovaWorkers in the non-default case](https://review.openstack.org/#/c/385078/)
-    - [Add apache workers to nova-api conditional](https://review.openstack.org/#/c/387598/)
+    - [Only set NovaWorkers in the non-default case](https://review.openstack.org/#/c/385078/), merged 
+Oct 2016
+    - [Add apache workers to nova-api conditional](https://review.openstack.org/#/c/387598/), merged Oct 2016
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

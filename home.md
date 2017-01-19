@@ -70,6 +70,8 @@
     - Bug #1633735 - [Can't deploy overcloud with ocata/trunk on rhel](https://bugs.launchpad.net/tripleo/+bug/1633735)
     - This error is mentioned here: http://eavesdrop.openstack.org/irclogs/%23tripleo/%23tripleo.2016-11-30.log.html#t2016-11-30T15:23:29
     - Bug #1631133 - [nova's osapi_compute_workers is not valid (must be greater than 1)](https://bugs.launchpad.net/tripleo/+bug/1631133)
+    - http://codesearch.openstack.org/?q=osapi_compute_workers&i=nope&files=&repos=
+    - Introduced here: https://review.openstack.org/#/c/332861/13/nova/conf/service.py
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

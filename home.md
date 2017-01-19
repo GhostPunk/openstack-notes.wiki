@@ -76,6 +76,7 @@
     - [Only set NovaWorkers in the non-default case](https://review.openstack.org/#/c/385078/), merged Oct 2016
     - [Add apache workers to nova-api conditional](https://review.openstack.org/#/c/387598/), merged Oct 2016
     - Perhaps the heat template needs an `upgrade_tasks` section that removes the nova::api::osapi_compute_workers config if it is set to zero.
+    - see this upgrades WIP: https://review.openstack.org/#/c/405241/10/puppet/services/nova-api.yaml
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

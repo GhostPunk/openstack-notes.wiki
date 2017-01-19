@@ -26,6 +26,7 @@
   * TODO: Revisit some of the unknowns wrt json schema query parameter validation
   * TODO: Audit the specs for update/upgrade/deployment red flags
     - I suspect watching manage.py would be a good idea too
+  * TODO: Follow up wrt horizon & STU truncations. Also deployment config concerns.
 
 * Week of January 16, 2017
   * Start here: https://github.com/openstack/tripleo-quickstart

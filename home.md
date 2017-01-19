@@ -65,6 +65,8 @@
   * How does tripleo uses the cells v2 commands?
     - http://codesearch.openstack.org/?q=%2Fusr%2Fbin%2Fnova-manage&i=nope&files=&repos=
     - So far I just see: `simple_cell_setup`
+  * Red Hat Bug #1412197 - [Nova misconfigured after upgrade to RHOS-11: ConfigFileValueError: Value for option osapi_compute_workers is not valid](https://bugzilla.redhat.com/show_bug.cgi?id=1412197)
+    - Tip: see Red Hat Bug #1412203 - [Nova misconfigured after upgrade to RHOS-11: ConfigFileValueError: Value for option metadata_workers is not valid](https://bugzilla.redhat.com/1412203)
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

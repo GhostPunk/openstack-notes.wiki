@@ -72,6 +72,7 @@
     - Bug #1631133 - [nova's osapi_compute_workers is not valid (must be greater than 1)](https://bugs.launchpad.net/tripleo/+bug/1631133)
     - http://codesearch.openstack.org/?q=osapi_compute_workers&i=nope&files=&repos=
     - Introduced here: https://review.openstack.org/#/c/332861/13/nova/conf/service.py
+    - Hmmm... maybe `NovaWorkers` should default to one, not zero: http://codesearch.openstack.org/?q=NovaWorkers&i=nope&files=&repos=
 
 * Week of January 9, 2017
   * Help with reviews here: https://blueprints.launchpad.net/nova/ocata

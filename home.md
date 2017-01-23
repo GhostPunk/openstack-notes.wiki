@@ -30,6 +30,7 @@
 
 * Week of January 23, 2017
   * Bug #1658148 - [Horizon/Nova interactions broken](https://bugs.launchpad.net/bugs/1658148)
+  * Watch - [Implement a proper cell_v2 setup](https://review.openstack.org/#/c/422248/)
 
 * Week of January 16, 2017
   * Start here: https://github.com/openstack/tripleo-quickstart

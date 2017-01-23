@@ -508,3 +508,4 @@ $ locate -n 5 foo              (only show 5 results)
 
 - Scratch:
  - `dnf install @virtualizati`
+ - https://fedoraproject.org/wiki/Get_started_with_Virtual_Machine_Manager_in_Fedora

@@ -505,3 +505,6 @@ $ locate -n 5 foo              (only show 5 results)
     - subscription manager?
     - yum grouplist/groupsinfo/groupinstall?
     - nmcli
+
+- Scratch:
+ - `dnf install @virtualizati`

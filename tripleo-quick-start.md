@@ -160,3 +160,19 @@ Domain tripleo XML configuration edited.
 * [host] Try again
   - `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`
 * Oh! It appears to be working... it's taking a long time doing things...
+* [guest] Hmmm.... disk space ;(
+
+    ```
+[diana@tripleo ~]$ df -h
+Filesystem                       Size  Used Avail Use% Mounted on
+devtmpfs                          16G     0   16G   0% /dev
+tmpfs                             16G  436K   16G   1% /dev/shm
+tmpfs                             16G  1.4M   16G   1% /run
+tmpfs                             16G     0   16G   0% /sys/fs/cgroup
+/dev/mapper/fedora_tripleo-root   18G   17G     0 100% /
+tmpfs                             16G  136K   16G   1% /tmp
+/dev/sda1                        477M  111M  337M  25% /boot
+tmpfs                            3.2G   28K  3.2G   1% /run/user/42
+tmpfs                            3.2G   16K  3.2G   1% /run/user/1000
+tmpfs                            3.2G  4.0K  3.2G   1% /run/user/1001
+    ```

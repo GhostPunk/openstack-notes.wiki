@@ -33,7 +33,7 @@
     - See: [Pass relevant parameters to Token based authentication](https://review.openstack.org/#/c/419441/)
     - See: [[CLI] Fix token auth type](https://review.openstack.org/#/c/424256/)
   * Watch - [Implement a proper cell_v2 setup](https://review.openstack.org/#/c/422248/)
-  * Circle back to this: https://github.com/openstack/tripleo-quickstart - [notes](tripleo-quick-start)
+  * Circle back to this: https://github.com/openstack/tripleo-quickstart - [[notes](tripleo-quick-start)]
   * Bug? Quickstart docs say >= Fedora 22 is fine. But perhaps they expect you to run it without the distro check for Fedora... not sure.
     - https://github.com/openstack/tripleo-quickstart/commit/08a98c00e772426fc157b768d5b521e3137fce0d
 

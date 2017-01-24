@@ -8,10 +8,10 @@
    - `ssh-copy-id root@192.168.122.154`
 * [host] Declare `$VIRTHOST` and test it
    - `VIRTHOST=192.168.122.154`
-   ```
+    ```
 $ ssh root@$VIRTHOST uname -a
 Linux tripleo 4.5.5-300.fc24.x86_64 #1 SMP Thu May 19 13:05:32 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux
-   ```
+    ```
 * [host] Grab the quickstart script & install dependencies
   - `wget https://raw.githubusercontent.com/openstack/tripleo-quickstart/master/quickstart.sh`
   - `bash quickstart.sh --install-deps`

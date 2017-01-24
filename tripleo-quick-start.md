@@ -54,4 +54,4 @@ fatal: [192.168.122.154]: FAILED! => {
 }
     ````
 * [host] Be bold :)
-  `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`
+  - `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`

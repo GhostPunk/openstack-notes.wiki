@@ -8,6 +8,9 @@
 * [host] Declare `$VIRTHOST` and test it
    - `VIRTHOST=192.168.122.154`
    - `ssh root@$VIRTHOST uname -a`
-* [host] Grab the quickstart script
+* [host] Grab the quickstart script & install dependencies
   - `wget https://raw.githubusercontent.com/openstack/tripleo-quickstart/master/quickstart.sh`
+  - `bash quickstart.sh --install-deps`
+* [host] Deploy tripleo
+  - `bash quickstart.sh $VIRTHOST`
 

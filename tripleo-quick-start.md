@@ -106,4 +106,4 @@ task path: /home/diana/.quickstart/tripleo-quickstart/roles/parts/kvm/tasks/main
 Tuesday 24 January 2017  13:26:16 -0500 (0:00:04.392)       0:01:55.046 ******* 
 fatal: [192.168.122.154]: FAILED! => {"changed": false, "cmd": ["cat", "/sys/module/kvm_intel/parameters/nested"], "delta": "0:00:00.003667", "end": "2017-01-24 13:26:18.188646", "failed": true, "rc": 1, "start": "2017-01-24 13:26:18.184979", "stderr": "cat: /sys/module/kvm_intel/parameters/nested: No such file or directory", "stdout": "", "stdout_lines": [], "warnings": []}
      ```
-
+* Nested virtualization not enabled?

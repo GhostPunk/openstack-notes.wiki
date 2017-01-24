@@ -37,5 +37,6 @@ failed: [192.168.122.154] (item=ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDkQU/w3F7V
     ````
 * [guest] Install missing dependency
   - `dnf install libselinux-python` 
-
+* [host] Try again
+  - `bash quickstart.sh $VIRTHOST`
 

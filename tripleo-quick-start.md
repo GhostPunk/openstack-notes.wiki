@@ -134,7 +134,7 @@ Y
   - `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`
 * [host] Deploy Failed
   - http://paste.openstack.org/show/596314/
-* [Guest] Perhaps this `host-passthrough` stuff?
+* [guest] Perhaps this `host-passthrough` stuff?
     ```
 $ sudo virsh list
  Id    Name                           State
@@ -157,3 +157,5 @@ Domain tripleo XML configuration edited.
   <cpu mode='host-passthrough'>
   </cpu>
     ```
+* [host] Try again
+  - `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`

@@ -134,4 +134,25 @@ Y
   - `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`
 * [host] Deploy Failed
   - http://paste.openstack.org/show/596314/
-  - Perhaps enable nested virtualization on `$VIRTHOST` too? 
+* [Guest] Perhaps this `host-passthrough` stuff?
+    ```
+$ sudo virsh list
+ Id    Name                           State
+----------------------------------------------------
+ 13    tripleo                        running
+
+$ sudo virsh edit tripleo
+Domain tripleo XML configuration edited.
+    ```
+  - before:
+    ```
+  <cpu mode='custom' match='exact'>
+    <model fallback='allow'>Haswell-noTSX</model>
+  </cpu>
+    ```
+  - before:
+    ```
+  <cpu mode='custom' match='exact'>
+    <model fallback='allow'>Haswell-noTSX</model>
+  </cpu>
+    ```

@@ -67,10 +67,38 @@ failed: [192.168.122.154] (item={u'flavor': u'control', u'virtualbmc_port': 6230
 failed: [192.168.122.154] (item={u'flavor': u'compute', u'virtualbmc_port': 6231, u'name': u'compute_0'}) => {"changed": true, "cmd": ["virsh", "domid", "compute_0"], "delta": "0:00:00.044657", "end": "2017-01-24 13:25:48.309659", "failed": true, "item": {"flavor": "compute", "name": "compute_0", "virtualbmc_port": 6231}, "rc": 1, "start": "2017-01-24 13:25:48.265002", "stderr": "error: failed to get domain 'compute_0'\nerror: Domain not found: no domain with matching name 'compute_0'", "stdout": "", "stdout_lines": [], "warnings": []}
      ```
      ```
+TASK [teardown/nodes : Delete baremetal vm storage] ****************************
+task path: /home/diana/.quickstart/tripleo-quickstart/roles/libvirt/teardown/nodes/tasks/main.yml:53
+Tuesday 24 January 2017  13:25:49 -0500 (0:00:00.267)       0:01:27.595 ******* 
+failed: [192.168.122.154] (item={u'flavor': u'control', u'virtualbmc_port': 6230, u'name': u'control_0'}) => {"changed": true, "cmd": "virsh vol-dumpxml --pool 'oooq_pool' 'control_0'.qcow2 2>&1 > /dev/null\n virsh vol-delete --pool 'oooq_pool' 'control_0'.qcow2", "delta": "0:00:00.075027", "end": "2017-01-24 13:25:50.851924", "failed": true, "item": {"flavor": "control", "name": "control_0", "virtualbmc_port": 6230}, "rc": 1, "start": "2017-01-24 13:25:50.776897", "stderr": "error: failed to get pool 'oooq_pool'\nerror: Storage pool not found: no storage pool with matching name 'oooq_pool'", "stdout": "error: failed to get pool 'oooq_pool'\nerror: Storage pool not found: no storage pool with matching name 'oooq_pool'", "stdout_lines": ["error: failed to get pool 'oooq_pool'", "error: Storage pool not found: no storage pool with matching name 'oooq_pool'"], "warnings": []}
+...ignoring
+failed: [192.168.122.154] (item={u'flavor': u'compute', u'virtualbmc_port': 6231, u'name': u'compute_0'}) => {"changed": true, "cmd": "virsh vol-dumpxml --pool 'oooq_pool' 'compute_0'.qcow2 2>&1 > /dev/null\n virsh vol-delete --pool 'oooq_pool' 'compute_0'.qcow2", "delta": "0:00:00.084342", "end": "2017-01-24 13:25:52.624925", "failed": true, "item": {"flavor": "compute", "name": "compute_0", "virtualbmc_port": 6231}, "rc": 1, "start": "2017-01-24 13:25:52.540583", "stderr": "error: failed to get pool 'oooq_pool'\nerror: Storage pool not found: no storage pool with matching name 'oooq_pool'", "stdout": "error: failed to get pool 'oooq_pool'\nerror: Storage pool not found: no storage pool with matching name 'oooq_pool'", "stdout_lines": ["error: failed to get pool 'oooq_pool'", "error: Storage pool not found: no storage pool with matching name 'oooq_pool'"], "warnings": []}
      ```
      ```
+ASK [teardown/nodes : Check undercloud vm] ************************************
+task path: /home/diana/.quickstart/tripleo-quickstart/roles/libvirt/teardown/nodes/tasks/main.yml:65
+Tuesday 24 January 2017  13:25:52 -0500 (0:00:03.834)       0:01:31.430 ******* 
+fatal: [192.168.122.154]: FAILED! => {"changed": true, "cmd": ["virsh", "domid", "undercloud"], "delta": "0:00:00.039650", "end": "2017-01-24 13:25:54.607634", "failed": true, "rc": 1, "start": "2017-01-24 13:25:54.567984", "stderr": "error: failed to get domain 'undercloud'\nerror: Domain not found: no domain with matching name 'undercloud'", "stdout": "", "stdout_lines": [], "warnings": []}
      ```
      ```
+TASK [teardown/nodes : Delete undercloud vm storage] ***************************
+task path: /home/diana/.quickstart/tripleo-quickstart/roles/libvirt/teardown/nodes/tasks/main.yml:88
+Tuesday 24 January 2017  13:25:55 -0500 (0:00:00.235)       0:01:33.875 ******* 
+fatal: [192.168.122.154]: FAILED! => {"changed": true, "cmd": "virsh vol-dumpxml --pool 'oooq_pool' 'undercloud'.qcow2 2>&1 > /dev/null\n virsh vol-delete --pool 'oooq_pool' 'undercloud'.qcow2", "delta": "0:00:00.068499", "end": "2017-01-24 13:25:57.078676", "failed": true, "rc": 1, "start": "2017-01-24 13:25:57.010177", "stderr": "error: failed to get pool 'oooq_pool'\nerror: Storage pool not found: no storage pool with matching name 'oooq_pool'", "stdout": "error: failed to get pool 'oooq_pool'\nerror: Storage pool not found: no storage pool with matching name 'oooq_pool'", "stdout_lines": ["error: failed to get pool 'oooq_pool'", "error: Storage pool not found: no storage pool with matching name 'oooq_pool'"], "warnings": []}
+     ```
+     ```
+TASK [teardown/nodes : Check volume pool] **************************************
+task path: /home/diana/.quickstart/tripleo-quickstart/roles/libvirt/teardown/nodes/tasks/main.yml:103
+Tuesday 24 January 2017  13:25:59 -0500 (0:00:02.000)       0:01:37.894 ******* 
+fatal: [192.168.122.154]: FAILED! => {"changed": true, "cmd": ["virsh", "pool-uuid", "oooq_pool"], "delta": "0:00:00.036206", "end": "2017-01-24 13:26:01.067979", "failed": true, "rc": 1, "start": "2017-01-24 13:26:01.031773", "stderr": "error: failed to get pool 'oooq_pool'\nerror: Storage pool not found: no storage pool with matching name 'oooq_pool'", "stdout": "", "stdout_lines": [], "warnings": []}
+     ```
+     ```
+TASK [teardown/user : Remove virt_power_key from remote authorized_keys] *******
+task path: /home/diana/.quickstart/tripleo-quickstart/roles/libvirt/teardown/user/tasks/main.yml:3
+Tuesday 24 January 2017  13:26:02 -0500 (0:00:00.309)       0:01:41.302 ******* 
+ [WARNING]: Unable to find '/home/diana/.quickstart/id_rsa_virt_power.pub' in expected paths.
+
+fatal: [192.168.122.154]: FAILED! => {"failed": true, "msg": "could not locate file in lookup: /home/diana/.quickstart/id_rsa_virt_power.pub"}
      ```
      ```
 TASK [parts/kvm : Fetch current runtime nested setting] ************************

@@ -16,6 +16,7 @@
   - `bash quickstart.sh $VIRTHOST`
 * Deploy failed:
   - http://paste.openstack.org/show/596289/
+
     ```
 TASK [setup] *******************************************************************
 Tuesday 24 January 2017  13:03:34 -0500 (0:00:00.359)       0:00:01.825 ******* 

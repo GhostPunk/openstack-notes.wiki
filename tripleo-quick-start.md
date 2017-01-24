@@ -14,4 +14,11 @@
   - `bash quickstart.sh --install-deps`
 * [host] Deploy tripleo
   - `bash quickstart.sh $VIRTHOST`
+* Deploy failed:
+  - http://paste.openstack.org/show/596289/
+    ```
+TASK [setup] *******************************************************************
+Tuesday 24 January 2017  13:03:34 -0500 (0:00:00.359)       0:00:01.825 ******* 
+fatal: [192.168.122.154]: FAILED! => {"changed": false, "failed": true, "module_stderr": "Connection to 192.168.122.154 closed.\r\n", "module_stdout": "/bin/sh: /usr/bin/python: No such file or directory\r\n", "msg": "MODULE FAILURE"}
+    ```
 

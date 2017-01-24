@@ -66,16 +66,12 @@ failed: [192.168.122.154] (item={u'flavor': u'control', u'virtualbmc_port': 6230
 ...ignoring
 failed: [192.168.122.154] (item={u'flavor': u'compute', u'virtualbmc_port': 6231, u'name': u'compute_0'}) => {"changed": true, "cmd": ["virsh", "domid", "compute_0"], "delta": "0:00:00.044657", "end": "2017-01-24 13:25:48.309659", "failed": true, "item": {"flavor": "compute", "name": "compute_0", "virtualbmc_port": 6231}, "rc": 1, "start": "2017-01-24 13:25:48.265002", "stderr": "error: failed to get domain 'compute_0'\nerror: Domain not found: no domain with matching name 'compute_0'", "stdout": "", "stdout_lines": [], "warnings": []}
     ```
-
     ```
     ```
-
     ```
     ```
-
     ```
     ```
-
     ```
 TASK [parts/kvm : Fetch current runtime nested setting] ************************
 task path: /home/diana/.quickstart/tripleo-quickstart/roles/parts/kvm/tasks/main.yml:32

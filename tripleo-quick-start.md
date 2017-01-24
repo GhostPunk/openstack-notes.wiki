@@ -1,3 +1,4 @@
+* https://github.com/openstack/tripleo-quickstart
 * [host] Create a new VM
 * [guest] Make sure sshd is running
    - `systemctl start sshd.service`

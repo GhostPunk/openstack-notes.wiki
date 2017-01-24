@@ -33,7 +33,7 @@
     - See: [Pass relevant parameters to Token based authentication](https://review.openstack.org/#/c/419441/)
     - See: [[CLI] Fix token auth type](https://review.openstack.org/#/c/424256/)
   * Watch - [Implement a proper cell_v2 setup](https://review.openstack.org/#/c/422248/)
-  * Circle back to this: https://github.com/openstack/tripleo-quickstart
+  * Circle back to this: https://github.com/openstack/tripleo-quickstart - [notes](tripleo-quick-start)
 
 * Week of January 16, 2017
   * Start here: https://github.com/openstack/tripleo-quickstart

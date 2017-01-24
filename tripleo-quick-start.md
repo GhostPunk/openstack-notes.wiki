@@ -159,3 +159,4 @@ Domain tripleo XML configuration edited.
     ```
 * [host] Try again
   - `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`
+* Oh! It appears to be working... it's taking a long time doing things...

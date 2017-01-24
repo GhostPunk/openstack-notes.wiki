@@ -119,6 +119,7 @@ fatal: [192.168.122.154]: FAILED! => {"changed": false, "cmd": ["cat", "/sys/mod
 $ cat /sys/module/kvm_intel/parameters/nested
 N
     ```
+* Shut down guest and close virtual machine manager
 * [host] Enable nested virtualization
 
     ```

@@ -119,7 +119,7 @@ fatal: [192.168.122.154]: FAILED! => {"changed": false, "cmd": ["cat", "/sys/mod
 $ cat /sys/module/kvm_intel/parameters/nested
 N
     ```
-* Shut down $VIRTHOST and close virtual machine manager
+* Shut down `$VIRTHOST` and close virtual machine manager
 * [host] Enable nested virtualization
 
     ```
@@ -129,6 +129,9 @@ $ sudo modprobe kvm-intel
 $ cat /sys/module/kvm_intel/parameters/nested
 Y
     ```
-* Reboot $VIRTHOST
+* Reboot `$VIRTHOST`
 * [host] Try again
   - `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`
+* [host] Deploy Failed
+  - http://paste.openstack.org/show/596314/
+  - Perhaps enable nested virtualization on `$VIRTHOST` too? 

@@ -65,17 +65,17 @@ Tuesday 24 January 2017  13:25:44 -0500 (0:00:03.350)       0:01:23.433 *******
 failed: [192.168.122.154] (item={u'flavor': u'control', u'virtualbmc_port': 6230, u'name': u'control_0'}) => {"changed": true, "cmd": ["virsh", "domid", "control_0"], "delta": "0:00:00.036960", "end": "2017-01-24 13:25:46.584019", "failed": true, "item": {"flavor": "control", "name": "control_0", "virtualbmc_port": 6230}, "rc": 1, "start": "2017-01-24 13:25:46.547059", "stderr": "error: failed to get domain 'control_0'\nerror: Domain not found: no domain with matching name 'control_0'", "stdout": "", "stdout_lines": [], "warnings": []}
 ...ignoring
 failed: [192.168.122.154] (item={u'flavor': u'compute', u'virtualbmc_port': 6231, u'name': u'compute_0'}) => {"changed": true, "cmd": ["virsh", "domid", "compute_0"], "delta": "0:00:00.044657", "end": "2017-01-24 13:25:48.309659", "failed": true, "item": {"flavor": "compute", "name": "compute_0", "virtualbmc_port": 6231}, "rc": 1, "start": "2017-01-24 13:25:48.265002", "stderr": "error: failed to get domain 'compute_0'\nerror: Domain not found: no domain with matching name 'compute_0'", "stdout": "", "stdout_lines": [], "warnings": []}
-    ```
-    ```
-    ```
-    ```
-    ```
-    ```
-    ```
-    ```
+     ```
+     ```
+     ```
+     ```
+     ```
+     ```
+     ```
+     ```
 TASK [parts/kvm : Fetch current runtime nested setting] ************************
 task path: /home/diana/.quickstart/tripleo-quickstart/roles/parts/kvm/tasks/main.yml:32
 Tuesday 24 January 2017  13:26:16 -0500 (0:00:04.392)       0:01:55.046 ******* 
 fatal: [192.168.122.154]: FAILED! => {"changed": false, "cmd": ["cat", "/sys/module/kvm_intel/parameters/nested"], "delta": "0:00:00.003667", "end": "2017-01-24 13:26:18.188646", "failed": true, "rc": 1, "start": "2017-01-24 13:26:18.184979", "stderr": "cat: /sys/module/kvm_intel/parameters/nested: No such file or directory", "stdout": "", "stdout_lines": [], "warnings": []}
-    ```
+     ```
 

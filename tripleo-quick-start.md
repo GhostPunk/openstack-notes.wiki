@@ -39,4 +39,18 @@ failed: [192.168.122.154] (item=ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDkQU/w3F7V
   - `dnf install libselinux-python` 
 * [host] Try again
   - `bash quickstart.sh $VIRTHOST`
+* [host] Deploy failed:
+  - http://paste.openstack.org/show/596293/
+
+    ````
+TASK [provision/support_check : Check the linux distro] ************************
+task path: /home/diana/.quickstart/tripleo-quickstart/roles/provision/support_check/tasks/main.yml:3
+Tuesday 24 January 2017  13:20:42 -0500 (0:00:02.960)       0:01:15.073 ******* 
+fatal: [192.168.122.154]: FAILED! => {
+    "changed": false, 
+    "failed": true, 
+    "failed_when_result": true, 
+    "msg": "Unfortunately your linux distribution is not supported at the moment. We welcome community support, please see https://github.com/openstack/tripleo-quickstart .\nTo run quickstart with out this check set 'quickstart.sh -e supported_distro_check=false'"
+}
+    ````
 

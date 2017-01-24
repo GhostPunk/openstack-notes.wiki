@@ -145,14 +145,15 @@ $ sudo virsh edit tripleo
 Domain tripleo XML configuration edited.
     ```
   - before:
+
     ```
   <cpu mode='custom' match='exact'>
     <model fallback='allow'>Haswell-noTSX</model>
   </cpu>
     ```
   - before:
+
     ```
-  <cpu mode='custom' match='exact'>
-    <model fallback='allow'>Haswell-noTSX</model>
+  <cpu mode='host-passthrough'>
   </cpu>
     ```

@@ -113,3 +113,9 @@ fatal: [192.168.122.154]: FAILED! => {"changed": false, "cmd": ["cat", "/sys/mod
      ```
 * Nested virtualization not enabled?
   - http://docs.openstack.org/developer/devstack/guides/devstack-with-nested-kvm.html
+* [host] Check if the nested is enabled
+
+    ```
+$ cat /sys/module/kvm_intel/parameters/nested
+N
+    ```

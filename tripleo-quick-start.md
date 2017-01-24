@@ -53,4 +53,5 @@ fatal: [192.168.122.154]: FAILED! => {
     "msg": "Unfortunately your linux distribution is not supported at the moment. We welcome community support, please see https://github.com/openstack/tripleo-quickstart .\nTo run quickstart with out this check set 'quickstart.sh -e supported_distro_check=false'"
 }
     ````
-
+* [host] Be bold :)
+  `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`

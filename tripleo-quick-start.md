@@ -19,7 +19,7 @@ Linux tripleo 4.5.5-300.fc24.x86_64 #1 SMP Thu May 19 13:05:32 UTC 2016 x86_64 x
   - `bash quickstart.sh --install-deps`
 * [host] Deploy tripleo
   - `bash quickstart.sh $VIRTHOST`
-* [host] Deploy failed:
+* [host] Deploy failed
   - http://paste.openstack.org/show/596289/
 
     ```
@@ -31,7 +31,7 @@ fatal: [192.168.122.154]: FAILED! => {"changed": false, "failed": true, "module_
  - `dnf -y install python2-dnf`
 * [host] Try again
   - `bash quickstart.sh $VIRTHOST`
-* [host] Deploy failed:
+* [host] Deploy failed
   - http://paste.openstack.org/show/596292/
 
     ```
@@ -44,7 +44,7 @@ failed: [192.168.122.154] (item=ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDkQU/w3F7V
   - `dnf install libselinux-python` 
 * [host] Try again
   - `bash quickstart.sh $VIRTHOST`
-* [host] Deploy failed:
+* [host] Deploy failed
   - http://paste.openstack.org/show/596293/
 
     ```
@@ -132,7 +132,7 @@ Y
 * Reboot `$VIRTHOST`
 * [host] Try again
   - `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`
-* [host] Deploy Failed
+* [host] Deploy failed
   - http://paste.openstack.org/show/596314/
 * [guest] Perhaps this `host-passthrough` stuff? (yup)
     ```
@@ -176,7 +176,7 @@ tmpfs                            3.2G   28K  3.2G   1% /run/user/42
 tmpfs                            3.2G   16K  3.2G   1% /run/user/1000
 tmpfs                            3.2G  4.0K  3.2G   1% /run/user/1001
     ```
-* [host] Deploy failed:
+* [host] Deploy failed
   - http://paste.openstack.org/show/596328/
    ```
 TASK [setup/undercloud : Upload undercloud volume to storage pool] *************

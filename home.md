@@ -37,7 +37,8 @@
   * Bug? Quickstart docs say >= Fedora 22 is fine. But perhaps they expect you to run it without the distro check for Fedora... not sure.
     - https://github.com/openstack/tripleo-quickstart/commit/08a98c00e772426fc157b768d5b521e3137fce0d
    * Watch the tripleo bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
-   * TODO: Audit the cells v2 man page patches for changes that since last week
+   * Audit the cells v2 man page patches for changes that since last week
+     - I think this is the only difference: https://review.openstack.org/#/c/420132/4/nova/cmd/manage.py
    * TODO: Review - [Reduce time and memory usage of tenant usage.](https://review.openstack.org/#/c/343734/)
 
 * Week of January 16, 2017

@@ -39,6 +39,7 @@
    * Watch the tripleo bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
    * Audit the cells v2 man page patches for changes that since last week
      - I think this is the only difference: https://review.openstack.org/#/c/420132/4/nova/cmd/manage.py
+   * Minor edits - [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)
    * TODO: Review - [Reduce time and memory usage of tenant usage.](https://review.openstack.org/#/c/343734/)
 
 * Week of January 16, 2017

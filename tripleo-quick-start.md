@@ -179,7 +179,6 @@ tmpfs                            3.2G  4.0K  3.2G   1% /run/user/1001
 * [host] Deploy failed:
   - http://paste.openstack.org/show/596328/
    ```
-
 TASK [setup/undercloud : Upload undercloud volume to storage pool] *************
 task path: /home/diana/.quickstart/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/main.yml:257
 Tuesday 24 January 2017  16:59:28 -0500 (0:00:02.441)       0:18:52.837 ******* 

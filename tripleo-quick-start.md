@@ -187,6 +187,7 @@ An exception occurred during task execution. To see the full traceback, use -vvv
 fatal: [192.168.122.154]: FAILED! => {"failed": true, "msg": "Unexpected failure during module execution.", "stdout": ""}
     ```
 * And finally (no surprise)
+
     ```
 TASK [provision/remote : Ensure image cache directory exists] ******************
 task path: /home/diana/.quickstart/tripleo-quickstart/roles/provision/remote/tasks/main.yml:112

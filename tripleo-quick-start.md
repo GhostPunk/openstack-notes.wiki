@@ -151,7 +151,7 @@ Domain tripleo XML configuration edited.
     <model fallback='allow'>Haswell-noTSX</model>
   </cpu>
     ```
-  - before:
+  - after:
 
     ```
   <cpu mode='host-passthrough'>

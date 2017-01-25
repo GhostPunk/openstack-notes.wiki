@@ -248,6 +248,14 @@ Domain tripleo XML configuration edited.
     ```
 * [host] Deploy
   - `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`
+* That worked! Happy dance! Snapshot it, sister!
 
+    ```
+PLAY RECAP *********************************************************************
+192.168.122.15             : ok=113  changed=51   unreachable=0    failed=0   
+localhost                  : ok=20   changed=8    unreachable=0    failed=0   
+undercloud                 : ok=37   changed=25   unreachable=0    failed=0   
+    ```
+* [host] Saved the logs are in `success.txt` (just realizes openstack's pastebin in truncating my logs)
 
 

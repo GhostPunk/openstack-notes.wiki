@@ -256,6 +256,6 @@ PLAY RECAP *********************************************************************
 localhost                  : ok=20   changed=8    unreachable=0    failed=0   
 undercloud                 : ok=37   changed=25   unreachable=0    failed=0   
     ```
-* [host] Saved the logs are in `success.txt` (just realizes openstack's pastebin in truncating my logs)
+* [host] Saved the logs in `success.txt` (just realizes openstack's pastebin in truncating my logs)
 
 

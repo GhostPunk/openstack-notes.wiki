@@ -134,7 +134,7 @@ Y
   - `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`
 * [host] Deploy failed
   - http://paste.openstack.org/show/596314/
-* [guest] Perhaps this `host-passthrough` stuff? (yup)
+* [host] Perhaps this `host-passthrough` stuff? (yup)
     ```
 $ sudo virsh list
  Id    Name                           State

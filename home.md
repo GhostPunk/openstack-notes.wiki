@@ -20,7 +20,7 @@
   * TODO: Clean up the usage API reference docs in python-novaclient
   * TODO: Promote STU stitching code to actual python-novaclient API?
     - python-openstackclient: `python-novaclient!=2.33.0,>=2.29.0 # Apache-2.0`
-  * TODO: Articulate deployment red flag the way we articulate backport red flags
+  * TODO: Articulate deployment red flags the way we articulate backport red flags
   * TODO: Document & collect from others devstack best practises and tips
   * TODO: Watch the TripleO bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
   * TODO: Revisit some of the unknowns wrt json schema query parameter validation
@@ -36,6 +36,7 @@
   * Circle back to this: https://github.com/openstack/tripleo-quickstart - [[notes](tripleo-quick-start)]
   * Bug? Quickstart docs say >= Fedora 22 is fine. But perhaps they expect you to run it without the distro check for Fedora... not sure.
     - https://github.com/openstack/tripleo-quickstart/commit/08a98c00e772426fc157b768d5b521e3137fce0d
+   * Watch the TripleO bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
 
 * Week of January 16, 2017
   * Start here: https://github.com/openstack/tripleo-quickstart

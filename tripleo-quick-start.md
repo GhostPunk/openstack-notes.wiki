@@ -186,3 +186,13 @@ Tuesday 24 January 2017  16:59:28 -0500 (0:00:02.441)       0:18:52.837 *******
 An exception occurred during task execution. To see the full traceback, use -vvv. The error was: UnboundLocalError: local variable 'async_result' referenced before assignment
 fatal: [192.168.122.154]: FAILED! => {"failed": true, "msg": "Unexpected failure during module execution.", "stdout": ""}
     ```
+* And finally (no surprise)
+    ```
+TASK [provision/remote : Ensure image cache directory exists] ******************
+task path: /home/diana/.quickstart/tripleo-quickstart/roles/provision/remote/tasks/main.yml:112
+Tuesday 24 January 2017  18:52:22 -0500 (0:00:00.282)       0:00:57.567 ******* 
+fatal: [192.168.122.154]: UNREACHABLE! => {"changed": false, "msg": "mkdir: cannot create directory ?/home/stack/.ansible/tmp/ansible-tmp-1485301942.59-37805047923084?: No space left on device\n", "unreachable": true}
+
+PLAY RECAP *********************************************************************
+    ```
+* Time to start again with more disk space. I wonder what the minimum is for the Quickstart?

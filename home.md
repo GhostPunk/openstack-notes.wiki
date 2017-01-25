@@ -41,6 +41,7 @@
      - I think this is the only difference: https://review.openstack.org/#/c/420132/4/nova/cmd/manage.py
    * Minor edits - [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)
    * TODO: Review - [Reduce time and memory usage of tenant usage.](https://review.openstack.org/#/c/343734/)
+   * TODO: Review - [Try to use 2.40 microversion for simple-tenant-usages](https://review.openstack.org/#/c/424585/)
 
 * Week of January 16, 2017
   * Start here: https://github.com/openstack/tripleo-quickstart

@@ -205,3 +205,49 @@ drwx------. 8 stack stack 4,0K 12. Jan 19:28 ..
 -rw-------. 1 stack stack 7,4G 25. Jan 14:33 control_0.qcow2
 -rw-------. 1 stack stack  23G 25. Jan 14:33 undercloud.qcow2
    ```
+* Start again with 40G
+* [guest] Enable ssh, install missing dependencies etc
+
+   ```
+$ systemctl start sshd.service
+$ systemctl enable sshd.service
+$ sudo dnf -y install python2-dnf
+$ sudo dnf install libselinux-python
+   ```
+* [host] Set up ssh keys for `$VIRTHOST` etc
+
+    ```
+$ VIRTHOST=192.168.122.15
+$ ssh-copy-id root@$VIRTHOST
+$ ssh root@$VIRTHOST uname -a
+Linux tripleo 4.5.5-300.fc24.x86_64 #1 SMP Thu May 19 13:05:32 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux
+    ```
+* [host] Enable nested virtualization
+
+    ```
+$ sudo virsh list
+ Id    Name                           State
+----------------------------------------------------
+ 13    tripleo                        running
+
+$ sudo virsh edit tripleo
+Domain tripleo XML configuration edited.
+    ```
+  - before:
+
+    ```
+  <cpu mode='custom' match='exact'>
+    <model fallback='allow'>Haswell-noTSX</model>
+  </cpu>
+    ```
+  - after:
+
+    ```
+  <cpu mode='host-passthrough'>
+  </cpu>
+    ```
+* [host] Deploy
+  - `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`
+
+
+

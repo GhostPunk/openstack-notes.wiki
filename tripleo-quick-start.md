@@ -194,3 +194,14 @@ Tuesday 24 January 2017  18:52:22 -0500 (0:00:00.282)       0:00:57.567 *******
 fatal: [192.168.122.154]: UNREACHABLE! => {"changed": false, "msg": "mkdir: cannot create directory ?/home/stack/.ansible/tmp/ansible-tmp-1485301942.59-37805047923084?: No space left on device\n", "unreachable": true}
     ```
 * Time to start again with more disk space. I wonder what the minimum is for the Quickstart?
+  - Working example from someone else:
+
+     ```
+$ sudo ls -lah /home/stack/pool/
+total 36G
+drwxr-xr-x. 2 stack stack   73 12. Jan 19:28 .
+drwx------. 8 stack stack 4,0K 12. Jan 19:28 ..
+-rw-------. 1 stack stack 5,3G 25. Jan 14:33 compute_0.qcow2
+-rw-------. 1 stack stack 7,4G 25. Jan 14:33 control_0.qcow2
+-rw-------. 1 stack stack  23G 25. Jan 14:33 undercloud.qcow2
+   ```

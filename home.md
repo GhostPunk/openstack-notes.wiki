@@ -44,6 +44,7 @@
    * Review - [Try to use 2.40 microversion for simple-tenant-usages](https://review.openstack.org/#/c/424585/)
    * Review - [Fix doc generation warnings](https://review.openstack.org/#/c/425549)
    * TODO: Review - [Reduce time and memory usage of tenant usage.](https://review.openstack.org/#/c/343734/)
+   * Now what? http://docs.openstack.org/developer/tripleo-docs/
 
 * Week of January 16, 2017
   * Start here: https://github.com/openstack/tripleo-quickstart

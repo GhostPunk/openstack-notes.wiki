@@ -248,7 +248,7 @@ Domain tripleo XML configuration edited.
     ```
 * [host] Deploy
   - `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`
-* That worked! Happy dance! Snapshot it, sister!
+* That worked! Happy dance! Snapshot it, sister! Gah... not enough disk space for snapshot...
 
     ```
 PLAY RECAP *********************************************************************

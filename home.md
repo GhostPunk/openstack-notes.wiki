@@ -50,6 +50,7 @@
      - `etc/nova/nova.conf.sample:#osapi_compute_workers = <None>`
      - http://codesearch.openstack.org/?q=osapi_compute_workers&i=nope&files=&repos=
      - http://codesearch.openstack.org/?q=metadata_workers&i=nope&files=&repos=
+     - https://review.openstack.org/#/c/386696/ - Tune number of workers for undercloud
    * TODO: Review - [Reduce time and memory usage of tenant usage.](https://review.openstack.org/#/c/343734/)
    * TODO: Now what? http://docs.openstack.org/developer/tripleo-docs/
 

@@ -43,8 +43,9 @@
    * Minor edits to patch series - [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)
    * Review - [Try to use 2.40 microversion for simple-tenant-usages](https://review.openstack.org/#/c/424585/)
    * Review - [Fix doc generation warnings](https://review.openstack.org/#/c/425549)
+   * Red Hat Bug #1416843 - [metadata_workers controls number os nova_api processes](https://bugzilla.redhat.com/show_bug.cgi?id=1416843)
    * TODO: Review - [Reduce time and memory usage of tenant usage.](https://review.openstack.org/#/c/343734/)
-   * Now what? http://docs.openstack.org/developer/tripleo-docs/
+   * TODO: Now what? http://docs.openstack.org/developer/tripleo-docs/
 
 * Week of January 16, 2017
   * Start here: https://github.com/openstack/tripleo-quickstart

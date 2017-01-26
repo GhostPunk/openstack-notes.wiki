@@ -51,6 +51,7 @@
      - http://codesearch.openstack.org/?q=osapi_compute_workers&i=nope&files=&repos=
      - http://codesearch.openstack.org/?q=metadata_workers&i=nope&files=&repos=
      - Tune number of workers for undercloud - https://review.openstack.org/#/c/386696/
+     - oh! https://github.com/openstack/nova/blob/f9d7b383a7cb12b6cd3e6117daf69b08620bf40f/nova/service.py#L319
    * TODO: Review - [Reduce time and memory usage of tenant usage.](https://review.openstack.org/#/c/343734/)
    * TODO: Now what? http://docs.openstack.org/developer/tripleo-docs/
 

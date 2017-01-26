@@ -40,7 +40,7 @@
    * Watch the upgrades part of the tripleo bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
    * Audit the cells v2 man page patches for changes that since last week
      - I think this is the only difference: https://review.openstack.org/#/c/420132/4/nova/cmd/manage.py
-   * Minor edits - [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)
+   * Minor edits to patch series - [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)
    * Review - [Try to use 2.40 microversion for simple-tenant-usages](https://review.openstack.org/#/c/424585/)
    * TODO: Review - [Reduce time and memory usage of tenant usage.](https://review.openstack.org/#/c/343734/)
 

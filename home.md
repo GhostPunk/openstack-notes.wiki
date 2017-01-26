@@ -42,6 +42,7 @@
      - I think this is the only difference: https://review.openstack.org/#/c/420132/4/nova/cmd/manage.py
    * Minor edits to patch series - [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)
    * Review - [Try to use 2.40 microversion for simple-tenant-usages](https://review.openstack.org/#/c/424585/)
+   * Review - [Fix doc generation warnings](https://review.openstack.org/#/c/425549)
    * TODO: Review - [Reduce time and memory usage of tenant usage.](https://review.openstack.org/#/c/343734/)
 
 * Week of January 16, 2017

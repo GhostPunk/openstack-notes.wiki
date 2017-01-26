@@ -44,6 +44,10 @@
    * Review - [Try to use 2.40 microversion for simple-tenant-usages](https://review.openstack.org/#/c/424585/)
    * Review - [Fix doc generation warnings](https://review.openstack.org/#/c/425549)
    * Red Hat Bug #1416843 - [metadata_workers controls number os nova_api processes](https://bugzilla.redhat.com/show_bug.cgi?id=1416843)
+     - conf for `metadata_workers`: https://github.com/openstack/nova/blob/f9d7b383a7cb12b6cd3e6117daf69b08620bf40f/nova/conf/service.py#L144
+     - `etc/nova/nova.conf.sample:#metadata_workers = <None>`
+     - conf for `osapi_compute_workers`: https://github.com/openstack/nova/blob/f9d7b383a7cb12b6cd3e6117daf69b08620bf40f/nova/conf/service.py#L112
+     - `etc/nova/nova.conf.sample:#osapi_compute_workers = <None>`
    * TODO: Review - [Reduce time and memory usage of tenant usage.](https://review.openstack.org/#/c/343734/)
    * TODO: Now what? http://docs.openstack.org/developer/tripleo-docs/
 

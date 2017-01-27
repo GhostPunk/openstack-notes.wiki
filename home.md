@@ -50,6 +50,7 @@
      - `etc/nova/nova.conf.sample:#osapi_compute_workers = <None>`
      - http://codesearch.openstack.org/?q=osapi_compute_workers&i=nope&files=&repos=
      - http://codesearch.openstack.org/?q=metadata_workers&i=nope&files=&repos=
+     - focus on: `openstack / tripleo-heat-templates`, `openstack / puppet-nova`, and `openstack / instack-undercloud`
      - Tune number of workers for undercloud - https://review.openstack.org/#/c/386696/
      - oh! https://github.com/openstack/nova/blob/f9d7b383a7cb12b6cd3e6117daf69b08620bf40f/nova/service.py#L319
      - what my devstack looks like wrt workers and nova-api processes: http://paste.openstack.org/show/596645/

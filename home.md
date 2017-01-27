@@ -59,6 +59,7 @@
    * Downstream Review - OSP10 - [scheduler: Don't modify RequestSpec.numa_topology](https://code.engineering.redhat.com/gerrit/#/c/96157/)
    * TODO: Review - [Reduce time and memory usage of tenant usage.](https://review.openstack.org/#/c/343734/)
    * TODO: Now what? http://docs.openstack.org/developer/tripleo-docs/
+   * TODO: Is there anything from my tripleo quickstart notes that's actionable? That is, fix the failing dependencies etc in the Fedora case? 
 
 * Week of January 16, 2017
   * Start here: https://github.com/openstack/tripleo-quickstart

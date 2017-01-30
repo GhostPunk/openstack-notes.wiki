@@ -28,6 +28,9 @@
     - I suspect watching manage.py would be a good idea too
   * TODO: Follow up wrt horizon & STU truncations. Also deployment config concerns.
 
+* Week of January 30, 2017
+   * [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)
+
 * Week of January 23, 2017
   * Bug #1658148 - [Horizon/Nova interactions broken](https://bugs.launchpad.net/bugs/1658148)
     - See: [Pass relevant parameters to Token based authentication](https://review.openstack.org/#/c/419441/)

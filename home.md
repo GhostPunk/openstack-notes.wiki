@@ -29,7 +29,7 @@
   * TODO: Follow up wrt horizon & STU truncations. Also deployment config concerns.
 
 * Week of January 30, 2017
-   * [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)
+   * Changes based on review feedback - [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)
    * Red Hat Bug #1416843 - [metadata_workers controls number os nova_api processes](https://bugzilla.redhat.com/show_bug.cgi?id=1416843)
    * Downstream Review - OSP9 - [scheduler: Don't modify RequestSpec.numa_topology](https://code.engineering.redhat.com/gerrit/#/c/94861/)
    * Downstream Review - OSP10 - [scheduler: Don't modify RequestSpec.numa_topology](https://code.engineering.redhat.com/gerrit/#/c/96157/)

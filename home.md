@@ -35,6 +35,7 @@
    * Downstream Review - OSP10 - [scheduler: Don't modify RequestSpec.numa_topology](https://code.engineering.redhat.com/gerrit/#/c/96157/)
    * Read - https://specs.openstack.org/openstack/tripleo-specs/specs/ocata/tripleo-composable-upgrades.html
    * Watch - [Add nova service support for composable upgrades](https://review.openstack.org/#/c/405241/)
+   * https://etherpad.openstack.org/p/nova-ocata-rc1-todos
 
 * Week of January 23, 2017
   * Bug #1658148 - [Horizon/Nova interactions broken](https://bugs.launchpad.net/bugs/1658148)

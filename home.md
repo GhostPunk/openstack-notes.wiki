@@ -33,7 +33,7 @@
    * Red Hat Bug #1416843 - [metadata_workers controls number os nova_api processes](https://bugzilla.redhat.com/show_bug.cgi?id=1416843)
    * Downstream Review - OSP9 - [scheduler: Don't modify RequestSpec.numa_topology](https://code.engineering.redhat.com/gerrit/#/c/94861/)
    * Downstream Review - OSP10 - [scheduler: Don't modify RequestSpec.numa_topology](https://code.engineering.redhat.com/gerrit/#/c/96157/)
-   * TODO: research composable upgrades
+   * Read - https://specs.openstack.org/openstack/tripleo-specs/specs/ocata/tripleo-composable-upgrades.html
 
 * Week of January 23, 2017
   * Bug #1658148 - [Horizon/Nova interactions broken](https://bugs.launchpad.net/bugs/1658148)

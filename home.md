@@ -38,6 +38,7 @@
    * https://etherpad.openstack.org/p/nova-ocata-rc1-todos
    * Patch - [Fix map_cell_and_hosts help](https://review.openstack.org/422171)
    * Good to know - http://status.openstack.org/openstack-health/#/
+   * Revisit the tripleo quickstart since that VM is b0rked again ;(
 
 * Week of January 23, 2017
   * Bug #1658148 - [Horizon/Nova interactions broken](https://bugs.launchpad.net/bugs/1658148)

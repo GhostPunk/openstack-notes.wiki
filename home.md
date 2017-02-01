@@ -41,7 +41,7 @@
    * Review the Polarion test plans for simple tenant usage
    * Review - [doc: refer to the cell_v2 man pages from the cells v2 doc](https://review.openstack.org/#/c/427459/)
    * Review - [doc: add some detail to the map_cell0 man page](https://review.openstack.org/#/c/427450/)
-   * Review - [nova: call map_cell0 much earlier in the setup](https://review.openstack.org/#/c/427392/)
+   * TODO: Is the right version of python-novaclient in brew for OSP11?
    * TODO: Revisit the tripleo quickstart since that VM is b0rked again ;(
 
 * Week of January 23, 2017

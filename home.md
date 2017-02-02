@@ -47,7 +47,7 @@
    * Shadow the tripleo/nova:db:sync issues
    * Shadow the tripleo issues in general:
      - pass: http://logs.openstack.org/15/424915/6/check/gate-puppet-openstack-integration-4-scenario001-tempest-centos-7/2c42212/
-     - fail: http://logs.openstack.org/15/424915/6/check/gate-puppet-openstack-integration-4-scenario001-tempest-centos-7/3656f68/
+     - fail: http://logs.openstack.org/15/424915/8/check/gate-puppet-openstack-integration-4-scenario001-tempest-centos-7/b29f35b/
      - why?
 
 * Week of January 23, 2017

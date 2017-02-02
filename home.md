@@ -45,6 +45,10 @@
    * TODO: Revisit the tripleo quickstart since that VM is b0rked again ;(
    * Patch - [Add offset & limit docs & tests](https://review.openstack.org/#/c/411441/)
    * Shadow the tripleo/nova:db:sync issues
+   * Shadow the tripleo issues in general:
+     - fails (started at 2017-02-02 12:43:50): http://logs.openstack.org/15/424915/8/check/gate-puppet-openstack-integration-4-scenario001-tempest-centos-7/b29f35b/logs/nova/nova-compute.txt.gz
+     - passes (started at 2017-02-02 16:42:48): http://logs.openstack.org/43/428243/1/check/gate-puppet-openstack-integration-4-scenario001-tempest-centos-7/e5aab4c/logs/nova/nova-compute.txt.gz
+
 
 * Week of January 23, 2017
   * Bug #1658148 - [Horizon/Nova interactions broken](https://bugs.launchpad.net/bugs/1658148)

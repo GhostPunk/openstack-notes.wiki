@@ -43,6 +43,7 @@
    * Review - [doc: add some detail to the map_cell0 man page](https://review.openstack.org/#/c/427450/)
    * TODO: Is the right version of python-novaclient in brew for OSP11?
    * TODO: Revisit the tripleo quickstart since that VM is b0rked again ;(
+   * Shadow the tripleo/nova:db:sync issues
 
 * Week of January 23, 2017
   * Bug #1658148 - [Horizon/Nova interactions broken](https://bugs.launchpad.net/bugs/1658148)

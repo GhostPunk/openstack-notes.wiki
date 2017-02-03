@@ -51,6 +51,9 @@
      - why?
    * Red Hat Bug #1418614 - [got an unexpected keyword argument 'prompt'](https://bugzilla.redhat.com/show_bug.cgi?id=1418614)
      - https://github.com/openstack/nova/blob/stable/mitaka/requirements.txt#L30 `keystoneauth1>=2.1.0`
+     - https://github.com/openstack/requirements/blob/stable/mitaka/global-requirements.txt `keystoneauth1>=2.1.0`
+     - https://github.com/openstack/requirements/blob/stable/mitaka/upper-constraints.txt `keystoneauth1===2.4.2`
+
 
 * Week of January 23, 2017
   * Bug #1658148 - [Horizon/Nova interactions broken](https://bugs.launchpad.net/bugs/1658148)

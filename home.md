@@ -59,7 +59,7 @@
    * What's InfraRed? https://media.readthedocs.org/pdf/infrared/latest/infrared.pdf
    * Profile migrations, consider changes like the following: http://paste.openstack.org/show/597627/
    * How do you run the functional mysql db tests locally?
-     - 
+     - Like this? https://review.openstack.org/#/c/182709/5/tox.ini
 
 * Week of January 23, 2017
   * Bug #1658148 - [Horizon/Nova interactions broken](https://bugs.launchpad.net/bugs/1658148)

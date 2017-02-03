@@ -55,6 +55,7 @@
      - https://github.com/openstack/requirements/blob/stable/mitaka/global-requirements.txt `keystoneauth1>=2.1.0`
      - https://github.com/openstack/requirements/blob/stable/mitaka/upper-constraints.txt `keystoneauth1===2.4.2`
    * TODO: Red Hat Bug #1285359 - [nova-manage db archive_deleted_rows doesn't work](https://bugzilla.redhat.com/show_bug.cgi?id=1285359)
+   * TODO: Lee's downstream reviews
 
 
 * Week of January 23, 2017

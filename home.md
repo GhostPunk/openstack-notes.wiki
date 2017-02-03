@@ -57,7 +57,7 @@
    * TODO: Red Hat Bug #1285359 - [nova-manage db archive_deleted_rows doesn't work](https://bugzilla.redhat.com/show_bug.cgi?id=1285359)
    * TODO: Lee's downstream reviews
    * What's InfraRed? https://media.readthedocs.org/pdf/infrared/latest/infrared.pdf
-
+   * Profile migrations, consider changes like the following: http://paste.openstack.org/show/597627/
 
 * Week of January 23, 2017
   * Bug #1658148 - [Horizon/Nova interactions broken](https://bugs.launchpad.net/bugs/1658148)

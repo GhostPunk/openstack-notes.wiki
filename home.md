@@ -56,6 +56,7 @@
      - https://github.com/openstack/requirements/blob/stable/mitaka/upper-constraints.txt `keystoneauth1===2.4.2`
    * TODO: Red Hat Bug #1285359 - [nova-manage db archive_deleted_rows doesn't work](https://bugzilla.redhat.com/show_bug.cgi?id=1285359)
    * TODO: Lee's downstream reviews
+   * What's InfraRed? https://media.readthedocs.org/pdf/infrared/latest/infrared.pdf
 
 
 * Week of January 23, 2017

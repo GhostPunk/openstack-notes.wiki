@@ -50,6 +50,7 @@
      - fail: http://logs.openstack.org/15/424915/8/check/gate-puppet-openstack-integration-4-scenario001-tempest-centos-7/b29f35b/
      - why?
    * Red Hat Bug #1418614 - [got an unexpected keyword argument 'prompt'](https://bugzilla.redhat.com/show_bug.cgi?id=1418614)
+     - `prompt` added in: https://review.openstack.org/#/c/338614/ (Jul 2016, which is `2.10.0` min I think)
      - https://github.com/openstack/nova/blob/stable/mitaka/requirements.txt#L30 `keystoneauth1>=2.1.0`
      - https://github.com/openstack/requirements/blob/stable/mitaka/global-requirements.txt `keystoneauth1>=2.1.0`
      - https://github.com/openstack/requirements/blob/stable/mitaka/upper-constraints.txt `keystoneauth1===2.4.2`

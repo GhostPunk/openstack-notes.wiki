@@ -29,7 +29,6 @@
   * TODO: Follow up wrt horizon & STU truncations. Also deployment config concerns.
 
 * Week of February 6, 2017
-   * Profile migrations, consider changes like the following: http://paste.openstack.org/show/597627/
    * Red Hat Bug #1418614 - [got an unexpected keyword argument 'prompt'](https://bugzilla.redhat.com/show_bug.cgi?id=1418614)
    * How do you run the functional mysql db tests locally?
      - See `MySQLOpportunisticTestCase`
@@ -45,15 +44,13 @@ User='\'''\''; FLUSH PRIVILEGES; GRANT ALL PRIVILEGES ON *.* TO
      ```
 nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions ... SKIPPED: Backend 'mysql+pymysql' is unavailable: Could not connect
      ```
-
-    - After, they run and take about 24 second locally:
+     - After, they run and take about 24 second locally:
 
     ```
 nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  24.075
     ```
-
-    - Initial profiling dump: http://paste.openstack.org/show/597871/
-
+     - Initial profiling dump: http://paste.openstack.org/show/597871/
+   * Profile migrations, consider changes like the following: http://paste.openstack.org/show/597627/
    * TODO: tripleo quickstart again...
 
 * Week of January 30, 2017

@@ -28,6 +28,11 @@
     - I suspect watching manage.py would be a good idea too
   * TODO: Follow up wrt horizon & STU truncations. Also deployment config concerns.
 
+* Week of February 6, 2017
+   * How do you run the functional mysql db tests locally?
+   * Profile migrations, consider changes like the following: http://paste.openstack.org/show/597627/
+   * Red Hat Bug #1418614 - [got an unexpected keyword argument 'prompt'](https://bugzilla.redhat.com/show_bug.cgi?id=1418614)
+
 * Week of January 30, 2017
    * Changes based on review feedback - [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)
    * Red Hat Bug #1416843 - [metadata_workers controls number os nova_api processes](https://bugzilla.redhat.com/show_bug.cgi?id=1416843)

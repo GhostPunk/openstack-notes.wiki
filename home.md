@@ -29,9 +29,31 @@
   * TODO: Follow up wrt horizon & STU truncations. Also deployment config concerns.
 
 * Week of February 6, 2017
-   * How do you run the functional mysql db tests locally?
    * Profile migrations, consider changes like the following: http://paste.openstack.org/show/597627/
    * Red Hat Bug #1418614 - [got an unexpected keyword argument 'prompt'](https://bugzilla.redhat.com/show_bug.cgi?id=1418614)
+   * How do you run the functional mysql db tests locally?
+     - See `MySQLOpportunisticTestCase`
+
+      ```     
+mysql -u root -h localhost -e 'DELETE FROM mysql.user WHERE
+User='\'''\''; FLUSH PRIVILEGES; GRANT ALL PRIVILEGES ON *.* TO
+'\''openstack_citest'\''@'\''%'\'' identified by
+'\''openstack_citest'\'' WITH GRANT OPTION;'
+    ```
+     - Normally, these test are skipped
+
+     ```
+nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions ... SKIPPED: Backend 'mysql+pymysql' is unavailable: Could not connect
+     ```
+
+    - After, they run and take about 24 second locally:
+
+    ```
+nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  24.075
+    ```
+
+    - Initial profiling dump: http://paste.openstack.org/show/597871/
+
    * TODO: tripleo quickstart again...
 
 * Week of January 30, 2017
@@ -64,8 +86,7 @@
    * TODO: Lee's downstream reviews
    * What's InfraRed? https://media.readthedocs.org/pdf/infrared/latest/infrared.pdf
    * Profile migrations, consider changes like the following: http://paste.openstack.org/show/597627/
-   * How do you run the functional mysql db tests locally?
-     - Like this? https://review.openstack.org/#/c/182709/5/tox.ini
+   * How do you run the mysql db migration tests locally?
 
 * Week of January 23, 2017
   * Bug #1658148 - [Horizon/Nova interactions broken](https://bugs.launchpad.net/bugs/1658148)

@@ -52,6 +52,7 @@ nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  2
      - Initial profiling dump: http://paste.openstack.org/show/597871/
    * Profile migrations, consider changes like the following: http://paste.openstack.org/show/597627/
      - Before: there are 1122 COMMIT statements (`$ grep COMMIT sql.out.fresh_db | wc -l`)
+     - Just changing the create table statements in migration 216, drops that number to 896 
    * TODO: tripleo quickstart again...
 
 * Week of January 30, 2017

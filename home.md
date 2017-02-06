@@ -51,7 +51,7 @@ nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  2
      ```
      - Initial profiling dump: http://paste.openstack.org/show/597871/
    * Profile migrations, consider changes like the following: http://paste.openstack.org/show/597627/
-     - Before: there are 1122 COMMIT statements (`$ grep COMMIT sql.out.second_db | wc -l`)
+     - Before: there are 1122 COMMIT statements (`$ grep COMMIT sql.out.fresh_db | wc -l`)
    * TODO: tripleo quickstart again...
 
 * Week of January 30, 2017

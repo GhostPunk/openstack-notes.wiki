@@ -57,7 +57,7 @@ nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  2
    * How long does each migration take?
      - http://paste.openstack.org/show/598001/
    * Which migrations are the slowest?
-     - This each take more than half a second: 216, 267, 232, 315, 228, 271, 245, 318, 314
+     - These each take more than half a second: 216, 267, 232, 315, 228, 271, 245, 318, 314
      - http://paste.openstack.org/show/598003/
    * TODO: tripleo quickstart again...
 

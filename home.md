@@ -52,7 +52,11 @@ nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  2
      - Initial profiling dump: http://paste.openstack.org/show/597871/
    * Profile migrations, consider changes like the following: http://paste.openstack.org/show/597627/
      - Before: there are 1122 COMMIT statements (`$ grep COMMIT sql.out.fresh_db | wc -l`)
-     - Using the `with migrate_engine.begin()` idiom in migration 216, drops that number to 674 
+     - Using the `with migrate_engine.begin()` idiom in migration 216, drops that number to 674
+   * Patch - [Reduce the number of COMMIT & SELECT 1 statements](https://review.openstack.org/#/c/430390)
+   * How long does each migration take?
+     - http://paste.openstack.org/show/597997/
+   * Which migrations are the slowest?
    * TODO: tripleo quickstart again...
 
 * Week of January 30, 2017

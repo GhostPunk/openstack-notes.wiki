@@ -61,6 +61,7 @@ nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  2
      - http://paste.openstack.org/show/598003/
    * And what about the api database migrations... How long to they take?
      - http://paste.openstack.org/show/598005/
+   * And data migrations? Where are those?
    * TODO: tripleo quickstart again...
 
 * Week of January 30, 2017

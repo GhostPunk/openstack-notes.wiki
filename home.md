@@ -59,6 +59,7 @@ nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  2
    * Which migrations are the slowest?
      - These each take more than half a second: 216, 267, 232, 315, 228, 271, 245, 318, 314
      - http://paste.openstack.org/show/598003/
+   * And what about the api database migrations?
    * TODO: tripleo quickstart again...
 
 * Week of January 30, 2017

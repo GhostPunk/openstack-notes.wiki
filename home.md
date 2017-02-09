@@ -66,6 +66,8 @@ nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  2
    * Patch - [Fix nova-manage cell_v2 metavar strings](https://review.openstack.org/#/c/431714/)
    * Tripleo quickstart again...
      - this time on fedora 25 with a custom storage location
+     - wow, `75m54.095s`
+
    * Create a stable/ocata devstack snapshot
 
 * Week of January 30, 2017

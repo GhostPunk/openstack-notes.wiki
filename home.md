@@ -63,7 +63,7 @@ nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  2
      - http://paste.openstack.org/show/598005/
    * And data migrations? Where are those?
    * Good to know - https://github.com/openstack/nova/blob/master/tools/db/schema_diff.py
-   * TODO: Fix metavars
+   * Patch - [Fix nova-manage cell_v2 metavar strings](https://review.openstack.org/#/c/431714/)
    * Tripleo quickstart again...
      - this time on fedora 25 with a custom storage location
    * Create a stable/ocata devstack snapshot

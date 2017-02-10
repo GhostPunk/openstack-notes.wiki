@@ -70,6 +70,9 @@ nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  2
    * Create a stable/ocata devstack snapshot
    * devstack nova client warnings? http://paste.openstack.org/show/598407/
    * Red Hat Bug #1393243 - [missing flavors from RHOS10 overcloud deployment](https://bugzilla.redhat.com/show_bug.cgi?id=1393243)
+     - [Remove flavor seeding from the base migration](https://review.openstack.org/#/c/300127/)
+     - https://review.openstack.org/#/c/300127/8/releasenotes/notes/remove-default-flavors-5238c2d9673c61e2.yaml
+     - [Create default flavors in nova](https://review.openstack.org/#/c/301257/)
 
 * Week of January 30, 2017
    * Changes based on review feedback - [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)

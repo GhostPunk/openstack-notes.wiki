@@ -68,7 +68,8 @@ nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  2
      - this time on fedora 25 with a custom storage location
      - wow, `75m54.095s`
    * Create a stable/ocata devstack snapshot
-   * Flavor list warning? http://paste.openstack.org/show/598407/
+   * devstack nova client warnings? http://paste.openstack.org/show/598407/
+   * Red Hat Bug #1393243 - [missing flavors from RHOS10 overcloud deployment](https://bugzilla.redhat.com/show_bug.cgi?id=1393243)
 
 * Week of January 30, 2017
    * Changes based on review feedback - [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)

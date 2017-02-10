@@ -75,6 +75,7 @@ nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  2
      - [Create default flavors in nova](https://review.openstack.org/#/c/301257/)
    * Database dump: https://bugs.launchpad.net/nova/+bug/1622545/comments/6
    * Red Hat #1384684 - [[RFE][nova] Support flavor with no local disks](https://bugzilla.redhat.com/show_bug.cgi?id=1384684)
+     - https://blueprints.launchpad.net/nova/+spec/flavor-root-disk-none
 
 * Week of January 30, 2017
    * Changes based on review feedback - [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)

@@ -77,6 +77,7 @@ nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  2
    * Red Hat #1384684 - [[RFE][nova] Support flavor with no local disks](https://bugzilla.redhat.com/show_bug.cgi?id=1384684)
      - https://blueprints.launchpad.net/nova/+spec/flavor-root-disk-none
      - http://specs.openstack.org/openstack/nova-specs/specs/newton/approved/flavor-root-disk-none.html
+     - No longer active? https://review.openstack.org/#/q/owner:%22Tom+Patzig%22
 
 * Week of January 30, 2017
    * Changes based on review feedback - [nova-manage docs for cell_v2](https://review.openstack.org/#/q/owner:diana.joan.clarke%2540gmail.com+project:openstack/nova+branch:master+topic:man)

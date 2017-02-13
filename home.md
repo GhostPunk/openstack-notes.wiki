@@ -35,7 +35,8 @@
     - What about RDO? https://github.com/redhat-openstack/rdoinfo/blob/0315dbd786039bc44423b7d24ad4a1695c8290c4/rdo.yml#L1334
   * TODO: Revisit this patch series - [Add nova service support for composable upgrades](https://review.openstack.org/#/c/405241/)
   * https://etherpad.openstack.org/p/nova-ptg-pike
-  * Watch more of the TripleO bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111  
+  * Watch more of the TripleO bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
+  * TODO: Set up the tripleo GUI
 
 * Week of February 6, 2017
    * Red Hat Bug #1418614 - [got an unexpected keyword argument 'prompt'](https://bugzilla.redhat.com/show_bug.cgi?id=1418614)

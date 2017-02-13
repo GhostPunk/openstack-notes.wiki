@@ -32,6 +32,7 @@
   * Prepare some tripleo questions
   * TODO: How are the STU dependencies looking now for OSP11?
     - python-novaclient 7.1.0 still not in brew
+    - What about RDO? https://github.com/redhat-openstack/rdoinfo/blob/0315dbd786039bc44423b7d24ad4a1695c8290c4/rdo.yml#L1334
   * TODO: Revisit this patch series - [Add nova service support for composable upgrades](https://review.openstack.org/#/c/405241/)
 
 * Week of February 6, 2017

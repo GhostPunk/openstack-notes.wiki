@@ -28,6 +28,9 @@
     - I suspect watching manage.py would be a good idea too
   * TODO: Follow up wrt horizon & STU truncations. Also deployment config concerns.
 
+* Week of February 13, 2017
+  * Prepare some tripleo questions
+
 * Week of February 6, 2017
    * Red Hat Bug #1418614 - [got an unexpected keyword argument 'prompt'](https://bugzilla.redhat.com/show_bug.cgi?id=1418614)
    * How do you run the functional mysql db tests locally?

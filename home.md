@@ -36,6 +36,7 @@
   * TODO: Revisit this patch series - [Add nova service support for composable upgrades](https://review.openstack.org/#/c/405241/)
   * https://etherpad.openstack.org/p/nova-ptg-pike
   * Watch more of the TripleO bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
+  * See if this video helps: https://www.youtube.com/shared?ci=hpKsFVvnRXY
   * TODO: Set up the tripleo GUI
 
 * Week of February 6, 2017

@@ -31,6 +31,7 @@
 * Week of February 13, 2017
   * Prepare some tripleo questions
   * TODO: How are the STU dependencies looking now for OSP11?
+  * TODO: Revisit this patch series - [Add nova service support for composable upgrades](https://review.openstack.org/#/c/405241/)
 
 * Week of February 6, 2017
    * Red Hat Bug #1418614 - [got an unexpected keyword argument 'prompt'](https://bugzilla.redhat.com/show_bug.cgi?id=1418614)

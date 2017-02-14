@@ -286,3 +286,23 @@ Warning: Permanently added 'undercloud' (ECDSA) to the list of known hosts.
 Last login: Thu Feb  9 21:30:11 2017 from gateway
 [stack@undercloud ~]$ 
   ```
+
+  ```
+[stack@undercloud ~]$ . stackrc
+
+[stack@undercloud ~]$ heat stack-list
+Gateway Timeout (HTTP 504)
+
+[stack@undercloud ~]$ heat stack-list
+WARNING (base) Discovering versions from the identity service failed when creating the password plugin. Attempting to determine version from URL.
+Gateway Timeout (HTTP 504)
+
+[stack@undercloud ~]$ heat stack-list
+WARNING (shell) "heat stack-list" is deprecated, please use "openstack stack list" instead
++----+------------+--------------+---------------+--------------+
+| id | stack_name | stack_status | creation_time | updated_time |
++----+------------+--------------+---------------+--------------+
++----+------------+--------------+---------------+--------------+
+
+[stack@undercloud ~]$ openstack stack list
+  ```

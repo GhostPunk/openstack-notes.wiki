@@ -333,3 +333,40 @@ overcloud-deploy.sh                 undercloud-install.sh
 overcloud-full.initrd               undercloud-passwords.conf
 overcloud-full.qcow2                upload_images_to_local_registry.py
   ```
+* http://docs.openstack.org/developer/tripleo-quickstart/accessing-overcloud.html
+  - Hmm... that first step doesn't work for me
+    ```
+[diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible overcloud-controller-0
+ssh: Could not resolve hostname overcloud-controller-0: Name or service not known
+    ```
+  - What's currently in that ssh config?
+    ```
+[diana@localhost ~]$ cat $HOME/.quickstart/ssh.config.ansible
+
+Host *
+    IdentitiesOnly yes
+
+
+Host virthost
+    Hostname 192.168.122.236
+    IdentityFile /home/diana/.quickstart/id_rsa_virt_host
+    User stack
+    StrictHostKeyChecking no
+    UserKnownHostsFile=/dev/null
+
+
+Host undercloud-root
+    ProxyCommand ssh -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no -o ConnectTimeout=60 -i /home/diana/.quickstart/id_rsa_virt_host stack@192.168.122.236 -W 192.168.23.17:22
+    IdentityFile /home/diana/.quickstart/id_rsa_undercloud
+    User root
+    StrictHostKeyChecking no
+    UserKnownHostsFile=/dev/null
+
+Host undercloud
+    ProxyCommand ssh -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no -o ConnectTimeout=60 -i /home/diana/.quickstart/id_rsa_virt_host stack@192.168.122.236 -W 192.168.23.17:22
+    IdentityFile /home/diana/.quickstart/id_rsa_undercloud
+    User stack
+    StrictHostKeyChecking no
+    UserKnownHostsFile=/dev/null
+    ```
+  - Do I not have an overcloud yet?

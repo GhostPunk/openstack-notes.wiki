@@ -258,6 +258,7 @@ undercloud                 : ok=37   changed=25   unreachable=0    failed=0
     ```
 * [host] Saved the logs in `success.txt` (just realizes openstack's pastebin in truncating my logs)
 * Started again on Fedora 25, with custom storage.
+
     ```
 $ pwd
 /home/diana/images

@@ -312,3 +312,24 @@ WARNING (shell) "heat stack-list" is deprecated, please use "openstack stack lis
 [stack@undercloud ~]$ . overcloudrc
 -bash: overcloudrc: No such file or directory
   ```
+  ```
+[stack@undercloud ~]$ ls
+cloud-names.yaml                    overcloud-full.vmlinuz
+containers-default-parameters.yaml  overcloud-prep-containers.sh
+enable-tls.yaml                     overcloud_prep_flavors.log
+inject-trust-anchor.yaml            overcloud-prep-flavors.sh
+instackenv.json                     overcloud_prep_images.log
+ironic-python-agent.initramfs       overcloud-prep-images.sh
+ironic-python-agent.kernel          overcloud_prep_network.log
+network-environment.yaml            overcloud-prep-network.sh
+overcloud-cacert.pem                quickstart-hieradata-overrides.yaml
+overcloud-ca-privkey.pem            server-cert.pem
+overcloud_create_ssl_cert.log       server-key.pem
+overcloud-create-ssl-cert.sh        server-req.pem
+overcloud_custom_tht_script.log     stackrc
+overcloud-custom-tht-script.sh      undercloud.conf
+overcloud-deploy-post.sh            undercloud_install.log
+overcloud-deploy.sh                 undercloud-install.sh
+overcloud-full.initrd               undercloud-passwords.conf
+overcloud-full.qcow2                upload_images_to_local_registry.py
+  ```

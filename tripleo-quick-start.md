@@ -306,3 +306,9 @@ WARNING (shell) "heat stack-list" is deprecated, please use "openstack stack lis
 
 [stack@undercloud ~]$ openstack stack list
   ```
+* This no longer appears to be true. "And you can source the overcloudrc file if you want to interact with the overcloud: `[stack@undercloud ~]$ . overcloudrc`"
+
+  ```
+[stack@undercloud ~]$ . overcloudrc
+-bash: overcloudrc: No such file or directory
+  ```

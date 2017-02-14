@@ -38,7 +38,7 @@
   * Watch more of the TripleO bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
   * See if this video helps: [Deploying OpenStack on OpenStack with TripleO, Heat and Ironic - Steven Hardy](https://www.youtube.com/shared?ci=hpKsFVvnRXY)
   * How about this video - [tripleo-quickstart demonstration - John Trowbridge](https://www.youtube.com/watch?v=4O8KvC66eeU)
-  * Okay, now what?
+  * Okay, now what? - [[notes](tripleo-quick-start)]
     - http://docs.openstack.org/developer/tripleo-quickstart/accessing-undercloud.html
     - http://docs.openstack.org/developer/tripleo-quickstart/accessing-overcloud.html
   * TODO: Set up the tripleo GUI

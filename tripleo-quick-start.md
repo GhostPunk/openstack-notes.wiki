@@ -257,5 +257,13 @@ localhost                  : ok=20   changed=8    unreachable=0    failed=0
 undercloud                 : ok=37   changed=25   unreachable=0    failed=0   
     ```
 * [host] Saved the logs in `success.txt` (just realizes openstack's pastebin in truncating my logs)
-
+* Started again on Fedora 25, with custom storage.
+    ```
+$ pwd
+/home/diana/images
+$ ls -lah
+-rw-------.  1 qemu  qemu   41G Feb 14 11:09 tripleo.qcow2
+    ```
+* How do I access the undercloud? 
+  - http://docs.openstack.org/developer/tripleo-quickstart/accessing-undercloud.html
 

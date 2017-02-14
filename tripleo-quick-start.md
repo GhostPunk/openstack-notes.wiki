@@ -268,3 +268,13 @@ $ ls -lah
 * How do I access the undercloud? 
   - http://docs.openstack.org/developer/tripleo-quickstart/accessing-undercloud.html
 
+    ```
+[diana@localhost ~]$ ls .quickstart/
+ara.sqlite             id_rsa_virt_host.pub   playbooks
+bin                    id_rsa_virt_power      ssh.config.ansible
+config                 id_rsa_virt_power.pub  ssh.config.local.ansible
+hosts                  include                stackrc
+id_rsa_undercloud      lib                    tripleo-quickstart
+id_rsa_undercloud.pub  lib64                  tripleo_quickstart.egg-info
+id_rsa_virt_host       pip-selfcheck.json     usr
+    ```

@@ -268,7 +268,7 @@ $ ls -lah
 * How do I access the undercloud? 
   - http://docs.openstack.org/developer/tripleo-quickstart/accessing-undercloud.html
 
-    ```
+  ```
 [diana@localhost ~]$ ls .quickstart/
 ara.sqlite             id_rsa_virt_host.pub   playbooks
 bin                    id_rsa_virt_power      ssh.config.ansible
@@ -277,12 +277,12 @@ hosts                  include                stackrc
 id_rsa_undercloud      lib                    tripleo-quickstart
 id_rsa_undercloud.pub  lib64                  tripleo_quickstart.egg-info
 id_rsa_virt_host       pip-selfcheck.json     usr
-    ```
+  ```
 
-    ```
+  ```
 [diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible undercloud
 Warning: Permanently added '192.168.122.236' (ECDSA) to the list of known hosts.
 Warning: Permanently added 'undercloud' (ECDSA) to the list of known hosts.
 Last login: Thu Feb  9 21:30:11 2017 from gateway
 [stack@undercloud ~]$ 
-    ```
+  ```

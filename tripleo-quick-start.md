@@ -335,6 +335,7 @@ overcloud-full.qcow2                upload_images_to_local_registry.py
   ```
 * http://docs.openstack.org/developer/tripleo-quickstart/accessing-overcloud.html
   - Hmm... that first step doesn't work for me
+
     ```
 [diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible overcloud-controller-0
 ssh: Could not resolve hostname overcloud-controller-0: Name or service not known

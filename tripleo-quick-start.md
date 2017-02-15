@@ -370,4 +370,65 @@ Host undercloud
     StrictHostKeyChecking no
     UserKnownHostsFile=/dev/null
     ```
-  - Do I not have an overcloud yet?
+  - Do I not have an overcloud yet? It said I had one right before the play recap.
+
+   ```
+PLAY [validate the overcloud] **************************************************
+
+PLAY [Execute tempest against the overcloud] ***********************************
+
+PLAY RECAP *********************************************************************
+192.168.122.236            : ok=107  changed=42   unreachable=0    failed=0   
+localhost                  : ok=20   changed=7    unreachable=0    failed=0   
+undercloud                 : ok=37   changed=25   unreachable=0    failed=0   
+
+Thursday 09 February 2017  16:30:21 -0500 (0:00:01.421)       1:15:51.260 ***** 
+=============================================================================== 
+undercloud-deploy : Install the undercloud --------------------------- 1895.51s
+/home/diana/.quickstart/usr/local/share/ansible/roles/undercloud-deploy/tasks/install-undercloud.yml:15 
+fetch-images : Get image ---------------------------------------------- 807.54s
+/home/diana/.quickstart/tripleo-quickstart/roles/fetch-images/tasks/fetch.yml:64 
+overcloud-prep-images : Prepare the overcloud images for deploy ------- 304.69s
+/home/diana/.quickstart/usr/local/share/ansible/roles/overcloud-prep-images/tasks/overcloud-prep-images.yml:1 
+overcloud-prep-flavors : Prepare the scripts for overcloud flavors ---- 225.41s
+/home/diana/.quickstart/usr/local/share/ansible/roles/overcloud-prep-flavors/tasks/overcloud-prep-flavors.yml:1 
+setup/undercloud : Perform selinux relabel on undercloud image -------- 189.82s
+/home/diana/.quickstart/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/main.yml:154 
+setup/undercloud : Resize undercloud image (call virt-resize) --------- 170.48s
+/home/diana/.quickstart/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/main.yml:190 
+setup/undercloud : Upload undercloud volume to storage pool ------------ 63.19s
+/home/diana/.quickstart/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/main.yml:257 
+setup/undercloud : Get undercloud vm ip address ------------------------ 39.58s
+/home/diana/.quickstart/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/main.yml:295 
+parts/libvirt : Install packages for libvirt --------------------------- 39.55s
+/home/diana/.quickstart/tripleo-quickstart/roles/parts/libvirt/tasks/main.yml:46 
+overcloud-ssl : Ensure rpm requirements for ssl are installed ---------- 26.88s
+/home/diana/.quickstart/usr/local/share/ansible/roles/overcloud-ssl/tasks/main.yml:5 
+overcloud-ssl : Create overcloud-create-ssl-cert.sh -------------------- 24.98s
+/home/diana/.quickstart/usr/local/share/ansible/roles/overcloud-ssl/tasks/main.yml:15 
+overcloud-deploy : Cloud names heat environment ------------------------ 23.54s
+/home/diana/.quickstart/usr/local/share/ansible/roles/overcloud-deploy/tasks/create-scripts.yml:28 
+setup/undercloud : Inject undercloud ssh public key to appliance ------- 23.32s
+/home/diana/.quickstart/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/main.yml:99 
+overcloud-deploy : Create post-deploy script --------------------------- 22.15s
+/home/diana/.quickstart/usr/local/share/ansible/roles/overcloud-deploy/tasks/create-scripts.yml:10 
+overcloud-deploy : Create overcloud deploy script ---------------------- 21.62s
+/home/diana/.quickstart/usr/local/share/ansible/roles/overcloud-deploy/tasks/create-scripts.yml:4 
+overcloud-prep-network : Create overcloud-prep-network script ---------- 21.13s
+/home/diana/.quickstart/usr/local/share/ansible/roles/overcloud-prep-network/tasks/create-scripts.yml:3 
+setup ------------------------------------------------------------------ 20.43s
+ ------------------------------------------------------------------------------
+overcloud-prep-flavors : Create overcloud-prep-flavors script ---------- 20.34s
+/home/diana/.quickstart/usr/local/share/ansible/roles/overcloud-prep-flavors/tasks/create-scripts.yml:3 
+fetch-images : Get qcow2 image from cache ------------------------------ 19.10s
+/home/diana/.quickstart/tripleo-quickstart/roles/fetch-images/tasks/fetch.yml:127 
+setup/undercloud : Copy instackenv.json to appliance ------------------- 19.07s
+/home/diana/.quickstart/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/main.yml:73 
++ set +x
+
+real	75m54.095s
+user	4m54.253s
+sys	1m0.623s
+   ```
+
+

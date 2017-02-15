@@ -41,6 +41,7 @@
   * Okay, now what? - [[notes](tripleo-quick-start)]
     - http://docs.openstack.org/developer/tripleo-quickstart/accessing-undercloud.html
     - http://docs.openstack.org/developer/tripleo-quickstart/accessing-overcloud.html
+  * Hmmm... Simple tenant usage bug? http://logs.openstack.org/44/434344/1/check/gate-shade-dsvm-functional-libs-nv/495b14a/console.html#_2017-02-15_16_10_01_704583
   * TODO: Set up the tripleo GUI
 
 * Week of February 6, 2017

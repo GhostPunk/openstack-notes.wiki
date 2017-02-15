@@ -430,5 +430,19 @@ real	75m54.095s
 user	4m54.253s
 sys	1m0.623s
    ```
+* I guess not...
 
+  ```
+[diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible undercloud
+Warning: Permanently added '192.168.122.236' (ECDSA) to the list of known hosts.
+Warning: Permanently added 'undercloud' (ECDSA) to the list of known hosts.
+Last login: Tue Feb 14 16:17:57 2017 from gateway
+[stack@undercloud ~]$ source stackrc
+[stack@undercloud ~]$ nova list
++----+------+--------+------------+-------------+----------+
+| ID | Name | Status | Task State | Power State | Networks |
++----+------+--------+------------+-------------+----------+
++----+------+--------+------------+-------------+----------+
+  ```
+* This game sucks!
 

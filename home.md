@@ -42,6 +42,11 @@
     - http://docs.openstack.org/developer/tripleo-quickstart/accessing-undercloud.html
     - http://docs.openstack.org/developer/tripleo-quickstart/accessing-overcloud.html
   * Hmmm... Simple tenant usage bug? http://logs.openstack.org/44/434344/1/check/gate-shade-dsvm-functional-libs-nv/495b14a/console.html#_2017-02-15_16_10_01_704583
+    - I think this is just a bad test + side effects from other tests
+  * Docs the triplo folks pointed to:
+    - https://docs.openstack.org/developer/puppet-openstack-guide/
+    - https://docs.openstack.org/developer/tripleo-docs/developer/developer.html
+    - https://docs.openstack.org/developer/tripleo-docs/developer/tht_walkthrough/changes-tht.html
   * TODO: Set up the tripleo GUI
 
 * Week of February 6, 2017

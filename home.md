@@ -47,6 +47,8 @@
     - https://docs.openstack.org/developer/puppet-openstack-guide/
     - https://docs.openstack.org/developer/tripleo-docs/developer/developer.html
     - https://docs.openstack.org/developer/tripleo-docs/developer/tht_walkthrough/changes-tht.html
+  * Tripleo quickstart logs:
+    - https://gist.github.com/dianaclarke/2ebbaeb7e0454a5efc501207dd55a33f
   * Review - [nova: move tripleo-multinode to check -nv](https://review.openstack.org/#/c/428424/)
   * TODO: Set up the tripleo GUI
 

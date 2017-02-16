@@ -50,6 +50,7 @@
   * Tripleo quickstart logs:
     - https://gist.github.com/dianaclarke/2ebbaeb7e0454a5efc501207dd55a33f
   * Review - [nova: move tripleo-multinode to check -nv](https://review.openstack.org/#/c/428424/)
+  * https://etherpad.openstack.org/p/nova-ocata-retrospective
   * TODO: Set up the tripleo GUI
 
 * Week of February 6, 2017

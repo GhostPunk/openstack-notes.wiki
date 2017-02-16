@@ -53,6 +53,8 @@
   * https://etherpad.openstack.org/p/nova-ocata-retrospective
   * Red Hat Bug #1421633 - [Any workaround of Bug #1444841 “Resize instance fails after creating host aggregate”](https://bugzilla.redhat.com/show_bug.cgi?id=1421633)
     - [Resize instance fails after creating host aggregate](https://bugs.launchpad.net/nova/+bug/1444841)
+  * Tripleo quickstart failed again after 132 minutes...
+    - https://gist.github.com/dianaclarke/57a26f36d69111a2f1eef3c57ebd9ce4
   * TODO: Set up the tripleo GUI
 
 * Week of February 6, 2017

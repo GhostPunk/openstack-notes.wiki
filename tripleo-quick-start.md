@@ -498,3 +498,4 @@ tmpfs                    3.2G   60K  3.2G   1% /run/user/1001
 [heat-admin@overcloud-controller-0 ~]$ 
    ```
 * Hmm... I seem to have an overcloud. I wonder why it said the overcloud deploy failed? What does it check?
+* Here's a passing run to compare it against: http://logs.openstack.org/27/433627/1/experimental-tripleo/gate-tripleo-ci-centos-7-ovb-nonha-oooq-nv/0cd618b/console.html#_2017-02-14_14_53_44_968837

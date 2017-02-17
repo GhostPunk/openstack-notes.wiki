@@ -497,3 +497,4 @@ tmpfs                    3.2G   60K  3.2G   1% /run/user/1001
 [diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible overcloud-controller-0
 [heat-admin@overcloud-controller-0 ~]$ 
    ```
+* Hmm... I seem to have an overcloud. I wonder why it said the overcloud deploy failed? What does it check?

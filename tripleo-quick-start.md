@@ -470,5 +470,18 @@ tmpfs                    3.2G  4.6M  3.2G   1% /run/user/1000
 tmpfs                    3.2G   60K  3.2G   1% /run/user/1001
 
    ```
+* Undercloud
 
+   ```
+$  ssh -F $HOME/.quickstart/ssh.config.ansible undercloud
+
+[stack@undercloud ~]$ source stackrc
+[stack@undercloud ~]$ nova list
++--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
+| ID                                   | Name                    | Status | Task State | Power State | Networks               |
++--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
+| aa71b3d4-f6d9-46b4-ac79-b37ce2df71cd | overcloud-controller-0  | ACTIVE | -          | Running     | ctlplane=192.168.24.7  |
+| f52600cc-c7e1-4319-8d3c-bc60df8c373e | overcloud-novacompute-0 | ACTIVE | -          | Running     | ctlplane=192.168.24.11 |
++--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
+   ```
 

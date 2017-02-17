@@ -445,4 +445,30 @@ Last login: Tue Feb 14 16:17:57 2017 from gateway
 +----+------+--------+------------+-------------+----------+
   ```
 * This game sucks!
+* Tried again (and failed): https://gist.github.com/dianaclarke/57a26f36d69111a2f1eef3c57ebd9ce4
+
+   ```
+[diana@tripleo ~]$ sudo ls -lah /home/stack/pool
+total 27G
+drwxr-xr-x.  2 stack stack 4.0K Feb 16 15:53 .
+drwx------. 11 stack stack 4.0K Feb 16 15:53 ..
+-rw-------.  1 stack stack 5.5G Feb 17 13:34 compute_0.qcow2
+-rw-------.  1 stack stack 9.1G Feb 17 13:35 control_0.qcow2
+-rw-------.  1 stack stack  13G Feb 17 13:35 undercloud.qcow2
+
+[diana@tripleo ~]$ df -h
+Filesystem               Size  Used Avail Use% Mounted on
+devtmpfs                  16G     0   16G   0% /dev
+tmpfs                     16G  336K   16G   1% /dev/shm
+tmpfs                     16G  1.4M   16G   1% /run
+tmpfs                     16G     0   16G   0% /sys/fs/cgroup
+/dev/mapper/fedora-root   44G   41G  747M  99% /
+tmpfs                     16G  148K   16G   1% /tmp
+/dev/sda1                976M  114M  796M  13% /boot
+tmpfs                    3.2G   28K  3.2G   1% /run/user/42
+tmpfs                    3.2G  4.6M  3.2G   1% /run/user/1000
+tmpfs                    3.2G   60K  3.2G   1% /run/user/1001
+
+   ```
+
 

@@ -473,7 +473,7 @@ tmpfs                    3.2G   60K  3.2G   1% /run/user/1001
 * Undercloud
 
    ```
-$  ssh -F $HOME/.quickstart/ssh.config.ansible undercloud
+[diana@localhost ~]$  ssh -F $HOME/.quickstart/ssh.config.ansible undercloud
 
 [stack@undercloud ~]$ source stackrc
 [stack@undercloud ~]$ nova list
@@ -483,5 +483,17 @@ $  ssh -F $HOME/.quickstart/ssh.config.ansible undercloud
 | aa71b3d4-f6d9-46b4-ac79-b37ce2df71cd | overcloud-controller-0  | ACTIVE | -          | Running     | ctlplane=192.168.24.7  |
 | f52600cc-c7e1-4319-8d3c-bc60df8c373e | overcloud-novacompute-0 | ACTIVE | -          | Running     | ctlplane=192.168.24.11 |
 +--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
-   ```
 
+[stack@undercloud ~]$ openstack stack list
++--------------------------------------+------------+-----------------+----------------------+--------------+
+| ID                                   | Stack Name | Stack Status    | Creation Time        | Updated Time |
++--------------------------------------+------------+-----------------+----------------------+--------------+
+| 0c4f7222-97f1-49a7-b818-69dd8c76a571 | overcloud  | CREATE_COMPLETE | 2017-02-16T21:33:50Z | None         |
++--------------------------------------+------------+-----------------+----------------------+--------------+
+   ```
+* Overcloud
+
+   ```
+[diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible overcloud-controller-0
+[heat-admin@overcloud-controller-0 ~]$ 
+   ```

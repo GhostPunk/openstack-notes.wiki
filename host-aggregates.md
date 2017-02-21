@@ -772,6 +772,117 @@ Finished
 | updated                              | 2017-02-09T19:57:13Z                                           |
 | user_id                              | fa911e3f4b894c3d94dcacd62bdb68e6                               |
 +--------------------------------------+----------------------------------------------------------------+
-
 ```
 
+* Is it possible to not specify the availability zone via the Horizon dashboard? No, it doesn't look like it.
+
+* Create another instance via the Horizon dashboard. The only option is `availability-zone-1`.
+
+```
+[diana@fedora-25 devstack]$ nova show instance-4
++--------------------------------------+----------------------------------------------------------------------------------+
+| Property                             | Value                                                                            |
++--------------------------------------+----------------------------------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                                             |
+| OS-EXT-AZ:availability_zone          | availability-zone-1                                                              |
+| OS-EXT-SRV-ATTR:host                 | fedora-25                                                                        |
+| OS-EXT-SRV-ATTR:hostname             | instance-4                                                                       |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | fedora-25                                                                        |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000004                                                                |
+| OS-EXT-SRV-ATTR:kernel_id            | ae7913fc-c282-49de-a971-6d36172ad256                                             |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                                                |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 302c4475-83ff-4b71-bb0e-7b5d190e1479                                             |
+| OS-EXT-SRV-ATTR:reservation_id       | r-z1pwg5e9                                                                       |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                                         |
+| OS-EXT-SRV-ATTR:user_data            | -                                                                                |
+| OS-EXT-STS:power_state               | 1                                                                                |
+| OS-EXT-STS:task_state                | -                                                                                |
+| OS-EXT-STS:vm_state                  | active                                                                           |
+| OS-SRV-USG:launched_at               | 2017-02-09T20:01:25.000000                                                       |
+| OS-SRV-USG:terminated_at             | -                                                                                |
+| accessIPv4                           |                                                                                  |
+| accessIPv6                           |                                                                                  |
+| config_drive                         |                                                                                  |
+| created                              | 2017-02-09T19:59:57Z                                                             |
+| description                          | instance-4                                                                       |
+| flavor                               | m1.nano (42)                                                                     |
+| hostId                               | bf473d3d46233bed84d96178c5716b5e2e1e97101eca76ce10ebfa52                         |
+| host_status                          | UP                                                                               |
+| id                                   | eba98325-bee8-4572-8953-196e79f8f2b5                                             |
+| image                                | Attempt to boot from volume - no image supplied                                  |
+| key_name                             | -                                                                                |
+| locked                               | False                                                                            |
+| metadata                             | {}                                                                               |
+| name                                 | instance-4                                                                       |
+| os-extended-volumes:volumes_attached | [{"id": "d90e46fd-7da8-4f8c-a80a-8cec29618f4c", "delete_on_termination": false}] |
+| private network                      | fd07:a142:70e9:0:f816:3eff:fe74:5a0f, 10.0.0.9                                   |
+| progress                             | 0                                                                                |
+| security_groups                      | default                                                                          |
+| status                               | ACTIVE                                                                           |
+| tags                                 | []                                                                               |
+| tenant_id                            | 19c8df47f3c24565b834b7d19ef53a60                                                 |
+| updated                              | 2017-02-09T20:01:25Z                                                             |
+| user_id                              | fa911e3f4b894c3d94dcacd62bdb68e6                                                 |
++--------------------------------------+----------------------------------------------------------------------------------+
+```
+
+```
+MariaDB [nova]> select * from instances where display_name = 'instance-4'\G
+*************************** 1. row ***************************
+              created_at: 2017-02-09 19:59:57
+              updated_at: 2017-02-09 20:01:25
+              deleted_at: NULL
+                      id: 4
+             internal_id: NULL
+                 user_id: fa911e3f4b894c3d94dcacd62bdb68e6
+              project_id: 19c8df47f3c24565b834b7d19ef53a60
+               image_ref: 
+               kernel_id: ae7913fc-c282-49de-a971-6d36172ad256
+              ramdisk_id: 302c4475-83ff-4b71-bb0e-7b5d190e1479
+            launch_index: 0
+                key_name: NULL
+                key_data: NULL
+             power_state: 1
+                vm_state: active
+               memory_mb: 64
+                   vcpus: 1
+                hostname: instance-4
+                    host: fedora-25
+               user_data: NULL
+          reservation_id: r-z1pwg5e9
+             launched_at: 2017-02-09 20:01:25
+           terminated_at: NULL
+            display_name: instance-4
+     display_description: instance-4
+       availability_zone: availability-zone-1
+                  locked: 0
+                 os_type: NULL
+             launched_on: fedora-25
+        instance_type_id: 11
+                 vm_mode: NULL
+                    uuid: eba98325-bee8-4572-8953-196e79f8f2b5
+            architecture: NULL
+        root_device_name: /dev/vda
+            access_ip_v4: NULL
+            access_ip_v6: NULL
+            config_drive: 
+              task_state: NULL
+default_ephemeral_device: NULL
+     default_swap_device: NULL
+                progress: 0
+        auto_disk_config: 1
+      shutdown_terminate: 0
+       disable_terminate: 0
+                 root_gb: 0
+            ephemeral_gb: 0
+               cell_name: NULL
+                    node: fedora-25
+                 deleted: 0
+               locked_by: NULL
+                 cleaned: 0
+      ephemeral_key_uuid: NULL
+1 row in set (0.00 sec)
+```
+
+```
+```

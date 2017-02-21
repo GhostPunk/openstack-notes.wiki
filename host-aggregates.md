@@ -946,3 +946,5 @@ Finished
 | user_id                              | fa911e3f4b894c3d94dcacd62bdb68e6                                                 |
 +--------------------------------------+----------------------------------------------------------------------------------+
 ```
+
+* Revert back to a clean devstack snopshot & manually create instances rather than using the Horizon dashboard

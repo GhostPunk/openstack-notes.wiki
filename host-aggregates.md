@@ -948,3 +948,183 @@ Finished
 ```
 
 * Revert back to a clean devstack snapshot & manually create instances rather than using the Horizon dashboard
+
+```
+[diana@fedora-25 devstack]$ nova list
++----+------+--------+------------+-------------+----------+
+| ID | Name | Status | Task State | Power State | Networks |
++----+------+--------+------------+-------------+----------+
++----+------+--------+------------+-------------+----------+
+```
+
+```
+[diana@fedora-25 devstack]$ nova availability-zone-list
++-----------------------+----------------------------------------+
+| Name                  | Status                                 |
++-----------------------+----------------------------------------+
+| internal              | available                              |
+| |- fedora-25          |                                        |
+| | |- nova-conductor   | enabled :-) 2017-02-09T18:25:11.000000 |
+| | |- nova-scheduler   | enabled :-) 2017-02-09T18:25:06.000000 |
+| | |- nova-consoleauth | enabled :-) 2017-02-09T18:25:03.000000 |
+| nova                  | available                              |
+| |- fedora-25          |                                        |
+| | |- nova-compute     | enabled :-) 2017-02-09T18:25:04.000000 |
++-----------------------+----------------------------------------+
+```
+
+* Now create an instance at the command line rather than via Horizon
+
+```
+$ nova boot --flavor 42 --image 41a6ff8a-1858-4938-80c3-8cdff64e93b9 instance-1
++--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | MANUAL                                                         |
+| OS-EXT-AZ:availability_zone          |                                                                |
+| OS-EXT-SRV-ATTR:host                 | -                                                              |
+| OS-EXT-SRV-ATTR:hostname             | instance-1                                                     |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | -                                                              |
+| OS-EXT-SRV-ATTR:instance_name        |                                                                |
+| OS-EXT-SRV-ATTR:kernel_id            | ae7913fc-c282-49de-a971-6d36172ad256                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 302c4475-83ff-4b71-bb0e-7b5d190e1479                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-ju6ust84                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | -                                                              |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 0                                                              |
+| OS-EXT-STS:task_state                | scheduling                                                     |
+| OS-EXT-STS:vm_state                  | building                                                       |
+| OS-SRV-USG:launched_at               | -                                                              |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| adminPass                            | N8aerJ9fMbWJ                                                   |
+| config_drive                         |                                                                |
+| created                              | 2017-02-09T18:27:06Z                                           |
+| description                          | -                                                              |
+| flavor                               | m1.nano (42)                                                   |
+| hostId                               |                                                                |
+| host_status                          |                                                                |
+| id                                   | 29efdb2c-fc4f-40cf-bf2e-b10afeb4722e                           |
+| image                                | cirros-0.3.4-x86_64-uec (41a6ff8a-1858-4938-80c3-8cdff64e93b9) |
+| key_name                             | -                                                              |
+| locked                               | False                                                          |
+| metadata                             | {}                                                             |
+| name                                 | instance-1                                                     |
+| os-extended-volumes:volumes_attached | []                                                             |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | BUILD                                                          |
+| tags                                 | []                                                             |
+| tenant_id                            | 19c8df47f3c24565b834b7d19ef53a60                               |
+| updated                              | 2017-02-09T18:27:07Z                                           |
+| user_id                              | fa911e3f4b894c3d94dcacd62bdb68e6                               |
++--------------------------------------+----------------------------------------------------------------+
+```
+
+```
+MariaDB [nova]> select * from instances where display_name = 'instance-1'\G
+*************************** 1. row ***************************
+              created_at: 2017-02-09 18:27:06
+              updated_at: 2017-02-09 18:27:24
+              deleted_at: NULL
+                      id: 1
+             internal_id: NULL
+                 user_id: fa911e3f4b894c3d94dcacd62bdb68e6
+              project_id: 19c8df47f3c24565b834b7d19ef53a60
+               image_ref: 41a6ff8a-1858-4938-80c3-8cdff64e93b9
+               kernel_id: ae7913fc-c282-49de-a971-6d36172ad256
+              ramdisk_id: 302c4475-83ff-4b71-bb0e-7b5d190e1479
+            launch_index: 0
+                key_name: NULL
+                key_data: NULL
+             power_state: 1
+                vm_state: active
+               memory_mb: 64
+                   vcpus: 1
+                hostname: instance-1
+                    host: fedora-25
+               user_data: NULL
+          reservation_id: r-ju6ust84
+             launched_at: 2017-02-09 18:27:24
+           terminated_at: NULL
+            display_name: instance-1
+     display_description: NULL
+       availability_zone: NULL
+                  locked: 0
+                 os_type: NULL
+             launched_on: fedora-25
+        instance_type_id: 11
+                 vm_mode: NULL
+                    uuid: 29efdb2c-fc4f-40cf-bf2e-b10afeb4722e
+            architecture: NULL
+        root_device_name: /dev/vda
+            access_ip_v4: NULL
+            access_ip_v6: NULL
+            config_drive: 
+              task_state: NULL
+default_ephemeral_device: NULL
+     default_swap_device: NULL
+                progress: 0
+        auto_disk_config: 0
+      shutdown_terminate: 0
+       disable_terminate: 0
+                 root_gb: 0
+            ephemeral_gb: 0
+               cell_name: NULL
+                    node: fedora-25
+                 deleted: 0
+               locked_by: NULL
+                 cleaned: 0
+      ephemeral_key_uuid: NULL
+1 row in set (0.00 sec)
+```
+
+* Now create the availability zone and host aggregate
+
+```
+[diana@fedora-25 devstack]$ nova aggregate-create host-aggregate-1 availability-zone-1
++----+------------------+---------------------+-------+-----------------------------------------+--------------------------------------+
+| Id | Name             | Availability Zone   | Hosts | Metadata                                | UUID                                 |
++----+------------------+---------------------+-------+-----------------------------------------+--------------------------------------+
+| 1  | host-aggregate-1 | availability-zone-1 |       | 'availability_zone=availability-zone-1' | 4685bef3-0541-44bf-8ef8-21a664be40df |
++----+------------------+---------------------+-------+-----------------------------------------+--------------------------------------+
+```
+
+```
+[diana@fedora-25 devstack]$ nova aggregate-add-host 1 fedora-25
+Host fedora-25 has been successfully added for aggregate 1 
++----+------------------+---------------------+-------------+-----------------------------------------+--------------------------------------+
+| Id | Name             | Availability Zone   | Hosts       | Metadata                                | UUID                                 |
++----+------------------+---------------------+-------------+-----------------------------------------+--------------------------------------+
+| 1  | host-aggregate-1 | availability-zone-1 | 'fedora-25' | 'availability_zone=availability-zone-1' | 4685bef3-0541-44bf-8ef8-21a664be40df |
++----+------------------+---------------------+-------------+-----------------------------------------+--------------------------------------+
+```
+
+```
+[diana@fedora-25 devstack]$ nova aggregate-list
++----+------------------+---------------------+--------------------------------------+
+| Id | Name             | Availability Zone   | UUID                                 |
++----+------------------+---------------------+--------------------------------------+
+| 1  | host-aggregate-1 | availability-zone-1 | 4685bef3-0541-44bf-8ef8-21a664be40df |
++----+------------------+---------------------+--------------------------------------+
+```
+
+```
+[diana@fedora-25 devstack]$ nova availability-zone-list
++-----------------------+----------------------------------------+
+| Name                  | Status                                 |
++-----------------------+----------------------------------------+
+| internal              | available                              |
+| |- fedora-25          |                                        |
+| | |- nova-conductor   | enabled :-) 2017-02-09T18:32:41.000000 |
+| | |- nova-scheduler   | enabled :-) 2017-02-09T18:32:36.000000 |
+| | |- nova-consoleauth | enabled :-) 2017-02-09T18:32:34.000000 |
+| availability-zone-1   | available                              |
+| |- fedora-25          |                                        |
+| | |- nova-compute     | enabled :-) 2017-02-09T18:32:34.000000 |
++-----------------------+----------------------------------------+
+```
+
+* So now can I resize this instance?

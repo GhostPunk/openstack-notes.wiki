@@ -714,4 +714,64 @@ default_ephemeral_device: NULL
 1 row in set (0.00 sec)
 ```
 
+* Can I resize the third instance? Yup!
+
+```
+[diana@fedora-25 devstack]$ nova resize instance-3 m1.micro --poll
+Server resizing... 100% complete
+Finished
+```
+
+```
+[diana@fedora-25 devstack]$ nova resize-confirm instance-3
+```
+
+```
+[diana@fedora-25 devstack]$ nova show instance-3
++--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | MANUAL                                                         |
+| OS-EXT-AZ:availability_zone          | availability-zone-1                                            |
+| OS-EXT-SRV-ATTR:host                 | fedora-25                                                      |
+| OS-EXT-SRV-ATTR:hostname             | instance-3                                                     |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | fedora-25                                                      |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000003                                              |
+| OS-EXT-SRV-ATTR:kernel_id            | ae7913fc-c282-49de-a971-6d36172ad256                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 302c4475-83ff-4b71-bb0e-7b5d190e1479                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-log8w9lk                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                       |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 1                                                              |
+| OS-EXT-STS:task_state                | -                                                              |
+| OS-EXT-STS:vm_state                  | active                                                         |
+| OS-SRV-USG:launched_at               | 2017-02-09T19:56:56.000000                                     |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| config_drive                         |                                                                |
+| created                              | 2017-02-09T19:54:00Z                                           |
+| description                          | -                                                              |
+| flavor                               | m1.micro (84)                                                  |
+| hostId                               | bf473d3d46233bed84d96178c5716b5e2e1e97101eca76ce10ebfa52       |
+| host_status                          | UP                                                             |
+| id                                   | 6905d04e-2463-413a-a767-d872169a8285                           |
+| image                                | cirros-0.3.4-x86_64-uec (41a6ff8a-1858-4938-80c3-8cdff64e93b9) |
+| key_name                             | -                                                              |
+| locked                               | False                                                          |
+| metadata                             | {}                                                             |
+| name                                 | instance-3                                                     |
+| os-extended-volumes:volumes_attached | []                                                             |
+| private network                      | fd07:a142:70e9:0:f816:3eff:fe88:f47e, 10.0.0.4                 |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | ACTIVE                                                         |
+| tags                                 | []                                                             |
+| tenant_id                            | 19c8df47f3c24565b834b7d19ef53a60                               |
+| updated                              | 2017-02-09T19:57:13Z                                           |
+| user_id                              | fa911e3f4b894c3d94dcacd62bdb68e6                               |
++--------------------------------------+----------------------------------------------------------------+
+
+```
 

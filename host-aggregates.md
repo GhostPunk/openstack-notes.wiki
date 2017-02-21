@@ -947,4 +947,4 @@ Finished
 +--------------------------------------+----------------------------------------------------------------------------------+
 ```
 
-* Revert back to a clean devstack snopshot & manually create instances rather than using the Horizon dashboard
+* Revert back to a clean devstack snapshot & manually create instances rather than using the Horizon dashboard

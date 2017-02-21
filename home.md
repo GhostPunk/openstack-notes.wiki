@@ -37,6 +37,7 @@
     - Upstream bug: [Resize instance fails after creating host aggregate](https://bugs.launchpad.net/nova/+bug/1444841)
     - Duplicate? [resize failed because of instance's invalid availability zone property](https://bugs.launchpad.net/nova/+bug/1431194)
     - Not sure what to do next... perhaps try reproducing it? (some old [resize notes](resize-disks) in case they help)
+    - Manual testing notes: [host aggregate notes](host aggregates)
 
 * Week of February 13, 2017
   * Prepare some tripleo questions

@@ -138,3 +138,7 @@ $ nova flavor-list
 | d4 | ds4G      | 4096      | 20   | 0         |      | 4     | 1.0         | True      |
 +----+-----------+-----------+------+-----------+------+-------+-------------+-----------+
 ```
+
+```
+[diana@fedora-25 devstack]$ nova resize instance-1 m1.micro --poll
+```

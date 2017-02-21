@@ -38,6 +38,7 @@
     - https://blog.russellbryant.net/2013/05/21/availability-zones-and-host-aggregates-in-openstack-compute-nova/
     - Not sure what to do next... perhaps try reproducing it? (some old [resize notes](resize-disks) in case they help)
     - Manual testing notes: [host aggregate notes](host aggregates)
+  * This devstack warning is annoying, look into fixing it: http://paste.openstack.org/show/598407/
 
 * Week of February 13, 2017
   * Prepare some tripleo questions

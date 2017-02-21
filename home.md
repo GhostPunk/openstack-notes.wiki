@@ -36,6 +36,7 @@
     - What is a resize? "nova resize: cold migration (with resize): Power off, move, resize" (http://www.danplanet.com/blog/2016/03/03/evacuate-in-nova-one-command-to-confuse-us-all/)
     - Upstream bug: [Resize instance fails after creating host aggregate](https://bugs.launchpad.net/nova/+bug/1444841)
     - Duplicate? [resize failed because of instance's invalid availability zone property](https://bugs.launchpad.net/nova/+bug/1431194)
+    - Note sure what to do next... perhaps try reproducing it?
 
 * Week of February 13, 2017
   * Prepare some tripleo questions

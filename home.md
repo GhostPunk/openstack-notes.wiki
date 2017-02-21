@@ -31,8 +31,9 @@
 * Week of February 20, 2017
   * Holiday Monday
   * Red Hat Bug #1421633 - [Any workaround of Bug #1444841 “Resize instance fails after creating host aggregate”](https://bugzilla.redhat.com/show_bug.cgi?id=1421633)
-    - When you create an instance, by default you get `- OS-EXT-AZ:availability_zone | nova`
+    - When you create an instance, by default you get: `OS-EXT-AZ:availability_zone = nova`
     - What's a host aggregate? "Host aggregates can be regarded as a mechanism to further partition an availability zone; while availability zones are visible to users, host aggregates are only visible to administrators." (https://docs.openstack.org/developer/nova/aggregates.html)
+    - What is a resize? "nova resize: cold migration (with resize): Power off, move, resize" (http://www.danplanet.com/blog/2016/03/03/evacuate-in-nova-one-command-to-confuse-us-all/)
 
 * Week of February 13, 2017
   * Prepare some tripleo questions

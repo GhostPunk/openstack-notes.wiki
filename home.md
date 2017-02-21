@@ -34,7 +34,8 @@
     - When you create an instance, by default you get: `OS-EXT-AZ:availability_zone = nova`
     - What's a host aggregate? "Host aggregates can be regarded as a mechanism to further partition an availability zone; while availability zones are visible to users, host aggregates are only visible to administrators." (https://docs.openstack.org/developer/nova/aggregates.html)
     - What is a resize? "nova resize: cold migration (with resize): Power off, move, resize" (http://www.danplanet.com/blog/2016/03/03/evacuate-in-nova-one-command-to-confuse-us-all/)
-    - Upstream bug: https://bugs.launchpad.net/nova/+bug/1444841
+    - Upstream bug: [Resize instance fails after creating host aggregate](https://bugs.launchpad.net/nova/+bug/1444841)
+    - Duplicate? [resize failed because of instance's invalid availability zone property](https://bugs.launchpad.net/nova/+bug/1431194)
 
 * Week of February 13, 2017
   * Prepare some tripleo questions

@@ -537,3 +537,54 @@ Host fedora-25 has been successfully added for aggregate 1
 | | |- nova-compute     | enabled :-) 2017-02-09T19:38:25.000000 |
 +-----------------------+----------------------------------------+
 ```
+
+```
+$ nova show instance-2
++--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | AUTO                                                           |
+| OS-EXT-AZ:availability_zone          | nova                                                           |
+| OS-EXT-SRV-ATTR:host                 | fedora-25                                                      |
+| OS-EXT-SRV-ATTR:hostname             | instance-2                                                     |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | fedora-25                                                      |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000002                                              |
+| OS-EXT-SRV-ATTR:kernel_id            | ae7913fc-c282-49de-a971-6d36172ad256                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 302c4475-83ff-4b71-bb0e-7b5d190e1479                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-rdv68t5p                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                       |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 1                                                              |
+| OS-EXT-STS:task_state                | -                                                              |
+| OS-EXT-STS:vm_state                  | active                                                         |
+| OS-SRV-USG:launched_at               | 2017-02-09T18:47:56.000000                                     |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| config_drive                         |                                                                |
+| created                              | 2017-02-09T18:47:42Z                                           |
+| description                          | instance-2                                                     |
+| flavor                               | m1.nano (42)                                                   |
+| hostId                               | bf473d3d46233bed84d96178c5716b5e2e1e97101eca76ce10ebfa52       |
+| host_status                          | UP                                                             |
+| id                                   | ea6cc23b-c598-4fe7-9dbf-3013f1ea6164                           |
+| image                                | cirros-0.3.4-x86_64-uec (41a6ff8a-1858-4938-80c3-8cdff64e93b9) |
+| key_name                             | -                                                              |
+| locked                               | False                                                          |
+| metadata                             | {}                                                             |
+| name                                 | instance-2                                                     |
+| os-extended-volumes:volumes_attached | []                                                             |
+| private network                      | fd07:a142:70e9:0:f816:3eff:fe5a:e4c, 10.0.0.3                  |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | ACTIVE                                                         |
+| tags                                 | []                                                             |
+| tenant_id                            | 19c8df47f3c24565b834b7d19ef53a60                               |
+| updated                              | 2017-02-09T18:47:56Z                                           |
+| user_id                              | fa911e3f4b894c3d94dcacd62bdb68e6                               |
++--------------------------------------+----------------------------------------------------------------+
+```
+
+* Note: `OS-EXT-AZ:availability_zone` is still `nova` for `instance-2`
+* Also: `availability-zone-list` no longer show `nova`, just `availability-zone-1` & `internal`

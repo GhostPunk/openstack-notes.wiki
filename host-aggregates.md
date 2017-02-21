@@ -1127,4 +1127,65 @@ Host fedora-25 has been successfully added for aggregate 1
 +-----------------------+----------------------------------------+
 ```
 
-* So now can I resize this instance?
+* So now can I resize this instance? Yup.
+
+```
+[diana@fedora-25 devstack]$ nova resize instance-1 m1.micro --poll
+Server resizing... 100% complete
+Finished
+```
+
+```
+[diana@fedora-25 devstack]$ nova resize-confirm instance-1
+```
+
+```
+[diana@fedora-25 devstack]$ nova show instance-1
++--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | MANUAL                                                         |
+| OS-EXT-AZ:availability_zone          | availability-zone-1                                            |
+| OS-EXT-SRV-ATTR:host                 | fedora-25                                                      |
+| OS-EXT-SRV-ATTR:hostname             | instance-1                                                     |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | fedora-25                                                      |
+| OS-EXT-SRV-ATTR:instance_name        | instance-00000001                                              |
+| OS-EXT-SRV-ATTR:kernel_id            | ae7913fc-c282-49de-a971-6d36172ad256                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 302c4475-83ff-4b71-bb0e-7b5d190e1479                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-ju6ust84                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | /dev/vda                                                       |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 1                                                              |
+| OS-EXT-STS:task_state                | -                                                              |
+| OS-EXT-STS:vm_state                  | active                                                         |
+| OS-SRV-USG:launched_at               | 2017-02-09T18:34:25.000000                                     |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| config_drive                         |                                                                |
+| created                              | 2017-02-09T18:27:06Z                                           |
+| description                          | -                                                              |
+| flavor                               | m1.micro (84)                                                  |
+| hostId                               | bf473d3d46233bed84d96178c5716b5e2e1e97101eca76ce10ebfa52       |
+| host_status                          | UP                                                             |
+| id                                   | 29efdb2c-fc4f-40cf-bf2e-b10afeb4722e                           |
+| image                                | cirros-0.3.4-x86_64-uec (41a6ff8a-1858-4938-80c3-8cdff64e93b9) |
+| key_name                             | -                                                              |
+| locked                               | False                                                          |
+| metadata                             | {}                                                             |
+| name                                 | instance-1                                                     |
+| os-extended-volumes:volumes_attached | []                                                             |
+| private network                      | fd07:a142:70e9:0:f816:3eff:fe44:731c, 10.0.0.3                 |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | ACTIVE                                                         |
+| tags                                 | []                                                             |
+| tenant_id                            | 19c8df47f3c24565b834b7d19ef53a60                               |
+| updated                              | 2017-02-09T18:34:43Z                                           |
+| user_id                              | fa911e3f4b894c3d94dcacd62bdb68e6                               |
++--------------------------------------+----------------------------------------------------------------+
+```
+
+* Conclusion: perhaps this is a Horizon bug. That is, perhaps it shouldn't be sending an availability zone of "nova".
+

@@ -420,3 +420,15 @@ default_ephemeral_device: NULL
       ephemeral_key_uuid: NULL
 1 row in set (0.00 sec)
 ```
+
+```
+[diana@fedora-25 devstack]$ nova service-list
++----+------------------+-----------+----------+---------+-------+----------------------------+-----------------+
+| Id | Binary           | Host      | Zone     | Status  | State | Updated_at                 | Disabled Reason |
++----+------------------+-----------+----------+---------+-------+----------------------------+-----------------+
+| 4  | nova-conductor   | fedora-25 | internal | enabled | up    | 2017-02-09T19:10:44.000000 | -               |
+| 5  | nova-scheduler   | fedora-25 | internal | enabled | up    | 2017-02-09T19:10:44.000000 | -               |
+| 6  | nova-consoleauth | fedora-25 | internal | enabled | up    | 2017-02-09T19:10:36.000000 | -               |
+| 7  | nova-compute     | fedora-25 | nova     | enabled | up    | 2017-02-09T19:10:44.000000 | -               |
++----+------------------+-----------+----------+---------+-------+----------------------------+-----------------+
+```

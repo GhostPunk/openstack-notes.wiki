@@ -28,6 +28,10 @@
     - I suspect watching manage.py would be a good idea too
   * TODO: Follow up wrt horizon & STU truncations. Also deployment config concerns.
 
+* Week of February 20, 2017
+  * Holiday Monday
+  * Red Hat Bug #1421633 - [Any workaround of Bug #1444841 “Resize instance fails after creating host aggregate”](https://bugzilla.redhat.com/show_bug.cgi?id=1421633)
+
 * Week of February 13, 2017
   * Prepare some tripleo questions
   * TODO: How are the STU dependencies looking now for OSP11?

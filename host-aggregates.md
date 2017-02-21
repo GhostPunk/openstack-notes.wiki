@@ -504,8 +504,6 @@ default_ephemeral_device: NULL
 ```
 
 ```
-
-```
 [diana@fedora-25 devstack]$ nova aggregate-add-host 1 fedora-25
 Host fedora-25 has been successfully added for aggregate 1 
 +----+------------------+---------------------+-------------+-----------------------------------------+--------------------------------------+

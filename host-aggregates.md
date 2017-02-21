@@ -588,3 +588,10 @@ $ nova show instance-2
 
 * Note: `OS-EXT-AZ:availability_zone` is still `nova` for `instance-2`
 * Also: `availability-zone-list` no longer show `nova`, just `availability-zone-1` & `internal`
+* Now try the resize on the second instance
+
+```
+[diana@fedora-25 devstack]$ nova resize instance-2 m1.micro --poll
+ERROR (BadRequest): No valid host was found. No valid host found for resize (HTTP 400) (Request-ID: req-dad28142-a307-4b98-9e15-d33f52421b09)
+```
+

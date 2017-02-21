@@ -595,3 +595,123 @@ $ nova show instance-2
 ERROR (BadRequest): No valid host was found. No valid host found for resize (HTTP 400) (Request-ID: req-dad28142-a307-4b98-9e15-d33f52421b09)
 ```
 
+* Is the horizon dashboard setting the availability zone to the string 'nova'? Or does that also happen from the command line?
+
+```
+$ nova boot --flavor 42 --image 41a6ff8a-1858-4938-80c3-8cdff64e93b9 instance-3
++--------------------------------------+----------------------------------------------------------------+
+| Property                             | Value                                                          |
++--------------------------------------+----------------------------------------------------------------+
+| OS-DCF:diskConfig                    | MANUAL                                                         |
+| OS-EXT-AZ:availability_zone          |                                                                |
+| OS-EXT-SRV-ATTR:host                 | -                                                              |
+| OS-EXT-SRV-ATTR:hostname             | instance-3                                                     |
+| OS-EXT-SRV-ATTR:hypervisor_hostname  | -                                                              |
+| OS-EXT-SRV-ATTR:instance_name        |                                                                |
+| OS-EXT-SRV-ATTR:kernel_id            | ae7913fc-c282-49de-a971-6d36172ad256                           |
+| OS-EXT-SRV-ATTR:launch_index         | 0                                                              |
+| OS-EXT-SRV-ATTR:ramdisk_id           | 302c4475-83ff-4b71-bb0e-7b5d190e1479                           |
+| OS-EXT-SRV-ATTR:reservation_id       | r-log8w9lk                                                     |
+| OS-EXT-SRV-ATTR:root_device_name     | -                                                              |
+| OS-EXT-SRV-ATTR:user_data            | -                                                              |
+| OS-EXT-STS:power_state               | 0                                                              |
+| OS-EXT-STS:task_state                | scheduling                                                     |
+| OS-EXT-STS:vm_state                  | building                                                       |
+| OS-SRV-USG:launched_at               | -                                                              |
+| OS-SRV-USG:terminated_at             | -                                                              |
+| accessIPv4                           |                                                                |
+| accessIPv6                           |                                                                |
+| adminPass                            | eoJCsCd7Gnp8                                                   |
+| config_drive                         |                                                                |
+| created                              | 2017-02-09T19:54:00Z                                           |
+| description                          | -                                                              |
+| flavor                               | m1.nano (42)                                                   |
+| hostId                               |                                                                |
+| host_status                          |                                                                |
+| id                                   | 6905d04e-2463-413a-a767-d872169a8285                           |
+| image                                | cirros-0.3.4-x86_64-uec (41a6ff8a-1858-4938-80c3-8cdff64e93b9) |
+| key_name                             | -                                                              |
+| locked                               | False                                                          |
+| metadata                             | {}                                                             |
+| name                                 | instance-3                                                     |
+| os-extended-volumes:volumes_attached | []                                                             |
+| progress                             | 0                                                              |
+| security_groups                      | default                                                        |
+| status                               | BUILD                                                          |
+| tags                                 | []                                                             |
+| tenant_id                            | 19c8df47f3c24565b834b7d19ef53a60                               |
+| updated                              | 2017-02-09T19:54:00Z                                           |
+| user_id                              | fa911e3f4b894c3d94dcacd62bdb68e6                               |
++--------------------------------------+----------------------------------------------------------------+
+```
+
+```
+$ nova list
++--------------------------------------+------------+--------+------------+-------------+---------------------------------------------------------+
+| ID                                   | Name       | Status | Task State | Power State | Networks                                                |
++--------------------------------------+------------+--------+------------+-------------+---------------------------------------------------------+
+| ff7f9ebb-f762-444a-b231-3f1ae88c0ea6 | instance-1 | ACTIVE | -          | Running     | private=fd07:a142:70e9:0:f816:3eff:fe96:d3bb, 10.0.0.11 |
+| ea6cc23b-c598-4fe7-9dbf-3013f1ea6164 | instance-2 | ACTIVE | -          | Running     | private=fd07:a142:70e9:0:f816:3eff:fe5a:e4c, 10.0.0.3   |
+| 6905d04e-2463-413a-a767-d872169a8285 | instance-3 | ACTIVE | -          | Running     | private=fd07:a142:70e9:0:f816:3eff:fe88:f47e, 10.0.0.4  |
++--------------------------------------+------------+--------+------------+-------------+---------------------------------------------------------+
+```
+
+```
+MariaDB [nova]> select * from instances where display_name = 'instance-3'\G
+*************************** 1. row ***************************
+              created_at: 2017-02-09 19:54:00
+              updated_at: 2017-02-09 19:54:12
+              deleted_at: NULL
+                      id: 3
+             internal_id: NULL
+                 user_id: fa911e3f4b894c3d94dcacd62bdb68e6
+              project_id: 19c8df47f3c24565b834b7d19ef53a60
+               image_ref: 41a6ff8a-1858-4938-80c3-8cdff64e93b9
+               kernel_id: ae7913fc-c282-49de-a971-6d36172ad256
+              ramdisk_id: 302c4475-83ff-4b71-bb0e-7b5d190e1479
+            launch_index: 0
+                key_name: NULL
+                key_data: NULL
+             power_state: 1
+                vm_state: active
+               memory_mb: 64
+                   vcpus: 1
+                hostname: instance-3
+                    host: fedora-25
+               user_data: NULL
+          reservation_id: r-log8w9lk
+             launched_at: 2017-02-09 19:54:12
+           terminated_at: NULL
+            display_name: instance-3
+     display_description: NULL
+       availability_zone: NULL
+                  locked: 0
+                 os_type: NULL
+             launched_on: fedora-25
+        instance_type_id: 11
+                 vm_mode: NULL
+                    uuid: 6905d04e-2463-413a-a767-d872169a8285
+            architecture: NULL
+        root_device_name: /dev/vda
+            access_ip_v4: NULL
+            access_ip_v6: NULL
+            config_drive: 
+              task_state: NULL
+default_ephemeral_device: NULL
+     default_swap_device: NULL
+                progress: 0
+        auto_disk_config: 0
+      shutdown_terminate: 0
+       disable_terminate: 0
+                 root_gb: 0
+            ephemeral_gb: 0
+               cell_name: NULL
+                    node: fedora-25
+                 deleted: 0
+               locked_by: NULL
+                 cleaned: 0
+      ephemeral_key_uuid: NULL
+1 row in set (0.00 sec)
+```
+
+

@@ -1,7 +1,7 @@
 * Create an instance before adding availability zones and host aggregates
 
 ```
-$ nova list
+[diana@fedora-25 devstack]$ nova list
 +--------------------------------------+------------+--------+------------+-------------+---------------------------------------------------------+
 | ID                                   | Name       | Status | Task State | Power State | Networks                                                |
 +--------------------------------------+------------+--------+------------+-------------+---------------------------------------------------------+
@@ -120,7 +120,7 @@ default_ephemeral_device: NULL
 * Resize that instance
 
 ```
-$ nova flavor-list
+[diana@fedora-25 devstack]$ nova flavor-list
 +----+-----------+-----------+------+-----------+------+-------+-------------+-----------+
 | ID | Name      | Memory_MB | Disk | Ephemeral | Swap | VCPUs | RXTX_Factor | Is_Public |
 +----+-----------+-----------+------+-----------+------+-------+-------------+-----------+
@@ -146,7 +146,7 @@ Finished
 ```
 
 ```
-$ nova show instance-1
+[diana@fedora-25 devstack]$ nova show instance-1
 +--------------------------------------+----------------------------------------------------------------------------------+
 | Property                             | Value                                                                            |
 +--------------------------------------+----------------------------------------------------------------------------------+
@@ -192,4 +192,6 @@ $ nova show instance-1
 | user_id                              | fa911e3f4b894c3d94dcacd62bdb68e6                                                 |
 +--------------------------------------+----------------------------------------------------------------------------------+
 ```
+
+* Create another instance, then create an availability zone, and a host aggregate
 

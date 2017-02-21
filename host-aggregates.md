@@ -490,3 +490,15 @@ default_ephemeral_device: NULL
 | 1  | host-aggregate-1 | availability-zone-1 | 03a829e8-e58d-4a32-9bf8-aaa403ac07f6 |
 +----+------------------+---------------------+--------------------------------------+
 ```
+
+```
+[diana@fedora-25 devstack]$ nova host-list
++-----------+-------------+----------+
+| host_name | service     | zone     |
++-----------+-------------+----------+
+| fedora-25 | conductor   | internal |
+| fedora-25 | scheduler   | internal |
+| fedora-25 | consoleauth | internal |
+| fedora-25 | compute     | nova     |
++-----------+-------------+----------+
+```

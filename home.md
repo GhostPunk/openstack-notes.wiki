@@ -41,9 +41,7 @@
   * TODO: Perhaps this will help: https://keithtenzer.com/2015/10/14/howto-openstack-deployment-using-tripleo-and-the-red-hat-openstack-director/
   * This devstack warning is annoying, look into fixing it: http://paste.openstack.org/show/598407/
     - Here's what the default devstack, stable/ocata, openrc looks like: http://paste.openstack.org/show/599900/
-    - https://github.com/openstack-dev/devstack/blob/master/lib/nova
     - https://github.com/openstack/python-novaclient/blob/540f9ceb461e4ad55b83e873419f46d5b75bcac8/novaclient/shell.py#L844
-    - https://github.com/openstack/python-novaclient/blob/master/novaclient/client.py
     - Diff between client instantiations: http://paste.openstack.org/show/600048/
     - Perhaps needs more changes similar to this: https://github.com/openstack/python-novaclient/commit/9bbe5a87b7df62a7962debba5db7c96555da6761
     - Yup, the warning goes away when I make similar changes to the second instantiation. Now to confirm that's correct though ;)

@@ -42,6 +42,7 @@
   * This devstack warning is annoying, look into fixing it: http://paste.openstack.org/show/598407/
     - Here's what the default devstack, stable/ocata, openrc looks like: http://paste.openstack.org/show/599900/
     - https://github.com/openstack-dev/devstack/blob/master/lib/nova
+    - https://github.com/openstack/python-novaclient/blob/master/novaclient/shell.py
 
 * Week of February 13, 2017
   * Prepare some tripleo questions

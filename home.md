@@ -44,6 +44,7 @@
     - https://github.com/openstack-dev/devstack/blob/master/lib/nova
     - https://github.com/openstack/python-novaclient/blob/540f9ceb461e4ad55b83e873419f46d5b75bcac8/novaclient/shell.py#L844
     - https://github.com/openstack/python-novaclient/blob/master/novaclient/client.py
+    - Diff between client instantiations: http://paste.openstack.org/show/600048/
 
 * Week of February 13, 2017
   * Prepare some tripleo questions

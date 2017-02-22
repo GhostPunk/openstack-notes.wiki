@@ -47,6 +47,7 @@
     - Yup, the warning goes away when I make similar changes to the second instantiation. Now to confirm that's correct though ;)
     - Patch - [fix python-novaclient warning](https://review.openstack.org/436975)
   * TODO: Perhaps try to contribute here? https://blueprints.launchpad.net/nova/+spec/cells-aware-api
+  * Review - [Avoid limit=-1 description](https://review.openstack.org/#/c/434781/)
 
 * Week of February 13, 2017
   * Prepare some tripleo questions

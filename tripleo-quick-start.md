@@ -446,6 +446,7 @@ Last login: Tue Feb 14 16:17:57 2017 from gateway
   ```
 * This game sucks!
 * Tried again (and failed): https://gist.github.com/dianaclarke/57a26f36d69111a2f1eef3c57ebd9ce4
+* But this time I do appear to have an overcloud... and I can ssh to it.
 
    ```
 [diana@tripleo ~]$ sudo ls -lah /home/stack/pool

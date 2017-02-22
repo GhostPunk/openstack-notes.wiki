@@ -45,6 +45,7 @@
     - Diff between client instantiations: http://paste.openstack.org/show/600048/
     - Perhaps needs more changes similar to this: https://github.com/openstack/python-novaclient/commit/9bbe5a87b7df62a7962debba5db7c96555da6761
     - Yup, the warning goes away when I make similar changes to the second instantiation. Now to confirm that's correct though ;)
+    - Patch - [fix python-novaclient warning](https://review.openstack.org/436975)
   * TODO: Perhaps try to contribute here? https://blueprints.launchpad.net/nova/+spec/cells-aware-api
 
 * Week of February 13, 2017

@@ -45,6 +45,7 @@
     - https://github.com/openstack/python-novaclient/blob/540f9ceb461e4ad55b83e873419f46d5b75bcac8/novaclient/shell.py#L844
     - https://github.com/openstack/python-novaclient/blob/master/novaclient/client.py
     - Diff between client instantiations: http://paste.openstack.org/show/600048/
+    - Perhaps needs more changes similar to this: https://github.com/openstack/python-novaclient/commit/9bbe5a87b7df62a7962debba5db7c96555da6761
   * TODO: Perhaps try to contribute here? https://blueprints.launchpad.net/nova/+spec/cells-aware-api
 
 * Week of February 13, 2017

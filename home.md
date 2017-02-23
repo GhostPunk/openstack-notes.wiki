@@ -2,8 +2,8 @@
 - [Diana - Patches](https://review.openstack.org/#/q/owner:%22Diana+Clarke+%253Cdiana.joan.clarke%2540gmail.com%253E%22,n,z)
 - [Diana - Stackalytics](http://stackalytics.com/?user_id=diana-clarke&release=all&metric=commits)
 - [Diana - Launchpad](https://launchpad.net/~diana-clarke)
-- [Nova Reviews - Last 60 days](http://stackalytics.com/report/contribution/nova-group/60)
-- [Nova Client Reviews - Last 60 days](http://stackalytics.com/report/contribution/python-novaclient/60)
+- [Nova Reviews - Last 90 days](http://stackalytics.com/report/contribution/nova-group/90)
+- [Nova Client Reviews - Last 90 days](http://stackalytics.com/report/contribution/python-novaclient/90)
 
 # OpenStack Journal
 
@@ -11,22 +11,14 @@
   * IRC bouncer
   * Add a nova unit test that asserts that SSH key ASN.1 encoding is DER (not BER)
   * Hands-on OpenStack experience needed. Online course?
-  * https://wiki.openstack.org/wiki/Packstack
   * More upstream reviews
   * TODO: More manual testing of the STU changes against devstack
-  * TODO: python-openstackclient STU patch?
   * TODO: Review - https://review.openstack.org/#/q/goal-python35
   * TODO: Review - https://review.openstack.org/#/q/project:openstack/python-novaclient
   * TODO: Clean up the usage API reference docs in python-novaclient
-  * TODO: Promote STU stitching code to actual python-novaclient API?
-    - python-openstackclient: `python-novaclient!=2.33.0,>=2.29.0 # Apache-2.0`
   * TODO: Articulate deployment red flags the way we articulate backport red flags
   * TODO: Document & collect from others devstack best practises and tips
-  * TODO: Watch the TripleO bootcamp videos: https://mojo.redhat.com/docs/DOC-1122111
   * TODO: Revisit some of the unknowns wrt json schema query parameter validation
-  * TODO: Audit the specs for update/upgrade/deployment red flags
-    - I suspect watching manage.py would be a good idea too
-  * TODO: Follow up wrt horizon & STU truncations. Also deployment config concerns.
 
 * Week of February 20, 2017
   * Holiday Monday

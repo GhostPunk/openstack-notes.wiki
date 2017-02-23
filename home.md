@@ -29,7 +29,6 @@
     - https://blog.russellbryant.net/2013/05/21/availability-zones-and-host-aggregates-in-openstack-compute-nova/
     - Not sure what to do next... perhaps try reproducing it? (some old [resize notes](resize-disks) in case they help)
     - Manual testing notes: [host aggregate notes](host aggregates)
-  * TODO: Perhaps this will help: https://keithtenzer.com/2015/10/14/howto-openstack-deployment-using-tripleo-and-the-red-hat-openstack-director/
   * This devstack warning is annoying, look into fixing it: http://paste.openstack.org/show/598407/
     - Here's what the default devstack, stable/ocata, openrc looks like: http://paste.openstack.org/show/599900/
     - https://github.com/openstack/python-novaclient/blob/540f9ceb461e4ad55b83e873419f46d5b75bcac8/novaclient/shell.py#L844
@@ -40,6 +39,7 @@
   * TODO: Perhaps try to contribute here? https://blueprints.launchpad.net/nova/+spec/cells-aware-api
   * Review - [Avoid limit=-1 description](https://review.openstack.org/#/c/434781/)
   * Is python-novaclient 7.1.0 in brew now? Yup :)
+  * TODO: Perhaps this will help: https://keithtenzer.com/2015/10/14/howto-openstack-deployment-using-tripleo-and-the-red-hat-openstack-director/
   * Write up initial thoughts on trying to learn tripleo
 
 * Week of February 13, 2017

@@ -39,6 +39,7 @@
     - Patch - [fix python-novaclient warning](https://review.openstack.org/436975)
   * TODO: Perhaps try to contribute here? https://blueprints.launchpad.net/nova/+spec/cells-aware-api
   * Review - [Avoid limit=-1 description](https://review.openstack.org/#/c/434781/)
+  * Is python-novaclient 7.1.0 in brew now? Yup :)
 
 * Week of February 13, 2017
   * Prepare some tripleo questions

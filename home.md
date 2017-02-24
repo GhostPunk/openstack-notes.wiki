@@ -46,6 +46,7 @@
     - https://url.corp.redhat.com/nova-NEW-non-RFE-or-tracking-last-14-days
     - https://url.corp.redhat.com/novaclient-NEW-non-RFE-or-tracking-last-14-days
     - Nope, I'm not seeing anything dum-dum diana can help with, lol
+  * Can I help here? Follow along either way. [Setting quota fails saying admin project is not a valid project ](https://bugs.launchpad.net/tripleo/+bug/1667679)
 
 * Week of February 13, 2017
   * Prepare some tripleo questions

@@ -45,6 +45,7 @@
   * See if there are any new downstream Nova bugs I can triage while folks are at PTG:
     - https://url.corp.redhat.com/nova-NEW-non-RFE-or-tracking-last-14-days
     - https://url.corp.redhat.com/novaclient-NEW-non-RFE-or-tracking-last-14-days
+    - Nope, I'm not seeing anything dum-dum diana can help with, lol
 
 * Week of February 13, 2017
   * Prepare some tripleo questions

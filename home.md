@@ -53,6 +53,7 @@
   * Review - [doc: Don't put comments inside toctree](https://review.openstack.org/#/c/437924/)
   * Review - [doc: Remove literal block](https://review.openstack.org/#/c/437923/)
   * Review - [Reduce time and memory usage of tenant usage.](https://review.openstack.org/#/c/343734/)
+  * Try the tripleo quickstart again, this time on centos. Try not to murder anyone ;)
 
 * Week of February 13, 2017
   * Prepare some tripleo questions

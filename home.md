@@ -23,7 +23,7 @@
   * Holiday Monday
   * Red Hat Bug #1421633 - [Any workaround of Bug #1444841 “Resize instance fails after creating host aggregate”](https://bugzilla.redhat.com/show_bug.cgi?id=1421633)
     - What's a host aggregate? "Host aggregates can be regarded as a mechanism to further partition an availability zone; while availability zones are visible to users, host aggregates are only visible to administrators." (https://docs.openstack.org/developer/nova/aggregates.html)
-    - What is a resize? "nova resize: cold migration (with resize): Power off, move, resize" (http://www.danplanet.com/blog/2016/03/03/evacuate-in-nova-one-command-to-confuse-us-all/)
+    - What's resize under the hood again? "cold migration (with resize): Power off, move, resize" (http://www.danplanet.com/blog/2016/03/03/evacuate-in-nova-one-command-to-confuse-us-all/)
     - Upstream bug: [Resize instance fails after creating host aggregate](https://bugs.launchpad.net/nova/+bug/1444841)
     - Duplicate? [resize failed because of instance's invalid availability zone property](https://bugs.launchpad.net/nova/+bug/1431194)
     - https://blog.russellbryant.net/2013/05/21/availability-zones-and-host-aggregates-in-openstack-compute-nova/

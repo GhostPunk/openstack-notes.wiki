@@ -41,7 +41,7 @@
   * Is python-novaclient 7.1.0 in brew now? Yup :)
   * TODO: Perhaps this will help: https://keithtenzer.com/2015/10/14/howto-openstack-deployment-using-tripleo-and-the-red-hat-openstack-director/
   * Write up initial thoughts on trying to learn tripleo
-  * I think we should probably backport this too: [Fix devstack python-novaclient warning](https://review.openstack.org/#/c/437756/)
+  * I think we should probably backport this too: [Fix devstack python-novaclient warning](https://review.openstack.org/#/c/437756/) - stable/ocata cherry pick
   * See if there are any new downstream Nova bugs I can triage while folks are at PTG:
     - https://url.corp.redhat.com/nova-NEW-non-RFE-or-tracking-last-14-days
     - https://url.corp.redhat.com/novaclient-NEW-non-RFE-or-tracking-last-14-days

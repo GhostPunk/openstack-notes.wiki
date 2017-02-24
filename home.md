@@ -27,7 +27,7 @@
     - Upstream bug: [Resize instance fails after creating host aggregate](https://bugs.launchpad.net/nova/+bug/1444841)
     - Duplicate? [resize failed because of instance's invalid availability zone property](https://bugs.launchpad.net/nova/+bug/1431194)
     - https://blog.russellbryant.net/2013/05/21/availability-zones-and-host-aggregates-in-openstack-compute-nova/
-    - Not sure what to do next... perhaps try reproducing it? (some old [resize notes](resize-disks) in case they help)
+    - Not sure what to do next... perhaps try reproducing it? (some of my old [resize notes](resize-disks) in case they help)
     - Manual testing notes: [host aggregate notes](host aggregates)
   * This devstack warning is annoying, look into fixing it: http://paste.openstack.org/show/598407/
     - Here's what the default devstack, stable/ocata, openrc looks like: http://paste.openstack.org/show/599900/

@@ -587,7 +587,7 @@ $ nova show instance-2
 ```
 
 * Note: `OS-EXT-AZ:availability_zone` is still `nova` for `instance-2`
-* Also: `availability-zone-list` no longer show `nova`, just `availability-zone-1` & `internal`
+* Also: `availability-zone-list` no longer shows `nova`, just `availability-zone-1` & `internal`
 * Now try the resize on the second instance
 
 ```

@@ -52,6 +52,7 @@
     - It just says that they are, not why.
   * Review - [doc: Don't put comments inside toctree](https://review.openstack.org/#/c/437924/)
   * Review - [doc: Remove literal block](https://review.openstack.org/#/c/437923/)
+  * Review - [Reduce time and memory usage of tenant usage.](https://review.openstack.org/#/c/343734/)
 
 * Week of February 13, 2017
   * Prepare some tripleo questions

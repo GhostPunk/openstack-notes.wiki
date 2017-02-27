@@ -1,3 +1,5 @@
+(No, this stuff isn't all new to me, just being thorough.)
+
 # Linux Study Notes
 
 - Turn the effing beep off! In `/etc/inputrc`:

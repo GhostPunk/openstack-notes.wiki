@@ -23,7 +23,7 @@
   * Meeting - tripleo environment setup tips
   * [tripleo quickstart notes, part 2](tripleo quickstart part 2)
   * TODO: Clean-up any downstream bugzilla issues assigned to me
-    - Revisit: Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it ](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
+    - Revisit - Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it ](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
 
 * Week of February 20, 2017
   * Holiday Monday

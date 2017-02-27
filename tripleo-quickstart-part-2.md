@@ -155,7 +155,7 @@ $ sudo virsh dumpxml tripleo
   </seclabel>
 </domain>
 ```
-* Change the cpu mode:
+* [host] Change the cpu mode in the domain XML:
 
 ```
 [diana@localhost ~]$ sudo virsh edit tripleo
@@ -167,3 +167,4 @@ Domain tripleo XML configuration edited.
 <cpu mode='host-passthrough'>
 </cpu>
 ```
+* Restart tripleo VM, virtual machine manager

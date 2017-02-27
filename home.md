@@ -19,6 +19,9 @@
   * TODO: More manual testing of the STU changes against devstack
   * TODO: Revisit some of the unknowns wrt json schema query parameter validation
 
+* Week of February 27, 2017
+  * Tripleo dev environment meeting
+
 * Week of February 20, 2017
   * Holiday Monday
   * Red Hat Bug #1421633 - [Any workaround of Bug #1444841 “Resize instance fails after creating host aggregate”](https://bugzilla.redhat.com/show_bug.cgi?id=1421633)

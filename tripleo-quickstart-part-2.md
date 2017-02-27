@@ -187,4 +187,7 @@ Linux tripleo 3.10.0-514.el7.x86_64 #1 SMP Tue Nov 22 16:42:41 UTC 2016 x86_64 x
 
 ```
 $ time bash quickstart.sh --tags all $VIRTHOST
-``` 
+```
+
+* Failed after `143m13.532s` minutes
+- https://gist.github.com/dianaclarke/54ba9d943d8847c41ebdbd0e428ad745 

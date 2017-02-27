@@ -22,6 +22,7 @@
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips
   * [tripleo quickstart notes, part 2](tripleo quickstart part 2)
+  * TODO: Clean-up any downstream bugzilla issues assigned to me
 
 * Week of February 20, 2017
   * Holiday Monday

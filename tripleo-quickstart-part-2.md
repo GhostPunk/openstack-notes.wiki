@@ -9,6 +9,7 @@ $ sudo virsh list
  18    tripleo                        running
 
 ```
+```
 $ sudo virsh dumpxml tripleo
 <domain type='kvm' id='18'>
   <name>tripleo</name>

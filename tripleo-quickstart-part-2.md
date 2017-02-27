@@ -3,10 +3,16 @@
 * [host] Domain XML:
 
 ```
-$ sudo virsh dumpxml tripleo
-<domain type='kvm' id='15'>
+[diana@localhost ~]$ sudo virsh list
+[sudo] password for diana: 
+ Id    Name                           State
+----------------------------------------------------
+ 18    tripleo                        running
+
+[diana@localhost ~]$ sudo virsh dumpxml tripleo
+<domain type='kvm' id='18'>
   <name>tripleo</name>
-  <uuid>d71c2f52-91d3-4c23-adcf-e81b18e8d0ac</uuid>
+  <uuid>51f9542d-b6d0-4a0e-99a4-9beec4569054</uuid>
   <memory unit='KiB'>33554432</memory>
   <currentMemory unit='KiB'>33554432</currentMemory>
   <vcpu placement='static'>4</vcpu>
@@ -88,7 +94,7 @@ $ sudo virsh dumpxml tripleo
       <address type='pci' domain='0x0000' bus='0x00' slot='0x05' function='0x0'/>
     </controller>
     <interface type='network'>
-      <mac address='52:54:00:4f:a7:4a'/>
+      <mac address='52:54:00:0a:39:17'/>
       <source network='default' bridge='virbr0'/>
       <target dev='vnet0'/>
       <model type='virtio'/>
@@ -106,7 +112,7 @@ $ sudo virsh dumpxml tripleo
       <alias name='serial0'/>
     </console>
     <channel type='unix'>
-      <source mode='bind' path='/var/lib/libvirt/qemu/channel/target/domain-15-tripleo/org.qemu.guest_agent.0'/>
+      <source mode='bind' path='/var/lib/libvirt/qemu/channel/target/domain-18-tripleo/org.qemu.guest_agent.0'/>
       <target type='virtio' name='org.qemu.guest_agent.0' state='disconnected'/>
       <alias name='channel0'/>
       <address type='virtio-serial' controller='0' bus='0' port='1'/>
@@ -150,8 +156,8 @@ $ sudo virsh dumpxml tripleo
     </memballoon>
   </devices>
   <seclabel type='dynamic' model='selinux' relabel='yes'>
-    <label>system_u:system_r:svirt_t:s0:c804,c971</label>
-    <imagelabel>system_u:object_r:svirt_image_t:s0:c804,c971</imagelabel>
+    <label>system_u:system_r:svirt_t:s0:c397,c509</label>
+    <imagelabel>system_u:object_r:svirt_image_t:s0:c397,c509</imagelabel>
   </seclabel>
 </domain>
 ```

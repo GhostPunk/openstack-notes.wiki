@@ -20,7 +20,7 @@
   * TODO: Revisit some of the unknowns wrt json schema query parameter validation
 
 * Week of February 27, 2017
-  * Tripleo dev environment meeting
+  * Tripleo environment setup tips meeting
 
 * Week of February 20, 2017
   * Holiday Monday

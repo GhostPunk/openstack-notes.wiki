@@ -3,13 +3,13 @@
 * [host] Domain XML:
 
 ```
-[diana@localhost ~]$ sudo virsh list
-[sudo] password for diana: 
+$ sudo virsh list
  Id    Name                           State
 ----------------------------------------------------
  18    tripleo                        running
 
-[diana@localhost ~]$ sudo virsh dumpxml tripleo
+```
+$ sudo virsh dumpxml tripleo
 <domain type='kvm' id='18'>
   <name>tripleo</name>
   <uuid>51f9542d-b6d0-4a0e-99a4-9beec4569054</uuid>
@@ -164,8 +164,7 @@
 * [host] Change the cpu mode in the domain XML:
 
 ```
-[diana@localhost ~]$ sudo virsh edit tripleo
-[sudo] password for diana: 
+$ sudo virsh edit tripleo
 Domain tripleo XML configuration edited.
 ```
 

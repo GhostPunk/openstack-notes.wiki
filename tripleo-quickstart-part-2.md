@@ -173,4 +173,18 @@ Domain tripleo XML configuration edited.
 <cpu mode='host-passthrough'>
 </cpu>
 ```
-* Restart tripleo VM, virtual machine manager
+* [host] Restart tripleo VM, virtual machine manager
+* [guest] Note the ip address: `192.168.122.29`
+* [host] Set up ssh keys for $VIRTHOST etc
+
+```
+$ VIRTHOST=192.168.122.29
+$ ssh-copy-id root@$VIRTHOST
+$ ssh root@$VIRTHOST uname -a
+Linux tripleo 3.10.0-514.el7.x86_64 #1 SMP Tue Nov 22 16:42:41 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux
+```
+* [host] Run the quickstart (with `-tags all` so that you get undercloud + overcloud)
+
+```
+$ time bash quickstart.sh --tags all $VIRTHOST
+``` 

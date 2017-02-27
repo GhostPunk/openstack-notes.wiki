@@ -1,6 +1,6 @@
 * Old notes: https://github.com/dianaclarke/openstack-notes/wiki/tripleo-quick-start
 * This time, use centos (not fedora): `CentOS-7-x86_64-Everything-1611.iso`
-* Domain XML:
+* [host] Domain XML:
 
 ```
 $ sudo virsh dumpxml tripleo
@@ -154,4 +154,16 @@ $ sudo virsh dumpxml tripleo
     <imagelabel>system_u:object_r:svirt_image_t:s0:c804,c971</imagelabel>
   </seclabel>
 </domain>
+```
+* Change the cpu mode:
+
+```
+[diana@localhost ~]$ sudo virsh edit tripleo
+[sudo] password for diana: 
+Domain tripleo XML configuration edited.
+```
+
+```
+<cpu mode='host-passthrough'>
+</cpu>
 ```

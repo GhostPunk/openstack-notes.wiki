@@ -296,3 +296,33 @@ overcloud-create-ssl-cert.sh        overcloud_prep_images.log        upload_imag
 [stack@undercloud ~]$ grep 'Stack overcloud CREATE_COMPLETE' overcloud_deploy.log 
 [stack@undercloud ~]$ grep 'Stack overcloud UPDATE_COMPLETE' overcloud_deploy.log 
 ```
+* And `nova list`?
+
+```
+[stack@undercloud ~]$ nova list
++--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
+| ID                                   | Name                    | Status | Task State | Power State | Networks               |
++--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
+| 8b5115bd-c8dd-4e42-a657-d8a9d1626ea0 | overcloud-controller-0  | ACTIVE | -          | Running     | ctlplane=192.168.24.12 |
+| 43c8c8af-e492-4c87-a6d7-b8f4cc94c8eb | overcloud-novacompute-0 | ACTIVE | -          | Running     | ctlplane=192.168.24.16 |
++--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
+```
+* Monkey balls! I got further with this last time, even.
+  - last time:
+```
+[stack@undercloud ~]$ openstack stack list
++--------------------------------------+------------+-----------------+----------------------+--------------+
+| ID                                   | Stack Name | Stack Status    | Creation Time        | Updated Time |
++--------------------------------------+------------+-----------------+----------------------+--------------+
+| 0c4f7222-97f1-49a7-b818-69dd8c76a571 | overcloud  | CREATE_COMPLETE | 2017-02-16T21:33:50Z | None         |
++--------------------------------------+------------+-----------------+----------------------+--------------+
+```
+  - this time:
+```
+[stack@undercloud ~]$ openstack stack list
++--------------------------------------+------------+---------------+----------------------+--------------+
+| ID                                   | Stack Name | Stack Status  | Creation Time        | Updated Time |
++--------------------------------------+------------+---------------+----------------------+--------------+
+| 567cf6e8-fc34-4fba-ad90-17cadc482ac0 | overcloud  | CREATE_FAILED | 2017-02-27T21:53:30Z | None         |
++--------------------------------------+------------+---------------+----------------------+--------------+
+```

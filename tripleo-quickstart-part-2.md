@@ -223,3 +223,31 @@ undercloud                 : ok=53   changed=33   unreachable=0    failed=0
 * Ah, perhaps this explains why I have no logs on overcloud deploy failure: "At the moment the playbook will exit if the deployment fails, which leaves us with out any logs from the overcloud." -- https://review.gerrithub.io/#/c/281750/
 * But then again, maybe that's old. Try to find this `{{ deploy_log }}` I'm seeing in `overcloud-status.yml`
   - defined here? https://github.com/openstack/tripleo-quickstart-extras/blob/736f92ef980b71162d14ed58057b62c75cacdb14/roles/overcloud-deploy/defaults/main.yml#L5
+* What's in `.quickstart` again?
+
+```
+$ ls -1 .quickstart/
+ara.sqlite
+bin
+config
+hosts
+id_rsa_overcloud
+id_rsa_undercloud
+id_rsa_undercloud.pub
+id_rsa_virt_host
+id_rsa_virt_host.pub
+id_rsa_virt_power
+id_rsa_virt_power.pub
+include
+lib
+lib64
+overcloud_deployment_result.json
+pip-selfcheck.json
+playbooks
+ssh.config.ansible
+ssh.config.local.ansible
+stackrc
+tripleo-quickstart
+tripleo_quickstart.egg-info
+usr
+```

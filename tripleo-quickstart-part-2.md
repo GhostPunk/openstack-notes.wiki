@@ -217,3 +217,4 @@ undercloud                 : ok=53   changed=33   unreachable=0    failed=0
 * Some breadcrumbs:
   - check the overcloud_deployment_result variable to determine playbook exit - https://github.com/openstack/tripleo-quickstart/commit/c73de324a4e424ca82fbc963953918efe7210d42
   - don't fail the playbook before inventory on the overcloud has executed - https://review.gerrithub.io/#/c/281750/
+* Ah, perhaps this explains why I have no logs on overcloud deploy failure: "At the moment the playbook will exit if the deployment fails, which leaves us with out any logs from the overcloud."

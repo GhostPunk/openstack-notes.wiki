@@ -217,6 +217,8 @@ undercloud                 : ok=53   changed=33   unreachable=0    failed=0
   - Maybe this? https://review.gerrithub.io/#/c/281750/10/tasks/overcloud-status.yml
   - Hmmm... this repo (`redhat-openstack/ansible-role-tripleo-overcloud`) appears to be dead
   - Looks like it became: `tripleo-quickstart-extras`, https://github.com/openstack/tripleo-quickstart-extras
+  - Here we go (I think): https://github.com/openstack/tripleo-quickstart-extras/blob/97dcd6f0ee87774d8f267df4769df454d49761c3/roles/overcloud-deploy/tasks/overcloud-status.yml
+  - Hmmm... I wonder why that repo isn't being indexed by http://codesearch.openstack.org/
 * Some breadcrumbs:
   - check the overcloud_deployment_result variable to determine playbook exit - https://github.com/openstack/tripleo-quickstart/commit/c73de324a4e424ca82fbc963953918efe7210d42
   - don't fail the playbook before inventory on the overcloud has executed - https://review.gerrithub.io/#/c/281750/

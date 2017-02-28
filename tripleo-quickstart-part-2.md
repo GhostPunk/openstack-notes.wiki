@@ -252,3 +252,38 @@ tripleo_quickstart.egg-info
 usr
 ```
 * What about on the undercloud?
+```
+[diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible undercloud
+[stack@undercloud ~]$ . stackrc
+
+[stack@undercloud ~]$ heat stack-list
++--------------------------------------+------------+---------------+----------------------+--------------+
+| id                                   | stack_name | stack_status  | creation_time        | updated_time |
++--------------------------------------+------------+---------------+----------------------+--------------+
+| 567cf6e8-fc34-4fba-ad90-17cadc482ac0 | overcloud  | CREATE_FAILED | 2017-02-27T21:53:30Z | None         |
++--------------------------------------+------------+---------------+----------------------+--------------+
+
+[stack@undercloud ~]$ openstack stack list
++--------------------------------------+------------+---------------+----------------------+--------------+
+| ID                                   | Stack Name | Stack Status  | Creation Time        | Updated Time |
++--------------------------------------+------------+---------------+----------------------+--------------+
+| 567cf6e8-fc34-4fba-ad90-17cadc482ac0 | overcloud  | CREATE_FAILED | 2017-02-27T21:53:30Z | None         |
++--------------------------------------+------------+---------------+----------------------+--------------+
+```
+
+```
+[stack@undercloud ~]$ ls
+cloud-names.yaml                    overcloud_custom_tht_script.log  overcloud-prep-images.sh
+containers-default-parameters.yaml  overcloud-custom-tht-script.sh   overcloud_prep_network.log
+enable-tls.yaml                     overcloud_deploy.log             overcloud-prep-network.sh
+get-overcloud-nodes.py              overcloud-deploy-post.sh         quickstart-hieradata-overrides.yaml
+inject-trust-anchor.yaml            overcloud-deploy.sh              server-cert.pem
+instackenv.json                     overcloud-env.json               server-key.pem
+ironic-python-agent.initramfs       overcloud-full.initrd            server-req.pem
+ironic-python-agent.kernel          overcloud-full.qcow2             stackrc
+network-environment.yaml            overcloud-full.vmlinuz           undercloud.conf
+overcloud-cacert.pem                overcloud-prep-containers.sh     undercloud_install.log
+overcloud-ca-privkey.pem            overcloud_prep_flavors.log       undercloud-install.sh
+overcloud_create_ssl_cert.log       overcloud-prep-flavors.sh        undercloud-passwords.conf
+overcloud-create-ssl-cert.sh        overcloud_prep_images.log        upload_images_to_local_registry.py
+```

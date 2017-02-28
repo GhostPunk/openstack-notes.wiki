@@ -307,7 +307,7 @@ overcloud-create-ssl-cert.sh        overcloud_prep_images.log        upload_imag
 | 43c8c8af-e492-4c87-a6d7-b8f4cc94c8eb | overcloud-novacompute-0 | ACTIVE | -          | Running     | ctlplane=192.168.24.16 |
 +--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
 ```
-* Monkey balls! I got further with this last time, even.
+* Monkey balls! I got further with this last time.
 * Last time:
 
 ```

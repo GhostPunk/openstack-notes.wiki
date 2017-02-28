@@ -287,3 +287,5 @@ overcloud-ca-privkey.pem            overcloud_prep_flavors.log       undercloud-
 overcloud_create_ssl_cert.log       overcloud-prep-flavors.sh        undercloud-passwords.conf
 overcloud-create-ssl-cert.sh        overcloud_prep_images.log        upload_images_to_local_registry.py
 ```
+* Here's the `overcloud_deploy.log`
+  - https://gist.github.com/dianaclarke/722dcb0367765237e89b56dd30d9cafb

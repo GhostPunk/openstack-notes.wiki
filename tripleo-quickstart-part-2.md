@@ -213,3 +213,4 @@ undercloud                 : ok=53   changed=33   unreachable=0    failed=0
   - https://github.com/openstack/tripleo-quickstart/blob/d65aff5e6ba1bd15b4d21965ce6be9b0518c9f20/playbooks/quickstart-extras.yml#L82
 * Or maybe here, not sure which yet.
   - https://github.com/openstack/tripleo-quickstart/blob/a4afe28c0577e5f3af1dcfa0beccb68a2b94eadb/playbooks/tripleo-roles.yml#L89
+* What writes to `overcloud_deployment_result.json`?

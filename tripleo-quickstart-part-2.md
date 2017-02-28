@@ -289,7 +289,7 @@ overcloud-create-ssl-cert.sh        overcloud_prep_images.log        upload_imag
 ```
 * Here's the `overcloud_deploy.log`
   - https://gist.github.com/dianaclarke/722dcb0367765237e89b56dd30d9cafb
-* Hmm.... I don't see any of those three messages in the log
+* Hmm.... I don't see any of those three messages in the log. Wrong log? Wrong line of thinking? 
 
 ```
 [stack@undercloud ~]$ grep 'Stack overcloud CREATE_FAILED' overcloud_deploy.log 

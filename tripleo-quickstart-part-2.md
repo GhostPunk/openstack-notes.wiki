@@ -209,3 +209,5 @@ PLAY RECAP *********************************************************************
 localhost                  : ok=21   changed=8    unreachable=0    failed=1   
 undercloud                 : ok=53   changed=33   unreachable=0    failed=0   
 ```
+* The `did the deployment pass or fail?` task is here:
+  - https://github.com/openstack/tripleo-quickstart/blob/d65aff5e6ba1bd15b4d21965ce6be9b0518c9f20/playbooks/quickstart-extras.yml#L82

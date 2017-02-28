@@ -308,7 +308,7 @@ overcloud-create-ssl-cert.sh        overcloud_prep_images.log        upload_imag
 +--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
 ```
 * Monkey balls! I got further with this last time, even.
-  - last time:
+* Last time:
 
 ```
 [stack@undercloud ~]$ openstack stack list
@@ -318,7 +318,7 @@ overcloud-create-ssl-cert.sh        overcloud_prep_images.log        upload_imag
 | 0c4f7222-97f1-49a7-b818-69dd8c76a571 | overcloud  | CREATE_COMPLETE | 2017-02-16T21:33:50Z | None         |
 +--------------------------------------+------------+-----------------+----------------------+--------------+
 ```
-  - this time:
+* this time:
 
 ```
 [stack@undercloud ~]$ openstack stack list

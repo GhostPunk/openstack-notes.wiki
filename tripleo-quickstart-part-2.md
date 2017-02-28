@@ -190,4 +190,22 @@ $ time bash quickstart.sh --tags all $VIRTHOST
 ```
 
 * Failed after `143m13.532s` minutes
-- https://gist.github.com/dianaclarke/54ba9d943d8847c41ebdbd0e428ad745 
+- Full logs: https://gist.github.com/dianaclarke/54ba9d943d8847c41ebdbd0e428ad745 
+- Play recap
+
+```
+TASK [did the deployment pass or fail?] ****************************************
+task path: /home/diana/.quickstart/playbooks/quickstart-extras.yml:80
+Monday 27 February 2017  17:09:55 -0500 (0:00:00.645)       2:23:08.451 ******* 
+fatal: [localhost]: FAILED! => {
+    "changed": false, 
+    "failed": true, 
+    "failed_when_result": true, 
+    "overcloud_deploy_result": "failed"    <---------------- !!!
+}
+
+PLAY RECAP *********************************************************************
+192.168.122.29             : ok=119  changed=49   unreachable=0    failed=0   
+localhost                  : ok=21   changed=8    unreachable=0    failed=1   
+undercloud                 : ok=53   changed=33   unreachable=0    failed=0   
+```

@@ -335,3 +335,7 @@ overcloud-create-ssl-cert.sh        overcloud_prep_images.log        upload_imag
 [diana@localhost ~]$ wget https://raw.githubusercontent.com/openstack/tripleo-quickstart/master/quickstart.sh
 [diana@localhost ~]$ bash quickstart.sh --install-deps
 ```
+* Do the virsh edit, ssh keys, etc dance again. Then try again, this time with `--release master`
+```
+[diana@localhost ~]$ time bash quickstart.sh --tags all --release master $VIRTHOST
+```

@@ -27,6 +27,7 @@
   * It looks like the `tripleo-quickstart-extras` repo isn't being indexed by http://codesearch.openstack.org/
     - TODO: Fix that
     - Here, perhaps? https://github.com/openstack-infra/puppet-hound
+    - Nope, but this will probably point me in the right direction: https://github.com/openstack-infra/infra-specs/blob/master/specs/code-search.rst
 
 * Week of February 20, 2017
   * Holiday Monday

@@ -30,6 +30,7 @@
     - Nope, but this will probably point me in the right direction: https://github.com/openstack-infra/infra-specs/blob/master/specs/code-search.rst
     - Create tripleo-quickstart-extras project - https://github.com/openstack-infra/project-config/commit/b235adc63bd9f2462b86c9359244411211827b97
     - https://docs.openstack.org/infra/system-config/codesearch.html?highlight=hound#maintenance
+      - what's in `/etc/project-config/gerrit/projects.yaml`?
   * TODO: Review polarion test plan for upgrades
 
 * Week of February 20, 2017

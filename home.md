@@ -26,6 +26,7 @@
     - Revisit - Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it ](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
   * It looks like the `tripleo-quickstart-extras` repo isn't being indexed by http://codesearch.openstack.org/
     - TODO: Fix that
+    - Here, perhaps? https://github.com/openstack-infra/puppet-hound
 
 * Week of February 20, 2017
   * Holiday Monday

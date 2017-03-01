@@ -29,9 +29,9 @@
       - https://github.com/openstack-infra/project-config/blob/master/gerrit/projects.yaml
       - https://git.openstack.org/cgit/openstack-infra/system-config/tree/modules/openstack_project/manifests/codesearch.pp
       - https://github.com/openstack-infra/jeepyb/blob/master/jeepyb/cmd/create_hound_config.py
-      - When I clone jeepyb & run the `create-hound-config` command on the current `projects.yaml`, here's the resulting `config.json`. Is `tripleo-quickstart-extras` in there?
+      - When I clone `jeepyb` & run the `create-hound-config` command on the current `projects.yaml`, here's the resulting `config.json`.
         - https://gist.github.com/dianaclarke/1533448ed33232f5c1c348ab57cb884e
-      - Yup! Dunno then...
+      - Is `tripleo-quickstart-extras` in there? Yup! Dunno then...
         - https://gist.github.com/dianaclarke/1533448ed33232f5c1c348ab57cb884e#file-config-json-L8025
   * Review polarion test plan for upgrades
 

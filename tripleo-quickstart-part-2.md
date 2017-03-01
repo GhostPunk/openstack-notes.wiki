@@ -328,3 +328,10 @@ overcloud-create-ssl-cert.sh        overcloud_prep_images.log        upload_imag
 | 567cf6e8-fc34-4fba-ad90-17cadc482ac0 | overcloud  | CREATE_FAILED | 2017-02-27T21:53:30Z | None         |
 +--------------------------------------+------------+---------------+----------------------+--------------+
 ```
+
+* Try again (grab a fresh copy of quickstart.sh in case something was fixed, and yum update the host, etc)
+```
+[diana@localhost ~]$ rm quickstart.sh 
+[diana@localhost ~]$ wget https://raw.githubusercontent.com/openstack/tripleo-quickstart/master/quickstart.sh
+[diana@localhost ~]$ bash quickstart.sh --install-deps
+```

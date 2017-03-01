@@ -31,6 +31,7 @@
     - https://docs.openstack.org/infra/system-config/codesearch.html?highlight=hound#maintenance
       - https://github.com/openstack-infra/project-config/blob/master/gerrit/projects.yaml
       - https://git.openstack.org/cgit/openstack-infra/system-config/tree/modules/openstack_project/manifests/codesearch.pp
+      - https://github.com/openstack-infra/jeepyb/blob/master/jeepyb/cmd/create_hound_config.py
   * Review polarion test plan for upgrades
 
 * Week of February 20, 2017

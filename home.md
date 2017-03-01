@@ -30,6 +30,7 @@
     - Create tripleo-quickstart-extras project - https://github.com/openstack-infra/project-config/commit/b235adc63bd9f2462b86c9359244411211827b97
     - https://docs.openstack.org/infra/system-config/codesearch.html?highlight=hound#maintenance
       - https://github.com/openstack-infra/project-config/blob/master/gerrit/projects.yaml
+      - https://git.openstack.org/cgit/openstack-infra/system-config/tree/modules/openstack_project/manifests/codesearch.pp
   * Review polarion test plan for upgrades
 
 * Week of February 20, 2017

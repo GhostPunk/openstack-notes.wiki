@@ -24,8 +24,7 @@
   * TODO: Clean-up any downstream bugzilla issues assigned to me
     - Revisit - Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it ](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
   * It looks like the `tripleo-quickstart-extras` repo isn't being indexed by http://codesearch.openstack.org/
-    - TODO: Fix that
-    - Nope, but this will probably point me in the right direction: https://github.com/openstack-infra/infra-specs/blob/master/specs/code-search.rst
+    - This will probably point me in the right direction: https://github.com/openstack-infra/infra-specs/blob/master/specs/code-search.rst
     - Create tripleo-quickstart-extras project - https://github.com/openstack-infra/project-config/commit/b235adc63bd9f2462b86c9359244411211827b97
     - https://docs.openstack.org/infra/system-config/codesearch.html?highlight=hound#maintenance
       - https://github.com/openstack-infra/project-config/blob/master/gerrit/projects.yaml

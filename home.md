@@ -33,6 +33,7 @@
         - https://gist.github.com/dianaclarke/1533448ed33232f5c1c348ab57cb884e#file-config-json-L8025
       - Hmmm... `tripleo-quickstart-extras` is also not listed here: http://codesearch.openstack.org/excluded_files.html
       - Asked on IRC: http://eavesdrop.openstack.org/irclogs/%23openstack-infra/latest.log.html#t2017-03-02T11:20:59
+      - Created bug https://storyboard.openstack.org/#!/story/2000889 (not sure if that's the right place)
   * Review polarion test plan for upgrades
   * Provide additional STU text for technical writer
   * TODO: Follow along here: https://review.openstack.org/#/q/owner:%22Oliver+Walsh%22+status:open

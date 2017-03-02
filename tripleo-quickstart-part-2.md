@@ -418,12 +418,11 @@ drwx------. 10 stack stack  280 Mar  1 21:54 ..
 +--------------------------------------+------------+-----------------+----------------------+--------------+
 ```
 
-* And what to successful overcloud deploy logs look like now that I finally have them? Behold:
+* And what do successful overcloud deploy logs look like now that I finally have them? Behold:
   - https://gist.github.com/dianaclarke/f14e8add2b05548282b616eec4233938
   - And it does have that magical line grep is looking for: ` CREATE_COMPLETE Stack CREATE completed successfully`
 * Overcloud
   - Step through these docs now: https://github.com/openstack/tripleo-quickstart/blob/master/doc/source/accessing-overcloud.rst
-
 
 ```
 [diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible overcloud-controller-0

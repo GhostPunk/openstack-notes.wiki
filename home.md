@@ -36,6 +36,7 @@
       - Asked on IRC: http://eavesdrop.openstack.org/irclogs/%23openstack-infra/latest.log.html#t2017-03-02T11:20:59
   * Review polarion test plan for upgrades
   * Provide additional STU text for technical writer
+  * TODO: Follow along here: https://review.openstack.org/#/q/owner:%22Oliver+Walsh%22+status:open
   * TODO: Review this in detail & perhaps profile it: https://review.openstack.org/#/c/343734/
 
 * Week of February 20, 2017

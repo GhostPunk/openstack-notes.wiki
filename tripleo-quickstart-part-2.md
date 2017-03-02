@@ -387,7 +387,7 @@ tmpfs                        3.2G   52K  3.2G   1% /run/user/1001
 ```
 
 ```
-$ sudo ls -lah /home/stack/pool
+[diana@tripleo ~]$ sudo ls -lah /home/stack/pool
 total 29G
 drwxr-xr-x.  2 stack stack   76 Mar  1 21:54 .
 drwx------. 10 stack stack  280 Mar  1 21:54 ..
@@ -416,5 +416,10 @@ drwx------. 10 stack stack  280 Mar  1 21:54 ..
 +--------------------------------------+------------+-----------------+----------------------+--------------+
 | 774afb90-c7b5-4e75-ab17-dca00b113323 | overcloud  | CREATE_COMPLETE | 2017-03-02T03:45:36Z | None         |
 +--------------------------------------+------------+-----------------+----------------------+--------------+
+```
 
+* Overcloud
+
+```
+[diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible overcloud-controller-0
 ```

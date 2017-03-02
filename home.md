@@ -39,6 +39,7 @@
   * Provide additional STU text for technical writer
   * TODO: Follow along here: https://review.openstack.org/#/q/owner:%22Oliver+Walsh%22+status:open
   * TODO: Review this in detail & perhaps profile it: https://review.openstack.org/#/c/343734/
+  * Read - https://docs.openstack.org/developer/puppet-openstack-guide/
 
 * Week of February 20, 2017
   * Holiday Monday

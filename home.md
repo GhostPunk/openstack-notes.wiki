@@ -8,13 +8,9 @@
   * IRC bouncer
   * Add a nova unit test that asserts that SSH key ASN.1 encoding is DER (not BER)
   * Hands-on OpenStack experience needed. Online course?
-  * More upstream reviews
-  * TODO: Review - https://review.openstack.org/#/q/goal-python35
-  * TODO: Review - https://review.openstack.org/#/q/project:openstack/python-novaclient
   * TODO: Articulate deployment red flags the way we articulate backport red flags
   * TODO: Document & collect from others devstack best practises and tips
   * TODO: More manual testing of the STU changes against devstack
-  * TODO: Revisit some of the unknowns wrt json schema query parameter validation
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips
@@ -38,6 +34,7 @@
       - Hmmm... `tripleo-quickstart-extras` is also not listed here: http://codesearch.openstack.org/excluded_files.html
       - Are newly added projects being indexed? Find one.
   * Review polarion test plan for upgrades
+  * TODO: Provide additional STU text for technical writer
 
 * Week of February 20, 2017
   * Holiday Monday

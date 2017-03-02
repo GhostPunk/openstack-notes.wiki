@@ -34,6 +34,7 @@
         - https://gist.github.com/dianaclarke/1533448ed33232f5c1c348ab57cb884e
       - Is `tripleo-quickstart-extras` in there? Yup! Hmmm... is it just not up-to-date?
         - https://gist.github.com/dianaclarke/1533448ed33232f5c1c348ab57cb884e#file-config-json-L8025
+      - Hmmm... `tripleo-quickstart-extras` is also not listed here: http://codesearch.openstack.org/excluded_files.html
       - Are newly added projects being indexed? Find one.
   * Review polarion test plan for upgrades
 

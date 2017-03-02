@@ -40,6 +40,9 @@
   * TODO: Follow along here: https://review.openstack.org/#/q/owner:%22Oliver+Walsh%22+status:open
   * TODO: Review this in detail & perhaps profile it: https://review.openstack.org/#/c/343734/
   * Read - https://docs.openstack.org/developer/puppet-openstack-guide/
+  * Red Hat Bug #1427078 - [No comments in nova.conf in the overcloud.](https://bugzilla.redhat.com/1427078)
+  * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
+    - Looks like I messed up here, start again
 
 * Week of February 20, 2017
   * Holiday Monday

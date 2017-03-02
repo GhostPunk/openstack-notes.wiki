@@ -359,3 +359,13 @@ undercloud                 : ok=48   changed=30   unreachable=0    failed=1
 ```
 $ time bash quickstart.sh --tags all $VIRTHOST
 ```
+* OMG! It worked! (I think)
+  - https://gist.github.com/dianaclarke/a2916a284003ad55ae6c6a8e7be64859
+  - What did I do differently this time? Nothing...
+
+```
+PLAY RECAP *********************************************************************
+192.168.122.45             : ok=119  changed=49   unreachable=0    failed=0   
+localhost                  : ok=22   changed=8    unreachable=0    failed=0   
+undercloud                 : ok=58   changed=39   unreachable=0    failed=0  
+```

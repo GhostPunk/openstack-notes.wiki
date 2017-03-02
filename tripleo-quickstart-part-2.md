@@ -419,6 +419,8 @@ drwx------. 10 stack stack  280 Mar  1 21:54 ..
 ```
 
 * Overcloud
+  - Step through these docs now: https://github.com/openstack/tripleo-quickstart/blob/master/doc/source/accessing-overcloud.rst
+
 
 ```
 [diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible overcloud-controller-0

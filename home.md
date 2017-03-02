@@ -32,8 +32,9 @@
       - https://github.com/openstack-infra/jeepyb/blob/master/jeepyb/cmd/create_hound_config.py
       - When I clone `jeepyb` & run the `create-hound-config` command on the current `projects.yaml`, here's the resulting `config.json`:
         - https://gist.github.com/dianaclarke/1533448ed33232f5c1c348ab57cb884e
-      - Is `tripleo-quickstart-extras` in there? Yup! Dunno then... probably exhausted this time-box.
+      - Is `tripleo-quickstart-extras` in there? Yup! Hmmm... is it just not up-to-date?
         - https://gist.github.com/dianaclarke/1533448ed33232f5c1c348ab57cb884e#file-config-json-L8025
+      - Are newly added projects being indexed? Find one.
   * Review polarion test plan for upgrades
 
 * Week of February 20, 2017

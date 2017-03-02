@@ -369,3 +369,40 @@ PLAY RECAP *********************************************************************
 localhost                  : ok=22   changed=8    unreachable=0    failed=0   
 undercloud                 : ok=58   changed=39   unreachable=0    failed=0  
 ```
+* Dis
+```
+[diana@tripleo ~]$ df -h
+Filesystem                   Size  Used Avail Use% Mounted on
+/dev/mapper/cl_tripleo-root   50G  7.7G   43G  16% /
+devtmpfs                      16G     0   16G   0% /dev
+tmpfs                         16G   92K   16G   1% /dev/shm
+tmpfs                         16G   25M   16G   1% /run
+tmpfs                         16G     0   16G   0% /sys/fs/cgroup
+/dev/vda1                   1014M  174M  841M  18% /boot
+/dev/mapper/cl_tripleo-home  334G   33G  301G  10% /home
+tmpfs                        3.2G  4.0K  3.2G   1% /run/user/42
+tmpfs                        3.2G  8.0K  3.2G   1% /run/user/1000
+tmpfs                        3.2G   52K  3.2G   1% /run/user/1001
+```
+* Undercloud
+
+```
+[diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible undercloud
+[stack@undercloud ~]$ source stackrc
+
+[stack@undercloud ~]$ nova list
++--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
+| ID                                   | Name                    | Status | Task State | Power State | Networks               |
++--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
+| e65c3c9c-378d-482a-9d14-3400d6e2b916 | overcloud-controller-0  | ACTIVE | -          | Running     | ctlplane=192.168.24.17 |
+| 71fba34f-e58f-4031-932b-0b7c69699039 | overcloud-novacompute-0 | ACTIVE | -          | Running     | ctlplane=192.168.24.13 |
++--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
+
+[stack@undercloud ~]$ openstack stack list
++--------------------------------------+------------+-----------------+----------------------+--------------+
+| ID                                   | Stack Name | Stack Status    | Creation Time        | Updated Time |
++--------------------------------------+------------+-----------------+----------------------+--------------+
+| 774afb90-c7b5-4e75-ab17-dca00b113323 | overcloud  | CREATE_COMPLETE | 2017-03-02T03:45:36Z | None         |
++--------------------------------------+------------+-----------------+----------------------+--------------+
+
+```

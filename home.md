@@ -35,7 +35,8 @@
       - Hmmm... `tripleo-quickstart-extras` is also not listed here: http://codesearch.openstack.org/excluded_files.html
       - Asked on IRC: http://eavesdrop.openstack.org/irclogs/%23openstack-infra/latest.log.html#t2017-03-02T11:20:59
   * Review polarion test plan for upgrades
-  * TODO: Provide additional STU text for technical writer
+  * Provide additional STU text for technical writer
+  * TODO: Review this in detail & perhaps profile it: https://review.openstack.org/#/c/343734/
 
 * Week of February 20, 2017
   * Holiday Monday

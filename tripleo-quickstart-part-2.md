@@ -354,3 +354,8 @@ PLAY RECAP *********************************************************************
 localhost                  : ok=19   changed=8    unreachable=0    failed=0   
 undercloud                 : ok=48   changed=30   unreachable=0    failed=1   
 ```
+* Okay, try one last time... (go back to newton)
+
+```
+$ time bash quickstart.sh --tags all $VIRTHOST
+```

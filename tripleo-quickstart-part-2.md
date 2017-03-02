@@ -385,6 +385,17 @@ tmpfs                        3.2G  4.0K  3.2G   1% /run/user/42
 tmpfs                        3.2G  8.0K  3.2G   1% /run/user/1000
 tmpfs                        3.2G   52K  3.2G   1% /run/user/1001
 ```
+
+```
+$ sudo ls -lah /home/stack/pool
+total 29G
+drwxr-xr-x.  2 stack stack   76 Mar  1 21:54 .
+drwx------. 10 stack stack  280 Mar  1 21:54 ..
+-rw-------.  1 stack stack 5.5G Mar  2 05:44 compute_0.qcow2
+-rw-------.  1 stack stack 6.9G Mar  2 05:45 control_0.qcow2
+-rw-------.  1 stack stack  16G Mar  2 05:45 undercloud.qcow2
+```
+
 * Undercloud
 
 ```

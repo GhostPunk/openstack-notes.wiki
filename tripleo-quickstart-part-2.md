@@ -369,7 +369,8 @@ PLAY RECAP *********************************************************************
 localhost                  : ok=22   changed=8    unreachable=0    failed=0   
 undercloud                 : ok=58   changed=39   unreachable=0    failed=0  
 ```
-* Dis
+* Disk space
+
 ```
 [diana@tripleo ~]$ df -h
 Filesystem                   Size  Used Avail Use% Mounted on

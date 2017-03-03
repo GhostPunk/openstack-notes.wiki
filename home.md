@@ -54,7 +54,8 @@
     - Watch "Production Chain for Everyone" by Mike Burns
     - So the wrong turn I took was noting [private comment #7](https://bugzilla.redhat.com/show_bug.cgi?id=1368588#c7) saying that they were using packstack, and then matching that fact with this other bug title: [PackStack installs Nova crontab that nova user can't run](https://bugzilla.redhat.com/show_bug.cgi?id=1289761)
     - I get now that packstack can be used to install either RDO or OSP.
-    - Now, has this bug actually been fix anywhere yet?
+    - Now, has this bug actually been fix anywhere yet? `puppet-nova` adds the cron. Start there.
+    - https://github.com/openstack/puppet-nova/commits/master/manifests/cron/archive_deleted_rows.pp
 
 * Week of February 20, 2017
   * Holiday Monday

@@ -46,6 +46,10 @@
     - root cause fix in `oslo.config 3.10.0`, https://review.openstack.org/#/c/304802/
     - nova stable/mitaka: `oslo.config>=3.7.0`
     - nova stable/newton: `oslo.config>=3.14.0`
+    - https://github.com/openstack/tripleo-puppet-elements/blob/6f338b7df06c800b59488abb4a8cf0f9d7c90fbd/elements/truncate-nova-config/install.d/11-truncate-nova-orc-install
+       ```
+install -m 0755 -o root -g root $(dirname $0)/../40-truncate-nova-config /usr/libexec/os-refresh-config/configure.d/40-truncate-nova-config
+       ```
   * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
     - I messed that triage up :( I'd like to think I wouldn't do that now 6 months later, but...
     - Watch "Production Chain for Everyone" by Mike Burns

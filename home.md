@@ -46,8 +46,9 @@
      - What is `tripleo-puppet-elements`? "These elements are used to build disk images for deploying OpenStack via Heat."
      - What's in `40-truncate-nova-config`?, http://git.openstack.org/cgit/openstack/tripleo-puppet-elements/tree/elements/truncate-nova-config/40-truncate-nova-config
      - So truncate and the `os-refresh-config`?, https://github.com/openstack/os-refresh-config
-     - If I've understood correctly, incorrect oslo config usage in nova resulted in duplicate sections in the nova config. The underlying cause was fixed/prevented in oslo.config 3.10.0, but nova stable/mitaka (OSP9) is oslo.config>=3.7.0, and nova stable/newton (OSP10) is oslo.config>=3.14.0 (and upper-constraints is oslo.config===3.9.0 for stable/mitaka)
-     - As a workaround, tripleo added a script (40-truncate-nova-config) that truncates the existing nova config and then regenerates it using os-refresh-config when it builds the disk images for OSP director deploys (which if I had to guess is where the comments are disappearing, but I'm not 100% certain yet).
+     - If I've understood correctly, incorrect oslo config usage in nova resulted in duplicate sections in the nova config. The underlying cause was fixed/prevented in `oslo.config 3.10.0`, but nova stable/mitaka (OSP9) is `oslo.config>=3.7.0`, and nova stable/newton (OSP10) is `oslo.config>=3.14.0` (and upper-constraints is `oslo.config===3.9.0` for stable/mitaka)
+     - As a workaround, tripleo added a script (`40-truncate-nova-config`) that truncates the existing nova config and then regenerates it using `os-refresh-config` when it builds the disk images for OSP director deploys (which if I had to guess is where the comments are disappearing, but I'm not 100% certain yet).
+     - Since nova no longer incorrectly uses oslo.config (I think) and olso.config now does the right thing when misused, I believe this workaround in `tripleo-puppet-elements` can be removed. 
   * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
     - I messed that triage up :( I'd like to think I wouldn't do that now 6 months later, but...
     - Watch "Production Chain for Everyone" by Mike Burns

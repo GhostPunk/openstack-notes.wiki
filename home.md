@@ -42,6 +42,7 @@
   * Read - https://docs.openstack.org/developer/puppet-openstack-guide/
   * Red Hat Bug #1427078 - [No comments in nova.conf in the overcloud.](https://bugzilla.redhat.com/1427078)
     - Upstream Bug #1568820 - [Duplicate sections in generated config](https://bugs.launchpad.net/oslo.config/+bug/1568820)
+    - Hmmm... upstream claims this was fixed in Mitaka, April 2016, 13.0.0 series, OSP9, but this report is for OSP10
   * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
     - I messed that triage up :( I'd like to think I wouldn't do that now 6 months later, but...
     - Watch "Production Chain for Everyone" by Mike Burns

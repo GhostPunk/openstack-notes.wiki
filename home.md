@@ -42,14 +42,12 @@
   * Read - https://docs.openstack.org/developer/puppet-openstack-guide/
   * Red Hat Bug #1427078 - [No comments in nova.conf in the overcloud.](https://bugzilla.redhat.com/1427078)
     - Upstream Bug #1568820 - [Duplicate sections in generated config](https://bugs.launchpad.net/oslo.config/+bug/1568820)
-    - Bug reported against OSP10 (Newton)
-    - root cause fix in `oslo.config 3.10.0`, https://review.openstack.org/#/c/304802/
-    - nova stable/mitaka: `oslo.config>=3.7.0`
-    - nova stable/newton: `oslo.config>=3.14.0`
     - https://github.com/openstack/tripleo-puppet-elements/blob/6f338b7df06c800b59488abb4a8cf0f9d7c90fbd/elements/truncate-nova-config/install.d/11-truncate-nova-orc-install
      - What is `tripleo-puppet-elements`? "These elements are used to build disk images for deploying OpenStack via Heat."
      - What's in `40-truncate-nova-config`?, http://git.openstack.org/cgit/openstack/tripleo-puppet-elements/tree/elements/truncate-nova-config/40-truncate-nova-config
      - So truncate and the `os-refresh-config`?, https://github.com/openstack/os-refresh-config
+     - If I've understood correctly, incorrect oslo config usage in nova resulted in duplicate sections in the nova config. The underlying cause was fixed/prevented in oslo.config 3.10.0, but nova stable/mitaka (OSP9) is oslo.config>=3.7.0, and nova stable/newton (OSP10) is oslo.config>=3.14.0 (and upper-constraints is oslo.config===3.9.0 for stable/mitaka)
+     - As a workaround, tripleo added a script (40-truncate-nova-config) that truncates the existing nova config and then regenerates it using os-refresh-config when it builds the disk images for OSP director deploys (which if I had to guess is where the comments are disappearing, but I'm not 100% certain yet).
   * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
     - I messed that triage up :( I'd like to think I wouldn't do that now 6 months later, but...
     - Watch "Production Chain for Everyone" by Mike Burns

@@ -44,7 +44,7 @@
   * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
     - I messed that triage up :( I'd like to think I wouldn't do that now 6 months later, but...
     - I think I recall Mike Burns did a talk about the packaging pipeline for developers. Find it.
-      - http://post-office.corp.redhat.com/archives/rh-openstack-dev/2016-November/msg00279.html
+    - Here we go: ttp://post-office.corp.redhat.com/archives/rh-openstack-dev/2016-November/msg00279.html
 
 * Week of February 20, 2017
   * Holiday Monday

@@ -52,7 +52,8 @@
 install -m 0755 -o root -g root $(dirname $0)/../40-truncate-nova-config /usr/libexec/os-refresh-config/configure.d/40-truncate-nova-config
        ```
      - What is `tripleo-puppet-elements`? "These elements are used to build disk images for deploying OpenStack via Heat."
-     - What's in `40-truncate-nova-config`?
+     - What's in `40-truncate-nova-config`? http://git.openstack.org/cgit/openstack/tripleo-puppet-elements/tree/elements/truncate-nova-config/40-truncate-nova-config
+     - So truncate and the `os-refresh-config`?
   * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
     - I messed that triage up :( I'd like to think I wouldn't do that now 6 months later, but...
     - Watch "Production Chain for Everyone" by Mike Burns

@@ -42,8 +42,8 @@
   * Read - https://docs.openstack.org/developer/puppet-openstack-guide/
   * Red Hat Bug #1427078 - [No comments in nova.conf in the overcloud.](https://bugzilla.redhat.com/1427078)
   * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
-    - I messed that triage up ;( I'd like to think I wouldn't do that now 6 months later, but...
-    - I think I recall Mike Burns (sp?) did a talk about the pipeline. Find it.
+    - I messed that triage up :( I'd like to think I wouldn't do that now 6 months later, but...
+    - I think I recall Mike Burns did a talk about the pipeline. Find it.
 
 * Week of February 20, 2017
   * Holiday Monday

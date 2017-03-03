@@ -43,8 +43,7 @@
   * Red Hat Bug #1427078 - [No comments in nova.conf in the overcloud.](https://bugzilla.redhat.com/1427078)
   * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
     - I messed that triage up :( I'd like to think I wouldn't do that now 6 months later, but...
-    - I think I recall Mike Burns did a talk about the packaging pipeline for developers. Find it.
-    - Here we go: ttp://post-office.corp.redhat.com/archives/rh-openstack-dev/2016-November/msg00279.html
+    - Watch "Production Chain for Everyone" by Mike Burns
 
 * Week of February 20, 2017
   * Holiday Monday

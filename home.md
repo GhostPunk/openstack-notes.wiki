@@ -42,9 +42,8 @@
   * Read - https://docs.openstack.org/developer/puppet-openstack-guide/
   * Red Hat Bug #1427078 - [No comments in nova.conf in the overcloud.](https://bugzilla.redhat.com/1427078)
     - Upstream Bug #1568820 - [Duplicate sections in generated config](https://bugs.launchpad.net/oslo.config/+bug/1568820)
-    - Hmmm... upstream claims this was fixed in Mitaka, April 2016, 13.0.0 series, OSP9, but this report is for OSP10
-    - Also seeing patches for this in Newton, so that can't be the case
-    - Ah workaround in nova, root cause fix in `oslo.config 3.10.0`, https://review.openstack.org/#/c/304802/
+    - Bug reported against OSP10 (Newton)
+    - root cause fix in `oslo.config 3.10.0`, https://review.openstack.org/#/c/304802/
     - nova stable/mitaka: `oslo.config>=3.7.0`
     - nova stable/newton: `oslo.config>=3.14.0`
   * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)

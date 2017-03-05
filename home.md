@@ -61,6 +61,7 @@
     - PackStack sets the destination to `/dev/null`, http://git.openstack.org/cgit/openstack/packstack/tree/packstack/puppet/modules/packstack/manifests/nova/api.pp#n62
     - Default destination in `archive_deleted_rows.pp` is `'/var/log/nova/nova-rowsflush.log'`
     - Bug is reporting `/var/log/nova/nova-manage.log`, go back to the logs in the bug
+    - From my undercloud: `undercloud_install.log:2017-03-02 03:06:55 - Notice: /Stage[main]/Nova::Cron::Archive_deleted_rows/Cron[nova-manage db archive_deleted_rows]/ensure: created`
 
 * Week of February 20, 2017
   * Holiday Monday

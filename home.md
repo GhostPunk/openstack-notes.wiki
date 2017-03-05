@@ -60,7 +60,7 @@
     - The first writes in that ^ file are the db migrations (`nova-manage db sync`, I think)
     - PackStack sets the destination to `/dev/null`, http://git.openstack.org/cgit/openstack/packstack/tree/packstack/puppet/modules/packstack/manifests/nova/api.pp#n62
     - Default destination in `archive_deleted_rows.pp` is `'/var/log/nova/nova-rowsflush.log'`
-    - Bug is reporting `/var/log/nova/nova-manage.log`, so back to the logs in the bug
+    - Bug is reporting `/var/log/nova/nova-manage.log`, go back to the logs in the bug
 
 * Week of February 20, 2017
   * Holiday Monday

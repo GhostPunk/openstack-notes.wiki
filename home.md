@@ -59,6 +59,7 @@
     - Who owns what in this log dir? http://paste.openstack.org/show/601369/
     - The first writes in that ^ file are the db migrations (`nova-manage db sync`, I think)
     - And the undercloud: http://paste.openstack.org/show/601373/
+    - packstack sets the destination to `/dev/null`, http://git.openstack.org/cgit/openstack/packstack/tree/packstack/puppet/modules/packstack/manifests/nova/api.pp#n62
 
 * Week of February 20, 2017
   * Holiday Monday

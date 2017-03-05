@@ -56,10 +56,11 @@
     - So the wrong turn I took was noting [private comment #7](https://bugzilla.redhat.com/show_bug.cgi?id=1368588#c7) saying that they were using packstack, and then matching that fact with this other bug title: [PackStack installs Nova crontab that nova user can't run](https://bugzilla.redhat.com/show_bug.cgi?id=1289761). I get now that packstack can be used to install either RDO or OSP.
     - Now, has this bug actually been fix anywhere yet? `puppet-nova` adds the cron. Start there.
     - https://github.com/openstack/puppet-nova/commits/master/manifests/cron/archive_deleted_rows.pp
-    - Who owns what in this log dir? http://paste.openstack.org/show/601369/
+    - Who owns what in this log dir? http://paste.openstack.org/show/601369/ and http://paste.openstack.org/show/601373/
     - The first writes in that ^ file are the db migrations (`nova-manage db sync`, I think)
-    - And the undercloud: http://paste.openstack.org/show/601373/
-    - packstack sets the destination to `/dev/null`, http://git.openstack.org/cgit/openstack/packstack/tree/packstack/puppet/modules/packstack/manifests/nova/api.pp#n62
+    - PackStack sets the destination to `/dev/null`, http://git.openstack.org/cgit/openstack/packstack/tree/packstack/puppet/modules/packstack/manifests/nova/api.pp#n62
+    - Default destination in `archive_deleted_rows.pp` is `'/var/log/nova/nova-rowsflush.log'`
+    - Bug is reporting `/var/log/nova/nova-manage.log`, so back to the logs in the bug
 
 * Week of February 20, 2017
   * Holiday Monday

@@ -57,7 +57,7 @@
     - Now, has this bug actually been fix anywhere yet? `puppet-nova` adds the cron. Start there.
     - https://github.com/openstack/puppet-nova/commits/master/manifests/cron/archive_deleted_rows.pp
     - Who owns what in this log dir? http://paste.openstack.org/show/601369/
-    - The first writes in that ^ file are the db migrations (sync command I think)
+    - The first writes in that ^ file are the db migrations (`nova-manage db sync`, I think)
     - And the undercloud: http://paste.openstack.org/show/601373/
 
 * Week of February 20, 2017

@@ -13,8 +13,10 @@
   * TODO: More manual testing of the STU changes against devstack
 
 * Week of March 6, 2017
-  * Review these: https://docs.openstack.org/developer/tripleo-docs/containers_deployment/
-  * Read - https://dprince.github.io/docker-puppet.html
+  * TODO: Review these docs: https://docs.openstack.org/developer/tripleo-docs/containers_deployment/
+  * TODO: Read - https://dprince.github.io/docker-puppet.html
+  * Red Hat Bug #1427078 - [No comments in nova.conf in the overcloud.](https://bugzilla.redhat.com/1427078)
+  * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips
@@ -23,7 +25,7 @@
     - master failed after `207m23.840s` minutes - https://gist.github.com/dianaclarke/973476af4c145aa2d63b0388a78160a1
     - OMG! It worked! newton, `166m0.430s` minutes - https://gist.github.com/dianaclarke/a2916a284003ad55ae6c6a8e7be64859
   * TODO: Clean-up any downstream bugzilla issues assigned to me
-    - Revisit - Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it ](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
+    - Revisit - Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
   * It looks like the `tripleo-quickstart-extras` repo isn't being indexed by http://codesearch.openstack.org/
     - This will probably point me in the right direction: https://github.com/openstack-infra/infra-specs/blob/master/specs/code-search.rst
     - Create tripleo-quickstart-extras project - https://github.com/openstack-infra/project-config/commit/b235adc63bd9f2462b86c9359244411211827b97

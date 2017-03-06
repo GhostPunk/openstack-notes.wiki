@@ -14,6 +14,7 @@
 
 * Week of March 6, 2017
   * Review these: https://docs.openstack.org/developer/tripleo-docs/containers_deployment/
+  * Read - https://dprince.github.io/docker-puppet.html
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

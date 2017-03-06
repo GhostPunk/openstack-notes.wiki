@@ -12,6 +12,9 @@
   * TODO: Document & collect from others devstack best practises and tips
   * TODO: More manual testing of the STU changes against devstack
 
+* Week of March 6, 2017
+  * Review these: https://docs.openstack.org/developer/tripleo-docs/containers_deployment/
+
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips
   * [tripleo quickstart notes, part 2](tripleo quickstart part 2)

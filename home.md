@@ -21,6 +21,7 @@
     - Why is tripleo/packstack/etc running the nova db migrations as root (rather than as the nova user)? Look at the annotations for these callers: http://codesearch.openstack.org/?q=nova-manage%20db%20sync&i=nope&files=&repos=
   * Review - [Fix ValueError when incorrect metadata passed](https://review.openstack.org/#/c/441750/)
   * Review - [Remove functional tests for removed commands](https://review.openstack.org/#/c/439795/)
+  * Review - [Deprecate list-secgroup command](https://review.openstack.org/#/c/441730/)
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

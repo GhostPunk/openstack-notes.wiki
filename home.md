@@ -20,6 +20,7 @@
     - I suspect this is where that log path (`/var/log/nova/nova-manage.log`) comes from: https://github.com/openstack/oslo.log/blob/639404266f415de0cd805f3ae5d6c00a9e007779/oslo_log/log.py#L77
     - Why is tripleo/packstack/etc running the nova db migrations as root (rather than as the nova user)? Look at the annotations for these callers: http://codesearch.openstack.org/?q=nova-manage%20db%20sync&i=nope&files=&repos=
   * Review - [Fix ValueError when incorrect metadata passed](https://review.openstack.org/#/c/441750/)
+  * Review - [Remove functional tests for removed commands](https://review.openstack.org/#/c/439795/)
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

@@ -16,8 +16,10 @@
   * TODO: Review these docs: https://docs.openstack.org/developer/tripleo-docs/containers_deployment/
   * TODO: Read - https://dprince.github.io/docker-puppet.html
   * Red Hat Bug #1427078 - [No comments in nova.conf in the overcloud.](https://bugzilla.redhat.com/1427078)
-    - newton: http://paste.openstack.org/show/601802/
-    - master: http://paste.openstack.org/show/601806/
+    - `configure.d/`, newton: http://paste.openstack.org/show/601802/
+    - `configure.d/`, master: http://paste.openstack.org/show/601806/
+    - Output from `dib-run-parts` (via owalsh): http://paste.openstack.org/show/601808/
+    - Patch - [Remove nova.conf truncate/refresh workaround](https://review.openstack.org/#/c/442611/)
   * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
     - I suspect this is where that log path (`/var/log/nova/nova-manage.log`) comes from: https://github.com/openstack/oslo.log/blob/639404266f415de0cd805f3ae5d6c00a9e007779/oslo_log/log.py#L77
     - Why is tripleo/packstack/etc running the nova db migrations as root (rather than as the nova user)? Look at the annotations for these callers: http://codesearch.openstack.org/?q=nova-manage%20db%20sync&i=nope&files=&repos=

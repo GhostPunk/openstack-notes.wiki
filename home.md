@@ -18,6 +18,7 @@
   * Red Hat Bug #1427078 - [No comments in nova.conf in the overcloud.](https://bugzilla.redhat.com/1427078)
     - `configure.d/`, newton: http://paste.openstack.org/show/601802/
     - `configure.d/`, master: http://paste.openstack.org/show/601806/
+    - https://github.com/openstack/dib-utils/blob/694d2988cb62e1fc2d10631b9dea6ecba6c53991/bin/dib-run-parts#L99
     - Output from `dib-run-parts` (via owalsh): http://paste.openstack.org/show/601808/
     - Patch - [Remove nova.conf truncate/refresh workaround](https://review.openstack.org/#/c/442611/)
   * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)

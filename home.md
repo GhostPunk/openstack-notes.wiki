@@ -32,6 +32,7 @@
   * Read - http://hardysteven.blogspot.ca/2016/08/tripleo-deploy-artifacts-and-puppet.html
   * Review - [Add support for showing flavor details (v2.43)](https://review.openstack.org/#/c/435141/)
   * Review - [Teach simple_tenant_usage about cells](https://review.openstack.org/#/c/441388)
+  * Read - http://rspec-puppet.com/tutorial/
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

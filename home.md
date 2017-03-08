@@ -34,6 +34,7 @@
   * Review - [Teach simple_tenant_usage about cells](https://review.openstack.org/#/c/441388)
   * Read - http://rspec-puppet.com/tutorial/
   * Running just one test at a time: `$ bundle exec rspec spec/classes/nova_db_sync_spec.rb`
+  * Review - [Remove py34 tox env and pypi classifier](https://review.openstack.org/#/c/442847)
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

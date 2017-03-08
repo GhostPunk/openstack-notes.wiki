@@ -33,6 +33,7 @@
   * Review - [Add support for showing flavor details (v2.43)](https://review.openstack.org/#/c/435141/)
   * Review - [Teach simple_tenant_usage about cells](https://review.openstack.org/#/c/441388)
   * Read - http://rspec-puppet.com/tutorial/
+  * Running just one test at a time: `$ bundle exec rspec spec/classes/nova_db_sync_spec.rb`
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

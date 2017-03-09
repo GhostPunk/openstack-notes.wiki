@@ -35,6 +35,7 @@
   * Read - http://rspec-puppet.com/tutorial/
   * Running just one test at a time: `$ bundle exec rspec spec/classes/nova_db_sync_spec.rb`
   * Review - [Remove py34 tox env and pypi classifier](https://review.openstack.org/#/c/442847)
+  * Review - [Add undercloud indicator to stackrc](https://review.openstack.org/#/c/443370/)
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

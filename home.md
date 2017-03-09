@@ -37,6 +37,9 @@
   * Review - [Remove py34 tox env and pypi classifier](https://review.openstack.org/#/c/442847)
   * Review - [Add undercloud indicator to stackrc](https://review.openstack.org/#/c/443370/)
   * Review - [Add stack name indicator to overcloudrc](https://review.openstack.org/#/c/443369/)
+  * Review - [overcloudrc: set OS_AUTH_TYPE](https://review.openstack.org/#/c/437845/)
+    - http://codesearch.openstack.org/?q=OS_AUTH_TYPE&i=nope&files=&repos=
+    - No vote b/c I didn't confirm what was said in the commit message (that it's unset, and that most clients default this). I did briefly read some of the code linked above in the hound search.
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

@@ -9,7 +9,6 @@
   * Add a nova unit test that asserts that SSH key ASN.1 encoding is DER (not BER)
   * Hands-on OpenStack experience needed. Online course?
   * TODO: Articulate deployment red flags the way we articulate backport red flags
-  * TODO: Document & collect from others devstack best practises and tips
   * TODO: More manual testing of the STU changes against devstack
 
 * Week of March 6, 2017

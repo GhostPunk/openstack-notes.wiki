@@ -38,6 +38,7 @@
   * Review - [Add undercloud indicator to stackrc](https://review.openstack.org/#/c/443370/)
   * Review - [Add stack name indicator to overcloudrc](https://review.openstack.org/#/c/443369/)
   * Review - [overcloudrc: set OS_AUTH_TYPE](https://review.openstack.org/#/c/437845/)
+  * Review - [Fix typo in package_update.yaml](https://review.openstack.org/#/c/440675/)
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

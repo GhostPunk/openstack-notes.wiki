@@ -39,7 +39,7 @@
   * Review - [Add stack name indicator to overcloudrc](https://review.openstack.org/#/c/443369/)
   * Review - [overcloudrc: set OS_AUTH_TYPE](https://review.openstack.org/#/c/437845/)
     - http://codesearch.openstack.org/?q=OS_AUTH_TYPE&i=nope&files=&repos=
-    - No vote b/c I didn't confirm what was said in the commit message (that it's unset, and that most clients default this). I did briefly read some of the code linked above in the hound search.
+    - No vote b/c I didn't confirm what was said in the commit message (that it's unset, and that most clients default this to 'password'). I did briefly read some of the code linked above in the hound search, but exhausted my time box.
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

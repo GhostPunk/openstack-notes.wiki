@@ -47,6 +47,7 @@
     - "t-h-t includes profiles from puppet-tripleo which include puppet-nova manifests"
     - https://github.com/openstack/puppet-tripleo/blob/master/manifests/profile/base/nova.pp
     - https://github.com/openstack/puppet-tripleo/tree/master/manifests/profile/base/nova
+  * Review - [Add version pin for image related function](https://review.openstack.org/#/c/412391/)
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

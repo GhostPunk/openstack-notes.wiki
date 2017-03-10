@@ -42,6 +42,7 @@
   * Review - [Fix typo in package_update.yaml](https://review.openstack.org/#/c/440675/)
   * Red Hat Bug #1428572 - [Nova Cannot write to /var/log/nova/nova-manage.log on Undercloud](https://bugzilla.redhat.com/show_bug.cgi?id=1428572)
     - For bug triage, another report of the same bug I'm already working on
+    - TODO: https://docs.puppet.com/puppet/latest/types/file.html
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

@@ -45,6 +45,8 @@
     - https://docs.puppet.com/puppet/latest/types/file.html
     - https://docs.puppet.com/puppet/latest/lang_relationships.html
     - "t-h-t includes profiles from puppet-tripleo which include puppet-nova manifests"
+    - https://github.com/openstack/puppet-tripleo/blob/master/manifests/profile/base/nova.pp
+    - https://github.com/openstack/puppet-tripleo/tree/master/manifests/profile/base/nova
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

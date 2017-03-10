@@ -44,6 +44,7 @@
     - For bug triage, another report of the same bug I'm already working on
     - https://docs.puppet.com/puppet/latest/types/file.html
     - https://docs.puppet.com/puppet/latest/lang_relationships.html
+    - "t-h-t includes profiles from puppet-tripleo which include puppet-nova manifests"
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips

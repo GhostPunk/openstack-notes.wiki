@@ -10,6 +10,7 @@
   * Hands-on OpenStack experience needed. Online course?
   * TODO: Articulate deployment red flags the way we articulate backport red flags
   * TODO: More manual testing of the STU changes against devstack
+  * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
 
 * Week of March 6, 2017
   * TODO: Review these docs: https://docs.openstack.org/developer/tripleo-docs/containers_deployment/

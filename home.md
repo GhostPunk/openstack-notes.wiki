@@ -15,7 +15,7 @@
 * Week of March 13, 2017
   * Slow week vacation, work on SQLAlchemy instead
   * Red Hat Bug #1428572 - [Nova Cannot write to /var/log/nova/nova-manage.log on Undercloud](https://bugzilla.redhat.com/show_bug.cgi?id=1428572)
-    - Ask on #puppet-openstack about the consumers of puppet-nova: http://eavesdrop.openstack.org/irclogs/%23puppet-openstack/latest.log.html#t2017-03-13T12:40:43
+    - Ask on #puppet-openstack about the consumers of puppet-nova: http://eavesdrop.openstack.org/irclogs/%23puppet-openstack/%23puppet-openstack.2017-03-13.log.html#t2017-03-13T12:40:43
     - WIP Patch - [Run nova-manage commands as the nova user](https://review.openstack.org/#/c/442713/)
   * Review - [Add tests for empty association set comparison](https://gerrit.sqlalchemy.org/#/c/336)
   * Patch - [add autoescape option to startswith, endswith, and contains](https://gerrit.sqlalchemy.org/#/c/17)

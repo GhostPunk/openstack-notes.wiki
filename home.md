@@ -18,6 +18,7 @@
     - Ask on #puppet-openstack about the consumers of puppet-nova: http://eavesdrop.openstack.org/irclogs/%23puppet-openstack/latest.log.html#t2017-03-13T12:40:43
     - WIP Patch - [Run nova-manage commands as the nova user](https://review.openstack.org/#/c/442713/)
   * Review - [Add tests for empty association set comparison](https://gerrit.sqlalchemy.org/#/c/336)
+  * Patch - [add autoescape option to startswith, endswith, and contains](https://gerrit.sqlalchemy.org/#/c/17)
 
 * Week of March 6, 2017
   * TODO: Review these docs: https://docs.openstack.org/developer/tripleo-docs/containers_deployment/

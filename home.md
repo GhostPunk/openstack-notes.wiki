@@ -20,6 +20,7 @@
   * Review - [Add tests for empty association set comparison](https://gerrit.sqlalchemy.org/#/c/336)
   * Patch - [add autoescape option to startswith, endswith, and contains](https://gerrit.sqlalchemy.org/#/c/17)
   * Look for next tasks here: https://bitbucket.org/zzzeek/sqlalchemy/issues?status=new&status=open&page=2&milestone=1.2
+  * Triage = ['IS (NOT) DISTINCT FROM' operator missing](https://bitbucket.org/zzzeek/sqlalchemy/issues/3183/is-not-distinct-from-operator-missing)
 
 * Week of March 6, 2017
   * TODO: Review these docs: https://docs.openstack.org/developer/tripleo-docs/containers_deployment/

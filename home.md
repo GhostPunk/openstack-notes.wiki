@@ -23,6 +23,7 @@
   * Triage - ['IS (NOT) DISTINCT FROM' operator missing](https://bitbucket.org/zzzeek/sqlalchemy/issues/3183/is-not-distinct-from-operator-missing)
   * Try working on this one: https://bitbucket.org/zzzeek/sqlalchemy/issues/3673/detect-and-raise-for-version_id-is-null
     - http://docs.sqlalchemy.org/en/latest/orm/versioning.html
+    - Patch - [WIP - detect and raise for version_id is NULL](https://gerrit.sqlalchemy.org/#/c/341/)
 
 * Week of March 6, 2017
   * TODO: Review these docs: https://docs.openstack.org/developer/tripleo-docs/containers_deployment/

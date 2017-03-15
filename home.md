@@ -27,6 +27,8 @@
     - Notes for the third (polymorphic) case: http://paste.openstack.org/show/602876/
   * https://bitbucket.org/zzzeek/sqlalchemy/issues/3911/hybrid-decorators-are-missing-getter
     - http://docs.sqlalchemy.org/en/latest/orm/extensions/hybrid.html
+    - https://github.com/zzzeek/sqlalchemy/blob/master/lib/sqlalchemy/ext/hybrid.py
+    - https://github.com/zzzeek/sqlalchemy/blob/master/test/ext/test_hybrid.py
   * https://bitbucket.org/zzzeek/sqlalchemy/issues/3912/hybrid-decorators-mutator-decorators
 
 * Week of March 6, 2017

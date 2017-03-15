@@ -25,6 +25,8 @@
     - http://docs.sqlalchemy.org/en/latest/orm/versioning.html
     - Patch - [WIP - detect and raise for version_id is NULL](https://gerrit.sqlalchemy.org/#/c/341/)
     - Notes for the third (polymorphic) case: http://paste.openstack.org/show/602876/
+  * https://bitbucket.org/zzzeek/sqlalchemy/issues/3911/hybrid-decorators-are-missing-getter
+  * https://bitbucket.org/zzzeek/sqlalchemy/issues/3912/hybrid-decorators-mutator-decorators
 
 * Week of March 6, 2017
   * TODO: Review these docs: https://docs.openstack.org/developer/tripleo-docs/containers_deployment/

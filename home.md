@@ -30,6 +30,7 @@
     - https://github.com/zzzeek/sqlalchemy/blob/master/lib/sqlalchemy/ext/hybrid.py
     - https://github.com/zzzeek/sqlalchemy/blob/master/test/ext/test_hybrid.py
   * https://bitbucket.org/zzzeek/sqlalchemy/issues/3912/hybrid-decorators-mutator-decorators
+  * Answered - [[openstack-dev] [codesearch] how to exclude projects?](http://lists.openstack.org/pipermail/openstack-dev/2017-March/114108.html)
 
 * Week of March 6, 2017
   * TODO: Review these docs: https://docs.openstack.org/developer/tripleo-docs/containers_deployment/

@@ -34,6 +34,8 @@
   * Answered - [[openstack-dev] [codesearch] how to exclude projects?](http://lists.openstack.org/pipermail/openstack-dev/2017-March/114108.html)
   * Review - [Introduce fast8 tox target](https://review.openstack.org/#/c/446070/)
   * Review - [hound: ignore deb-* projects](https://review.openstack.org/#/c/446634/)
+  * Red Hat Bug # - [Lack of parameter validation in nova usage REST api](https://bugzilla.redhat.com/show_bug.cgi?id=1432187)
+    - private comment
 
 * Week of March 6, 2017
   * TODO: Review these docs: https://docs.openstack.org/developer/tripleo-docs/containers_deployment/

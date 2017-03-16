@@ -29,8 +29,10 @@
     - http://docs.sqlalchemy.org/en/latest/orm/extensions/hybrid.html
     - https://github.com/zzzeek/sqlalchemy/blob/master/lib/sqlalchemy/ext/hybrid.py
     - https://github.com/zzzeek/sqlalchemy/blob/master/test/ext/test_hybrid.py
+    - Patch - [WIP - hybrid_property subclassing](https://gerrit.sqlalchemy.org/#/c/345/)
   * https://bitbucket.org/zzzeek/sqlalchemy/issues/3912/hybrid-decorators-mutator-decorators
     - from cpython: https://gist.github.com/dianaclarke/fd376343e3c7aed824505c8744b2300c
+    - Patch - [WIP - hybrid_property subclassing](https://gerrit.sqlalchemy.org/#/c/345/)
   * Answered - [[openstack-dev] [codesearch] how to exclude projects?](http://lists.openstack.org/pipermail/openstack-dev/2017-March/114108.html)
   * Review - [Introduce fast8 tox target](https://review.openstack.org/#/c/446070/)
   * Review - [hound: ignore deb-* projects](https://review.openstack.org/#/c/446634/)

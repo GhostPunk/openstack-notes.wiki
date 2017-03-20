@@ -506,10 +506,5 @@ $ locate -n 5 foo              (only show 5 results)
 ```
 
 - TODO:
-    - subscription manager?
-    - yum grouplist/groupsinfo/groupinstall?
-    - nmcli
-
-- Scratch:
- - `dnf install @virtualizati`
- - https://fedoraproject.org/wiki/Get_started_with_Virtual_Machine_Manager_in_Fedora
+    - clean up formatting
+    - finish typing up all my notes

@@ -215,22 +215,19 @@ $ ssh user@host
 ```
 
 - Configuring ssh:
-  - edit `/etc/ssh/sshd_config` and `systemctl restart sshd`
-    
+  - edit `/etc/ssh/sshd_config` and `systemctl restart sshd`  
   - require key-based authentication
-    ```
+```
 PasswordAuthentication no
-    ```
-
+```
   - don't allow root to login
-    ```
+```
 PermitRootLogin no
-    ```
-
+```
   - only allow root to login with ssh keys
-    ```
+```
 PermitRootLogin without-password
-    ```
+```
 
 - Archives:
     - By default, the `umask` is subtracted during an extract (use the `p` option to override).

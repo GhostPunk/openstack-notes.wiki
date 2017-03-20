@@ -19,6 +19,7 @@
   * Hmm... I can't seem to build the nova docs anymore: `sphinx.errors.SphinxWarning: WARNING: dot command 'dot' cannot be run (needed for graphviz output), check the graphviz_dot setting`
    - fixed: `brew install graphviz`
   * These aren't rendering correctly, fix them (for 2.40): https://docs.openstack.org/developer/nova/api_microversion_history.html
+    - Patch - [Fix rest_api_version_history (2.40)](https://review.openstack.org/#/c/447688/)
 
 * Week of March 13, 2017
   * Slow week vacation, work on SQLAlchemy instead

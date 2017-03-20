@@ -17,7 +17,7 @@
   * Review - [Add tests for compute v2.40 microversion](https://review.openstack.org/#/c/447005/)
   * Red Hat Bug #1426693 - [fence_compute: project_id changed to project_name as a parameter for nova python client](https://bugzilla.redhat.com/show_bug.cgi?id=1426693)
   * Hmm... I can't seem to build the nova docs anymore: `sphinx.errors.SphinxWarning: WARNING: dot command 'dot' cannot be run (needed for graphviz output), check the graphviz_dot setting`
-   - fixed: `brew install graphviz`
+    - fixed: `brew install graphviz`
   * These aren't rendering correctly, fix them (for 2.40): https://docs.openstack.org/developer/nova/api_microversion_history.html
     - Patch - [Fix rest_api_version_history (2.40)](https://review.openstack.org/#/c/447688/)
 

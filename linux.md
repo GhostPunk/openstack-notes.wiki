@@ -392,39 +392,39 @@ $ sudo yum history undo 5
 
 - Syslog:
   - Standard log locations:
-    ```
+```
 /var/log/messages              (most syslog messages)
 /var/log/secure                (security & auth related logs)
 /var/log/maillog               (mail server related logs)
 /var/log/cron                  (cron job logs)
 /var/log/boot.log              (system boot logs)
-    ```
+```
 
   - Rules for log message routing:
-    ```
+```
 /etc/rsyslog.conf
 /etc/rsyslog.d/
-    ```
+```
 
   - Example rule:
-    ```
+```
 # Log anything (except mail) of level info or higher.
 # Don't log private authentication messages!
 *.info;mail.none;authpriv.none;cron.none      /var/log/messages
-    ```
+```
 
   - Make a new rule and test it with `logger`:
-    ```
+```
 # echo "*.debug  /var/log/messages-debug" > /etc/rsyslog.d/debug.conf
 # cat /etc/rsyslog.d/debug.conf 
 *.debug    /var/log/messages-debug
 # systemctl restart rsyslog
 # logger -p user.debug "testing debug messages"
-    ```
+```
+
 - Systemd Journal:
   - stored in `/run/log/`, cleared after reboot
   - or persisted in `/var/log/journal`
-
 ```
 # journalctl
 Oct 21 17:14:21 localhost.localdomain kernel: BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved

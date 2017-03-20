@@ -1,3 +1,5 @@
+(hmm... markdown rendering seems to have changed since I wrote these and now it's borked)
+
 # Linux Study Notes
 
 - Turn the effing beep off! In `/etc/inputrc`:

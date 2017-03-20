@@ -87,8 +87,7 @@ $ ls -l /usr/bin/passwd
 -rwsr-xr-x. 1 root root 27864 Aug 17  2014 /usr/bin/passwd
 ```
 
-        - example: (if the user does not have `x` then setuid will be `S` rather than `s`)
-
+    - example: (if the user does not have `x` then setuid will be `S` rather than `s`)
 ```
 $ chmod u+s foo.sh
 $ ls -l foo.sh 
@@ -96,22 +95,21 @@ $ ls -l foo.sh
 ```
  
    - setgid (`2` or `g+s`)
-        - files: executes as file's group
-        - directories: group of new file set to the directory's group
-        - good for shared folders
-        - example: 
+     - files: executes as file's group
+     - directories: group of new file set to the directory's group
+     - good for shared folders
+     - example: 
 
 ```
 $ chmod g+s foo.sh
 $ ls -l foo.sh 
 -rwxrwsr--. 1 diana diana 0 Oct 17 18:09 foo.sh
 ```
-
     - sticky bit (`1` or `o+t`)
-        - files: *no effect*
-        - directories: users with write can only delete files that they own
-        - good for `/tmp`
-        - example: 
+      - files: *no effect*
+      - directories: users with write can only delete files that they own
+      - good for `/tmp`
+      - example: 
 ```
 $ sudo chmod o+t /tmp
 $ ls -ld /tmp

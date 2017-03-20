@@ -16,6 +16,7 @@
   * Review STU blrub from tech writers
   * Review - [Add tests for compute v2.40 microversion](https://review.openstack.org/#/c/447005/)
   * Red Hat Bug #1426693 - [fence_compute: project_id changed to project_name as a parameter for nova python client](https://bugzilla.redhat.com/show_bug.cgi?id=1426693)
+  * Hmm... I can't seem to build the nova docs anymore: `sphinx.errors.SphinxWarning: WARNING: dot command 'dot' cannot be run (needed for graphviz output), check the graphviz_dot setting`
 
 * Week of March 13, 2017
   * Slow week vacation, work on SQLAlchemy instead

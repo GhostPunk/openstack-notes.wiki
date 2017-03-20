@@ -85,6 +85,7 @@ $ sudo chmod 1777 /tmp
 $ ls -l /usr/bin/passwd 
 -rwsr-xr-x. 1 root root 27864 Aug 17  2014 /usr/bin/passwd
         ```
+
         - example: (if the user does not have `x` then setuid will be `S` rather than `s`)
         ```
 $ chmod u+s foo.sh

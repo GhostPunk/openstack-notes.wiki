@@ -105,11 +105,12 @@ $ chmod g+s foo.sh
 $ ls -l foo.sh 
 -rwxrwsr--. 1 diana diana 0 Oct 17 18:09 foo.sh
 ```
-    - sticky bit (`1` or `o+t`)
-      - files: *no effect*
-      - directories: users with write can only delete files that they own
-      - good for `/tmp`
-      - example: 
+
+  - sticky bit (`1` or `o+t`)
+    - files: *no effect*
+    - directories: users with write can only delete files that they own
+    - good for `/tmp`
+    - example: 
 ```
 $ sudo chmod o+t /tmp
 $ ls -ld /tmp

@@ -77,7 +77,8 @@ $ sudo chmod 1777 /tmp
   - `x`: required to change into a directory
 
 - Special permissions (replaces the `x` slot in listings):
-  - setuid (`4` or `u+s`)
+
+- setuid (`4` or `u+s`)
     - files: executes as file's owner
     - directories: *no effect*
     - good for commands that need to edit files owned by root:

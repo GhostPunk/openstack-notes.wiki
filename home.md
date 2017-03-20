@@ -12,6 +12,10 @@
   * TODO: More manual testing of the STU changes against devstack
   * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
 
+* Week of March 20, 2017
+  * Review STU blrub from tech writers
+  * Review - [Add tests for compute v2.40 microversion](https://review.openstack.org/#/c/447005/)
+
 * Week of March 13, 2017
   * Slow week vacation, work on SQLAlchemy instead
   * Red Hat Bug #1428572 - [Nova Cannot write to /var/log/nova/nova-manage.log on Undercloud](https://bugzilla.redhat.com/show_bug.cgi?id=1428572)

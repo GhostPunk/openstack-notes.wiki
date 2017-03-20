@@ -72,34 +72,31 @@ $ sudo chmod 1777 /tmp
 ```
 
 - Directory permissions:
-    - `r`: required to list the contents of a directory  
-    - `w`: required to add/delete files in a directory
-    - `x`: required to change into a directory
+  - `r`: required to list the contents of a directory  
+  - `w`: required to add/delete files in a directory
+  - `x`: required to change into a directory
 
 - Special permissions (replaces the `x` slot in listings):
-    - setuid (`4` or `u+s`)
-        - files: executes as file's owner
-        - directories: *no effect*
-        - good for commands that need to edit files owned by root:
-
+  - setuid (`4` or `u+s`)
+    - files: executes as file's owner
+    - directories: *no effect*
+    - good for commands that need to edit files owned by root:
 ```
 $ ls -l /usr/bin/passwd 
 -rwsr-xr-x. 1 root root 27864 Aug 17  2014 /usr/bin/passwd
 ```
-
     - example: (if the user does not have `x` then setuid will be `S` rather than `s`)
 ```
 $ chmod u+s foo.sh
 $ ls -l foo.sh 
 -rwsrwxr--. 1 diana diana 0 Oct 17 18:09 foo.sh
 ```
- 
+
    - setgid (`2` or `g+s`)
      - files: executes as file's group
      - directories: group of new file set to the directory's group
      - good for shared folders
-     - example: 
-
+     - example:
 ```
 $ chmod g+s foo.sh
 $ ls -l foo.sh 

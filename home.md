@@ -21,9 +21,10 @@
     - Patch - [Fix rest_api_version_history (2.40)](https://review.openstack.org/#/c/447688/)
   * Review - [Drop deprecated aggregate-update positional args](https://review.openstack.org/#/c/447332/)
   * Bug #1671681 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugs.launchpad.net/puppet-nova/+bug/1671681)
-  * Set up a tempest dev env, [notes from last time](tempest)
+  * Set up a tempest dev env again, [notes from last time](tempest)
     - current tempest error: http://paste.openstack.org/show/603639/
     - perhaps compare my conf with another conf? http://ix.io/p95
+    - try with a fresh devstack & tempest combo
 
 * Week of March 13, 2017
   * Slow week vacation, work on SQLAlchemy instead

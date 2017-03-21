@@ -25,6 +25,7 @@
     - current tempest error: http://paste.openstack.org/show/603639/
     - perhaps compare my conf with another conf? http://ix.io/p95
     - try with a fresh devstack & tempest combo
+    - finally got it working: http://paste.openstack.org/show/603670/
 
 * Week of March 13, 2017
   * Slow week vacation, work on SQLAlchemy instead

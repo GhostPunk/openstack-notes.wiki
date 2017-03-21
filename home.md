@@ -9,7 +9,6 @@
   * Add a nova unit test that asserts that SSH key ASN.1 encoding is DER (not BER)
   * Hands-on OpenStack experience needed. Online course?
   * TODO: Articulate deployment red flags the way we articulate backport red flags
-  * TODO: More manual testing of the STU changes against devstack
   * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
 
 * Week of March 20, 2017

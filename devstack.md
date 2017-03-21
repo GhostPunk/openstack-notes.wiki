@@ -3,7 +3,7 @@
 * http://docs.openstack.org/developer/devstack/
 
 - What's in your simple DevStack setup? Note: `./stack.sh` takes me about 25 minutes.
-    ```
+```
 $ git clone https://git.openstack.org/openstack-dev/devstack
 $ cd devstack
 $ cat local.conf 
@@ -24,17 +24,17 @@ connection_debug=50
 $ time ./stack.sh
 $ . openrc admin demo
 $ nova list
-    ```
+```
 
 * A successful `./stack.sh` results in something like the following.
-    ```
+```
 This is your host IP address: 192.168.122.97
 This is your host IPv6 address: ::1
 Horizon is now available at http://192.168.122.97/dashboard
 Keystone is serving at http://192.168.122.97:5000/
 The default users are: admin and demo
 The password: 123456
-    ```
+```
 
 * Can I change `local.conf` values after running `./stack.sh`?
  - Nope! You'll need to edit them in the resulting configuration files and then restart the relevant components via screen. For example, the nova conf can be found here:

@@ -12,7 +12,7 @@
   * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
 
 * Week of March 20, 2017
-  * Review STU blrub from tech writers
+  * Review STU blurb from tech writers
   * Review - [Add tests for compute v2.40 microversion](https://review.openstack.org/#/c/447005/)
   * Red Hat Bug #1426693 - [fence_compute: project_id changed to project_name as a parameter for nova python client](https://bugzilla.redhat.com/show_bug.cgi?id=1426693)
   * Hmm... I can't seem to build the nova docs anymore: `sphinx.errors.SphinxWarning: WARNING: dot command 'dot' cannot be run (needed for graphviz output), check the graphviz_dot setting`
@@ -22,7 +22,8 @@
   * Review - [Drop deprecated aggregate-update positional args](https://review.openstack.org/#/c/447332/)
   * Bug #1671681 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugs.launchpad.net/puppet-nova/+bug/1671681)
   * Set up a tempest dev env, [notes from last time](tempest)
-    - example conf: http://ix.io/p95
+    - current tempest error: http://paste.openstack.org/show/603639/
+    - perhaps compare my conf with another conf? http://ix.io/p95
 
 * Week of March 13, 2017
   * Slow week vacation, work on SQLAlchemy instead

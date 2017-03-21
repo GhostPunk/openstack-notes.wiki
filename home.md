@@ -21,6 +21,7 @@
   * These aren't rendering correctly, fix them (for 2.40): https://docs.openstack.org/developer/nova/api_microversion_history.html
     - Patch - [Fix rest_api_version_history (2.40)](https://review.openstack.org/#/c/447688/)
   * Review - [Drop deprecated aggregate-update positional args](https://review.openstack.org/#/c/447332/)
+  * Bug #1671681 - [Permission denied: '/var/log/nova/nova-manage.log'](https://bugs.launchpad.net/puppet-nova/+bug/1671681)
 
 * Week of March 13, 2017
   * Slow week vacation, work on SQLAlchemy instead

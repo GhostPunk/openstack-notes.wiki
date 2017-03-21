@@ -213,24 +213,9 @@
 * Week of February 6, 2017
    * Red Hat Bug #1418614 - [got an unexpected keyword argument 'prompt'](https://bugzilla.redhat.com/show_bug.cgi?id=1418614)
    * How do you run the functional mysql db tests locally?
-     - See `MySQLOpportunisticTestCase`
-
-      ```     
-mysql -u root -h localhost -e 'DELETE FROM mysql.user WHERE
-User='\'''\''; FLUSH PRIVILEGES; GRANT ALL PRIVILEGES ON *.* TO
-'\''openstack_citest'\''@'\''%'\'' identified by
-'\''openstack_citest'\'' WITH GRANT OPTION;'
-    ```
-     - Normally, these test are skipped
-
-     ```
-nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions ... SKIPPED: Backend 'mysql+pymysql' is unavailable: Could not connect
-     ```
-     - After, they run and take about 24 second locally:
-
-     ```
-nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL.test_walk_versions  24.075
-     ```
+     - See `MySQLOpportunisticTestCase`, so: http://paste.openstack.org/show/603684/
+     - Normally, these `nova.tests.unit.db.test_migrations.TestNovaMigrationsMySQL` test are skipped
+     - After, they run and take about 24 second locally
      - Initial profiling dump: http://paste.openstack.org/show/597871/
    * Profile migrations, consider changes like the following: http://paste.openstack.org/show/597627/
      - Before: there are 1122 COMMIT statements (`$ grep COMMIT sql.out.fresh_db | wc -l`)

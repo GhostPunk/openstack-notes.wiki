@@ -26,6 +26,7 @@
     - perhaps compare my conf with another conf? http://ix.io/p95
     - try with a fresh devstack & tempest combo
     - finally got it working: http://paste.openstack.org/show/603670/
+    - schema hack: http://paste.openstack.org/show/603793/
 
 * Week of March 13, 2017
   * Slow week vacation, work on SQLAlchemy instead

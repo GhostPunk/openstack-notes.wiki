@@ -340,7 +340,6 @@ updated_at: NULL
 
 ```
 MariaDB [nova_api]> use nova_api; select * from instance_mappings limit 5\G
-Database changed
 *************************** 1. row ***************************
    created_at: 2017-03-21 18:46:54
    updated_at: 2017-03-21 18:47:01

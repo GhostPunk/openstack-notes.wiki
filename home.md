@@ -862,7 +862,7 @@
   * Subteam reviews, answering reviews, rebasing this patch series, etc
   * Revisit missing backing files for the nth time
   * These tests are using the old methods still: http://paste.openstack.org/show/515777/
-  * [image backend checklist](image backend checklist)
+  * [image backend checklist](image-backend-checklist)
   * Read - http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html
   * Red Hat Bug #1346236 - [Error unable to retrieve hypervisor information is coming in horizon dashboard](https://bugzilla.redhat.com/show_bug.cgi?id=1346236)
     - Juno code:
@@ -886,7 +886,7 @@
   * TODO: https://github.com/openstack/tempest
 
 * Week of June 6, 2016
-  * [image backend checklist](image backend checklist)
+  * [image backend checklist](image-backend-checklist)
   * Review subteam patches [[start here](https://etherpad.openstack.org/p/newton-nova-priorities-tracking)]
   * Downstream bug cleanup:
     - Red Hat Bug #1330628 - [no retry when using 'nova image-list' on next configured glance api_servers endpoint](https://bugzilla.redhat.com/show_bug.cgi?id=1330628)
@@ -899,7 +899,7 @@
       - perhaps related? Bug #1412285 - [InstanceInfoCacheNotFound exception](https://bugs.launchpad.net/nova/+bug/1412285)
 
 * Week of May 30, 2016
-  * [image backend checklist](image backend checklist)
+  * [image backend checklist](image-backend-checklist)
   * High-level comparison of image backend create methods: http://paste.openstack.org/show/507360/
   * Patch - [Add check_backing_from_func & check_backing_from_image](https://review.openstack.org/#/c/322285/)
   * Patch - [Delete old imagebackend methods & tests](https://review.openstack.org/#/c/322974/)
@@ -911,14 +911,14 @@
         - [Unnecessary bdm entry is created if same volume is attached twice to an instance](https://bugs.launchpad.net/nova/+bug/1427060)
 
 * Week of May 23, 2016
-  * [image backend checklist](image backend checklist)
+  * [image backend checklist](image-backend-checklist)
   * Patch - [Qcow2: add create_from_image & create_from_func](https://review.openstack.org/#/c/320610/)
   * Patch - [LVM: add create_from_image & create_from_func](https://review.openstack.org/#/c/320611/)
   * Started on `check_backing_from_func` & `check_backing_from_image`
   * Started to delete the old `imagebackend` methods and audit the resulting test failures.
 
 * Week of May 16, 2016
-  * [image backend checklist](image backend checklist)
+  * [image backend checklist](image-backend-checklist)
   * Patch - [Ploop: add create_from_image & create_from_func](https://review.openstack.org/317689)
   * Patch - [Rbd: add create_from_image & create_from_func](https://review.openstack.org/#/c/317694/)
   * Patch - [Flat: add create_from_image & create_from_func](https://review.openstack.org/#/c/317701/)

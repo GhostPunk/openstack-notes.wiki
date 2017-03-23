@@ -570,7 +570,7 @@
   * Devstack (stable/newton) - Unknown database 'nova_api': http://paste.openstack.org/show/586710/
     - Looks like this was reported already: https://bugs.launchpad.net/devstack/+bug/1620028
     - Does this fix it? https://review.openstack.org/#/c/384916/ I think so.
-  * Downstream bug triage - [compute backlog](compute backlog)
+  * Downstream bug triage - [compute backlog](compute-backlog)
   * Red Hat Bug #1341401 - [nova-api memory usage incredibly high](https://bugzilla.redhat.com/show_bug.cgi?id=1341401)
   * Bug #1635467 - [_emit_versioned_exception_notification exception](https://bugs.launchpad.net/nova/+bug/1635467)
     - Start here: [Transform wrap_exception notification to versioned format](https://review.openstack.org/#/c/310700/)
@@ -605,7 +605,7 @@
   * Red Hat Bug #1387138 - [nova allows user to boot an instance with specifying a inexistence availability zone](https://bugzilla.redhat.com/show_bug.cgi?id=1387138)
     - Start here: [Parse availability_zone in API](https://review.openstack.org/#/c/266573/)
     - Patch - [Always validate availability_zone on 'nova boot'](https://review.openstack.org/#/c/389845/)
-  * Downstream bug triage - [compute backlog](compute backlog)
+  * Downstream bug triage - [compute backlog](compute-backlog)
   * Patch - [EventReporterStub](https://review.openstack.org/378679)
 
 * Week of October 11, 2016
@@ -689,7 +689,7 @@
   * Red Hat Bug #1376493 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/show_bug.cgi?id=1376493)
    - Downstream Patch: [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83814) - OSP9 
   *  Bug #1613199 - [nova should accept pre-pended comments in public keys](https://bugs.launchpad.net/nova/+bug/1613199)
-   - Note that the prepended comment doesn't change the fingerprint - [ssh public key comments notes](key comments) 
+   - Note that the prepended comment doesn't change the fingerprint - [ssh public key comments notes](key-comments) 
   * Red Hat Bug # 1375048 - [Volume's info gets inconsistent between nova and cinder, when two instances are booted from the same volume simultaneously](https://bugzilla.redhat.com/show_bug.cgi?id=1375048)
     - [Detach and terminate conn if Cinder attach fails](https://review.openstack.org/#/c/186742/)
     - [Add checks for preventing unexpected detaching volume](https://review.openstack.org/#/c/354617/)
@@ -703,7 +703,7 @@
 
 * Week of September 6, 2016
   * Installed Fedora 24 on new work machine
-  * Downstream bug triage - [compute backlog](compute backlog)
+  * Downstream bug triage - [compute backlog](compute-backlog)
   * TODO: https://www.rdoproject.org/testday/newton/milestone3/
     - RDO test days: September 8th and 9th, 2016
     - Skipped: Ended up working on Red Hat Bug #1373554 instead.
@@ -722,7 +722,7 @@
     - [libvirt: use native AIO mode for cinder volumes](https://review.openstack.org/#/c/251829/)
 
 * Week of August 29, 2016
-  * Switch focus to the downstream [compute bugzilla backlog](compute backlog)
+  * Switch focus to the downstream [compute bugzilla backlog](compute-backlog)
   * Red Hat Bug #1368588 - [Permission denied: '/var/log/nova/nova-manage.log](https://bugzilla.redhat.com/show_bug.cgi?id=1368588)
     - OUTCOME: DUPLICATE, Marked as a duplicate of [Red Hat Bug #1289761 - PackStack installs Nova crontab that nova user can't run](https://bugzilla.redhat.com/show_bug.cgi?id=1289761)
   * Red Hat Bug #1350424 - [compute_monitors parameter is a nested list](https://bugzilla.redhat.com/show_bug.cgi?id=1350424)

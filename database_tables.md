@@ -178,7 +178,6 @@ MariaDB [nova]> use nova_api; show tables;
 ```
 
 ```
-
 MariaDB [nova_api]> use nova_cell0; show tables;
 +--------------------------------------------+
 | Tables_in_nova_cell0                       |
@@ -296,5 +295,38 @@ MariaDB [nova_api]> use nova_cell0; show tables;
 +--------------------------------------------+
 110 rows in set (0.00 sec)
 ```
+
+```
+MariaDB [nova_cell0]> use nova_cell0; select * from cells\G
+Empty set (0.00 sec)
+```
+
+```
+MariaDB [nova]> use nova; select * from cells\G
+Empty set (0.00 sec)
+```
+
+```
+MariaDB [nova_api]> use nova_api; select * from cell_mappings\G
+*************************** 1. row ***************************
+         created_at: 2017-03-21 18:24:14
+         updated_at: NULL
+                 id: 1
+               uuid: 00000000-0000-0000-0000-000000000000
+               name: cell0
+      transport_url: none:///
+database_connection: mysql+pymysql://root:123456@127.0.0.1/nova_cell0?charset=utf8
+*************************** 2. row ***************************
+         created_at: 2017-03-21 18:30:14
+         updated_at: NULL
+                 id: 2
+               uuid: 33305c00-2089-4785-870b-a6e4060ea8b9
+               name: cell1
+      transport_url: rabbit://stackrabbit:123456@192.168.122.132:5672/
+database_connection: mysql+pymysql://root:123456@127.0.0.1/nova?charset=utf8
+2 rows in set (0.00 sec)
+```
+
+
 
 

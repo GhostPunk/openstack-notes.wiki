@@ -27,7 +27,7 @@
     - try with a fresh devstack & tempest combo
     - finally got it working: http://paste.openstack.org/show/603670/
     - schema hack: http://paste.openstack.org/show/603800/
-  * What do the cells etc looks like in master devstack? [pike database tables](pike database tables)
+  * What do the cells etc looks like in master devstack? [database tables](database tables)
 
 * Week of March 13, 2017
   * Slow week vacation, work on SQLAlchemy instead

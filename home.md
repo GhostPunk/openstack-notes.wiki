@@ -493,7 +493,7 @@
   * TODO: Add tests for the endpoints that use limit & offset
   * Patch - [Correct copy/paste errors in help](https://review.openstack.org/#/c/403913/)
   * Backport - [Correct copy/paste errors in help](https://review.openstack.org/#/c/403928/)
-  * [simple tenant usage notes](simple tenant usage)
+  * [simple tenant usage notes](simple-tenant-usage)
   * Hours fighting with devstack
   * Red Hat Bug #1399096 - [after editing a flavor used by an instance, flavor is not found when doing nova show](https://bugzilla.redhat.com/show_bug.cgi?id=1399096)
     - known issue, able to repo, seen this reported a few times now, pretty certain it's wontfix
@@ -584,7 +584,7 @@
   * Patch - [Fix SAWarning in TestResourceProvider](https://review.openstack.org/390958)
   * Current database poison warnings: http://paste.openstack.org/show/587194/ & http://paste.openstack.org/show/587184/
   * Red Hat Bug #1389294 - [nova resize does not resize the storage for instance booted from an image](https://bugzilla.redhat.com/show_bug.cgi?id=1389294)
-  * [simple tenant usage notes](simple tenant usage)
+  * [simple tenant usage notes](simple-tenant-usage)
   * Patch - [Fix database poison warnings, part 23](https://review.openstack.org/#/c/391474/)
   * Patch - [Fix database poison warnings, part 24](https://review.openstack.org/391512)
   * TODO: Review - [Reduce time and memory usage of tenant usage](https://review.openstack.org/#/c/343734/)
@@ -610,7 +610,7 @@
 
 * Week of October 11, 2016
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
-  * [simple tenant usage notes](simple tenant usage)
+  * [simple tenant usage notes](simple-tenant-usage)
   * See: "API changes on limit / marker / sort in Newton" thread on openstack-dev
   * TODO: python-novaclient needs to be updated too (for simple tenant usage paging)
   * Patch - [EventReporterStub](https://review.openstack.org/378679)
@@ -621,7 +621,7 @@
 
 * Week of October 3, 2016
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
-  * [simple tenant usage notes](simple tenant usage)
+  * [simple tenant usage notes](simple-tenant-usage)
   * Bug? nah... looks like it's fixed already
     - stable/mitaka devstack: `WHERE migrations.deleted = 0 AND migrations.status IN ('e', 'r', 'r', 'o', 'r')`
     - stable/newton devstack: `WHERE migrations.deleted = 0 AND migrations.status IN ('error')`

@@ -327,6 +327,57 @@ database_connection: mysql+pymysql://root:123456@127.0.0.1/nova?charset=utf8
 2 rows in set (0.00 sec)
 ```
 
+```
+MariaDB [nova_api]> use nova_api; select * from host_mappings\G
+*************************** 1. row ***************************
+created_at: 2017-03-21 18:37:14
+updated_at: NULL
+        id: 1
+   cell_id: 2
+      host: fedora25-master
+1 row in set (0.01 sec)
+```
+
+```
+MariaDB [nova_api]> use nova_api; select * from instance_mappings limit 5\G
+Database changed
+*************************** 1. row ***************************
+   created_at: 2017-03-21 18:46:54
+   updated_at: 2017-03-21 18:47:01
+           id: 1
+instance_uuid: 48025c8d-3f2e-4cf9-9de2-339b29ea9a70
+      cell_id: 2
+   project_id: cdeee62e69e348358901ce0945bb2355
+*************************** 2. row ***************************
+   created_at: 2017-03-21 18:47:41
+   updated_at: 2017-03-21 18:47:43
+           id: 2
+instance_uuid: 1aa115bd-62f5-4a1f-adbb-4b19212cbb0d
+      cell_id: 2
+   project_id: cdeee62e69e348358901ce0945bb2355
+*************************** 3. row ***************************
+   created_at: 2017-03-21 18:51:19
+   updated_at: 2017-03-21 18:51:21
+           id: 3
+instance_uuid: 68fe82ab-a34c-4d8f-8575-bd0f327b32db
+      cell_id: 2
+   project_id: cdeee62e69e348358901ce0945bb2355
+*************************** 4. row ***************************
+   created_at: 2017-03-21 18:55:45
+   updated_at: 2017-03-21 18:55:47
+           id: 4
+instance_uuid: 3d2718e5-910a-41b1-8880-256952233e41
+      cell_id: 2
+   project_id: a829460ab29c4eff97c182d5144ef358
+*************************** 5. row ***************************
+   created_at: 2017-03-21 18:56:46
+   updated_at: 2017-03-21 18:56:48
+           id: 5
+instance_uuid: f6107206-e260-4b63-95a7-5a5479646446
+      cell_id: 2
+   project_id: 361f23937c8f475c86a7988911d897f3
+5 rows in set (0.00 sec)
+```
 
 
 

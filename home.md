@@ -643,8 +643,8 @@
   * Reviewed: [Don't load deleted instances](https://code.engineering.redhat.com/gerrit/#/c/85570/)
   * Reviewed: [Remove mox from unit/api/openstack/compute/test_migrations.py](https://review.openstack.org/#/c/320392)
   * More setting up new machine... VPN etc
-  * Creating devstack snapshots - [notes](home lab)
-  * RDO Test Day - [notes](newton rdo test day)
+  * Creating devstack snapshots - [notes](home-lab)
+  * RDO Test Day - [notes](newton-rdo-test-day)
   * https://blueprints.launchpad.net/nova/+spec/paginate-simple-tenant-usage
   * Current test failures: http://paste.openstack.org/show/583629/
   * 100 slowest tests: http://paste.openstack.org/show/583636/
@@ -661,7 +661,7 @@
   * Watched: [Retrospective in 5 Minutes by Elise Gafford](https://mojo.redhat.com/docs/DOC-1089655)
   * Reviewed: [stub out instances_path in unit tests](https://review.openstack.org/#/c/372623/)
   * Reviewed: [Use cursive for signature verification](https://review.openstack.org/#/c/351232/)
-  * Setting up new machine - [notes](home lab)
+  * Setting up new machine - [notes](home-lab)
   * Patch - [Fix database poison warnings, part 14](https://review.openstack.org/#/c/347531)
   * Red Hat Bug #1373473 - [Migration for instance <uuid> refers to another host's instance!](https://bugzilla.redhat.com/1373473)
     - tips: "should distinguish between case of the instance being deleted and being from the wrong host", "suppress log message if instance known to be deleted or mark the migration record as deleted"
@@ -832,7 +832,7 @@
   * Subteam reviews
   * Order testing machine
   * Increase tempest coverage for image backends - [[notes](tempest)]
-  * Resizing disks - [[notes](resize disks)]
+  * Resizing disks - [[notes](resize-disks)]
   * Resize Ephemeral Disk Bug - https://notehub.org/o3mjz
   * Started watching the GSS training videos
 

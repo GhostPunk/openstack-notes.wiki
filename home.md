@@ -710,7 +710,7 @@
   * Red Hat Bug #1373318 - [Can't re-start a stopped instance after trying to volume-update on it](https://bugzilla.redhat.com/show_bug.cgi?id=1373318)
     - [volume update notes](volume-update)
     - OUTCOME: I was only able to partially reproduce this one, so I left the status as-is for another SME.
- * Red Hat Bug #1373554 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/1373554)
+  * Red Hat Bug #1373554 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/1373554)
     - Bug #1483132 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugs.launchpad.net/nova/+bug/1483132)
     - [Bump paramiko to version 2.0](https://review.openstack.org/#/c/314595/)
     - OUTCOME: Downstream backport patches up for review.

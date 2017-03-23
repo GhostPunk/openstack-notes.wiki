@@ -505,7 +505,7 @@
 * Week of November 21, 2016
   * Compliance and Ethics Training/Certification
   * Red hat Bug #1299980 - [Pagination and Filtering For Listing OpenStack Server Groups Using REST API](https://bugzilla.redhat.com/show_bug.cgi?id=1299980) 
-     - [server group notes](server groups)
+     - [server group notes](server-groups)
   * Client Patch - [Microversion 2.39 - Simple tenant usage pagination](https://review.openstack.org/394653)
   * Patch - [api-ref: add missing os-server-groups parameters](https://review.openstack.org/#/c/400851/)
   * TODO: Audit api-ref for missing limit & offset query parameter documentation

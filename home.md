@@ -682,24 +682,24 @@
   * Reviewed: [Remove mox from compute/test_server_metadata.py](https://review.openstack.org/#/c/323112)
 
 * Week of September 12, 2016
- * Shadowing upstream release candidate issues 
- * Red Hat Bug #1373554 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/1373554)
+  * Shadowing upstream release candidate issues 
+  * Red Hat Bug #1373554 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/1373554)
     - [ASN.1 DER vs BER notes](asn1)
     - Downstream Patch: [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83813) - OSP8
- * Red Hat Bug #1376493 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/show_bug.cgi?id=1376493)
+  * Red Hat Bug #1376493 - [ssh-keygen-to-Paramiko change breaks third-party tools](https://bugzilla.redhat.com/show_bug.cgi?id=1376493)
    - Downstream Patch: [Remove paramiko dependency](https://code.engineering.redhat.com/gerrit/83814) - OSP9 
- *  Bug #1613199 - [nova should accept pre-pended comments in public keys](https://bugs.launchpad.net/nova/+bug/1613199)
+  *  Bug #1613199 - [nova should accept pre-pended comments in public keys](https://bugs.launchpad.net/nova/+bug/1613199)
    - Note that the prepended comment doesn't change the fingerprint - [ssh public key comments notes](key comments) 
   * Red Hat Bug # 1375048 - [Volume's info gets inconsistent between nova and cinder, when two instances are booted from the same volume simultaneously](https://bugzilla.redhat.com/show_bug.cgi?id=1375048)
     - [Detach and terminate conn if Cinder attach fails](https://review.openstack.org/#/c/186742/)
     - [Add checks for preventing unexpected detaching volume](https://review.openstack.org/#/c/354617/)
   * Red Hat Bug #1373613 - [Backport Nova "AIO mode for disk devices" patches to Liberty (RHOS-8) from Mitaka (RHOS-9) ](https://bugzilla.redhat.com/show_bug.cgi?id=1373613)
-    - [libvirt: use native AIO mode for image backends](https://review.openstack.org/#/c/247396/)
-      - landed upstream master circa January 2016 (Mitaka)
-      - Downstream Patch: [libvirt: use native AIO mode for image backends](https://code.engineering.redhat.com/gerrit/84856)
-    - [libvirt: use native AIO mode for cinder volumes](https://review.openstack.org/#/c/251829/)
-      - landed upstream master circa January 2016 (Mitaka)
-      - Downstream Patch: [libvirt: use native AIO mode for cinder volumes](https://code.engineering.redhat.com/gerrit/84857)
+     - [libvirt: use native AIO mode for image backends](https://review.openstack.org/#/c/247396/)
+       - landed upstream master circa January 2016 (Mitaka)
+       - Downstream Patch: [libvirt: use native AIO mode for image backends](https://code.engineering.redhat.com/gerrit/84856)
+     - [libvirt: use native AIO mode for cinder volumes](https://review.openstack.org/#/c/251829/)
+       - landed upstream master circa January 2016 (Mitaka)
+       - Downstream Patch: [libvirt: use native AIO mode for cinder volumes](https://code.engineering.redhat.com/gerrit/84857)
 
 * Week of September 6, 2016
   * Installed Fedora 24 on new work machine

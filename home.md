@@ -98,7 +98,7 @@
 
 * Week of February 27, 2017
   * Meeting - tripleo environment setup tips
-  * [tripleo quickstart notes, part 2](tripleo quickstart part 2)
+  * [tripleo quickstart notes, part 2](tripleo-quickstart-part-2)
     - newton failed after `143m13.532s` minutes - https://gist.github.com/dianaclarke/54ba9d943d8847c41ebdbd0e428ad745
     - master failed after `207m23.840s` minutes - https://gist.github.com/dianaclarke/973476af4c145aa2d63b0388a78160a1
     - OMG! It worked! newton, `166m0.430s` minutes - https://gist.github.com/dianaclarke/a2916a284003ad55ae6c6a8e7be64859

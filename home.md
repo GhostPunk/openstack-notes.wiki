@@ -781,7 +781,7 @@
       - Patch - [Restore functionaltiy to file_only.](https://github.com/kanaka/websockify/commit/d94b944f93e207d7c3b1d6aba40f433f29ac4ed6)
 
 * Week of July 18, 2016
-  * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]
+  * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing-root-disk)]
   * Verify the coverage job is working for nova, [mailing list thread](http://lists.openstack.org/pipermail/openstack-dev/2016-July/099501.html)
   * Patch - [Add nova-coverage-db to check queue](https://review.openstack.org/#/c/343922/)
   * Following along from home: https://etherpad.openstack.org/p/nova-newton-midcycle
@@ -803,7 +803,7 @@
   * Shadowing gate failure debugging
   * Watched the video from the first team retro
   * First tempest attempt - [verify root/swap/ephemeral disk sizes](https://review.openstack.org/#/c/338411/)
-  * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing root disk)]
+  * Missing local root disk (see: http://lists.openstack.org/pipermail/openstack-dev/2016-June/097529.html) - [[notes](missing-root-disk)]
   * Question - [Why is the local root disk missing ('/dev/vda')?](https://review.openstack.org/#/c/343059/)
   * Question - How many patches are abandoned for each OpenStack project? Start here:
     - http://russellbryant.net/openstack-stats/

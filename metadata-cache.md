@@ -24,14 +24,14 @@
   > You can configure OpenStack to write metadata to a special configuration drive that attaches to the instance when it boots. The instance can mount this drive and read files from it to get information that is normally available through the metadata service. http://docs.openstack.org/user-guide/cli_config_drive.html
 
 * What is the metadata test coverage like at the moment?
-    ```
+```
 Coverage for nova/api/metadata/__init__.py : 100%
 Coverage for nova/api/metadata/base.py : 90%
 Coverage for nova/api/metadata/handler.py : 88%
 Coverage for nova/api/metadata/password.py : 90%
 Coverage for nova/api/metadata/vendordata_json.py : 58%
 Coverage for nova/api/openstack/compute/image_metadata.py : 92%
-    ```
+```
 * Misc Links (as I troubleshoot):
   - http://blog.oddbit.com/2014/01/14/direct-access-to-nova-metadata/
 
@@ -39,7 +39,7 @@ Coverage for nova/api/openstack/compute/image_metadata.py : 92%
   - No need to do anything to devstack, the metadata API is enabled by default
   - Create an instance:
 
-    ```
+```
 [diana@localhost devstack]$ nova list
 +--------------------------------------+------------+--------+------------+-------------+------------------+
 | ID                                   | Name       | Status | Task State | Power State | Networks         |
@@ -90,10 +90,10 @@ Coverage for nova/api/openstack/compute/image_metadata.py : 92%
 | updated                              | 2016-03-17T15:56:59Z                                           |
 | user_id                              | 9fc7088873c24cb3befb20aaf95e7b53                               |
 +--------------------------------------+----------------------------------------------------------------+
-    ```
+```
   - ssh to the instance and query the metadata:
 
-    ```
+```
 [diana@localhost devstack]$ ssh cirros@10.0.0.2
 cirros@10.0.0.2's password: 
 $ curl http://169.254.169.254/openstack/latest/meta_data.json
@@ -106,11 +106,11 @@ $ curl http://169.254.169.254/openstack/latest/meta_data.json
   "project_id": "3331f97515194082ab1b17a106a14846", 
   "name": "instance-1"
 }
-    ```
+```
 
   - 3 Queries:
 
-    ```
+```
 2016-03-17 13:41:38.419 DEBUG nova.metadata.wsgi.server [req-f6772642-278f-4a32-9776-6f74fd5011f7 None None] (4796) accepted ('10.0.0.2', 49210) from (pid=4796) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:867
 2016-03-17 13:41:38.450 INFO sqlalchemy.engine.base.Engine [req-c57a9037-23f4-418c-ab4b-ef387419b432 None None] SELECT 1
 2016-03-17 13:41:38.451 INFO sqlalchemy.engine.base.Engine [req-c57a9037-23f4-418c-ab4b-ef387419b432 None None] {}
@@ -140,14 +140,14 @@ WHERE block_device_mapping.deleted = %(deleted_1)s AND block_device_mapping.inst
 2016-03-17 13:41:38.516 INFO sqlalchemy.engine.base.Engine [req-c57a9037-23f4-418c-ab4b-ef387419b432 None None] {u'deleted_1': 0, u'instance_uuid_1': '5a7ad0e0-c43c-4973-9d45-db7d734b31ee'}
 2016-03-17 13:41:38.518 INFO sqlalchemy.engine.base.Engine [req-c57a9037-23f4-418c-ab4b-ef387419b432 None None] ROLLBACK
 2016-03-17 13:41:38.525 INFO nova.metadata.wsgi.server [req-c57a9037-23f4-418c-ab4b-ef387419b432 None None] 10.0.0.2 "GET /openstack/latest/meta_data.json HTTP/1.1" status: 200 len: 1031 time: 0.0830131
-   ```
+```
   - It does use the cache if you query it again before it expires. No additional database queries are executed for cache hits.
 
-    ```
+```
     2016-03-17 14:00:27.887 DEBUG nova.api.metadata.handler [-]
 Using cached metadata for 10.0.0.2 from (pid=4797) get_metadata_by_remote_address
 /opt/stack/nova/nova/api/metadata/handler.py:85
-    ```
+```
       - https://github.com/openstack/nova/blob/3ad46e3c7888f533745d4ba71fd3d4095d24e242/nova/api/metadata/handler.py#L85
 
   - A metadata call takes between 0.04s and 0.08s, for cache hits and misses
@@ -156,7 +156,7 @@ Using cached metadata for 10.0.0.2 from (pid=4797) get_metadata_by_remote_addres
 
   - Create an instance:
 
-    ```
+```
 [diana@localhost devstack]$ nova list
 +--------------------------------------+------------+--------+------------+-------------+------------------+
 | ID                                   | Name       | Status | Task State | Power State | Networks         |
@@ -204,10 +204,10 @@ Using cached metadata for 10.0.0.2 from (pid=4797) get_metadata_by_remote_addres
 | updated                              | 2016-03-17T19:20:35Z                                           |
 | user_id                              | 7fd9a53ef9034b68ae7745c47f8edc0b                               |
 +--------------------------------------+----------------------------------------------------------------+
-    ```
+```
 
   - ssh to the instance and query the metadata:
-    ```
+```
 [diana@localhost devstack]$ ssh cirros@10.0.0.2 
 cirros@10.0.0.2's password: 
 $ curl http://169.254.169.254/openstack/latest/meta_data.json
@@ -220,10 +220,10 @@ $ curl http://169.254.169.254/openstack/latest/meta_data.json
   "project_id": "a379783483154bc3b93932b70f04b07f",
   "name": "instance-2"
 }
-    ```
+```
 
   - 11 Queries:
-    ```
+```
 2016-03-17 15:25:48.001 DEBUG nova.metadata.wsgi.server [-] (19372) accepted ('10.0.0.2', 58041) from (pid=19372) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:826
 2016-03-17 15:25:48.015 DEBUG nova.utils [req-73543503-eb28-4ece-805c-40f4b3c6436f None None] Reloading cached file /etc/nova/policy.json from (pid=19372) read_cached_file /opt/stack/nova/nova/utils.py:1525
 2016-03-17 15:25:48.019 DEBUG nova.openstack.common.policy [req-73543503-eb28-4ece-805c-40f4b3c6436f None None] Reloaded policy file: /etc/nova/policy.json from (pid=19372) _load_policy_file /opt/stack/nova/nova/openstack/common/policy.py:295
@@ -326,10 +326,10 @@ WHERE instances.deleted = %s AND instances.uuid = %s
 2016-03-17 15:25:48.358 INFO sqlalchemy.engine.base.Engine [req-73543503-eb28-4ece-805c-40f4b3c6436f None None] (0, 'd1542f40-9b9a-41a1-ac5d-3ec277f9d984', 1, 0, 0, 0, 0)
 2016-03-17 15:25:48.375 INFO nova.api.ec2 [-] 0.364187s 10.0.0.2 GET /openstack/latest/meta_data.json None:None 200 [curl/7.24.0 (x86_64-pc-linux-gnu) libcurl/7.24.0 OpenSSL/1.0.0j zlib/1.2.6] text/plain application/json
 2016-03-17 15:25:48.376 INFO nova.metadata.wsgi.server [req-73543503-eb28-4ece-805c-40f4b3c6436f None None] 10.0.0.2 "GET /openstack/latest/meta_data.json HTTP/1.1" status: 200 len: 1031 time: 0.3652151    
-    ```
+```
 
   - 6 Queries:
-    ```
+```
 
 2016-03-17 15:52:13.269 DEBUG nova.metadata.wsgi.server [-] (19372) accepted ('10.0.0.2', 58100) from (pid=19372) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:826
 2016-03-17 15:52:13.278 INFO sqlalchemy.engine.base.Engine [req-6c158571-a55a-4e59-8d78-47a1350d7830 None None] SELECT 1
@@ -381,9 +381,9 @@ WHERE instances.deleted = %s AND instances.uuid = %s
 2016-03-17 15:52:13.406 INFO sqlalchemy.engine.base.Engine [req-6c158571-a55a-4e59-8d78-47a1350d7830 None None] (0, 'd1542f40-9b9a-41a1-ac5d-3ec277f9d984', 1, 0, 0, 0, 0)
 2016-03-17 15:52:13.426 INFO nova.api.ec2 [-] 0.150080s 10.0.0.2 GET /openstack/latest/meta_data.json None:None 200 [curl/7.24.0 (x86_64-pc-linux-gnu) libcurl/7.24.0 OpenSSL/1.0.0j zlib/1.2.6] text/plain application/json
 2016-03-17 15:52:13.428 INFO nova.metadata.wsgi.server [req-6c158571-a55a-4e59-8d78-47a1350d7830 None None] 10.0.0.2 "GET /openstack/latest/meta_data.json HTTP/1.1" status: 200 len: 1031 time: 0.1520700
-    ```
+```
   - How about the EC2 metadata endpoint in the BZ issue?
-    ```
+```
 $ curl http://169.254.169.254/latest/meta-data/local-hostname
 instance-2.novalocal
    
@@ -437,9 +437,9 @@ WHERE instances.deleted = %s AND instances.uuid = %s
 2016-03-18 13:53:54.633 INFO sqlalchemy.engine.base.Engine [req-cb9151bd-d9e7-4cc4-a1bd-a25f175f8ee1 None None] (0, 'd1542f40-9b9a-41a1-ac5d-3ec277f9d984', 1, 0, 0, 0, 0)
 2016-03-18 13:53:54.654 INFO nova.api.ec2 [-] 0.150574s 10.0.0.2 GET /latest/meta-data/local-hostname None:None 200 [curl/7.24.0 (x86_64-pc-linux-gnu) libcurl/7.24.0 OpenSSL/1.0.0j zlib/1.2.6] text/plain text/plain
 2016-03-18 13:53:54.654 INFO nova.metadata.wsgi.server [req-cb9151bd-d9e7-4cc4-a1bd-a25f175f8ee1 None None] 10.0.0.2 "GET /latest/meta-data/local-hostname HTTP/1.1" status: 200 len: 137 time: 0.1514549
-    ```  
+```  
   * ApacheBench (master, fedora):
-    ```
+```
 $ sudo yum install httpd-tools
 
 $ curl http://169.254.169.254/latest/meta-data/local-hostname
@@ -501,7 +501,7 @@ Percentage of the requests served within a certain time (ms)
  100%   7724 (longest request)
 ```
   * ApacheBench (liberty, ubuntu):
-    ```
+```
 $ sudo apt-get install apache2-utils
 
 $ curl http://169.254.169.254/latest/meta-data/local-hostname
@@ -567,7 +567,7 @@ Percentage of the requests served within a certain time (ms)
     - By default, devstack appears to use this one (`oslo_cache.dict`): https://github.com/openstack/nova/blob/e276284791be5ee203a11283887d5cdfd2bd064e/nova/cache_utils.py#L100
     - With `memcached_servers` set, you use this one (`dogpile.cache.memcached`): https://github.com/openstack/nova/blob/e276284791be5ee203a11283887d5cdfd2bd064e/nova/cache_utils.py#L89
     - Pre-stack, you can set `memcached_servers` in `local.conf`:
-     ```
+```
 [[local|localrc]]
 DEST=/opt/stack/
 LOGDIR=$DEST/logs
@@ -580,8 +580,8 @@ RABBIT_PASSWORD=123456
 [DEFAULT]
 memcached_servers=127.0.0.1:11211
 ```  
-     - Post-stack, you can edit `memcached_servers` in `/etc/nova/nova.conf` (and restart `n-api`):
-     ```
+   - Post-stack, you can edit `memcached_servers` in `/etc/nova/nova.conf` (and restart `n-api`):
+```
 [DEFAULT]
 memcached_servers=127.0.0.1:11211
 flat_interface = ens3

@@ -12,8 +12,10 @@
   - currently 468 commits, 53 contributors
 * https://review.openstack.org/#/q/project:openstack/designate+status:open
   - currently 24 open reviews
+  - http://stackalytics.com/report/contribution/designate/180
 * https://review.openstack.org/#/q/project:openstack/python-designateclient+status:open
   - currently 5 open reviews
+  - http://stackalytics.com/report/contribution/python-designateclient/180
 * What other designate-related projects are defined by infra?
   - openstack/charm-designate
   - openstack/charm-designate-bind

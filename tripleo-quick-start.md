@@ -250,25 +250,25 @@ Domain tripleo XML configuration edited.
   - `bash quickstart.sh -e supported_distro_check=false $VIRTHOST`
 * That worked! Happy dance! Snapshot it, sister! Gah... not enough disk space for snapshot...
 
-    ```
+```
 PLAY RECAP *********************************************************************
 192.168.122.15             : ok=113  changed=51   unreachable=0    failed=0   
 localhost                  : ok=20   changed=8    unreachable=0    failed=0   
 undercloud                 : ok=37   changed=25   unreachable=0    failed=0   
-    ```
+```
 * [host] Saved the logs in `success.txt` (just realizes openstack's pastebin in truncating my logs)
 * Started again on Fedora 25, with custom storage.
 
-    ```
+```
 $ pwd
 /home/diana/images
 $ ls -lah
 -rw-------.  1 qemu  qemu   41G Feb 14 11:09 tripleo.qcow2
-    ```
+```
 * How do I access the undercloud? 
   - http://docs.openstack.org/developer/tripleo-quickstart/accessing-undercloud.html
 
-  ```
+```
 [diana@localhost ~]$ ls .quickstart/
 ara.sqlite             id_rsa_virt_host.pub   playbooks
 bin                    id_rsa_virt_power      ssh.config.ansible
@@ -277,17 +277,17 @@ hosts                  include                stackrc
 id_rsa_undercloud      lib                    tripleo-quickstart
 id_rsa_undercloud.pub  lib64                  tripleo_quickstart.egg-info
 id_rsa_virt_host       pip-selfcheck.json     usr
-  ```
+```
 
-  ```
+```
 [diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible undercloud
 Warning: Permanently added '192.168.122.236' (ECDSA) to the list of known hosts.
 Warning: Permanently added 'undercloud' (ECDSA) to the list of known hosts.
 Last login: Thu Feb  9 21:30:11 2017 from gateway
 [stack@undercloud ~]$ 
-  ```
+```
 
-  ```
+```
 [stack@undercloud ~]$ . stackrc
 
 [stack@undercloud ~]$ heat stack-list
@@ -305,14 +305,14 @@ WARNING (shell) "heat stack-list" is deprecated, please use "openstack stack lis
 +----+------------+--------------+---------------+--------------+
 
 [stack@undercloud ~]$ openstack stack list
-  ```
+```
 * This no longer appears to be true. "And you can source the overcloudrc file if you want to interact with the overcloud: `[stack@undercloud ~]$ . overcloudrc`"
 
-  ```
+```
 [stack@undercloud ~]$ . overcloudrc
 -bash: overcloudrc: No such file or directory
-  ```
-  ```
+```
+```
 [stack@undercloud ~]$ ls
 cloud-names.yaml                    overcloud-full.vmlinuz
 containers-default-parameters.yaml  overcloud-prep-containers.sh
@@ -332,16 +332,16 @@ overcloud-deploy-post.sh            undercloud_install.log
 overcloud-deploy.sh                 undercloud-install.sh
 overcloud-full.initrd               undercloud-passwords.conf
 overcloud-full.qcow2                upload_images_to_local_registry.py
-  ```
+```
 * http://docs.openstack.org/developer/tripleo-quickstart/accessing-overcloud.html
   - Hmm... that first step doesn't work for me
 
-    ```
+```
 [diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible overcloud-controller-0
 ssh: Could not resolve hostname overcloud-controller-0: Name or service not known
-    ```
+```
   - What's currently in that ssh config?
-    ```
+```
 [diana@localhost ~]$ cat $HOME/.quickstart/ssh.config.ansible
 
 Host *
@@ -369,10 +369,10 @@ Host undercloud
     User stack
     StrictHostKeyChecking no
     UserKnownHostsFile=/dev/null
-    ```
+```
   - Do I not have an overcloud yet? It said I had one right before the play recap.
 
-   ```
+```
 PLAY [validate the overcloud] **************************************************
 
 PLAY [Execute tempest against the overcloud] ***********************************
@@ -429,10 +429,10 @@ setup/undercloud : Copy instackenv.json to appliance ------------------- 19.07s
 real	75m54.095s
 user	4m54.253s
 sys	1m0.623s
-   ```
+```
 * I guess not...
 
-  ```
+```
 [diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible undercloud
 Warning: Permanently added '192.168.122.236' (ECDSA) to the list of known hosts.
 Warning: Permanently added 'undercloud' (ECDSA) to the list of known hosts.
@@ -443,12 +443,12 @@ Last login: Tue Feb 14 16:17:57 2017 from gateway
 | ID | Name | Status | Task State | Power State | Networks |
 +----+------+--------+------------+-------------+----------+
 +----+------+--------+------------+-------------+----------+
-  ```
+```
 * This game sucks!
 * Tried again (and failed): https://gist.github.com/dianaclarke/57a26f36d69111a2f1eef3c57ebd9ce4
 * But this time I do appear to have an overcloud... and I can ssh to it.
 
-   ```
+```
 [diana@tripleo ~]$ sudo ls -lah /home/stack/pool
 total 27G
 drwxr-xr-x.  2 stack stack 4.0K Feb 16 15:53 .
@@ -470,10 +470,10 @@ tmpfs                    3.2G   28K  3.2G   1% /run/user/42
 tmpfs                    3.2G  4.6M  3.2G   1% /run/user/1000
 tmpfs                    3.2G   60K  3.2G   1% /run/user/1001
 
-   ```
+```
 * Undercloud
 
-   ```
+```
 [diana@localhost ~]$  ssh -F $HOME/.quickstart/ssh.config.ansible undercloud
 
 [stack@undercloud ~]$ source stackrc
@@ -491,12 +491,12 @@ tmpfs                    3.2G   60K  3.2G   1% /run/user/1001
 +--------------------------------------+------------+-----------------+----------------------+--------------+
 | 0c4f7222-97f1-49a7-b818-69dd8c76a571 | overcloud  | CREATE_COMPLETE | 2017-02-16T21:33:50Z | None         |
 +--------------------------------------+------------+-----------------+----------------------+--------------+
-   ```
+```
 * Overcloud
 
-   ```
+```
 [diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible overcloud-controller-0
 [heat-admin@overcloud-controller-0 ~]$ 
-   ```
+```
 * Hmm... I seem to have an overcloud. I wonder why it said the overcloud deploy failed? What does it check?
 * Here's a passing run to compare it against: http://logs.openstack.org/27/433627/1/experimental-tripleo/gate-tripleo-ci-centos-7-ovb-nonha-oooq-nv/0cd618b/console.html#_2017-02-14_14_53_44_968837

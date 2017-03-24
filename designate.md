@@ -18,6 +18,19 @@
   - http://stackalytics.com/report/contribution/python-designateclient/180
 * Overall designate reviews
   - http://stackalytics.com/report/contribution/designate-group/180
+```
+Review Summary
+Total reviews: 750 (4.2 per day)
+Total reviewers: 52 (0.1 per reviewer per day)
+Total reviews by core team: 581 (3.2 per day)
+Core team size: 3 (1.1 per core per day)
+
+Contribution Summary
+On review: 258 (1.4 per day)
+Patch sets: 495 (2.8 per day)
+Commits: 148 (0.8 per day)
+Emails: 41 (0.2 per day)
+```
 * What other designate-related projects are defined by infra?
   - openstack/charm-designate
   - openstack/charm-designate-bind

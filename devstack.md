@@ -61,7 +61,7 @@ osapi_compute_workers = 2
 
 * How do I turn on database query logging in DevStack?
 
-    ```
+```
 $ cat /home/diana/devstack/local.conf
 
 [[local|localrc]]
@@ -69,13 +69,13 @@ DATABASE_QUERY_LOGGING=True
 
 ...
 
-    ```
+```
 
-    This will log any queries taking longer than 0 seconds to the slow query log:`/var/log/mariadb/mariadb-slow.log`. 
+This will log any queries taking longer than 0 seconds to the slow query log:`/var/log/mariadb/mariadb-slow.log`. 
 
 * How do I turn on database query logging for Nova in DevStack?
 
-    ```
+```
 $ cat /home/diana/devstack/local.conf
 
 ...
@@ -83,13 +83,13 @@ $ cat /home/diana/devstack/local.conf
 [[post-config|$NOVA_CONF]]
 [database]
 connection_debug=50
-    ```
+```
 
-    This will turn on SQLAlchemy logging in `/opt/stack/logs/`.
+This will turn on SQLAlchemy logging in `/opt/stack/logs/`.
 
 
 * How do I manually test a patch set? Answer: set `LIBS_FROM_GIT`, `NOVA_REPO`, `NOVA_BRANCH`, `NOVACLIENT_BRANCH`, etc in `local.conf`.
-    ```
+```
 [[local|localrc]]
 DEST=/opt/stack/
 LOGDIR=$DEST/logs
@@ -109,12 +109,12 @@ NOVACLIENT_BRANCH=refs/changes/53/394653/4
 [[post-config|$NOVA_CONF]]
 [database]
 connection_debug=50
-    ```
+```
 
 * How do I setup a DevStack at a specific release rather than master?
     - Note that you'll probably need to use an older version of Fedora too.
 
-    ```
+```
 $ git clone https://git.openstack.org/openstack-dev/devstack
 $ cd devstack
 $ git checkout stable/kilo
@@ -124,7 +124,7 @@ update local.conf
 $ time ./stack.sh
 $ . openrc admin demo
 $ nova list
-    ```
+```
 - What version of Fedora do I need for each stable release of DevStack?
   - Libery: Fedora 21 & Fedora 22 - [stask.sh](https://github.com/openstack-dev/devstack/blob/cbcce857c8eae3ec2579152c8d38e159bce0452b/stack.sh#L172)
   - Kilo: Fedora 20 & Fedora 21 - [stask.sh](https://github.com/openstack-dev/devstack/blob/b37ae29fe35f61fafb123fd38382ad7e52e99bb5/stack.sh#L176)
@@ -132,7 +132,7 @@ $ nova list
 
 * Here's what devstack's screen session looks like:
 
-    ```
+```
 2016-04-19 09:21:46.576 INFO nova.metadata.wsgi.server [-] 10.0.0.2 "GET /latest/meta-data/local-hostname HTTP/1.0" status: 200 len: 158 time: 0.0010998
 2016-04-19 09:21:46.577 DEBUG nova.api.metadata.handler [-] Using cached metadata for 10.0.0.2 from (pid=9135) get_metadata_by_remote_address /opt/stack/nova/nova/api/metadata/handler.py:85
 2016-04-19 09:21:46.577 DEBUG nova.api.metadata.handler [-] Using cached metadata for 10.0.0.2 from (pid=9136) get_metadata_by_remote_address /opt/stack/nova/nova/api/metadata/handler.py:85
@@ -148,7 +148,7 @@ $ nova list
 
 * How do you use the Nova client Python API to explore a running DevStack sandbox?
     - http://docs.openstack.org/developer/python-novaclient/api.html
-    ```
+```
 [diana@localhost ~]$ python
 >>> from novaclient import client
 >>> nova_client = client.Client('2.0', 'admin', '123456', 'admin', 'http://192.168.122.55:5000/v2.0')
@@ -159,4 +159,4 @@ $ nova list
 <Flavor: m1.medium>,
 ...
 ]
-    ```
+```

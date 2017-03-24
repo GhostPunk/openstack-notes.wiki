@@ -10,7 +10,8 @@
   - Fixed in master? Bug was reported in Juno which was released around Oct 16, 2014.
   - Hmmm: https://specs.openstack.org/openstack/cinder-specs/specs/liberty/implement-force-detach-for-safe-cleanup.html
   - Reproduce:
-    - Create instance via dashboard:
+
+- Create instance via dashboard:
 ```
 $ nova list
 +--------------------------------------+------------+--------+------------+-------------+------------------+
@@ -20,7 +21,7 @@ $ nova list
 +--------------------------------------+------------+--------+------------+-------------+------------------+
 ```
 
-     - Create volume via dashboard:
+- Create volume via dashboard:
 ```
 $ cinder list
 +--------------------------------------+-----------+----------+------+-------------+----------+-------------+
@@ -30,7 +31,7 @@ $ cinder list
 +--------------------------------------+-----------+----------+------+-------------+----------+-------------+
 ```    
 
-     - Attach volume to instance:
+- Attach volume to instance:
 ```
 $ nova volume-attach 76eea290-5523-40ff-8ca5-90a19cb4d7e2 971c61ce-fa14-4749-9646-8b2f441ea3b8
 +----------+--------------------------------------+
@@ -43,7 +44,7 @@ $ nova volume-attach 76eea290-5523-40ff-8ca5-90a19cb4d7e2 971c61ce-fa14-4749-964
 +----------+--------------------------------------+
 ``` 
 
-     - Delete instance (success):
+- Delete instance (success):
 ```
 $ nova delete 76eea290-5523-40ff-8ca5-90a19cb4d7e2
 Request to delete server 76eea290-5523-40ff-8ca5-90a19cb4d7e2 has been accepted.
@@ -54,7 +55,7 @@ Request to delete server 76eea290-5523-40ff-8ca5-90a19cb4d7e2 has been accepted.
 +----+------+--------+------------+-------------+----------+
 ```
 
-     - Create another instance and attach the volume:
+- Create another instance and attach the volume:
 ```
 $ nova list
 +--------------------------------------+------------+--------+------------+-------------+------------------+
@@ -81,7 +82,7 @@ $ nova volume-attach 51d9efbe-056e-4061-87ee-40ebdc78bc22 971c61ce-fa14-4749-964
 +----------+--------------------------------------+
 ```
 
-     - DevStack screen:
+- DevStack screen:
 
 ```
 $ screen -ls
@@ -91,15 +92,15 @@ There is a screen on:
 $ screen -r 11460.stack
 ```
 
-     - Bring down the cinder API via screen (`c-api`):
+- Bring down the cinder API via screen (`c-api`):
 
-     - This should now fail:
+- This should now fail:
 ```
 $ cinder list
 ERROR: Unable to establish connection to http://192.168.122.8:8776/v2/1dafdc28eced46bea0b4ef3fd1a19954/volumes/detail
 ```
 
-     - What happens when we delete the instance with the cinder API down? Yup, stuck in error state.
+- What happens when we delete the instance with the cinder API down? Yup, stuck in error state.
 ```
 $ nova delete 51d9efbe-056e-4061-87ee-40ebdc78bc22
 Request to delete server 51d9efbe-056e-4061-87ee-40ebdc78bc22 has been accepted.
@@ -112,7 +113,7 @@ Request to delete server 51d9efbe-056e-4061-87ee-40ebdc78bc22 has been accepted.
 +--------------------------------------+------------+--------+------------+-------------+------------------+
 ```
 
-     - Reset the instance state back to `ACTIVE`:
+- Reset the instance state back to `ACTIVE`:
 ```
 $ nova reset-state --active 51d9efbe-056e-4061-87ee-40ebdc78bc22
 Reset state for server 51d9efbe-056e-4061-87ee-40ebdc78bc22 succeeded; new state is active
@@ -125,7 +126,7 @@ $ nova list
 +--------------------------------------+------------+--------+------------+-------------+----------+ 
 ```
 
-     - Logs during a failed instance delete (with `c-api` down):
+- Logs during a failed instance delete (with `c-api` down):
 ```
 2016-03-29 13:19:49.004 DEBUG nova.osapi_compute.wsgi.server [req-50801e06-3ec0-463a-983d-6d53c693542e None None] (17028) accepted ('192.168.122.8', 41163) from (pid=17028) server /usr/lib/python2.7/site-packages/eventlet/wsgi.py:867
 
@@ -162,9 +163,9 @@ $ nova list
 2016-03-29 13:19:50.169 INFO nova.osapi_compute.wsgi.server [req-8b9dfd45-5b24-44fd-abf4-4b6067828f8e admin demo] 192.168.122.8 "DELETE /v2.1/1dafdc28eced46bea0b4ef3fd1a19954/servers/b25f6951-c5c0-4bac-a3c0-c7ebecd93e5d HTTP/1.1" status: 204 len: 275 time: 0.6138361
 ```
 
-     - Hmmm... this isn't actually hitting the code in question ;(
+- Hmmm... this isn't actually hitting the code in question ;(
 
-     - Trying again. I think I was looking at the wrong logs.
+- Trying again. I think I was looking at the wrong logs.
 ```
 $ nova list
 +--------------------------------------+------------+--------+------------+-------------+------------------+
@@ -207,10 +208,10 @@ $ nova list
 +----+------+--------+------------+-------------+----------+
 ```
 
-     - The above delete was successful because I added a diaper exception to this chain: https://github.com/openstack/nova/blob/1906aa421433713c2719dcd1ce57c541fb46fbd2/nova/compute/manager.py#L2355
-     - Conclusion: able to reproduce, submit a similar patch upstream
-     - Added upstream bug: https://bugs.launchpad.net/nova/+bug/1563547
-     - Example error message, post patch:
+- The above delete was successful because I added a diaper exception to this chain: https://github.com/openstack/nova/blob/1906aa421433713c2719dcd1ce57c541fb46fbd2/nova/compute/manager.py#L2355
+- Conclusion: able to reproduce, submit a similar patch upstream
+- Added upstream bug: https://bugs.launchpad.net/nova/+bug/1563547
+- Example error message, post patch:
 ```
 2016-04-01 09:28:50.236 WARNING nova.compute.manager [req-bcce6323-45bb-4b2e-9a59-d1d30559ac94 admin alt_demo
 ] [instance: 60147f99-f604-460a-b127-7664a825c095] Ignoring unknown exception for volume b87f98e4-edf1-4fbe-b

@@ -60,6 +60,8 @@ osapi_compute_workers = 2
 ``` 
 
 * How do I turn on database query logging in DevStack?
+  - This will log any queries taking longer than 0 seconds to the slow query log:`/var/log/mariadb/mariadb-slow.log`. 
+
 
 ```
 $ cat /home/diana/devstack/local.conf
@@ -71,9 +73,8 @@ DATABASE_QUERY_LOGGING=True
 
 ```
 
-This will log any queries taking longer than 0 seconds to the slow query log:`/var/log/mariadb/mariadb-slow.log`. 
-
 * How do I turn on database query logging for Nova in DevStack?
+  - This will turn on SQLAlchemy logging in `/opt/stack/logs/`.
 
 ```
 $ cat /home/diana/devstack/local.conf
@@ -84,9 +85,6 @@ $ cat /home/diana/devstack/local.conf
 [database]
 connection_debug=50
 ```
-
-This will turn on SQLAlchemy logging in `/opt/stack/logs/`.
-
 
 * How do I manually test a patch set? Answer: set `LIBS_FROM_GIT`, `NOVA_REPO`, `NOVA_BRANCH`, `NOVACLIENT_BRANCH`, etc in `local.conf`.
 ```

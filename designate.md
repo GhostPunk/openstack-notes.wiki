@@ -1,6 +1,8 @@
 * openstack-dev thread - [[designate] Status of the project](http://lists.openstack.org/pipermail/openstack-dev/2017-February/111894.html)
 * IRC channel: `#openstack-dns`
   - currently 81 people
+* http://eavesdrop.openstack.org/meetings/designate/
+  - #openstack-meeting-alt on Wednesdays at 17:00 UTC
 * https://bugs.launchpad.net/designate
   - currently 47 open bugs
 * https://github.com/openstack/designate

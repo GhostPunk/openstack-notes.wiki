@@ -11,7 +11,7 @@
   - currently 24 open reviews
 * https://review.openstack.org/#/q/project:openstack/python-designateclient+status:open
   - currently 5 open reviews
-* What other designate-related projects are defined by infra? Which ones do we "care" about?
+* What other designate-related projects are defined by infra?
   - openstack/charm-designate
   - openstack/charm-designate-bind
   - openstack/designate-dashboard

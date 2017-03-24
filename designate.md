@@ -39,7 +39,11 @@ Emails: 41 (0.2 per day)
 4   sonu (NEC)	                53
 5   venkatamahesh (Infinite)	12
 ```
-
+* Designate core team: https://review.openstack.org/#/admin/groups/101,members
+  - Eric Larson
+  - Graham Hayes
+  - Kiall Mac Innes
+  - Tim Simmons
 * What other designate-related projects are defined by infra?
   - openstack/charm-designate
   - openstack/charm-designate-bind

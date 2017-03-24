@@ -62,3 +62,14 @@ Emails: 41 (0.2 per day)
   - `Coverage report: 75%`
   - http://logs.openstack.org/82/436582/3/check/designate-coverage-ubuntu-xenial-nv/ec74f8b/cover/
 * https://docs.openstack.org/developer/designate/
+* Frequent warning that might be a good first patch
+```
+designate.tests.test_agent.test_backends.test_bind9.Bind9AgentBackendTestCase.test_update_zone [3.814508s] ... ok
+
+Captured stderr:
+~~~~~~~~~~~~~~~~
+    /Users/diana/workspace/designate/.tox/py27/lib/python2.7/site-packages/sqlalchemy/dialects/sqlite/base.py:1365: SAWarning: WARNING: SQL-parsed foreign key constraint '(u'domain_id', u'domains', u'id')' could not be located in PRAGMA foreign_keys for table records
+      table_name
+    /Users/diana/workspace/designate/.tox/py27/lib/python2.7/site-packages/sqlalchemy/dialects/sqlite/base.py:1365: SAWarning: WARNING: SQL-parsed foreign key constraint '(u'recordset_id', u'recordsets', u'id')' could not be located in PRAGMA foreign_keys for table records
+      table_name
+```

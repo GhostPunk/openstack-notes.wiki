@@ -31,6 +31,15 @@ Patch sets: 495 (2.8 per day)
 Commits: 148 (0.8 per day)
 Emails: 41 (0.2 per day)
 ```
+
+```
+1	Graham Hayes (SUSE) ✻	168
+2	Kiall Mac Innes (HPE) ✻	96
+3	Tim Simmons (Rackspace) ✻	74
+4	sonu (NEC)	53
+5	venkatamahesh (Infinite)	12
+```
+
 * What other designate-related projects are defined by infra?
   - openstack/charm-designate
   - openstack/charm-designate-bind

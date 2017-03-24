@@ -9,3 +9,4 @@
   - currently 24 open reviews
 * Clone the repo & run the unit tests
   - `Ran: 1500 tests in 163.0000 sec.`
+* https://docs.openstack.org/developer/designate/

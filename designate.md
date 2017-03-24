@@ -1,14 +1,16 @@
 * openstack-dev thread - [[designate] Status of the project](http://lists.openstack.org/pipermail/openstack-dev/2017-February/111894.html)
 * IRC channel: `#openstack-dns`
   - currently 81 people
+* https://bugs.launchpad.net/designate
+  - currently 47 open bugs
 * https://github.com/openstack/designate
   - currently 3374 commits, 137 contributors
 * https://github.com/openstack/python-designateclient
   - currently 468 commits, 53 contributors
-* https://bugs.launchpad.net/designate
-  - currently 47 open bugs
 * https://review.openstack.org/#/q/project:openstack/designate+status:open
   - currently 24 open reviews
+* https://review.openstack.org/#/q/project:openstack/python-designateclient+status:open
+  - currently 5 open reviews
 * Clone the repo & run the unit tests (usual song & dance worked)
   - `Ran: 1500 tests in 163.0000 sec.`
 * https://docs.openstack.org/developer/designate/

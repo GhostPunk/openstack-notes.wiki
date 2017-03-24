@@ -43,7 +43,7 @@ Emails: 41 (0.2 per day)
   - Eric Larson
   - Graham Hayes
   - Kiall Mac Innes
-  - Tim Simmons
+  - Tim Simmons (PTL)
 * What other designate-related projects are defined by infra?
   - openstack/charm-designate
   - openstack/charm-designate-bind

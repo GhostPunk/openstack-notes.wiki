@@ -11,6 +11,22 @@
   - currently 24 open reviews
 * https://review.openstack.org/#/q/project:openstack/python-designateclient+status:open
   - currently 5 open reviews
-* Clone the repo & run the unit tests (usual song & dance worked)
+* What other designate-related projects are defined by infra?
+  - openstack/charm-designate
+  - openstack/charm-designate-bind
+  - openstack/deb-designate
+  - openstack/deb-designate-dashboard
+  - openstack/deb-python-designateclient
+  - openstack/designate
+  - openstack/designate-dashboard
+  - openstack/designate-msdnsagent
+  - openstack/designate-specs
+  - openstack/designate-tempest-plugin
+  - openstack/fuel-ccp-designate
+  - openstack/fuel-plugin-designate
+  - openstack/openstack-ansible-os_designate
+  - openstack/puppet-designate
+  - openstack/python-designateclient
+* Clone the `designate` repo & run the unit tests (usual song & dance worked fine)
   - `Ran: 1500 tests in 163.0000 sec.`
 * https://docs.openstack.org/developer/designate/

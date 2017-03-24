@@ -1,3 +1,5 @@
+## Designate Project Overview
+
 * openstack-dev thread - [[designate] Status of the project](http://lists.openstack.org/pipermail/openstack-dev/2017-February/111894.html)
 * IRC channel: `#openstack-dns`
   - currently 81 people
@@ -62,6 +64,9 @@ Emails: 41 (0.2 per day)
   - `Coverage report: 75%`
   - http://logs.openstack.org/82/436582/3/check/designate-coverage-ubuntu-xenial-nv/ec74f8b/cover/
 * https://docs.openstack.org/developer/designate/
+
+## Contribution Ideas
+
 * Frequent warning that might be a good first patch
   - [see this similar fix in nova](https://github.com/openstack/nova/commit/bb1977718d697565d79322f305a401caf82d5553)
 ```

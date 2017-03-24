@@ -1,6 +1,6 @@
 * openstack-dev thread - [[designate] Status of the project](http://lists.openstack.org/pipermail/openstack-dev/2017-February/111894.html)
-* IRC channel: `#openstack-dns`
+* IRC channel: `#openstack-dns` (currently 81 people)
 * https://github.com/openstack/designate (currently 3374 commits, 137 contributors)
 * https://bugs.launchpad.net/designate (currently 47 open bugs)
-* https://review.openstack.org/#/q/project:openstack/designate
+* https://review.openstack.org/#/q/project:openstack/designate+status:open (currently 24 open reviews)
 * Clone the repo & run the unit tests: `Ran: 1500 tests in 163.0000 sec.`

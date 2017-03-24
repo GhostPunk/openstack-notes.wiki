@@ -75,4 +75,10 @@ Captured stderr:
       table_name
 ```
 * Or perhaps this bug - [openstack recordset create does not throw any error when Zero TTL Values are specified](https://bugs.launchpad.net/designate/+bug/1674565)
+  - What is the valid range for a DNS TTL? Answer: https://tools.ietf.org/html/rfc2181
+```
+   It is hereby specified that a TTL value is an unsigned number, with a
+   minimum value of 0, and a maximum value of 2147483647.  That is, a
+   maximum of 2^31 - 1.
+```
 * Another candidate - [Erroneous 'not found' logs in mdns on NOTIFYs](https://bugs.launchpad.net/designate/+bug/1671636)

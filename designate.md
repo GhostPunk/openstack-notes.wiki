@@ -57,4 +57,6 @@ Emails: 41 (0.2 per day)
   - openstack/puppet-designate
 * Clone the `designate` repo & run the unit tests (usual song & dance worked fine)
   - `Ran: 1500 tests in 163.0000 sec.`
+* What's the code coverage like? `Coverage report: 75%`
+  - http://logs.openstack.org/82/436582/3/check/designate-coverage-ubuntu-xenial-nv/ec74f8b/cover/
 * https://docs.openstack.org/developer/designate/

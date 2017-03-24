@@ -3,6 +3,8 @@
   - currently 81 people
 * https://github.com/openstack/designate
   - currently 3374 commits, 137 contributors
+* https://github.com/openstack/python-designateclient
+  - currently 468 commits, 53 contributors
 * https://bugs.launchpad.net/designate
   - currently 47 open bugs
 * https://review.openstack.org/#/q/project:openstack/designate+status:open

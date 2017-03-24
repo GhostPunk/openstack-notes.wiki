@@ -156,7 +156,7 @@
     - Duplicate? [resize failed because of instance's invalid availability zone property](https://bugs.launchpad.net/nova/+bug/1431194)
     - https://blog.russellbryant.net/2013/05/21/availability-zones-and-host-aggregates-in-openstack-compute-nova/
     - Not sure what to do next... perhaps try reproducing it? (some of my old [resize notes](resize-disks) in case they help)
-    - Manual testing notes: [host aggregate notes](host aggregates)
+    - Manual testing notes: [host aggregate notes](host-aggregates)
   * This devstack warning is annoying, look into fixing it: http://paste.openstack.org/show/598407/
     - Here's what the default devstack, stable/ocata, openrc looks like: http://paste.openstack.org/show/599900/
     - https://github.com/openstack/python-novaclient/blob/540f9ceb461e4ad55b83e873419f46d5b75bcac8/novaclient/shell.py#L844
@@ -580,7 +580,7 @@
   * https://wiki.openstack.org/wiki/Design_Summit/Ocata/Etherpads#Nova
   * Red Hat Bug #1373473 - [Migration for instance <uuid> refers to another host's instance!](https://bugzilla.redhat.com/1373473)
   * Red Hat Bug #1388417 - [Failed to detach an encrypted volume](https://bugzilla.redhat.com/show_bug.cgi?id=1388417)
-    - no luck adding ay value here
+    - no luck adding any value here
   * Patch - [Fix SAWarning in TestResourceProvider](https://review.openstack.org/390958)
   * Current database poison warnings: http://paste.openstack.org/show/587194/ & http://paste.openstack.org/show/587184/
   * Red Hat Bug #1389294 - [nova resize does not resize the storage for instance booted from an image](https://bugzilla.redhat.com/show_bug.cgi?id=1389294)

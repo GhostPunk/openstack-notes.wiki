@@ -3,3 +3,4 @@
 * https://github.com/openstack/designate
 * https://bugs.launchpad.net/designate
 * https://review.openstack.org/#/q/project:openstack/designate
+* Clone the repo & run the unit tests: `Ran: 1500 tests in 163.0000 sec.`

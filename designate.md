@@ -2,7 +2,7 @@
 * IRC channel: `#openstack-dns`
   - currently 81 people
 * http://eavesdrop.openstack.org/meetings/designate/
-  - #openstack-meeting-alt on Wednesdays at 17:00 UTC
+  - `#openstack-meeting-alt` on Wednesdays at 17:00 UTC
 * https://bugs.launchpad.net/designate
   - currently 47 open bugs
 * https://github.com/openstack/designate

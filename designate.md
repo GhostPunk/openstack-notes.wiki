@@ -74,3 +74,4 @@ Captured stderr:
     /Users/diana/workspace/designate/.tox/py27/lib/python2.7/site-packages/sqlalchemy/dialects/sqlite/base.py:1365: SAWarning: WARNING: SQL-parsed foreign key constraint '(u'recordset_id', u'recordsets', u'id')' could not be located in PRAGMA foreign_keys for table records
       table_name
 ```
+* Or perhaps this bug - [openstack recordset create does not throw any error when Zero TTL Values are specified](https://bugs.launchpad.net/designate/+bug/1674565)

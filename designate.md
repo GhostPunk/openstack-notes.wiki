@@ -16,7 +16,8 @@
 * https://review.openstack.org/#/q/project:openstack/python-designateclient+status:open
   - currently 5 open reviews
   - http://stackalytics.com/report/contribution/python-designateclient/180
-* Overall designate reviews: http://stackalytics.com/report/contribution/designate-group/180
+* Overall designate reviews
+  - http://stackalytics.com/report/contribution/designate-group/180
 * What other designate-related projects are defined by infra?
   - openstack/charm-designate
   - openstack/charm-designate-bind

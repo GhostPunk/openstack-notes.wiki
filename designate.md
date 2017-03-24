@@ -63,6 +63,7 @@ Emails: 41 (0.2 per day)
   - http://logs.openstack.org/82/436582/3/check/designate-coverage-ubuntu-xenial-nv/ec74f8b/cover/
 * https://docs.openstack.org/developer/designate/
 * Frequent warning that might be a good first patch
+  - see https://github.com/openstack/nova/commit/bb1977718d697565d79322f305a401caf82d5553
 ```
 designate.tests.test_agent.test_backends.test_bind9.Bind9AgentBackendTestCase.test_update_zone [3.814508s] ... ok
 

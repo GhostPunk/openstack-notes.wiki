@@ -75,3 +75,4 @@ Captured stderr:
       table_name
 ```
 * Or perhaps this bug - [openstack recordset create does not throw any error when Zero TTL Values are specified](https://bugs.launchpad.net/designate/+bug/1674565)
+* Another candidate - [Erroneous 'not found' logs in mdns on NOTIFYs](https://bugs.launchpad.net/designate/+bug/1671636)

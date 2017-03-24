@@ -3,6 +3,7 @@
   - currently 81 people
 * http://eavesdrop.openstack.org/meetings/designate/
   - `#openstack-meeting-alt` on Wednesdays at 17:00 UTC
+  - [most recent meeting](http://eavesdrop.openstack.org/meetings/designate/2017/designate.2017-03-22-17.00.log.html)
 * https://bugs.launchpad.net/designate
   - currently 47 open bugs
 * https://github.com/openstack/designate

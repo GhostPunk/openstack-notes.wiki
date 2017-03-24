@@ -7,6 +7,6 @@
   - currently 47 open bugs
 * https://review.openstack.org/#/q/project:openstack/designate+status:open
   - currently 24 open reviews
-* Clone the repo & run the unit tests
+* Clone the repo & run the unit tests (usual song & dance worked)
   - `Ran: 1500 tests in 163.0000 sec.`
 * https://docs.openstack.org/developer/designate/

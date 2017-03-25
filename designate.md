@@ -136,25 +136,8 @@ The test run didn't actually run any tests
 
 * Ah! See [What do I do when I see "The test run didn't actually run any tests" in the output?](https://wiki.openstack.org/wiki/Testr#What_do_I_do_when_I_see_.22The_test_run_didn.27t_actually_run_any_tests.22_in_the_output.3F)
   - "This can happen when an error is encountered during test listing, such as an import error."
+  - To see the import error:
 ```
 (designate) diana:designate diana$ source .tox/py35/bin/activate
 (py35) diana:designate diana$ testr list-tests
-running=OS_STDOUT_CAPTURE=${OS_STDOUT_CAPTURE:-1} \
-OS_STDERR_CAPTURE=${OS_STDERR_CAPTURE:-1} \
-OS_LOG_CAPTURE=${OS_LOG_CAPTURE:-1} \
-OS_DEBUG=${OS_DEBUG:-1} \
-OS_TEST_TIMEOUT=${OS_TEST_TIMEOUT:-160} \
-${PYTHON:-python} -m subunit.run discover -t ./ ${OS_TEST_PATH:-./designate/tests} --list 
---- import errors ---
-Failed to import test module: designate.tests.unit.test_agent.test_backends.test_msdns
-Traceback (most recent call last):
-  File "/Users/diana/workspace/designate/.tox/py35/lib/python3.5/site-packages/unittest2/loader.py", line 456, in _find_test_path
-    module = self._get_module_from_name(name)
-  File "/Users/diana/workspace/designate/.tox/py35/lib/python3.5/site-packages/unittest2/loader.py", line 395, in _get_module_from_name
-    __import__(name)
-  File "/Users/diana/workspace/designate/designate/tests/unit/test_agent/test_backends/test_msdns.py", line 112
-    print "%r" % zone
-             ^
-SyntaxError: Missing parentheses in call to 'print'
-Non-zero exit code (2) from test listing.
 ```

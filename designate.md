@@ -62,7 +62,7 @@ Emails: 41 (0.2 per day)
   - `Ran: 1500 tests in 163.0000 sec.`
 * And the py35 tests?
   - 16 failures OOTB on my mac dev env
-  - Does it work on fedora?
+  - Does it work on fedora? Nope, 15 test failures OOTB on fedora 25.
 * What's the code coverage like?
   - `Coverage report: 75%`
   - http://logs.openstack.org/82/436582/3/check/designate-coverage-ubuntu-xenial-nv/ec74f8b/cover/

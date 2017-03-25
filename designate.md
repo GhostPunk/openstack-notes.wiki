@@ -67,8 +67,16 @@ Emails: 41 (0.2 per day)
 
 ## Contribution Ideas
 
+* Good first bug? - [openstack recordset create does not throw any error when Zero TTL Values are specified](https://bugs.launchpad.net/designate/+bug/1674565)
+  - What is the valid range for a DNS TTL? Answer: https://tools.ietf.org/html/rfc2181
+```
+   It is hereby specified that a TTL value is an unsigned number, with a
+   minimum value of 0, and a maximum value of 2147483647.  That is, a
+   maximum of 2^31 - 1.
+```
+* Another candidate - [Erroneous 'not found' logs in mdns on NOTIFYs](https://bugs.launchpad.net/designate/+bug/1671636)
 * Python 3 stuff: https://github.com/openstack/designate/blob/master/tests-py3.txt
-* Frequent warning that might be a good first patch
+* Frequent warning in the unit test logs:
   - [see this similar fix in nova](https://github.com/openstack/nova/commit/bb1977718d697565d79322f305a401caf82d5553)
 ```
 designate.tests.test_agent.test_backends.test_bind9.Bind9AgentBackendTestCase.test_update_zone [3.814508s] ... ok
@@ -80,11 +88,3 @@ Captured stderr:
     /Users/diana/workspace/designate/.tox/py27/lib/python2.7/site-packages/sqlalchemy/dialects/sqlite/base.py:1365: SAWarning: WARNING: SQL-parsed foreign key constraint '(u'recordset_id', u'recordsets', u'id')' could not be located in PRAGMA foreign_keys for table records
       table_name
 ```
-* Or perhaps this bug - [openstack recordset create does not throw any error when Zero TTL Values are specified](https://bugs.launchpad.net/designate/+bug/1674565)
-  - What is the valid range for a DNS TTL? Answer: https://tools.ietf.org/html/rfc2181
-```
-   It is hereby specified that a TTL value is an unsigned number, with a
-   minimum value of 0, and a maximum value of 2147483647.  That is, a
-   maximum of 2^31 - 1.
-```
-* Another candidate - [Erroneous 'not found' logs in mdns on NOTIFYs](https://bugs.launchpad.net/designate/+bug/1671636)

@@ -96,7 +96,7 @@ Captured stderr:
 
 ## Python 3 Porting
 
-* TODO: Both Mmy dev envs (mac & fedora) have different failing py35 tests than CI.
+* TODO: Both my dev envs (mac & fedora) have different failing py35 tests than CI.
 * TODO: Something is wonky with py35 and tox for designate (can't run specific tests). Perhaps something like this:
 ```
 $ git diff
@@ -136,8 +136,7 @@ index 1662d88..41a9296 100644
 (designate) diana:designate diana$ tox -e py35 designate.tests.test_utils.TestUtils
 The test run didn't actually run any tests
 ```
-
-* Ah! See [What do I do when I see "The test run didn't actually run any tests" in the output?](https://wiki.openstack.org/wiki/Testr#What_do_I_do_when_I_see_.22The_test_run_didn.27t_actually_run_any_tests.22_in_the_output.3F)
+  - Ah! See [What do I do when I see "The test run didn't actually run any tests" in the output?](https://wiki.openstack.org/wiki/Testr#What_do_I_do_when_I_see_.22The_test_run_didn.27t_actually_run_any_tests.22_in_the_output.3F)
   - "This can happen when an error is encountered during test listing, such as an import error."
   - To see the import error:
 ```

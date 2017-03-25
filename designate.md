@@ -93,7 +93,40 @@ Captured stderr:
 
 ## Python 3 Porting
 
-* TODO: Something is wonky with py35 and tox for designate (can't run specific tests).
+* TODO: Something is wonky with py35 and tox for designate (can't run specific tests). Perhaps something like this:
+```
+(designate) diana:designate diana$ git diff
+diff --git a/tox.ini b/tox.ini
+index 1662d88..41a9296 100644
+--- a/tox.ini
++++ b/tox.ini
+@@ -15,7 +15,6 @@ whitelist_externals = sh
+                       rm
+ commands =
+   find . -type f -name "*.py[c|o]" -delete
+-  sh tools/pretty_tox.sh '{posargs}'
+ passenv = http_proxy
+           HTTP_PROXY
+           https_proxy
+@@ -27,9 +26,15 @@ passenv = http_proxy
+           OS_STDERR_CAPTURE
+           OS_STDOUT_CAPTURE
+ 
++[testenv:py27]
++commands =
++  {[testenv]commands}
++  sh tools/pretty_tox.sh '{posargs}'
++
+ [testenv:py35]
+ commands =
+-  ostestr --blacklist_file=tests-py3.txt
++  {[testenv]commands}
++  ostestr --blacklist_file=tests-py3.txt '{posargs}'
+ 
+ [testenv:docs]
+ commands = rm -rf doc/build
+(designate) diana:designate diana$ 
+```
 * Why aren't these tests being run when I remove `designate.tests.test_utils` from `tests-py3.txt`?
 ```
 (designate) diana:designate diana$ tox -e py35 designate.tests.test_utils.TestUtils

@@ -58,8 +58,11 @@ Emails: 41 (0.2 per day)
   - openstack/fuel-plugin-designate
   - openstack/openstack-ansible-os_designate
   - openstack/puppet-designate
-* Clone the `designate` repo & run the unit tests (usual song & dance worked fine)
+* Clone the `designate` repo & run the py27 unit tests (usual song & dance worked fine)
   - `Ran: 1500 tests in 163.0000 sec.`
+* And the py35 tests?
+  - 16 failures OOTB on my mac dev env
+  - Does it work on fedora?
 * What's the code coverage like?
   - `Coverage report: 75%`
   - http://logs.openstack.org/82/436582/3/check/designate-coverage-ubuntu-xenial-nv/ec74f8b/cover/
@@ -93,7 +96,7 @@ Captured stderr:
 
 ## Python 3 Porting
 
-* TODO: My dev env has different failing tests than CI. Perhaps it's because I'm using a mac. Try on fedora.
+* TODO: My dev env has different failing py35 tests than CI.
 * TODO: Something is wonky with py35 and tox for designate (can't run specific tests). Perhaps something like this:
 ```
 $ git diff

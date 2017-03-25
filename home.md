@@ -29,6 +29,7 @@
     - schema hack: http://paste.openstack.org/show/603800/
   * What do the cells etc looks like in master devstack? [database tables](database-tables)
   * Research the Designate project - [notes](designate)
+  * Red Hat Bug #1435747 - [Incorrect ownership of /var/log/nova/nova-placement-api.log results in scheduler failing to return valid hosts ](https://bugzilla.redhat.com/show_bug.cgi?id=1435747)
 
 * Week of March 13, 2017
   * Slow week vacation, work on SQLAlchemy instead

@@ -67,6 +67,7 @@ Emails: 41 (0.2 per day)
 
 ## Contribution Ideas
 
+* Python 3 stuff: https://github.com/openstack/designate/blob/master/tests-py3.txt
 * Frequent warning that might be a good first patch
   - [see this similar fix in nova](https://github.com/openstack/nova/commit/bb1977718d697565d79322f305a401caf82d5553)
 ```

@@ -63,6 +63,8 @@ Emails: 41 (0.2 per day)
 * And the py35 tests?
   - 16 failures OOTB on my mac dev env
   - Does it work on fedora? Nope, 15 test failures OOTB on fedora 25.
+  - And ubuntu since designate gates on ubuntu? Nope, 15 errors there too.
+  - Perhaps ask on IRC Monday what other see when they try... I must be missing something. 
 * What's the code coverage like?
   - `Coverage report: 75%`
   - http://logs.openstack.org/82/436582/3/check/designate-coverage-ubuntu-xenial-nv/ec74f8b/cover/

@@ -95,7 +95,7 @@ Captured stderr:
 
 * TODO: Something is wonky with py35 and tox for designate (can't run specific tests). Perhaps something like this:
 ```
-(designate) diana:designate diana$ git diff
+$ git diff
 diff --git a/tox.ini b/tox.ini
 index 1662d88..41a9296 100644
 --- a/tox.ini

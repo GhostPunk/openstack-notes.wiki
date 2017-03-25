@@ -75,7 +75,9 @@ Emails: 41 (0.2 per day)
    maximum of 2^31 - 1.
 ```
 * Another candidate - [Erroneous 'not found' logs in mdns on NOTIFYs](https://bugs.launchpad.net/designate/+bug/1671636)
-* Python 3 stuff: https://github.com/openstack/designate/blob/master/tests-py3.txt
+* Python 3 stuff
+  - https://wiki.openstack.org/wiki/Python3#Before_you_begin
+  - https://github.com/openstack/designate/blob/master/tests-py3.txt
 * Frequent warning in the unit test logs:
   - [see this similar fix in nova](https://github.com/openstack/nova/commit/bb1977718d697565d79322f305a401caf82d5553)
 ```

@@ -93,7 +93,7 @@ Captured stderr:
 
 ## Python 3 Porting
 
-* Something is wonky with py35 and tox for designate. Pretty sure I can just remove the py35 stanza.
+* TODO: Something is wonky with py35 and tox for designate (can't run specific tests).
 * Why aren't these tests being run when I remove `designate.tests.test_utils` from `tests-py3.txt`?
 ```
 (designate) diana:designate diana$ tox -e py35 designate.tests.test_utils.TestUtils

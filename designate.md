@@ -96,7 +96,7 @@ Captured stderr:
 
 ## Python 3 Porting
 
-* TODO: My dev env has different failing py35 tests than CI.
+* TODO: Both Mmy dev envs (mac & fedora) have different failing py35 tests than CI.
 * TODO: Something is wonky with py35 and tox for designate (can't run specific tests). Perhaps something like this:
 ```
 $ git diff

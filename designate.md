@@ -100,6 +100,7 @@ The test run didn't actually run any tests
 ```
 
 * Ah! See [What do I do when I see "The test run didn't actually run any tests" in the output?](https://wiki.openstack.org/wiki/Testr#What_do_I_do_when_I_see_.22The_test_run_didn.27t_actually_run_any_tests.22_in_the_output.3F)
+  - "This can happen when an error is encountered during test listing, such as an import error."
 ```
 (designate) diana:designate diana$ source .tox/py35/bin/activate
 (py35) diana:designate diana$ testr list-tests

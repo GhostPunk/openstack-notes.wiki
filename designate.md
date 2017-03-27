@@ -44,7 +44,7 @@ Emails: 41 (0.2 per day)
 ```
 * Designate core team: https://review.openstack.org/#/admin/groups/101,members
   - Eric Larson
-  - Graham Hayes
+  - Graham Hayes (IRC: mugsie)
   - Kiall Mac Innes
   - Tim Simmons (PTL)
 * What other designate-related projects are defined by infra?

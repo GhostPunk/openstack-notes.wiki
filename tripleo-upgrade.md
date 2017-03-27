@@ -154,7 +154,7 @@ file: file:///etc/yum.repos.d/delorean-ocata.repo, line: 1
 </body></html>
 ```
 * Patch - [typo: centos7-oacata -> centos7-ocata](https://review.openstack.org/#/c/450342/)
-* And now with the fox URL (full logs: https://gist.github.com/dianaclarke/50760d1d6890e07d23c93be9fd74c053)
+* And now with the fixed URL (full logs: https://gist.github.com/dianaclarke/50760d1d6890e07d23c93be9fd74c053)
 ```
 [stack@undercloud ~]$ sudo curl -L -o /etc/yum.repos.d/delorean-ocata.repo https://trunk.rdoproject.org/centos7-ocata/current/delorean.repo
 [stack@undercloud ~]$ sudo yum -y update instack-undercloud openstack-puppet-modules openstack-tripleo-common python-tripleoclient

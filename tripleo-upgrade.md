@@ -159,3 +159,7 @@ file: file:///etc/yum.repos.d/delorean-ocata.repo, line: 1
 [stack@undercloud ~]$ sudo curl -L -o /etc/yum.repos.d/delorean-ocata.repo https://trunk.rdoproject.org/centos7-ocata/current/delorean.repo
 [stack@undercloud ~]$ sudo yum -y update instack-undercloud openstack-puppet-modules openstack-tripleo-common python-tripleoclient
 ```
+* Upgrade
+```
+[stack@undercloud ~]$ openstack undercloud upgrade
+```

@@ -163,3 +163,28 @@ file: file:///etc/yum.repos.d/delorean-ocata.repo, line: 1
 ```
 [stack@undercloud ~]$ openstack undercloud upgrade
 ```
+* Failed
+```
+2017-03-27 18:30:53,101 INFO: [2017-03-27 18:30:53,093] (os-refresh-config) [ERROR] Aborting...
+2017-03-27 18:30:53,111 ERROR: 
+#############################################################################
+Undercloud upgrade failed.
+
+Reason: os-refresh-config failed. See log for details.
+
+See the previous output for details about what went wrong.  The full install
+log can be found at /home/stack/.instack/install-undercloud.log.
+
+#############################################################################
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/lib/python2.7/site-packages/instack_undercloud/undercloud.py", line 1439, in install
+    _run_orc(instack_env)
+  File "/usr/lib/python2.7/site-packages/instack_undercloud/undercloud.py", line 1183, in _run_orc
+    _run_live_command(args, instack_env, 'os-refresh-config')
+  File "/usr/lib/python2.7/site-packages/instack_undercloud/undercloud.py", line 554, in _run_live_command
+    raise RuntimeError('%s failed. See log for details.' % name)
+RuntimeError: os-refresh-config failed. See log for details.
+Command 'instack-upgrade-undercloud' returned non-zero exit status 1
+```

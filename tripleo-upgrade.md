@@ -153,4 +153,4 @@ file: file:///etc/yum.repos.d/delorean-ocata.repo, line: 1
 <p>The requested URL /centos7-oacata/current/delorean.repo was not found on this server.</p>
 </body></html>
 ```
-* TODO: submit docs patch: `oacata -> ocata`
+* Patch - [typo: centos7-oacata -> centos7-ocata](https://review.openstack.org/#/c/450342/)

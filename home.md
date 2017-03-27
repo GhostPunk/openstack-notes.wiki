@@ -19,6 +19,7 @@
   * Try a tripleo upgrade from Newton to Ocata for the first time - [notes](tripleo-upgrade)
   * Patch - [typo: centos7-oacata -> centos7-ocata](https://review.openstack.org/#/c/450342/)
   * Patch - [Enable posargs for the py35 tests](https://review.openstack.org/#/c/450451/)
+  * Patch - [Blacklist newly failing python 3 tests](https://review.openstack.org/#/c/450469/)
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

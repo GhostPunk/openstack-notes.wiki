@@ -89,4 +89,54 @@ haproxy[15162]: proxy nova_metadata has no server available!
 ```
 
 ```
+[stack@undercloud ~]$ sudo systemctl stop neutron-*
+[stack@undercloud ~]$ 
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:48:09 UTC):
+
+haproxy[15162]: proxy neutron has no server available!
+```
+
+```
+[stack@undercloud ~]$ sudo systemctl stop httpd
+[stack@undercloud ~]$ 
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:49:09 UTC):
+
+haproxy[15162]: proxy ceilometer has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:49:09 UTC):
+
+haproxy[15162]: proxy aodh has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:49:09 UTC):
+
+haproxy[15162]: proxy ui has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:49:09 UTC):
+
+haproxy[15162]: proxy nova_osapi has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:49:09 UTC):
+
+haproxy[15162]: proxy keystone_public has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:49:09 UTC):
+
+haproxy[15162]: proxy keystone_admin has no server available!
+```
+
+```
+[stack@undercloud ~]$ sudo yum -y update instack-undercloud openstack-puppet-modules openstack-tripleo-common python-tripleoclient
+Loaded plugins: fastestmirror, priorities
+Repository rdo-qemu-ev is listed more than once in the configuration
+
+
+File contains no section headers.
+file: file:///etc/yum.repos.d/delorean-ocata.repo, line: 1
+'<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">\n'
 ```

@@ -12,6 +12,9 @@
   * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
 
 * Week of March 20, 2017
+  * Red Hat Bug #1435747 - [Incorrect ownership of /var/log/nova/nova-placement-api.log results in scheduler failing to return valid hosts ](https://bugzilla.redhat.com/show_bug.cgi?id=1435747)
+
+* Week of March 20, 2017
   * Review STU blurb from tech writers
   * Review - [Add tests for compute v2.40 microversion](https://review.openstack.org/#/c/447005/)
   * Red Hat Bug #1426693 - [fence_compute: project_id changed to project_name as a parameter for nova python client](https://bugzilla.redhat.com/show_bug.cgi?id=1426693)

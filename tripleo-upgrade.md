@@ -34,3 +34,59 @@
 ```
 [stack@undercloud ~]$ sudo curl -L -o /etc/yum.repos.d/delorean-deps.repo https://trunk.rdoproject.org/centos7/delorean-deps.repo
 ```
+* Upgrade the undercloud:
+```
+[stack@undercloud ~]$ sudo systemctl stop openstack-*
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:46:43 UTC):
+
+haproxy[15162]: proxy glance_registry has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:46:43 UTC):
+
+haproxy[15162]: proxy zaqar_ws has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:46:43 UTC):
+
+haproxy[15162]: proxy mistral has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:46:45 UTC):
+
+haproxy[15162]: proxy heat_api has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:46:45 UTC):
+
+haproxy[15162]: proxy glance_api has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:46:45 UTC):
+
+haproxy[15162]: proxy ironic has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:46:45 UTC):
+
+haproxy[15162]: proxy ironic-inspector has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:46:45 UTC):
+
+haproxy[15162]: proxy zaqar_api has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:46:45 UTC):
+
+haproxy[15162]: proxy swift_proxy_server has no server available!
+
+
+Broadcast message from systemd-journald@undercloud.localdomain (Mon 2017-03-27 16:46:45 UTC):
+
+haproxy[15162]: proxy nova_metadata has no server available!
+```
+
+```
+```

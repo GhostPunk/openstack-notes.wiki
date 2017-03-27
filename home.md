@@ -16,6 +16,7 @@
     - https://review.openstack.org/#/q/topic:tripleo/nova/placement
     - Perhaps something like (via eglynn): https://github.com/rdo-packages/keystone-distgit/blob/047e9ec45fa69a828a1f6b274fbbaf2bd7b40a69/openstack-keystone.spec#L232
   * Ah, so this is what they mean when they say do it in the spec file: https://github.com/rdo-packages/nova-distgit/blob/0ef48b159dccc2573ce52199132bab495970708e/openstack-nova.spec#L799
+  * Try a tripleo upgrade from Newton to Ocata for the first time - [notes](tripleo-upgrade)
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

@@ -5,7 +5,7 @@
 [stack@undercloud ~]$ export CURRENT_VERSION=newton
 [stack@undercloud ~]$ export NEW_VERSION=ocata
 ```
-* Backup and disable current repos. Note that the repository files might be named differently depending on your installation:
+* Backup and disable current repos:
 ```
 [stack@undercloud ~]$ mkdir /home/stack/REPOBACKUP
 [stack@undercloud ~]$ ls /etc/yum.repos.d/delorean*

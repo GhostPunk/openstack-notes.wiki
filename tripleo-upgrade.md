@@ -15,12 +15,10 @@
 * Get and enable new repos for NEW_VERSION:
 ```
 [stack@undercloud ~]$ sudo curl -L -o /etc/yum.repos.d/delorean-ocata.repo https://trunk.rdoproject.org/centos7-oacata/current/delorean.repo
-  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                 Dload  Upload   Total   Spent    Left  Speed
-100   234  100   234    0     0    333      0 --:--:-- --:--:-- --:--:--   334
 [stack@undercloud ~]$ sudo curl -L -o /etc/yum.repos.d/delorean-deps-ocata.repo https://trunk.rdoproject.org/centos7-ocata/delorean-deps.repo
-  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                 Dload  Upload   Total   Spent    Left  Speed
-100   446  100   446    0     0   1174      0 --:--:-- --:--:-- --:--:--  1186
+```
+* Enable last known good RDO Trunk Delorean repository for core openstack packages
+```
+[stack@undercloud ~]$ sudo curl -L -o /etc/yum.repos.d/delorean.repo https://buildlogs.centos.org/centos/7/cloud/x86_64/rdo-trunk-master-tripleo/delorean.repo
 ```
 

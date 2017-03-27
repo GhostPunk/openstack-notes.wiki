@@ -163,7 +163,7 @@ file: file:///etc/yum.repos.d/delorean-ocata.repo, line: 1
 ```
 [stack@undercloud ~]$ openstack undercloud upgrade
 ```
-* Failed
+* Failed (surprise!)
 ```
 2017-03-27 18:30:53,101 INFO: [2017-03-27 18:30:53,093] (os-refresh-config) [ERROR] Aborting...
 2017-03-27 18:30:53,111 ERROR: 

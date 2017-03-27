@@ -18,6 +18,7 @@
   * Ah, so this is what they mean when they say do it in the spec file: https://github.com/rdo-packages/nova-distgit/blob/0ef48b159dccc2573ce52199132bab495970708e/openstack-nova.spec#L799
   * Try a tripleo upgrade from Newton to Ocata for the first time - [notes](tripleo-upgrade)
   * Patch - [typo: centos7-oacata -> centos7-ocata](https://review.openstack.org/#/c/450342/)
+  * Patch - [Enable posargs for the py35 tests](https://review.openstack.org/#/c/450451/)
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

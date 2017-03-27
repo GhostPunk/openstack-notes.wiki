@@ -188,3 +188,8 @@ Traceback (most recent call last):
 RuntimeError: os-refresh-config failed. See log for details.
 Command 'instack-upgrade-undercloud' returned non-zero exit status 1
 ```
+* But I do now have a placement log with nova as the owner
+```
+[stack@undercloud ~]$ sudo ls -la /var/log/nova/nova-placement-api.log
+-rw-r--r--. 1 nova nova 238714 Mar 27 18:35 /var/log/nova/nova-placement-api.log
+```

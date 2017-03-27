@@ -14,6 +14,7 @@
 * Week of March 27, 2017
   * Red Hat Bug #1435747 - [Incorrect ownership of /var/log/nova/nova-placement-api.log results in scheduler failing to return valid hosts ](https://bugzilla.redhat.com/show_bug.cgi?id=1435747)
     - https://review.openstack.org/#/q/topic:tripleo/nova/placement
+  * Ah, so this is what they mean when they say do it in the spec file: https://github.com/rdo-packages/nova-distgit/blob/rpm-master/openstack-nova.spec#L799
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

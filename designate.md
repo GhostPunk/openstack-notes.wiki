@@ -65,6 +65,7 @@ Emails: 41 (0.2 per day)
   - Does it work on fedora? Nope, 15 test failures OOTB on fedora 25.
   - And ubuntu since designate gates on ubuntu? Nope, 15 errors there too.
   - Perhaps ask on IRC Monday what other see when they try... I must be missing something. 
+  - Oh, look! These 15 failures are in CI now too: https://review.openstack.org/#/c/449901/
 * What's the code coverage like?
   - `Coverage report: 75%`
   - http://logs.openstack.org/82/436582/3/check/designate-coverage-ubuntu-xenial-nv/ec74f8b/cover/
@@ -99,6 +100,7 @@ Captured stderr:
 ## Python 3 Porting
 
 * TODO: Both my dev envs (mac & fedora) have different failing py35 tests than CI.
+  - Actually, these failures are in CI now too. What changed recently?
 * TODO: Something is wonky with py35 and tox for designate (can't run specific tests). Perhaps something like this:
 ```
 $ git diff

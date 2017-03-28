@@ -158,3 +158,10 @@ $ nova list
 ...
 ]
 ```
+
+
+```
+>>> nova_client = client.Client('2.40', username='admin', password='123456', project_id='21d99c25ed5d4e118cc22fa6b8b94e5d', auth_url='http://192.168.122.132:5000/v2.0')
+>>> nova_client.flavors.list()
+[<Flavor: m1.tiny>, <Flavor: tempest-test_flavor-191144469>, <Flavor: m1.small>, <Flavor: m1.medium>, <Flavor: m1.large>, <Flavor: m1.nano>, <Flavor: m1.xlarge>, <Flavor: m1.micro>, <Flavor: cirros256>, <Flavor: ds512M>, <Flavor: ds1G>, <Flavor: ds2G>, <Flavor: ds4G>]
+```

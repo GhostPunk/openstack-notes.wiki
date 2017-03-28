@@ -15,6 +15,8 @@
   * Red Hat Bug #1435747 - [Incorrect ownership of /var/log/nova/nova-placement-api.log results in scheduler failing to return valid hosts ](https://bugzilla.redhat.com/show_bug.cgi?id=1435747)
     - https://review.openstack.org/#/q/topic:tripleo/nova/placement
     - Perhaps something like (via eglynn): https://github.com/rdo-packages/keystone-distgit/blob/047e9ec45fa69a828a1f6b274fbbaf2bd7b40a69/openstack-keystone.spec#L232
+    - undercloud, post upgrade, CI: http://paste.openstack.org/show/604488/
+    - overcloud, post upgrade, CI: http://paste.openstack.org/show/604498/
   * Ah, so this is what they mean when they say do it in the spec file: https://github.com/rdo-packages/nova-distgit/blob/0ef48b159dccc2573ce52199132bab495970708e/openstack-nova.spec#L799
   * Try a tripleo upgrade from Newton to Ocata for the first time - [notes](tripleo-upgrade)
   * Patch - [typo: centos7-oacata -> centos7-ocata](https://review.openstack.org/#/c/450342/)

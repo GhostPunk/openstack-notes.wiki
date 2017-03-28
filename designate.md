@@ -102,6 +102,7 @@ Captured stderr:
 * TODO: Both my dev envs (mac & fedora) have different failing py35 tests than CI.
   - Actually, these failures are in CI now too. What changed recently?
   - `$ diff pip.works pip.fails`: http://paste.openstack.org/show/604381/
+  - I think it's related to `eventlet==0.19.0` vs `eventlet==0.20.1`
 * TODO: Something is wonky with py35 and tox for designate (can't run specific tests). Perhaps something like this:
 ```
 $ git diff

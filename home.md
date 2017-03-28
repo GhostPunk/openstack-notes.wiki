@@ -26,6 +26,7 @@
   * Patch - [Fix 'nova list --fields' error in no instances case](https://review.openstack.org/396074)
   * Good to know: `auditctl` http://pastebin.test.redhat.com/469408
   * Review - [Explicitly specify arguments of server_groups creation](https://review.openstack.org/#/c/450763/)
+  * Review - [Fixing a potential unbound local error](https://review.openstack.org/#/c/449768/)
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

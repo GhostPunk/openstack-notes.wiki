@@ -27,6 +27,7 @@
   * Good to know: `auditctl` http://pastebin.test.redhat.com/469408
   * Review - [Explicitly specify arguments of server_groups creation](https://review.openstack.org/#/c/450763/)
   * Review - [Fixing a potential unbound local error](https://review.openstack.org/#/c/449768/)
+  * Read - https://docs.openstack.org/developer/requirements/
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

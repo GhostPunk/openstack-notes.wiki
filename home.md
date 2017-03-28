@@ -21,6 +21,7 @@
   * Patch - [Enable posargs for the py35 tests](https://review.openstack.org/#/c/450451/)
   * Patch - [Blacklist newly failing python 3 tests](https://review.openstack.org/#/c/450469/)
   * Patch - [Fix python-novaclient deprecation warning](https://review.openstack.org/437756)
+  * Patch - [Fix 'nova list --fields' error in no instances case](https://review.openstack.org/396074)
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

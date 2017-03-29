@@ -29,7 +29,6 @@
   * Review - [Fixing a potential unbound local error](https://review.openstack.org/#/c/449768/)
   * Read - https://docs.openstack.org/developer/requirements/
   * Pretty certain the designate gate failures are b/c of the u-c bump from `eventlet==0.19.0` to `eventlet==0.20.1`
-  * Look into this thread - "slow DB requests during high I/O result in blocked API"
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

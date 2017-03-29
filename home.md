@@ -35,6 +35,7 @@
     - `nova/nova.conf:memcache_servers=inet6:[192.168.24.13]:11211,inet6:[192.168.24.12]:11211,inet6:[192.168.24.21]:11211`
     - https://github.com/openstack/tripleo-heat-templates/blob/master/scripts/hosts-config.sh
   * Review - [placement: fix the apache virtual host](https://review.rdoproject.org/r/#/c/5954/)
+  * Related? http://logs.openstack.org/64/451264/1/gate/gate-shade-dsvm-functional-neutron/6a7432a/logs/screen-designate-api.txt.gz?level=ERROR
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

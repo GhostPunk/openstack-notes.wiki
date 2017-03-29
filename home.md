@@ -36,7 +36,7 @@
     - `nova/nova.conf:memcache_servers=inet6:[192.168.24.13]:11211,inet6:[192.168.24.12]:11211,inet6:[192.168.24.21]:11211`
     - https://github.com/openstack/tripleo-heat-templates/blob/master/scripts/hosts-config.sh
   * Review - [placement: fix the apache virtual host](https://review.rdoproject.org/r/#/c/5954/)
-  * Another designate gate issue:
+  * Review - [Add SOA to RECORD_TYPES in sqlalchemy.tables](https://review.openstack.org/#/c/451569/)
     - http://logs.openstack.org/64/451264/1/gate/gate-shade-dsvm-functional-neutron/6a7432a/logs/screen-designate-api.txt.gz?level=ERROR
     - http://docs.sqlalchemy.org/en/latest/changelog/migration_11.html#the-enum-type-now-does-in-python-validation-of-values
 

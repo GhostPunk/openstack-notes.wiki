@@ -21,6 +21,7 @@
   * Try a tripleo upgrade from Newton to Ocata for the first time - [notes](tripleo-upgrade)
   * Patch - [typo: centos7-oacata -> centos7-ocata](https://review.openstack.org/#/c/450342/)
   * Patch - [Enable posargs for the py35 tests](https://review.openstack.org/#/c/450451/)
+  * Patch - [Python 3 - replace urlparse with six.moves.urllib](https://review.openstack.org/#/c/449861/)
   * Patch - [Blacklist newly failing python 3 tests](https://review.openstack.org/#/c/450469/)
   * Patch - [Fix python-novaclient deprecation warning](https://review.openstack.org/437756)
   * Patch - [Fix 'nova list --fields' error in no instances case](https://review.openstack.org/396074)

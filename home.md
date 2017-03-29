@@ -31,10 +31,6 @@
   * Read - https://docs.openstack.org/developer/requirements/
   * Pretty certain the designate gate failures are b/c of the u-c bump from `eventlet==0.19.0` to `eventlet==0.20.1`
   * Shadow - Red Hat Bug #1436769 - [Nova API is very slow on an IPV6 environment with Nova control plane services running on a custom role](https://bugzilla.redhat.com/show_bug.cgi?id=1436769)
-    - https://github.com/openstack/tripleo-heat-templates/commit/787685101179f13f6074901070cf307bd9bb0731
-    - https://review.openstack.org/#/c/384757/
-    - `nova/nova.conf:memcache_servers=inet6:[192.168.24.13]:11211,inet6:[192.168.24.12]:11211,inet6:[192.168.24.21]:11211`
-    - https://github.com/openstack/tripleo-heat-templates/blob/master/scripts/hosts-config.sh
   * Review - [placement: fix the apache virtual host](https://review.rdoproject.org/r/#/c/5954/)
   * Review - [Add SOA to RECORD_TYPES in sqlalchemy.tables](https://review.openstack.org/#/c/451569/)
     - http://logs.openstack.org/64/451264/1/gate/gate-shade-dsvm-functional-neutron/6a7432a/logs/screen-designate-api.txt.gz?level=ERROR

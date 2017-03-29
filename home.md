@@ -33,6 +33,7 @@
     - https://github.com/openstack/tripleo-heat-templates/commit/787685101179f13f6074901070cf307bd9bb0731
     - https://review.openstack.org/#/c/384757/
     - `nova/nova.conf:memcache_servers=inet6:[192.168.24.13]:11211,inet6:[192.168.24.12]:11211,inet6:[192.168.24.21]:11211`
+    - https://github.com/openstack/tripleo-heat-templates/blob/master/scripts/hosts-config.sh
   * Review - [placement: fix the apache virtual host](https://review.rdoproject.org/r/#/c/5954/)
 
 * Week of March 20, 2017

@@ -30,6 +30,7 @@
   * Read - https://docs.openstack.org/developer/requirements/
   * Pretty certain the designate gate failures are b/c of the u-c bump from `eventlet==0.19.0` to `eventlet==0.20.1`
   * Shadow - Red Hat Bug #1436769 - [Nova API is very slow on an IPV6 environment with Nova control plane services running on a custom role](https://bugzilla.redhat.com/show_bug.cgi?id=1436769)
+  * Review - [placement: fix the apache virtual host](https://review.rdoproject.org/r/#/c/5954/)
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

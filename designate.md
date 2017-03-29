@@ -84,6 +84,7 @@ Emails: 41 (0.2 per day)
 * Python 3 stuff
   - https://wiki.openstack.org/wiki/Python3#Before_you_begin
   - https://github.com/openstack/designate/blob/master/tests-py3.txt
+  - https://blueprints.launchpad.net/designate/+spec/designate-py3
 * Frequent warning in the unit test logs:
   - [see this similar fix in nova](https://github.com/openstack/nova/commit/bb1977718d697565d79322f305a401caf82d5553)
 ```

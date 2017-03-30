@@ -40,6 +40,7 @@
     - example success wih `--debug` to compare against: http://paste.openstack.org/show/604850/
     - overcloud success example: http://paste.openstack.org/show/604856/
     - service catalog that works: http://paste.openstack.org/show/604863/
+    - `openstack catalog list`: http://paste.openstack.org/show/604869/ (success case)
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

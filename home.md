@@ -39,6 +39,7 @@
     - devstack, and undercloud output: http://paste.openstack.org/show/604848/
     - example success wih `--debug` to compare against: http://paste.openstack.org/show/604850/
     - overcloud success example: http://paste.openstack.org/show/604856/
+    - service catalog that works: http://paste.openstack.org/show/604863/
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

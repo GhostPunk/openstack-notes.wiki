@@ -37,6 +37,7 @@
     - http://docs.sqlalchemy.org/en/latest/changelog/migration_11.html#the-enum-type-now-does-in-python-validation-of-values
   * Red Hat Bug #1437057 - [openstack network list gives Unexpected API Error](https://bugzilla.redhat.com/show_bug.cgi?id=1437057)
     - devstack, and undercloud output: http://paste.openstack.org/show/604848/
+    - example success wih `--debug` to compare against: http://paste.openstack.org/show/604850/
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

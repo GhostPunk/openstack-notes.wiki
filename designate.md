@@ -69,6 +69,11 @@ Emails: 41 (0.2 per day)
   - Oh, look! These 15 failures are in CI now too: https://review.openstack.org/#/c/449901/
   - What changed recently? `$ diff pip.works pip.fails`: http://paste.openstack.org/show/604381/
   - I think it's related to the u-c bump from `eventlet==0.19.0` to `eventlet==0.20.1`
+* Designate gate status:
+  - Gate broke with the u-c eventlet bump: https://github.com/openstack/requirements/commit/befff7bda86edbd399264925b5b3f74d6a8fc03b
+    - currently broken 9 days later
+  - Gate broke with the SQLAlchemy bump: https://github.com/openstack/requirements/commit/4aea2e55950112884bd994f463b65e079c288b2c
+    - currently broken 2 days later
 * What's the code coverage like?
   - `Coverage report: 75%`
   - http://logs.openstack.org/82/436582/3/check/designate-coverage-ubuntu-xenial-nv/ec74f8b/cover/

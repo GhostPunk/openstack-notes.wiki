@@ -35,6 +35,7 @@
   * Review - [Add SOA to RECORD_TYPES in sqlalchemy.tables](https://review.openstack.org/#/c/451569/)
     - http://logs.openstack.org/64/451264/1/gate/gate-shade-dsvm-functional-neutron/6a7432a/logs/screen-designate-api.txt.gz?level=ERROR
     - http://docs.sqlalchemy.org/en/latest/changelog/migration_11.html#the-enum-type-now-does-in-python-validation-of-values
+  * Red Hat Bug #1437057 - [openstack network list gives Unexpected API Error](https://bugzilla.redhat.com/show_bug.cgi?id=1437057)
 
 * Week of March 20, 2017
   * Review STU blurb from tech writers

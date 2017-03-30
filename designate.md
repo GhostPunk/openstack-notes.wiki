@@ -6,6 +6,7 @@
 * http://eavesdrop.openstack.org/meetings/designate/
   - `#openstack-meeting-alt` on Wednesdays at 17:00 UTC
   - [most recent meeting](http://eavesdrop.openstack.org/meetings/designate/2017/designate.2017-03-22-17.00.log.html)
+  - this week's meeting was cancelled ;(
 * https://bugs.launchpad.net/designate
   - currently 47 open bugs
 * https://github.com/openstack/designate
@@ -98,53 +99,4 @@ Captured stderr:
       table_name
     /Users/diana/workspace/designate/.tox/py27/lib/python2.7/site-packages/sqlalchemy/dialects/sqlite/base.py:1365: SAWarning: WARNING: SQL-parsed foreign key constraint '(u'recordset_id', u'recordsets', u'id')' could not be located in PRAGMA foreign_keys for table records
       table_name
-```
-
-## Python 3 Porting
-
-* TODO: Something is wonky with py35 and tox for designate (can't run specific tests). Perhaps something like this:
-```
-$ git diff
-diff --git a/tox.ini b/tox.ini
-index 1662d88..41a9296 100644
---- a/tox.ini
-+++ b/tox.ini
-@@ -15,7 +15,6 @@ whitelist_externals = sh
-                       rm
- commands =
-   find . -type f -name "*.py[c|o]" -delete
--  sh tools/pretty_tox.sh '{posargs}'
- passenv = http_proxy
-           HTTP_PROXY
-           https_proxy
-@@ -27,9 +26,15 @@ passenv = http_proxy
-           OS_STDERR_CAPTURE
-           OS_STDOUT_CAPTURE
- 
-+[testenv:py27]
-+commands =
-+  {[testenv]commands}
-+  sh tools/pretty_tox.sh '{posargs}'
-+
- [testenv:py35]
- commands =
--  ostestr --blacklist_file=tests-py3.txt
-+  {[testenv]commands}
-+  ostestr --blacklist_file=tests-py3.txt '{posargs}'
- 
- [testenv:docs]
- commands = rm -rf doc/build
-(designate) diana:designate diana$ 
-```
-* Why aren't these tests being run when I remove `designate.tests.test_utils` from `tests-py3.txt`?
-```
-(designate) diana:designate diana$ tox -e py35 designate.tests.test_utils.TestUtils
-The test run didn't actually run any tests
-```
-* Ah! See [What do I do when I see "The test run didn't actually run any tests" in the output?](https://wiki.openstack.org/wiki/Testr#What_do_I_do_when_I_see_.22The_test_run_didn.27t_actually_run_any_tests.22_in_the_output.3F)
-  - "This can happen when an error is encountered during test listing, such as an import error."
-  - To see the import error:
-```
-(designate) diana:designate diana$ source .tox/py35/bin/activate
-(py35) diana:designate diana$ testr list-tests
 ```

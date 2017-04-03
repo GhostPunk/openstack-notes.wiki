@@ -11,6 +11,11 @@
   * TODO: Articulate deployment red flags the way we articulate backport red flags
   * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
 
+* Week of April 3, 2017
+  * Ansible tutorials
+  * Try a tripleo upgrade again (last attempt failed)
+  * Review downstream ansible upgrade job
+
 * Week of March 27, 2017
   * Red Hat Bug #1435747 - [Incorrect ownership of /var/log/nova/nova-placement-api.log results in scheduler failing to return valid hosts ](https://bugzilla.redhat.com/show_bug.cgi?id=1435747)
     - https://review.openstack.org/#/q/topic:tripleo/nova/placement

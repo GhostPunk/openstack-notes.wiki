@@ -13,7 +13,7 @@
 
 * Week of April 3, 2017
   * Ansible tutorials
-  * Try a tripleo upgrade again (last attempt failed)
+  * Try a tripleo upgrade again ([last attempt failed](tripleo-upgrade))
   * Review downstream ansible upgrade job
 
 * Week of March 27, 2017

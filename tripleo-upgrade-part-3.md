@@ -83,8 +83,5 @@ Error: Package: python-oslo-db-tests-4.17.0-0.20170208123253.5095c7c.el7.centos.
  You could try running: rpm -Va --nofiles --nodigest
 Command '['sudo', 'yum', 'update', '-y']' returned non-zero exit status 1
 ```
-* This will update the packages, but it's not gonna help for `openstack undercloud upgrade`
 
-```
-(undercloud) [stack@undercloud ~]$ sudo yum update -y --skip-broken
-```
+* Hmmm... perhaps revert to undercloud snapshot and try again?

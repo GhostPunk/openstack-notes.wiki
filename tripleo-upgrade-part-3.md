@@ -84,4 +84,4 @@ Error: Package: python-oslo-db-tests-4.17.0-0.20170208123253.5095c7c.el7.centos.
 Command '['sudo', 'yum', 'update', '-y']' returned non-zero exit status 1
 ```
 
-* Hmmm... perhaps revert to undercloud snapshot and try again?
+* Hmmm... perhaps revert to undercloud snapshot and try again? And I'm pretty sure I just broke everything.

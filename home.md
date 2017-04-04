@@ -14,10 +14,7 @@
 * Week of April 3, 2017
   * Slow week, sick
   * TODO: Ansible tutorials
-  * Try a tripleo upgrade again ([last attempt failed](tripleo-upgrade))
-    - next error: `'[' 6 '!=' 2 -a 6 '!=' 0 ']'` http://paste.openstack.org/show/605431/
-    - [tripleo upgrade notes, part 3](tripleo-upgrade-part-3)
-    - dunno... start again, with a fresh quuickstart
+  * Try a tripleo upgrade again
   * Review downstream ansible upgrade job
   * More broken designate gate work, [new comment here](https://github.com/eventlet/eventlet/issues/390#issuecomment-291497330)
 

@@ -15,6 +15,7 @@
   * TODO: Ansible tutorials
   * Try a tripleo upgrade again ([last attempt failed](tripleo-upgrade))
     - next error: `'[' 6 '!=' 2 -a 6 '!=' 0 ']'` http://paste.openstack.org/show/605431/
+    - [tripleo upgrade, part3](tripleo-upgrade-part3)
   * Review downstream ansible upgrade job
   * More broken designate gate work, [new comment here](https://github.com/eventlet/eventlet/issues/390#issuecomment-291497330)
 

@@ -83,3 +83,7 @@ Error: Package: python-oslo-db-tests-4.17.0-0.20170208123253.5095c7c.el7.centos.
  You could try running: rpm -Va --nofiles --nodigest
 Command '['sudo', 'yum', 'update', '-y']' returned non-zero exit status 1
 ```
+
+```
+(undercloud) [stack@undercloud ~]$ sudo yum update -y --skip-broken
+```

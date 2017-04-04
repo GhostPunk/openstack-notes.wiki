@@ -69,3 +69,17 @@ includepkgs=diskimage-builder,instack,instack-undercloud,os-apply-config,os-coll
 ```
 (undercloud) [stack@undercloud ~]$ time openstack undercloud upgrade
 ```
+
+```
+--> Processing Dependency: python-oslo-db = 4.17.0-0.20170208123253.5095c7c.el7.centos for package: python-oslo-db-tests-4.17.0-0.20170208123253.5095c7c.el7.centos.noarch
+--> Finished Dependency Resolution
+Error: Package: python-oslo-db-tests-4.17.0-0.20170208123253.5095c7c.el7.centos.noarch (delorean)
+           Requires: python-oslo-db = 4.17.0-0.20170208123253.5095c7c.el7.centos
+           Installed: python2-oslo-db-4.18.0-0.20170309094230.5ab8e69.el7.centos.noarch (@delorean-current)
+               python-oslo-db = 4.18.0-0.20170309094230.5ab8e69.el7.centos
+           Available: python2-oslo-db-4.17.0-0.20170208123253.5095c7c.el7.centos.noarch (delorean)
+               python-oslo-db = 4.17.0-0.20170208123253.5095c7c.el7.centos
+ You could try using --skip-broken to work around the problem
+ You could try running: rpm -Va --nofiles --nodigest
+Command '['sudo', 'yum', 'update', '-y']' returned non-zero exit status 1
+```

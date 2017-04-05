@@ -17,6 +17,7 @@
   * Try a tripleo upgrade again
   * Review downstream ansible upgrade job
   * Circle back - [Add tests for compute v2.40 microversion](https://review.openstack.org/#/c/447005/)
+    - TODO: clean this up & then push it: http://paste.openstack.org/show/605551/
   * More broken designate gate work, [new comments here](https://github.com/eventlet/eventlet/issues/390#issuecomment-291497330)
     - This only fixes the py35 tests, not the 2 remaining py27 tests. Dig deeper.
   * Review - [Disable using upper-constraint](https://review.openstack.org/#/c/453275/)

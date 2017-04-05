@@ -17,7 +17,8 @@
   * Try a tripleo upgrade again
   * Review downstream ansible upgrade job
   * More broken designate gate work, [new comment here](https://github.com/eventlet/eventlet/issues/390#issuecomment-291497330)
-    - This only fixes the py35 tests, not the 2 remaining py27 tests
+    - This only fixes the py35 tests, not the 2 remaining py27 tests. Dig deeper.
+  * Review - [Disable using upper-constraint](https://review.openstack.org/#/c/453275/)
 
 * Week of March 27, 2017
   * Red Hat Bug #1435747 - [Incorrect ownership of /var/log/nova/nova-placement-api.log results in scheduler failing to return valid hosts ](https://bugzilla.redhat.com/show_bug.cgi?id=1435747)

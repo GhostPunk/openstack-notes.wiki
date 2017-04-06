@@ -22,7 +22,7 @@
   * Review - [WIP Install upstream patch of eventlet](https://review.openstack.org/#/c/453195)
   * [[RFE] add snapshotting functionality](https://bugs.launchpad.net/tripleo/+bug/1628518)
   * Red Hat Bug #1434931 - [Fix endpoints version used in nova.conf](https://bugzilla.redhat.com/show_bug.cgi?id=1434931)
-    - Red Hat Bug #1426284 - [ [Tracker] API Version Issue: Keystone V3, Glancev2.3 and Cinder V3](https://bugzilla.redhat.com/show_bug.cgi?id=1426284)
+    - Red Hat Bug #1426284 - [[Tracker] API Version Issue: Keystone V3, Glancev2.3 and Cinder V3](https://bugzilla.redhat.com/show_bug.cgi?id=1426284)
 
 * Week of March 27, 2017
   * Red Hat Bug #1435747 - [Incorrect ownership of /var/log/nova/nova-placement-api.log results in scheduler failing to return valid hosts ](https://bugzilla.redhat.com/show_bug.cgi?id=1435747)

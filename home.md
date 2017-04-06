@@ -12,7 +12,7 @@
   * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
 
 * Week of April 3, 2017
-  * Slow week, sick
+  * Slow week, sick + vacation
   * TODO: Ansible tutorials
   * Try a tripleo upgrade again
   * Review downstream ansible upgrade job

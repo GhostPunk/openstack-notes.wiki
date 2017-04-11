@@ -12,7 +12,7 @@
   * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
 
 * Week of April 10, 2017
-  * Tripleo quickstart again... snapshot appears to be b0rked
+  * Tripleo quickstart again... snapshot appears to be b0rked - [notes](tripleo-quickstart-part-3)
   * Red Hat Bug #1434931 - [Fix endpoints version used in nova.conf](https://bugzilla.redhat.com/show_bug.cgi?id=1434931)
     - Red Hat Bug #1426284 - [[Tracker] API Version Issue: Keystone V3, Glancev2.3 and Cinder V3](https://bugzilla.redhat.com/show_bug.cgi?id=1426284)
   * Red Hat Bug #1440823 - [No comments in nova.conf in the overcloud](https://bugzilla.redhat.com/show_bug.cgi?id=1440823)

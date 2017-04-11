@@ -194,8 +194,6 @@ ironic-python-agent.kernel     overcloud-full.vmlinuz  undercloud_install.log
 2017-04-11 15:22:16 | RuntimeError: os-refresh-config failed. See log for details.
 2017-04-11 15:22:16 | Command 'instack-install-undercloud' returned non-zero exit status 1
 ```
-* Do any of these notes help?
-  - https://gitlab.cee.redhat.com/mandreou/OSP10-OSP11-Upgrade
 * What's in the undercloud config?
 ```
 [stack@undercloud ~]$ cat undercloud.conf | grep '=' | grep -v '#'

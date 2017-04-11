@@ -35,3 +35,36 @@ undercloud                 : ok=5    changed=4    unreachable=0    failed=1
 
 Tuesday 11 April 2017  11:22:17 -0400 (0:36:28.189)       0:58:29.516 ********* 
 ```
+* SSH to the undercloud and look at the logs
+```
+[diana@localhost ~]$ ssh -F $HOME/.quickstart/ssh.config.ansible undercloud
+[stack@undercloud ~]$ ls
+instackenv.json                overcloud-full.initrd   quickstart-hieradata-overrides.yaml  undercloud-install.sh
+ironic-python-agent.initramfs  overcloud-full.qcow2    undercloud.conf                      undercloud-passwords.conf
+ironic-python-agent.kernel     overcloud-full.vmlinuz  undercloud_install.log
+```
+
+```
+[stack@undercloud ~]$ tail -n 100 undercloud_install.log
+...
+2017-04-11 15:22:16 | + rc=6
+2017-04-11 15:22:16 | + set -e
+2017-04-11 15:22:16 | + echo 'puppet apply exited with exit code 6'
+2017-04-11 15:22:16 | puppet apply exited with exit code 6
+2017-04-11 15:22:16 | + '[' 6 '!=' 2 -a 6 '!=' 0 ']'
+2017-04-11 15:22:16 | + exit 6
+2017-04-11 15:22:16 | [2017-04-11 15:22:16,642] (os-refresh-config) [ERROR] during configure phase. [Command '['dib-run-parts', '/usr/libexec/os-refresh-config/configure.d']' returned non-zero exit status 1]
+2017-04-11 15:22:16 | 
+2017-04-11 15:22:16 | [2017-04-11 15:22:16,643] (os-refresh-config) [ERROR] Aborting...
+2017-04-11 15:22:16 | Traceback (most recent call last):
+2017-04-11 15:22:16 |   File "<string>", line 1, in <module>
+2017-04-11 15:22:16 |   File "/usr/lib/python2.7/site-packages/instack_undercloud/undercloud.py", line 1214, in install
+2017-04-11 15:22:16 |     _run_orc(instack_env)
+2017-04-11 15:22:16 |   File "/usr/lib/python2.7/site-packages/instack_undercloud/undercloud.py", line 1003, in _run_orc
+2017-04-11 15:22:16 |     _run_live_command(args, instack_env, 'os-refresh-config')
+2017-04-11 15:22:16 |   File "/usr/lib/python2.7/site-packages/instack_undercloud/undercloud.py", line 519, in _run_live_command
+2017-04-11 15:22:16 |     raise RuntimeError('%s failed. See log for details.' % name)
+2017-04-11 15:22:16 | RuntimeError: os-refresh-config failed. See log for details.
+2017-04-11 15:22:16 | Command 'instack-install-undercloud' returned non-zero exit status 1
+
+```

@@ -213,3 +213,5 @@ inspection_iprange = 192.168.24.100,192.168.24.120
 ```
 * I see `weshay` talking about similar errors here:
   - http://eavesdrop.openstack.org/irclogs/%23tripleo/%23tripleo.2016-11-18.log.html
+* These errors look the same:
+  - https://www.redhat.com/archives/rdo-list/2016-June/msg00229.html

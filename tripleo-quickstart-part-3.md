@@ -98,3 +98,99 @@ ironic-python-agent.kernel     overcloud-full.vmlinuz  undercloud_install.log
 2017-04-11 15:22:16 |     raise RuntimeError('%s failed. See log for details.' % name)
 2017-04-11 15:22:16 | RuntimeError: os-refresh-config failed. See log for details.
 ```
+
+* With a bit more context
+
+```
+[stack@undercloud ~]$ grep -i error -C 2 undercloud_install.log
+2017-04-11 14:50:43 | 2017-04-11 14:50:43 - Notice: /Stage[main]/Aodh::Auth/Aodh_config[service_credentials/user_domain_id]/ensure: created
+2017-04-11 14:50:43 | 2017-04-11 14:50:43 - Notice: /Stage[main]/Aodh::Auth/Aodh_config[service_credentials/password]/ensure: created
+2017-04-11 14:50:47 | 2017-04-11 14:50:47 - Error: Execution of '/bin/yum -d 0 -e 0 -y install openstack-tripleo-ui' returned 1: Error downloading packages:
+2017-04-11 14:50:47 | 2017-04-11 14:50:47 -   openstack-tripleo-ui-1.1.0-0.20170201184830.36b0b58.el7.centos.noarch: [Errno 256] No more mirrors to try.
+2017-04-11 14:50:47 | 2017-04-11 14:50:47 - Error: /Stage[main]/Tripleo::Profile::Base::Ui/Package[openstack-tripleo-ui]/ensure: change from absent to present failed: Execution of '/bin/yum -d 0 -e 0 -y install openstack-tripleo-ui' returned 1: Error downloading packages:
+2017-04-11 14:50:47 | 2017-04-11 14:50:47 -   openstack-tripleo-ui-1.1.0-0.20170201184830.36b0b58.el7.centos.noarch: [Errno 256] No more mirrors to try.
+2017-04-11 14:50:47 | 2017-04-11 14:50:47 - Notice: /Stage[main]/Glance::Backend::Swift/Glance_api_config[glance_store/swift_store_config_file]/ensure: created
+--
+2017-04-11 14:50:50 | 2017-04-11 14:50:50 - Notice: /Stage[main]/Ceilometer::Agent::Auth/Ceilometer_config[service_credentials/region_name]/ensure: created
+2017-04-11 14:50:50 | 2017-04-11 14:50:50 - Notice: /Stage[main]/Ceilometer/Ceilometer_config[database/event_time_to_live]/ensure: created
+2017-04-11 14:50:50 | 2017-04-11 14:50:50 - Notice: /Stage[main]/Ceilometer::Agent::Notification/Ceilometer_config[notification/ack_on_event_error]/ensure: created
+2017-04-11 14:50:50 | 2017-04-11 14:50:50 - Notice: /Stage[main]/Ceilometer::Agent::Auth/Ceilometer_config[service_credentials/password]/ensure: created
+2017-04-11 14:50:50 | 2017-04-11 14:50:50 - Notice: /Stage[main]/Ceilometer/Ceilometer_config[DEFAULT/http_timeout]/ensure: created
+--
+2017-04-11 15:02:44 | 2017-04-11 15:02:44 - Notice: /Stage[main]/Keystone/Oslo::Messaging::Rabbit[keystone_config]/Keystone_config[oslo_messaging_rabbit/rabbit_password]/ensure: created
+2017-04-11 15:02:44 | 2017-04-11 15:02:44 - Notice: /Stage[main]/Keystone/Oslo::Middleware[keystone_config]/Keystone_config[oslo_middleware/enable_proxy_headers_parsing]/ensure: created
+2017-04-11 15:02:45 | 2017-04-11 15:02:45 - Error: Cannot create /var/www/openstack-tripleo-ui/dist; parent directory /var/www/openstack-tripleo-ui does not exist
+2017-04-11 15:02:45 | 2017-04-11 15:02:45 - Error: /Stage[main]/Tripleo::Ui/Apache::Vhost[tripleo-ui]/File[/var/www/openstack-tripleo-ui/dist]/ensure: change from absent to directory failed: Cannot create /var/www/openstack-tripleo-ui/dist; parent directory /var/www/openstack-tripleo-ui does not exist
+2017-04-11 15:02:45 | 2017-04-11 15:02:45 - Notice: /Stage[main]/Keystone/Keystone_config[DEFAULT/public_port]/ensure: created
+2017-04-11 15:02:45 | 2017-04-11 15:02:45 - Notice: /Stage[main]/Keystone/Oslo::Messaging::Rabbit[keystone_config]/Keystone_config[oslo_messaging_rabbit/rabbit_host]/ensure: created
+--
+2017-04-11 15:02:57 | 2017-04-11 15:02:57 - Notice: /Stage[main]/Keystone::Db::Sync/Exec[keystone-manage db_sync]: Dependency File[/var/www/openstack-tripleo-ui/dist] has failures: true
+2017-04-11 15:02:57 | 2017-04-11 15:02:57 - Warning: /Stage[main]/Keystone::Db::Sync/Exec[keystone-manage db_sync]: Skipping because of failed dependencies
+2017-04-11 15:04:09 | 2017-04-11 15:04:09 - Error: /Stage[main]/Keystone::Db::Sync/Exec[keystone-manage db_sync]: Failed to call refresh: keystone-manage  db_sync returned 1 instead of one of [0]
+2017-04-11 15:04:09 | 2017-04-11 15:04:09 - Error: /Stage[main]/Keystone::Db::Sync/Exec[keystone-manage db_sync]: keystone-manage  db_sync returned 1 instead of one of [0]
+2017-04-11 15:04:09 | 2017-04-11 15:04:09 - Notice: /Stage[main]/Keystone::Deps/Anchor[keystone::dbsync::end]: Dependency File[/var/www/openstack-tripleo-ui/dist] has failures: true
+2017-04-11 15:04:09 | 2017-04-11 15:04:09 - Warning: /Stage[main]/Keystone::Deps/Anchor[keystone::dbsync::end]: Skipping because of failed dependencies
+--
+2017-04-11 15:04:12 | 2017-04-11 15:04:12 - Notice: /Stage[main]/Heat::Keystone::Auth/Keystone::Resource::Service_identity[heat]/Keystone_user[heat]: Dependency Package[openstack-tripleo-ui] has failures: true
+2017-04-11 15:04:12 | 2017-04-11 15:04:12 - Warning: /Stage[main]/Heat::Keystone::Auth/Keystone::Resource::Service_identity[heat]/Keystone_user[heat]: Skipping because of failed dependencies
+2017-04-11 15:07:08 | 2017-04-11 15:07:08 - Error: Could not prefetch keystone_service provider 'openstack': Execution of '/bin/openstack service list --quiet --format csv --long' returned 1: Unable to establish connection to http://192.168.24.1:35357/v3/services: HTTPConnectionPool(host='192.168.24.1', port=35357): Max retries exceeded with url: /v3/services (Caused by NewConnectionError('<requests.packages.urllib3.connection.HTTPConnection object at 0x3898690>: Failed to establish a new connection: [Errno 111] Connection refused',)) (tried 25, for a total of 170 seconds)
+2017-04-11 15:07:08 | 2017-04-11 15:07:08 - Notice: /Stage[main]/Glance::Keystone::Auth/Keystone::Resource::Service_identity[glance]/Keystone_service[glance::image]: Dependency File[/var/www/openstack-tripleo-ui/dist] has failures: true
+2017-04-11 15:07:08 | 2017-04-11 15:07:08 - Notice: /Stage[main]/Glance::Keystone::Auth/Keystone::Resource::Service_identity[glance]/Keystone_service[glance::image]: Dependency Package[openstack-tripleo-ui] has failures: true
+2017-04-11 15:07:08 | 2017-04-11 15:07:08 - Warning: /Stage[main]/Glance::Keystone::Auth/Keystone::Resource::Service_identity[glance]/Keystone_service[glance::image]: Skipping because of failed dependencies
+2017-04-11 15:09:59 | 2017-04-11 15:09:59 - Error: Could not prefetch keystone_role provider 'openstack': Execution of '/bin/openstack role list --quiet --format csv' returned 1: Unable to establish connection to http://192.168.24.1:35357/v3/roles: HTTPConnectionPool(host='192.168.24.1', port=35357): Max retries exceeded with url: /v3/roles (Caused by NewConnectionError('<requests.packages.urllib3.connection.HTTPConnection object at 0x37e5e10>: Failed to establish a new connection: [Errno 111] Connection refused',)) (tried 24, for a total of 170 seconds)
+2017-04-11 15:09:59 | 2017-04-11 15:09:59 - Notice: /Stage[main]/Ceilometer::Keystone::Auth/Keystone_role[ResellerAdmin]: Dependency File[/var/www/openstack-tripleo-ui/dist] has failures: true
+2017-04-11 15:09:59 | 2017-04-11 15:09:59 - Notice: /Stage[main]/Ceilometer::Keystone::Auth/Keystone_role[ResellerAdmin]: Dependency Package[openstack-tripleo-ui] has failures: true
+--
+2017-04-11 15:10:01 | 2017-04-11 15:10:01 - Notice: /Stage[main]/Main/Keystone_service[nova::computev3]: Dependency Package[openstack-tripleo-ui] has failures: true
+2017-04-11 15:10:01 | 2017-04-11 15:10:01 - Warning: /Stage[main]/Main/Keystone_service[nova::computev3]: Skipping because of failed dependencies
+2017-04-11 15:12:57 | 2017-04-11 15:12:57 - Error: Could not prefetch keystone_endpoint provider 'openstack': Execution of '/bin/openstack endpoint list --quiet --format csv' returned 1: Unable to establish connection to http://192.168.24.1:35357/v3/endpoints: HTTPConnectionPool(host='192.168.24.1', port=35357): Max retries exceeded with url: /v3/endpoints (Caused by NewConnectionError('<requests.packages.urllib3.connection.HTTPConnection object at 0x3993e10>: Failed to establish a new connection: [Errno 111] Connection refused',)) (tried 25, for a total of 170 seconds)
+2017-04-11 15:12:57 | 2017-04-11 15:12:57 - Notice: /Stage[main]/Aodh::Keystone::Auth/Keystone::Resource::Service_identity[aodh]/Keystone_endpoint[regionOne/aodh::alarming]: Dependency File[/var/www/openstack-tripleo-ui/dist] has failures: true
+2017-04-11 15:12:57 | 2017-04-11 15:12:57 - Notice: /Stage[main]/Aodh::Keystone::Auth/Keystone::Resource::Service_identity[aodh]/Keystone_endpoint[regionOne/aodh::alarming]: Dependency Package[openstack-tripleo-ui] has failures: true
+--
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Notice: /Stage[main]/Neutron::Db::Sync/Exec[neutron-db-sync]/returns:     auth_packet = self._read_packet()
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Notice: /Stage[main]/Neutron::Db::Sync/Exec[neutron-db-sync]/returns:   File "/usr/lib/python2.7/site-packages/pymysql/connections.py", line 991, in _read_packet
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Notice: /Stage[main]/Neutron::Db::Sync/Exec[neutron-db-sync]/returns:     packet.check_error()
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Notice: /Stage[main]/Neutron::Db::Sync/Exec[neutron-db-sync]/returns:   File "/usr/lib/python2.7/site-packages/pymysql/connections.py", line 393, in check_error
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Notice: /Stage[main]/Neutron::Db::Sync/Exec[neutron-db-sync]/returns:     err.raise_mysql_exception(self._data)
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Notice: /Stage[main]/Neutron::Db::Sync/Exec[neutron-db-sync]/returns:   File "/usr/lib/python2.7/site-packages/pymysql/err.py", line 107, in raise_mysql_exception
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Notice: /Stage[main]/Neutron::Db::Sync/Exec[neutron-db-sync]/returns:     raise errorclass(errno, errval)
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Notice: /Stage[main]/Neutron::Db::Sync/Exec[neutron-db-sync]/returns: sqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1045, u"Access denied for user 'neutron'@'192.168.24.1' (using password: YES)")
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Error: /Stage[main]/Neutron::Db::Sync/Exec[neutron-db-sync]: Failed to call refresh: neutron-db-manage --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugin.ini upgrade heads returned 1 instead of one of [0]
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Error: /Stage[main]/Neutron::Db::Sync/Exec[neutron-db-sync]: neutron-db-manage --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugin.ini upgrade heads returned 1 instead of one of [0]
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Notice: /Stage[main]/Neutron::Deps/Anchor[neutron::dbsync::end]: Dependency File[/var/www/openstack-tripleo-ui/dist] has failures: true
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Notice: /Stage[main]/Neutron::Deps/Anchor[neutron::dbsync::end]: Dependency Package[openstack-tripleo-ui] has failures: true
+--
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Notice: /Stage[main]/Swift::Keystone::Auth/Keystone::Resource::Service_identity[swift]/Keystone_user[swift]: Dependency Package[openstack-tripleo-ui] has failures: true
+2017-04-11 15:14:40 | 2017-04-11 15:14:40 - Warning: /Stage[main]/Swift::Keystone::Auth/Keystone::Resource::Service_identity[swift]/Keystone_user[swift]: Skipping because of failed dependencies
+2017-04-11 15:17:34 | 2017-04-11 15:17:34 - Error: Could not prefetch keystone_tenant provider 'openstack': Execution of '/bin/openstack project list --quiet --format csv --long' returned 1: Unable to establish connection to http://192.168.24.1:35357/v3/projects: HTTPConnectionPool(host='192.168.24.1', port=35357): Max retries exceeded with url: /v3/projects (Caused by NewConnectionError('<requests.packages.urllib3.connection.HTTPConnection object at 0x328da10>: Failed to establish a new connection: [Errno 111] Connection refused',)) (tried 24, for a total of 170 seconds)
+2017-04-11 15:17:34 | 2017-04-11 15:17:34 - Notice: /Stage[main]/Keystone::Roles::Admin/Keystone_tenant[service]: Dependency File[/var/www/openstack-tripleo-ui/dist] has failures: true
+2017-04-11 15:17:34 | 2017-04-11 15:17:34 - Notice: /Stage[main]/Keystone::Roles::Admin/Keystone_tenant[service]: Dependency Package[openstack-tripleo-ui] has failures: true
+--
+2017-04-11 15:17:53 | 2017-04-11 15:17:53 - Notice: /Stage[main]/Heat::Keystone::Domain/Heat_config[DEFAULT/stack_domain_admin]: Dependency Package[openstack-tripleo-ui] has failures: true
+2017-04-11 15:17:53 | 2017-04-11 15:17:53 - Warning: /Stage[main]/Heat::Keystone::Domain/Heat_config[DEFAULT/stack_domain_admin]: Skipping because of failed dependencies
+2017-04-11 15:20:47 | 2017-04-11 15:20:47 - Error: Could not prefetch keystone_domain provider 'openstack': Execution of '/bin/openstack domain list --quiet --format csv' returned 1: Unable to establish connection to http://192.168.24.1:35357/v3/domains: HTTPConnectionPool(host='192.168.24.1', port=35357): Max retries exceeded with url: /v3/domains (Caused by NewConnectionError('<requests.packages.urllib3.connection.HTTPConnection object at 0x413a610>: Failed to establish a new connection: [Errno 111] Connection refused',)) (tried 25, for a total of 170 seconds)
+2017-04-11 15:20:47 | 2017-04-11 15:20:47 - Notice: /Stage[main]/Heat::Keystone::Domain/Keystone_domain[heat_stack]: Dependency File[/var/www/openstack-tripleo-ui/dist] has failures: true
+2017-04-11 15:20:47 | 2017-04-11 15:20:47 - Notice: /Stage[main]/Heat::Keystone::Domain/Keystone_domain[heat_stack]: Dependency Package[openstack-tripleo-ui] has failures: true
+--
+2017-04-11 15:20:50 | 2017-04-11 15:20:50 - Notice: /Stage[main]/Heat::Db::Sync/Exec[heat-dbsync]: Dependency Package[openstack-tripleo-ui] has failures: true
+2017-04-11 15:20:50 | 2017-04-11 15:20:50 - Warning: /Stage[main]/Heat::Db::Sync/Exec[heat-dbsync]: Skipping because of failed dependencies
+2017-04-11 15:22:01 | 2017-04-11 15:22:01 - Notice: /Stage[main]/Heat::Db::Sync/Exec[heat-dbsync]/returns: ERROR: (pymysql.err.OperationalError) (1045, u"Access denied for user 'heat'@'192.168.24.1' (using password: YES)")
+2017-04-11 15:22:01 | 2017-04-11 15:22:01 - Error: /Stage[main]/Heat::Db::Sync/Exec[heat-dbsync]: Failed to call refresh: heat-manage --config-file /etc/heat/heat.conf db_sync returned 1 instead of one of [0]
+2017-04-11 15:22:01 | 2017-04-11 15:22:01 - Error: /Stage[main]/Heat::Db::Sync/Exec[heat-dbsync]: heat-manage --config-file /etc/heat/heat.conf db_sync returned 1 instead of one of [0]
+2017-04-11 15:22:01 | 2017-04-11 15:22:01 - Notice: /Stage[main]/Heat::Deps/Anchor[heat::dbsync::end]: Dependency File[/var/www/openstack-tripleo-ui/dist] has failures: true
+2017-04-11 15:22:01 | 2017-04-11 15:22:01 - Notice: /Stage[main]/Heat::Deps/Anchor[heat::dbsync::end]: Dependency Package[openstack-tripleo-ui] has failures: true
+--
+2017-04-11 15:22:16 | + '[' 6 '!=' 2 -a 6 '!=' 0 ']'
+2017-04-11 15:22:16 | + exit 6
+2017-04-11 15:22:16 | [2017-04-11 15:22:16,642] (os-refresh-config) [ERROR] during configure phase. [Command '['dib-run-parts', '/usr/libexec/os-refresh-config/configure.d']' returned non-zero exit status 1]
+2017-04-11 15:22:16 | 
+2017-04-11 15:22:16 | [2017-04-11 15:22:16,643] (os-refresh-config) [ERROR] Aborting...
+2017-04-11 15:22:16 | Traceback (most recent call last):
+2017-04-11 15:22:16 |   File "<string>", line 1, in <module>
+--
+2017-04-11 15:22:16 |     _run_live_command(args, instack_env, 'os-refresh-config')
+2017-04-11 15:22:16 |   File "/usr/lib/python2.7/site-packages/instack_undercloud/undercloud.py", line 519, in _run_live_command
+2017-04-11 15:22:16 |     raise RuntimeError('%s failed. See log for details.' % name)
+2017-04-11 15:22:16 | RuntimeError: os-refresh-config failed. See log for details.
+2017-04-11 15:22:16 | Command 'instack-install-undercloud' returned non-zero exit status 1
+```

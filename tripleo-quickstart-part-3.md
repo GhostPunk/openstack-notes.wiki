@@ -211,3 +211,5 @@ dhcp_end = 192.168.24.30
 hieradata_override = quickstart-hieradata-overrides.yaml
 inspection_iprange = 192.168.24.100,192.168.24.120
 ```
+* I see `weshay` talking about similar errors here:
+  - http://eavesdrop.openstack.org/irclogs/%23tripleo/%23tripleo.2016-11-18.log.html

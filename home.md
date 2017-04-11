@@ -11,6 +11,9 @@
   * TODO: Articulate deployment red flags the way we articulate backport red flags
   * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
 
+* Week of April 10, 2017
+  * Tripleo quickstart again... snapshot appears to be b0rked
+
 * Week of April 3, 2017
   * Slow week, sick + vacation
   * TODO: Ansible tutorials

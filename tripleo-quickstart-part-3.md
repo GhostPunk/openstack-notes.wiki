@@ -194,3 +194,4 @@ ironic-python-agent.kernel     overcloud-full.vmlinuz  undercloud_install.log
 2017-04-11 15:22:16 | RuntimeError: os-refresh-config failed. See log for details.
 2017-04-11 15:22:16 | Command 'instack-install-undercloud' returned non-zero exit status 1
 ```
+* Hmm... that access denied error, is it related to the ctlplane network changes mentioned here: https://gitlab.cee.redhat.com/mandreou/OSP10-OSP11-Upgrade

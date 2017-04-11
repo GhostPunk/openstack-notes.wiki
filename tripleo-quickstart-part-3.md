@@ -16,7 +16,7 @@ Linux tripleo 3.10.0-514.el7.x86_64 #1 SMP Tue Nov 22 16:42:41 UTC 2016 x86_64 x
 [diana@localhost ~]$     bash quickstart.sh --install-deps
 Nothing to do.
 ```
-* Run the quickstart
+* Run the quickstart again
 ```
 [diana@localhost ~]$ mv .quickstart .quickstart-bak
 [diana@localhost ~]$ time bash quickstart.sh --tags all $VIRTHOST

@@ -237,3 +237,14 @@ undercloud                 : ok=5    changed=4    unreachable=0    failed=1
 2017-04-12 15:35:34 | 2017-04-12 15:35:34 -   openstack-tripleo-ui-1.1.0-0.20170201184830.36b0b58.el7.centos.noarch: [Errno 256] No more mirrors to try.
 ```
 * Maybe I can just skip this openstack-tripleo-ui stuff, comment it out somewhere.
+```
+diana@localhost .quickstart]$ grep -r 'tripleo-ui' *
+config/release/tripleo-ci/master.yml:      - openstack-tripleo-ui
+config/release/master-tripleo-ci.yml:      - openstack-tripleo-ui
+tripleo-quickstart/ci-scripts/full-deploy.sh:    export ZUUL_CHANGES=openstack/tripleo-ui:master:refs/changes/25/422025/2
+tripleo-quickstart/config/release/tripleo-ci/master.yml:      - openstack-tripleo-ui
+tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/inject_repos.yml:    line: "includepkgs=diskimage-builder,instack,instack-undercloud,os-apply-config,os-collect-config,os-net-config,os-refresh-config,python-tripleoclient,openstack-tripleo-common,openstack-tripleo-heat-templates,openstack-tripleo-image-elements,openstack-tripleo,openstack-tripleo-puppet-elements,openstack-puppet-modules,openstack-tripleo-ui,openstack-tripleo-docs,puppet-*"
+usr/local/share/ansible/roles/validate-undercloud/templates/undercloud-sanity-check.sh.j2:    if [ -f "/etc/httpd/conf.d/25-tripleo-ui.conf" ]; then
+usr/local/share/ansible/roles/repo-setup/README.md:              - openstack-tripleo-ui
+usr/local/share/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/inject_repos.yml:    line: "includepkgs=diskimage-builder,instack,instack-undercloud,os-apply-config,os-collect-config,os-net-config,os-refresh-config,python-tripleoclient,openstack-tripleo-common,openstack-tripleo-heat-templates,openstack-tripleo-image-elements,openstack-tripleo,openstack-tripleo-puppet-elements,openstack-puppet-modules,openstack-tripleo-ui,openstack-tripleo-docs,puppet-*"
+```

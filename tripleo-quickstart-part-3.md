@@ -249,3 +249,11 @@ usr/local/share/ansible/roles/repo-setup/README.md:              - openstack-tri
 usr/local/share/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/inject_repos.yml:    line: "includepkgs=diskimage-builder,instack,instack-undercloud,os-apply-config,os-collect-config,os-net-config,os-refresh-config,python-tripleoclient,openstack-tripleo-common,openstack-tripleo-heat-templates,openstack-tripleo-image-elements,openstack-tripleo,openstack-tripleo-puppet-elements,openstack-puppet-modules,openstack-tripleo-ui,openstack-tripleo-docs,puppet-*"
 ```
 * See how people respond to this bug (similar root cause): https://bugzilla.redhat.com/show_bug.cgi?id=1441750
+* What mirrors is it currently pointing?
+```
+[stack@undercloud ~]$ grep -r baseurl /etc/yum.repos.d/ | grep delorean
+/etc/yum.repos.d/delorean.repo:baseurl=https://trunk.rdoproject.org/centos7-newton/94/1e/941ec3f4d1860cbc43c007ebe1f8e9bf9d5c519a_4297a92f
+/etc/yum.repos.d/delorean-deps.repo:baseurl=http://buildlogs.centos.org/centos/7/cloud/$basearch/openstack-newton/
+/etc/yum.repos.d/delorean-deps.repo:baseurl=http://cbs.centos.org/repos/cloud7-openstack-common-pending/$basearch/os/
+/etc/yum.repos.d/delorean-deps.repo:baseurl=http://mirror.centos.org/centos/7/virt/$basearch/kvm-common/
+```

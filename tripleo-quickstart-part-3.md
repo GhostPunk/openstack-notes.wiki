@@ -257,3 +257,5 @@ usr/local/share/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/inject_r
 /etc/yum.repos.d/delorean-deps.repo:baseurl=http://cbs.centos.org/repos/cloud7-openstack-common-pending/$basearch/os/
 /etc/yum.repos.d/delorean-deps.repo:baseurl=http://mirror.centos.org/centos/7/virt/$basearch/kvm-common/
 ```
+* What was wrong with this one? How does it decide?
+  - https://buildlogs.centos.org/centos/7/cloud/x86_64/openstack-newton/openstack-tripleo-ui-1.1.0-1.el7.noarch.rpm

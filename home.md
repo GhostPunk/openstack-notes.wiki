@@ -18,6 +18,9 @@
     - Red Hat Bug #1426284 - [[Tracker] API Version Issue: Keystone V3, Glancev2.3 and Cinder V3](https://bugzilla.redhat.com/show_bug.cgi?id=1426284)
     - From my newton oooq nova conf: `[keystone_authtoken] auth_uri=https://192.168.24.2:13000/v3`
   * Red Hat Bug #1440823 - [No comments in nova.conf in the overcloud](https://bugzilla.redhat.com/show_bug.cgi?id=1440823)
+  * Did the Designate team discuss the broken gate in today's meeting?
+    - http://eavesdrop.openstack.org/meetings/designate/2017/designate.2017-04-12-17.00.log.html
+    - "mugsie and I still need to work on fixing the gates"
 
 * Week of April 3, 2017
   * Slow week, sick + vacation

@@ -230,3 +230,10 @@ localhost                  : ok=19   changed=8    unreachable=0    failed=0
 undercloud                 : ok=5    changed=4    unreachable=0    failed=1   
 ```
 * Hmmm... same error. So it's not using my failed undercloud from the last failed pass.
+```
+017-04-12 15:35:34 | 2017-04-12 15:35:34 - Error: Execution of '/bin/yum -d 0 -e 0 -y install openstack-tripleo-ui' returned 1: Error downloading packages:
+2017-04-12 15:35:34 | 2017-04-12 15:35:34 -   openstack-tripleo-ui-1.1.0-0.20170201184830.36b0b58.el7.centos.noarch: [Errno 256] No more mirrors to try.
+2017-04-12 15:35:34 | 2017-04-12 15:35:34 - Error: /Stage[main]/Tripleo::Profile::Base::Ui/Package[openstack-tripleo-ui]/ensure: change from absent to present failed: Execution of '/bin/yum -d 0 -e 0 -y install openstack-tripleo-ui' returned 1: Error downloading packages:
+2017-04-12 15:35:34 | 2017-04-12 15:35:34 -   openstack-tripleo-ui-1.1.0-0.20170201184830.36b0b58.el7.centos.noarch: [Errno 256] No more mirrors to try.
+```
+* Maybe I can just skip this openstack-tripleo-ui stuff, comment it out somewhere.

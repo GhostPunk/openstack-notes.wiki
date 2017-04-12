@@ -272,3 +272,9 @@ enabled=1
 gpgcheck=0
 ```
 * I dunno... try grabbing a fresh quickstart. Maybe someone else fixed it.
+```
+[diana@localhost ~]$ rm -rf .quickstart
+[diana@localhost ~]$ mv quickstart.sh quickstart.sh.bak2
+[diana@localhost ~]$ wget https://raw.githubusercontent.com/openstack/tripleo-quickstart/master/quickstart.sh
+[diana@localhost ~]$ time bash quickstart.sh --tags all $VIRTHOST
+```

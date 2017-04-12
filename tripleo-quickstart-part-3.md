@@ -217,3 +217,16 @@ inspection_iprange = 192.168.24.100,192.168.24.120
 ```
 [stack@undercloud ~]$ sudo yum -d 0 -e 0 -y install openstack-tripleo-ui-1.1.0-0.20170201184830.36b0b58.el7.centos.noarch.rpm
 ```
+* Failed again
+```
+TASK [undercloud-deploy : Install the undercloud] ******************************
+task path: /home/diana/.quickstart/usr/local/share/ansible/roles/undercloud-deploy/tasks/install-undercloud.yml:15
+Wednesday 12 April 2017  11:30:22 -0400 (0:00:08.683)       0:17:43.707 ******* 
+fatal: [undercloud]: FAILED! => {"changed": true, "cmd": "set -o pipefail && /home/stack/undercloud-install.sh 2>&1 | awk '{ print strftime(\"%Y-%m-%d %H:%M:%S |\"), $0; fflush(); }' > /home/stack/undercloud_install.log", "delta": "0:36:13.469993", "end": "2017-04-12 16:06:40.850613", "failed": true, "rc": 1, "start": "2017-04-12 15:30:27.380620", "stderr": "", "stdout": "", "stdout_lines": [], "warnings": []}
+
+PLAY RECAP *********************************************************************
+192.168.122.220            : ok=121  changed=48   unreachable=0    failed=0   
+localhost                  : ok=19   changed=8    unreachable=0    failed=0   
+undercloud                 : ok=5    changed=4    unreachable=0    failed=1   
+```
+* Hmmm... same error. So it's not using my failed undercloud from the last failed pass.

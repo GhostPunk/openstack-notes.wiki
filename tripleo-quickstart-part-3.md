@@ -261,3 +261,4 @@ usr/local/share/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/inject_r
   - https://buildlogs.centos.org/centos/7/cloud/x86_64/openstack-newton/openstack-tripleo-ui-1.1.0-1.el7.noarch.rpm
 * It's looking here:
   - https://trunk.rdoproject.org/centos7-newton/94/1e/941ec3f4d1860cbc43c007ebe1f8e9bf9d5c519a_4297a92f/
+* Explore here & read some of these docs, see if they help... https://trunk.rdoproject.org/

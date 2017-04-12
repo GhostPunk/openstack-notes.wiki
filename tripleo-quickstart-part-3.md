@@ -249,6 +249,6 @@ usr/local/share/ansible/roles/repo-setup/README.md:              - openstack-tri
 usr/local/share/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/inject_repos.yml:    line: "includepkgs=diskimage-builder,instack,instack-undercloud,os-apply-config,os-collect-config,os-net-config,os-refresh-config,python-tripleoclient,openstack-tripleo-common,openstack-tripleo-heat-templates,openstack-tripleo-image-elements,openstack-tripleo,openstack-tripleo-puppet-elements,openstack-puppet-modules,openstack-tripleo-ui,openstack-tripleo-docs,puppet-*"
 ```
 * See how people respond to this bug (similar root cause): https://bugzilla.redhat.com/show_bug.cgi?id=1441750
-* Does these error message have anything to do with it?
+* Do these error message have anything to do with it?
   - `Delta RPMs disabled because /usr/bin/applydeltarpm not installed.`
   - `582 packages excluded due to repository priority protections`

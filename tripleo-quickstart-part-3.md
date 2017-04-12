@@ -278,3 +278,4 @@ gpgcheck=0
 [diana@localhost ~]$ wget https://raw.githubusercontent.com/openstack/tripleo-quickstart/master/quickstart.sh
 [diana@localhost ~]$ time bash quickstart.sh --tags all $VIRTHOST
 ```
+* Nope, failed again (same error, same `delorean.repo` contents)

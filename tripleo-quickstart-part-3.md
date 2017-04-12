@@ -249,6 +249,7 @@ usr/local/share/ansible/roles/repo-setup/README.md:              - openstack-tri
 usr/local/share/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/inject_repos.yml:    line: "includepkgs=diskimage-builder,instack,instack-undercloud,os-apply-config,os-collect-config,os-net-config,os-refresh-config,python-tripleoclient,openstack-tripleo-common,openstack-tripleo-heat-templates,openstack-tripleo-image-elements,openstack-tripleo,openstack-tripleo-puppet-elements,openstack-puppet-modules,openstack-tripleo-ui,openstack-tripleo-docs,puppet-*"
 ```
 * See how people respond to this bug (similar root cause): https://bugzilla.redhat.com/show_bug.cgi?id=1441750
+* Explore here & read some of these docs, see if they help... https://trunk.rdoproject.org/
 * What mirrors is it currently pointing? (vs `/rdo-trunk-newton-tested/`)
 ```
 [stack@undercloud ~]$ grep -r baseurl /etc/yum.repos.d/ | grep delorean
@@ -261,7 +262,7 @@ usr/local/share/tripleo-quickstart/roles/libvirt/setup/undercloud/tasks/inject_r
   - https://buildlogs.centos.org/centos/7/cloud/x86_64/openstack-newton/openstack-tripleo-ui-1.1.0-1.el7.noarch.rpm
 * It's looking here:
   - https://trunk.rdoproject.org/centos7-newton/94/1e/941ec3f4d1860cbc43c007ebe1f8e9bf9d5c519a_4297a92f/
-* What determines that `baseurl`? 
+* What determines that `baseurl`? Why is `neutron` in the name? Is that fishy? Seems fishy...
 ```
 [stack@undercloud ~]$ cat /etc/yum.repos.d/delorean.repo
 [delorean]
@@ -270,4 +271,4 @@ baseurl=https://trunk.rdoproject.org/centos7-newton/94/1e/941ec3f4d1860cbc43c007
 enabled=1
 gpgcheck=0
 ```
-* Explore here & read some of these docs, see if they help... https://trunk.rdoproject.org/
+* I dunno... try grabbing a fresh quickstart. Maybe someone else fixed it.

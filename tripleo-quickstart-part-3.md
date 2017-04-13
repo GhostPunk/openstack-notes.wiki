@@ -288,5 +288,3 @@ gpgcheck=0
 * Nope, failed again (same error, same `delorean.repo` contents)
 * Review these patches, see if someone is already on this:
   - https://review.openstack.org/#/q/project:openstack/tripleo-quickstart
-* Perhaps this one?
-  - [update ref spec for tripleo-ui test change](https://review.openstack.org/#/c/456653/)

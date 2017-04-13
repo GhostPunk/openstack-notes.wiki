@@ -311,3 +311,4 @@ gpgcheck=0
 [diana@localhost ~]$ time bash quickstart.sh --tags all $VIRTHOST
 ```
 * Shit! I forgot `--no-clone`
+  - http://codesearch.openstack.org/?q=--no-clone&i=nope&files=&repos=

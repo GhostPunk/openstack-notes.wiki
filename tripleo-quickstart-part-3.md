@@ -288,3 +288,19 @@ gpgcheck=0
 * Nope, failed again (same error, same `delorean.repo` contents)
 * Review these patches, see if someone is already on this:
   - https://review.openstack.org/#/q/project:openstack/tripleo-quickstart
+* Answer from IRC:
+```
+<diana_clarke> Is anyone else seeing openstack-tripleo-ui dependency errors with the tripleo quickstart? http://paste.openstack.org/show/606483/
+* fragatina (~fragatina@2001:420:283:1004:59cb:3dd9:d744:a5ef) has joined #tripleo
+* lblanchard has quit (Quit: Leaving.)
+* trown|brb is now known as trown
+<weshay> diana_clarke, don't see it here http://trunk.rdoproject.org/centos7-newton/94/1e/941ec3f4d1860cbc43c007ebe1f8e9bf9d5c519a_4297a92f/
+<trown> weshay: diana_clarke that is the CDN issue
+<trown> we need https://review.openstack.org/#/c/456225/
+<trown> diana_clarke: if you pull in that change ^, and then run quickstart with --no-clone, then you should get the much slower but actually up to date image location
+<diana_clarke> trown: Thanks! I should have asked sooner. I keep running into this, but I couldn't find similar errors in logstash, google, etc, so I figured it was just me doing something wrong.
+<trown> diana_clarke: ya CI has never pulled from the CDN location, so it doesnt show up in CI
+<trown> diana_clarke: sorry you were blocked on this... it is a pretty frustrating issue
+* cylopez has quit (Quit: Leaving.)
+<diana_clarke> trown: I learned things trying to figure it out at least ;) I'll give your suggestion a shot now. Have a great weekend!
+```

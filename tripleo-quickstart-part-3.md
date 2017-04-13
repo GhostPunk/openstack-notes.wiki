@@ -310,3 +310,6 @@ gpgcheck=0
 [diana@localhost .quickstart]$ cd
 [diana@localhost ~]$ time bash quickstart.sh --tags all $VIRTHOST
 ```
+* Shit! I forgot `--no-clone`
+```
+```

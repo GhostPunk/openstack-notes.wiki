@@ -213,6 +213,13 @@ inspection_iprange = 192.168.24.100,192.168.24.120
   - http://eavesdrop.openstack.org/irclogs/%23tripleo/%23tripleo.2016-11-18.log.html
 * These errors look the same:
   - https://www.redhat.com/archives/rdo-list/2016-June/msg00229.html
+* Just the `openstack-tripleo-ui` error, wrapped
+```
+Execution of '/bin/yum -d 0 -e 0 -y install openstack-tripleo-ui' returned 1:
+Error downloading packages:
+openstack-tripleo-ui-1.1.0-0.20170201184830.36b0b58.el7.centos.noarch:
+[Errno 256] No more mirrors to try.
+```
 * https://buildlogs.centos.org/centos/7/cloud/x86_64/rdo-trunk-newton-tested/openstack-tripleo-ui-1.1.0-0.20170201184830.36b0b58.el7.centos.noarch.rpm
 ```
 [stack@undercloud ~]$ sudo yum -d 0 -e 0 -y install openstack-tripleo-ui-1.1.0-0.20170201184830.36b0b58.el7.centos.noarch.rpm

@@ -311,4 +311,22 @@ gpgcheck=0
 [diana@localhost ~]$ time bash quickstart.sh --tags all $VIRTHOST
 ```
 * Shit! I forgot `--no-clone`
+```
+[diana@localhost ~]$ time bash quickstart.sh --no-clone --tags all $VIRTHOST
+Installing OpenStack newton on host 192.168.122.220
+Using directory /home/diana/.quickstart for a local working directory
++ export ANSIBLE_CONFIG=/home/diana/ansible.cfg
++ ANSIBLE_CONFIG=/home/diana/ansible.cfg
++ export ANSIBLE_INVENTORY=/home/diana/.quickstart/hosts
++ ANSIBLE_INVENTORY=/home/diana/.quickstart/hosts
++ export ARA_DATABASE=sqlite:////home/diana/.quickstart/ara.sqlite
++ ARA_DATABASE=sqlite:////home/diana/.quickstart/ara.sqlite
++ source /home/diana/ansible_ssh_env.sh
+quickstart.sh: line 454: /home/diana/ansible_ssh_env.sh: No such file or directory
+
+real	0m0.073s
+user	0m0.012s
+sys	0m0.006s
+```
+* Hmmm... is that broken too? Or am I just doing something wrong?
   - http://codesearch.openstack.org/?q=--no-clone&i=nope&files=&repos=

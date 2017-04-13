@@ -304,7 +304,7 @@ gpgcheck=0
 * cylopez has quit (Quit: Leaving.)
 <diana_clarke> trown: I learned things trying to figure it out at least ;) I'll give your suggestion a shot now. Have a great weekend!
 ```
-* Git it a shot (`cdn.diff` is from that review mentioned above):
+* Give it a shot (`cdn.diff` is from that review mentioned above):
 ```
 [diana@localhost .quickstart]$ git apply cdn.diff
 [diana@localhost .quickstart]$ cd

@@ -22,6 +22,7 @@
     - http://eavesdrop.openstack.org/meetings/designate/2017/designate.2017-04-12-17.00.log.html
     - "mugsie and I still need to work on fixing the gates"
   * Read: https://www.rdoproject.org/documentation/rdo-packaging/#packaging-overview
+  * Read - [high level design doc for tripleo quickstart](https://review.openstack.org/#/c/441480/)
 
 * Week of April 3, 2017
   * Slow week, sick + vacation

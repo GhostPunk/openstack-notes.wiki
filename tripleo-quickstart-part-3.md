@@ -333,3 +333,4 @@ sys	0m0.006s
 * Is this the culprit?
   - https://github.com/openstack/tripleo-quickstart/blob/41183e5edb792183b17149808090234e85b56f60/quickstart.sh#L454
   - https://github.com/openstack/tripleo-quickstart/blob/41183e5edb792183b17149808090234e85b56f60/quickstart.sh#L347
+  - Try setting `OOOQ_DIR=$OPT_WORKDIR/tripleo-quickstart` in the `$OPT_NO_CLONE` case too.

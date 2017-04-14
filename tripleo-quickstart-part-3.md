@@ -331,4 +331,5 @@ sys	0m0.006s
 * Hmmm... is that broken too? Or am I just doing something wrong?
   - http://codesearch.openstack.org/?q=--no-clone&i=nope&files=&repos=
 * Is this the culprit?
-  - http://git.openstack.org/cgit/openstack/tripleo-quickstart/tree/quickstart.sh#n347
+  - https://github.com/openstack/tripleo-quickstart/blob/41183e5edb792183b17149808090234e85b56f60/quickstart.sh#L454
+  - https://github.com/openstack/tripleo-quickstart/blob/41183e5edb792183b17149808090234e85b56f60/quickstart.sh#L347

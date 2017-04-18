@@ -14,6 +14,7 @@
 * Week of April 17, 2017
   * Holiday Monday
   * Tripleo quickstart again - [notes](tripleo-quickstart-part-3)
+  * Test - [Stop using CentOS buildlogs CDN](https://review.openstack.org/#/c/456225/)
 
 * Week of April 10, 2017
   * Slow week, vacation

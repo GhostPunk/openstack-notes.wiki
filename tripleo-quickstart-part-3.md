@@ -334,4 +334,6 @@ sys	0m0.006s
   - https://github.com/openstack/tripleo-quickstart/blob/41183e5edb792183b17149808090234e85b56f60/quickstart.sh#L454
   - https://github.com/openstack/tripleo-quickstart/blob/41183e5edb792183b17149808090234e85b56f60/quickstart.sh#L347
   - Try setting `OOOQ_DIR=$OPT_WORKDIR/tripleo-quickstart` in the `$OPT_NO_CLONE` case too.
-* *Workaround*: quickly ssh to the undercloud and install the missing tripleo-ui dependency before the quickstart tries to and fails. 
+* **Workaround**: quickly ssh to the undercloud and install the missing tripleo-ui dependency before the quickstart tries to and fails.
+  - Example: https://gist.github.com/lvlds/bc5e2254712028b6666d72a3c2bc9775
+  - Thanks Luis Valdés for the workaround!

@@ -220,7 +220,8 @@ Error downloading packages:
 openstack-tripleo-ui-1.1.0-0.20170201184830.36b0b58.el7.centos.noarch:
 [Errno 256] No more mirrors to try.
 ```
-* https://buildlogs.centos.org/centos/7/cloud/x86_64/rdo-trunk-newton-tested/openstack-tripleo-ui-1.1.0-0.20170201184830.36b0b58.el7.centos.noarch.rpm
+* Manually install this one, maybe it will used this failed undercloud when I re-run it.
+  - https://buildlogs.centos.org/centos/7/cloud/x86_64/rdo-trunk-newton-tested/openstack-tripleo-ui-1.1.0-0.20170201184830.36b0b58.el7.centos.noarch.rpm
 ```
 [stack@undercloud ~]$ sudo yum -d 0 -e 0 -y install openstack-tripleo-ui-1.1.0-0.20170201184830.36b0b58.el7.centos.noarch.rpm
 ```

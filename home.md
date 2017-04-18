@@ -15,6 +15,7 @@
   * Holiday Monday
   * Tripleo quickstart again - [notes](tripleo-quickstart-part-3)
   * Test - [Stop using CentOS buildlogs CDN](https://review.openstack.org/#/c/456225/)
+  * Review - [Add novaclient client_name and client_version to user-agent](https://review.openstack.org/#/c/456638)
 
 * Week of April 10, 2017
   * Slow week, vacation

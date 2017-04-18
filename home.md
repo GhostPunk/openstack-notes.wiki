@@ -12,6 +12,7 @@
   * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
 
 * Week of April 10, 2017
+  * Slow week, vacation
   * Tripleo quickstart again... snapshot appears to be b0rked - [notes](tripleo-quickstart-part-3)
   * These upgrade notes might help: https://gitlab.cee.redhat.com/mandreou/OSP10-OSP11-Upgrade
   * Red Hat Bug #1434931 - [Fix endpoints version used in nova.conf](https://bugzilla.redhat.com/show_bug.cgi?id=1434931)

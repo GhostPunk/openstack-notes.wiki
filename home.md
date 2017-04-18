@@ -11,6 +11,10 @@
   * TODO: Articulate deployment red flags the way we articulate backport red flags
   * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
 
+* Week of April 17, 2017
+  * Holiday Monday
+  * Tripleo quickstart again - [notes](tripleo-quickstart-part-3)
+
 * Week of April 10, 2017
   * Slow week, vacation
   * Tripleo quickstart again... snapshot appears to be b0rked - [notes](tripleo-quickstart-part-3)

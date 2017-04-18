@@ -340,3 +340,8 @@ sys	0m0.006s
   - Example: https://gist.github.com/lvlds/bc5e2254712028b6666d72a3c2bc9775
   - Thanks Luis Valdés for the workaround!
 * Oh there's a `--gerrit <change-id>` option. Try it with `I698f0d161a3cd8fb26cd7eb4d9f43ccc15c8b9a1` from https://review.openstack.org/#/c/456225/
+```
+[diana@localhost ~]$ rm -rf .quickstart
+[diana@localhost ~]$ wget https://raw.githubusercontent.com/openstack/tripleo-quickstart/master/quickstart.sh
+[diana@localhost ~]$ time bash quickstart.sh --gerrit I698f0d161a3cd8fb26cd7eb4d9f43ccc15c8b9a1 --tags all $VIRTHOST
+```

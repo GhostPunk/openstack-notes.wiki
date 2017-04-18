@@ -17,6 +17,8 @@
   * Test - [Stop using CentOS buildlogs CDN](https://review.openstack.org/#/c/456225/)
   * Review - [Add novaclient client_name and client_version to user-agent](https://review.openstack.org/#/c/456638)
   * Review - [Tell people that the nova-cells man page is for cells v1](https://review.openstack.org/#/c/456925/)
+  * Ah, good to know.
+    - "`set -e` causes the shell to exit if any subcommand or pipeline returns a non-zero status"
 
 * Week of April 10, 2017
   * Slow week, vacation

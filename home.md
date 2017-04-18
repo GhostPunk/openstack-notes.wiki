@@ -16,6 +16,7 @@
   * Tripleo quickstart again - [notes](tripleo-quickstart-part-3)
   * Test - [Stop using CentOS buildlogs CDN](https://review.openstack.org/#/c/456225/)
   * Review - [Add novaclient client_name and client_version to user-agent](https://review.openstack.org/#/c/456638)
+  * Review - [Tell people that the nova-cells man page is for cells v1](https://review.openstack.org/#/c/456925/)
 
 * Week of April 10, 2017
   * Slow week, vacation

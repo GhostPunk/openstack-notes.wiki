@@ -361,3 +361,25 @@ PLAY RECAP *********************************************************************
 localhost                  : ok=12   changed=5    unreachable=0    failed=0   
 ```
 * Looks like I forgot to shut down the virthost so that the domain xml is updated with host-passthough
+* Finally!
+```
+##################################
+Virtual Environment Setup Complete
+##################################
+
+Access the undercloud by:
+
+    ssh -F /home/diana/.quickstart/ssh.config.ansible undercloud
+
+Follow the documentation in the link below to complete your deployment.
+
+    http://ow.ly/c44w304begR
+
+##################################
+Virtual Environment Setup Complete
+##################################
+
+real	161m29.908s
+user	8m32.037s
+sys	1m55.951s
+```

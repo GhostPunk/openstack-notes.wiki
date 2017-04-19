@@ -348,3 +348,15 @@ sys	0m0.006s
 * So... even if that fixes it, I'm still unclear why switching from `buildlogs.centos.org/centos/7` to `https://trunk.rdoproject.org/centos7` fixes this since my original error was with `https://trunk.rdoproject.org/centos7`. /me shrugs
   - Ah, I see. The buildlogs `delorean.repo` just points back to `trunk.rdoproject.org/centos7` 
   - https://buildlogs.centos.org/centos/7/cloud/x86_64/rdo-trunk-ocata-tested/delorean.repo
+* Man... now what.
+```
+TASK [setup/overcloud : Define overcloud vms] **********************************
+task path: /home/diana/.quickstart/tripleo-quickstart/roles/libvirt/setup/overcloud/tasks/main.yml:84
+Wednesday 19 April 2017  13:15:35 -0400 (0:00:05.799)       0:05:04.269 ******* 
+failed: [192.168.122.151] (item={u'flavor': u'control', u'virtualbmc_port': 6230, u'name': u'control_0'}) => {"failed": true, "item": {"flavor": "control", "name": "control_0", "virtualbmc_port": 6230}, "msg": "invalid argument: could not find capabilities for arch=x86_64 domaintype=kvm "}
+failed: [192.168.122.151] (item={u'flavor': u'compute', u'virtualbmc_port': 6231, u'name': u'compute_0'}) => {"failed": true, "item": {"flavor": "compute", "name": "compute_0", "virtualbmc_port": 6231}, "msg": "invalid argument: could not find capabilities for arch=x86_64 domaintype=kvm "}
+
+PLAY RECAP *********************************************************************
+192.168.122.151            : ok=88   changed=32   unreachable=0    failed=1   
+localhost                  : ok=12   changed=5    unreachable=0    failed=0   
+```

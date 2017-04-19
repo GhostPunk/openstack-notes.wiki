@@ -360,3 +360,4 @@ PLAY RECAP *********************************************************************
 192.168.122.151            : ok=88   changed=32   unreachable=0    failed=1   
 localhost                  : ok=12   changed=5    unreachable=0    failed=0   
 ```
+* Looks like I forgot to shut down the virthost so that the domain xml is updated with host-passthough

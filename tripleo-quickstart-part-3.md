@@ -346,3 +346,5 @@ sys	0m0.006s
 [diana@localhost ~]$ time bash quickstart.sh --gerrit I698f0d161a3cd8fb26cd7eb4d9f43ccc15c8b9a1 --tags all $VIRTHOST
 ```
 * So... even if that fixes it, I'm still unclear why switching from `buildlogs.centos.org/centos/7` to `https://trunk.rdoproject.org/centos7` fixes this since my original error was with `https://trunk.rdoproject.org/centos7`. /me shrugs
+  - Ah, I see. The buildlogs `delorean.repo` just points back to `trunk.rdoproject.org/centos7` 
+  - https://buildlogs.centos.org/centos/7/cloud/x86_64/rdo-trunk-ocata-tested/delorean.repo

@@ -363,6 +363,13 @@ localhost                  : ok=12   changed=5    unreachable=0    failed=0
 * Looks like I forgot to shut down the virthost so that the domain xml is updated with host-passthough
 * Finally!
 ```
+PLAY RECAP *********************************************************************
+192.168.122.151            : ok=128  changed=52   unreachable=0    failed=0   
+localhost                  : ok=22   changed=7    unreachable=0    failed=0   
+undercloud                 : ok=60   changed=40   unreachable=0    failed=0   
+
+...
+
 ##################################
 Virtual Environment Setup Complete
 ##################################

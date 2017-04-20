@@ -36,6 +36,7 @@
     - http://lists.openstack.org/pipermail/openstack-operators/2016-September/011549.html
     - Bug #1621257 - [VNC console keeps reporting "setkeycodes 00" exception](https://bugs.launchpad.net/nova/+bug/1621257)
     - https://docs.openstack.org/developer/nova/testing/serial-console.html
+    - https://review.openstack.org/#/q/owner:sross%2540redhat.com
 
 * Week of April 10, 2017
   * Slow week, vacation

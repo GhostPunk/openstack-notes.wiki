@@ -20,6 +20,8 @@
   * Review - [Tell people that the nova-cells man page is for cells v1](https://review.openstack.org/#/c/456925/)
   * Ah, good to know: "`set -e` causes the shell to exit if any subcommand or pipeline returns a non-zero status"
   * Review - [Fix dlrn link to point to trunk.rdoproject.org](https://review.openstack.org/#/c/458065/)
+  * Red Hat Bug #1426284 - [[Tracker] API Version Issue: Keystone V3, Glancev2.3 and Cinder V3](https://bugzilla.redhat.com/show_bug.cgi?id=1426284)
+    - `openstack endpoint list` http://paste.openstack.org/show/607382/
 
 * Week of April 10, 2017
   * Slow week, vacation

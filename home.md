@@ -22,6 +22,11 @@
   * Review - [Fix dlrn link to point to trunk.rdoproject.org](https://review.openstack.org/#/c/458065/)
   * Red Hat Bug #1426284 - [[Tracker] API Version Issue: Keystone V3, Glancev2.3 and Cinder V3](https://bugzilla.redhat.com/show_bug.cgi?id=1426284)
     - `openstack endpoint list` http://paste.openstack.org/show/607382/
+    - keystone: `https://192.168.24.2:13000/v2.0`
+    - glance: `https://192.168.24.2:13292`
+    - `/etc/nova/nova.conf` http://paste.openstack.org/show/607383/
+    - `[keystone_authtoken]/auth_uri=https://192.168.24.2:13000/v3`
+    - `[glance]/api_servers=http://192.168.24.1:9292`
 
 * Week of April 10, 2017
   * Slow week, vacation

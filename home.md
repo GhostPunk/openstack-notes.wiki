@@ -32,6 +32,7 @@
     - https://docs.openstack.org/admin-guide/compute-remote-console-access.html
     - https://www.ibm.com/developerworks/library/wa-support-multiple-keyboard-layouts-in-web-based-vnc-apps-trs/index.html
     - Bug #1530830 - [Instance Console Crashes : Unable to enter credentials at Instance Console](https://bugs.launchpad.net/nova/+bug/1530830)
+    - https://ask.openstack.org/en/question/96772/devstack-instance-console-keyboard-error/
 
 * Week of April 10, 2017
   * Slow week, vacation

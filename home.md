@@ -30,6 +30,7 @@
   * Red Hat Bug #1441962 - [Remove default option for keymap in code and config files](https://bugzilla.redhat.com/show_bug.cgi?id=1441962)
     - Bug #1682020 - [Remove nova default keymap option for qemu-kvm (deprecated)](https://bugs.launchpad.net/nova/+bug/1682020)
     - https://docs.openstack.org/admin-guide/compute-remote-console-access.html
+    - https://www.ibm.com/developerworks/library/wa-support-multiple-keyboard-layouts-in-web-based-vnc-apps-trs/index.html
 
 * Week of April 10, 2017
   * Slow week, vacation

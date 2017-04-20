@@ -9,6 +9,16 @@
 ```
 
 ```
+[stack@tripleo root]$ ls -lah /home/stack/pool
+total 29G
+drwxr-xr-x.  2 stack stack   76 Apr 19 13:41 .
+drwx------. 10 stack stack 4.0K Apr 20 10:46 ..
+-rw-------.  1 stack stack 5.1G Apr 20 12:42 compute_0.qcow2
+-rw-------.  1 stack stack 6.9G Apr 20 12:42 control_0.qcow2
+-rw-------.  1 stack stack  16G Apr 20 12:42 undercloud.qcow2
+```
+
+```
 [stack@tripleo root]$ virsh dumpxml undercloud
 <domain type='kvm' id='1'>
   <name>undercloud</name>

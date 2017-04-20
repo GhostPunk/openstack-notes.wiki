@@ -366,3 +366,49 @@ virbr0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
         TX packets 0  bytes 0 (0.0 B)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 ```
+
+```
+[diana@localhost ~]$ ssh -F /home/diana/.quickstart/ssh.config.ansible undercloud
+[stack@undercloud ~]$ ls
+cirros_images                        overcloud-cacert.pem             overcloud-full.qcow2          overcloud-validate.sh
+cloud-names.yaml                     overcloud-ca-privkey.pem         overcloud-full.vmlinuz        server-cert.pem
+containers-default-parameters.yaml   overcloud_create_ssl_cert.log    overcloud-prep-containers.sh  server-key.pem
+enable-tls.yaml                      overcloud-create-ssl-cert.sh     overcloud_prep_flavors.log    server-req.pem
+get-overcloud-nodes.py               overcloud_custom_tht_script.log  overcloud-prep-flavors.sh     stackrc
+hieradata-overrides-overcloud.yaml   overcloud-custom-tht-script.sh   overcloud_prep_images.log     tempest-deployer-input.conf
+hieradata-overrides-undercloud.yaml  overcloud_deploy.log             overcloud-prep-images.sh      undercloud.conf
+inject-trust-anchor.yaml             overcloud_deploy_post.log        overcloud_prep_network.log    undercloud_install.log
+instackenv.json                      overcloud-deploy-post.sh         overcloud-prep-network.sh     undercloud-install.sh
+ironic-python-agent.initramfs        overcloud-deploy.sh              overcloudrc                   undercloud-passwords.conf
+ironic-python-agent.kernel           overcloud-env.json               overcloudrc.v3                validate-template-override.yaml
+network-environment.yaml             overcloud-full.initrd            overcloud_validate.log        wait_for
+```
+
+```
+[stack@undercloud ~]$ source stackrc 
+[stack@undercloud ~]$ nova list
++--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
+| ID                                   | Name                    | Status | Task State | Power State | Networks               |
++--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
+| 5604cb32-d6bf-4d0c-88b8-d18dec534661 | overcloud-controller-0  | ACTIVE | -          | Running     | ctlplane=192.168.24.13 |
+| abb55387-38f9-4524-be34-6e3bd9679bff | overcloud-novacompute-0 | ACTIVE | -          | Running     | ctlplane=192.168.24.9  |
++--------------------------------------+-------------------------+--------+------------+-------------+------------------------+
+```
+
+```
+[stack@undercloud ~]$ openstack stack list
++--------------------------------------+------------+-----------------+----------------------+--------------+
+| ID                                   | Stack Name | Stack Status    | Creation Time        | Updated Time |
++--------------------------------------+------------+-----------------+----------------------+--------------+
+| db32500c-694b-4042-a879-21ab62b661ca | overcloud  | CREATE_COMPLETE | 2017-04-19T18:46:33Z | None         |
++--------------------------------------+------------+-----------------+----------------------+--------------+
+```
+
+```
+[stack@undercloud ~]$ source overcloudrc
+[stack@undercloud ~]$ nova list
++----+------+--------+------------+-------------+----------+
+| ID | Name | Status | Task State | Power State | Networks |
++----+------+--------+------------+-------------+----------+
++----+------+--------+------------+-------------+----------+
+```

@@ -27,6 +27,7 @@
     - `/etc/nova/nova.conf` http://paste.openstack.org/show/607383/
     - `[keystone_authtoken]/auth_uri=https://192.168.24.2:13000/v3`
     - `[glance]/api_servers=http://192.168.24.1:9292`
+  * Red Hat Bug #1441962 - [ Remove default option for keymap in code and config files](https://bugzilla.redhat.com/show_bug.cgi?id=1441962)
 
 * Week of April 10, 2017
   * Slow week, vacation

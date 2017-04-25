@@ -10,6 +10,10 @@
 * Week of April 24, 2017
   * Slow week, vacation
   * Review - [Add tests for compute v2.40 microversion](https://review.openstack.org/#/c/447005/)
+  * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
+  * Red Hat Bug #1426284 - [[Tracker] API Version Issue: Keystone V3, Glancev2.3 and Cinder V3](https://bugzilla.redhat.com/show_bug.cgi?id=1426284)
+  * Red Hat Bug #1441962 - [Remove default option for keymap in code and config files](https://bugzilla.redhat.com/show_bug.cgi?id=1441962)
+  * TODO - Clean up any bugs assigned to me
 
 * Week of April 17, 2017
   * Slow week, vacation

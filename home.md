@@ -11,7 +11,7 @@
   * Red Hat Bug #1426284 - [[Tracker] API Version Issue: Keystone V3, Glancev2.3 and Cinder V3](https://bugzilla.redhat.com/show_bug.cgi?id=1426284)
   * Red Hat Bug #1441962 - [Remove default option for keymap in code and config files](https://bugzilla.redhat.com/show_bug.cgi?id=1441962)
   * TODO - Clean up any bugs assigned to me
-  * TODO: Maybe there are some tripleo-docs/other I can help edit...
+  * TODO - Maybe there are some tripleo-docs/other I can help edit...
 
 * Week of April 17, 2017
   * Slow week, vacation

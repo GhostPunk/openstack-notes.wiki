@@ -5,14 +5,14 @@
 # OpenStack Journal
 
 * TODO:
-  * IRC bouncer
-  * Add a nova unit test that asserts that SSH key ASN.1 encoding is DER (not BER)
-  * Hands-on OpenStack experience needed. Online course?
-  * TODO: Articulate deployment red flags the way we articulate backport red flags
   * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
 
+* Week of April 24, 2017
+  * Slow week, vacation
+  * Review - [Add tests for compute v2.40 microversion](https://review.openstack.org/#/c/447005/)
+
 * Week of April 17, 2017
-  * Holiday Monday
+  * Slow week, vacation
   * Tripleo quickstart again - [notes](tripleo-quickstart-part-3)
   * Post tripleo quickstart - [notes](tripleo-quickstart-post)
   * Test - [Stop using CentOS buildlogs CDN](https://review.openstack.org/#/c/456225/)

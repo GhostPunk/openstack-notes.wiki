@@ -12,6 +12,7 @@
   * Red Hat Bug #1441962 - [Remove default option for keymap in code and config files](https://bugzilla.redhat.com/show_bug.cgi?id=1441962)
   * TODO - Clean up any bugs assigned to me
   * TODO - Maybe there are some tripleo-docs/other I can help edit...
+    - https://review.openstack.org/#/q/project:openstack/tripleo-docs
 
 * Week of April 17, 2017
   * Slow week, vacation

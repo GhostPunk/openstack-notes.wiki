@@ -4,9 +4,6 @@
 
 # OpenStack Journal
 
-* TODO:
-  * Review: https://review.openstack.org/#/q/project:openstack/python-novaclient+status:open
-
 * Week of April 24, 2017
   * Slow week, vacation
   * Review - [Add tests for compute v2.40 microversion](https://review.openstack.org/#/c/447005/)
